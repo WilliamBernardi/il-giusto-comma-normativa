@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-01",
+  "zip_date": "2026-12-02",
   "entries": {
     "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19480205_26/1948-02-06_048U0026_VIGENZA_2025-06-17_V0.xml": {
       "sha256": "f53805fbf1f3445d31fe8f50ae7f58f93a0c93e7dde49d22fd7935639540a710",
@@ -296,8 +296,8 @@
       "out": "Testi Unici/stato-decreto.legislativo-1998-02-24-58.md",
       "urn": "urn:nir:stato:decreto.legislativo:1998-02-24;58"
     },
-    "DECRETO LEGISLATIVO_19980725_286/1998-08-18_098G0348_VIGENZA_2026-11-12_V0.xml": {
-      "sha256": "e8af65379efe599a5f9c33be21dccf0767fe9d88c1ad094ffecffe6e5bd114a4",
+    "DECRETO LEGISLATIVO_19980725_286/1998-08-18_098G0348_VIGENZA_2026-12-02_V0.xml": {
+      "sha256": "7ecc291dc6fb67bc1801f5ba2090da7938ff1a3b593e77a3ed814dcb46ac7b0f",
       "out": "Testi Unici/stato-decreto.legislativo-1998-07-25-286.md",
       "urn": "urn:nir:stato:decreto.legislativo:1998-07-25;286"
     },

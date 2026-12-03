@@ -8,9 +8,9 @@ codice_redazionale: 010G0251
 vigente: true
 source: normattiva-opendata
 collection: DL proroghe
-vigenza_date: 2026-01-01
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-01
+zip_date: 2026-12-03
+fetched_at: 2026-12-03
 ---
 
 DECRETO-LEGGE
@@ -221,7 +221,7 @@ Il termine del 31 dicembre 2010 di cui all'articolo 3, comma 3-bis, del decreto-
 
 E' sospesa la riscossione delle rate in scadenza tra il 1° gennaio 2011 e il 31 ottobre 2011 previste dall'articolo 39, commi 3-bis, 3-ter e 3-quater, del decreto-legge 31 maggio 2010, n. 78, convertito, con modificazioni, dalla legge 30 luglio 2010, n. 122. La ripresa della riscossione delle rate non versate ai sensi del presente comma e' disciplinata con decreto del Presidente del Consiglio dei Ministri in modo da non determinare effetti peggiorativi sui saldi di finanza pubblica.
 
-((COMMA ABROGATO DALLA L. 30 DICEMBRE 2025, N. 199)).
+COMMA ABROGATO DALLA L. 30 DICEMBRE 2025, N. 199.
 
 All'attuazione delle disposizioni di cui al comma 3-bis si provvede nei limiti delle risorse di cui all'articolo 8, comma 3, della legge 23 marzo 2001, n. 93, allo scopo appostate.
 
@@ -650,7 +650,11 @@ La deliberazione dell'assemblea di cui al comma 17-octies e' depositata e iscrit
 
 E' deliberata dall'assemblea ogni eventuale successiva modifica delle regole di organizzazione, gestione e controllo del patrimonio destinato nonche' il trasferimento allo stesso di beni o rapporti giuridici compresi nel restante patrimonio di Poste italiane Spa. Si applica il comma 17-novies.
 
-Con riferimento al patrimonio destinato, Poste italiane Spa tiene separatamente i libri e le scritture contabili prescritti dagli articoli 2214 e seguenti del codice civile. I beni e i rapporti compresi nel patrimonio destinato ai sensi del comma 17-octies sono distintamente indicati nello stato patrimoniale della societa'. Si applica l'articolo 2447-septies, commi secondo, terzo e quarto, del codice civile. Il rendiconto separato e' redatto in conformita' ai principi contabili internazionali. L'assemblea di cui all'articolo 2364, secondo comma, del codice civile e' convocata per l'approvazione del bilancio relativo all'esercizio 2010 entro centottanta giorni dalla chiusura dell'esercizio.
+Con riferimento al patrimonio destinato, Poste italiane Spa tiene separatamente i libri e le scritture contabili prescritti dagli articoli 2214 e seguenti del codice civile. I beni e i rapporti compresi nel patrimonio destinato ai sensi del comma 17-octies sono distintamente indicati nello stato patrimoniale della societa'. Si applica l'articolo 2447-septies, commi secondo, terzo e quarto, del codice civile. Il rendiconto separato e' redatto in conformita' ai principi contabili internazionali. L'assemblea di cui all'articolo 2364, secondo comma, del codice civile e' convocata per l'approvazione del bilancio relativo all'esercizio 2010 entro centottanta giorni dalla chiusura dell'esercizio. 
+ 17-undecies.1. ((Tra le attivita' di bancoposta rientrano, altresi', l'assunzione e la gestione di partecipazioni e interessenze, anche di controllo, comprese quelle apportate da Poste Italiane Spa, in imprese, italiane o estere, del settore finanziario di cui all'articolo 1, comma 1, lettera m), del decreto legislativo 30 maggio 2005, n. 142, nonche' in istituti di moneta elettronica e in imprese che esercitano, in via esclusiva o prevalente, attivita' connesse o strumentali alle attivita' di bancoposta. In deroga a quanto previsto dal primo periodo, sono escluse dalle attivita' di bancoposta l'assunzione e la gestione di partecipazioni o interessenze di controllo, diretto o indiretto, in banche o in intermediari finanziari iscritti all'albo di cui all'articolo 106 del testo unico delle leggi in materia bancaria e creditizia, di cui al decreto legislativo 1° settembre 1993, n. 385.)) 
+ 17-undecies.2. ((Nel caso in cui il patrimonio destinato esclusivamente all'esercizio dell'attivita' di bancoposta costituito ai sensi del comma 17-octies (denominato Patrimonio Bancoposta) detenga partecipazioni o interessenze nel settore assicurativo e non sia stato individuato un conglomerato finanziario ai sensi dell'articolo 3 del decreto legislativo 30 maggio 2005, n. 142, al Patrimonio Bancoposta e alle societa' da esso controllate o partecipate si applicano gli istituti di cui agli articoli 7, 8, 9 e 10 del medesimo decreto legislativo.)) 
+ 17-undecies.3. ((Il coordinamento della vigilanza sul Patrimonio Bancoposta prevista al comma 17-undecies.2 e' attribuito alla Banca d'Italia, che svolge i compiti previsti dall'articolo 5, comma 6, del medesimo decreto legislativo 30 maggio 2005, n. 142. Si applicano, altresi', i commi 7, 8, 9 e 9-bis del citato articolo 5. Alla Banca d'Italia e alle altre autorita' competenti di cui all'articolo 1, comma 1, lettera z), del decreto legislativo 30 maggio 2005, n. 142 sono attribuiti i poteri previsti dall'articolo 12 e dall'articolo 13, commi 1, lettera a), e 4, del medesimo decreto legislativo.)) 
+ 17-undecies.4. ((Ai fini dei commi 17-undecies.1, 17-undecies.2 e 17-undecies.3, per "partecipazione" si intende quanto previsto dall'articolo 1, comma 1, lettera s), del decreto legislativo 30 maggio 2005, n. 142.))
 
 Ai fini dell'attuazione dell'articolo 2, commi da 165 a 176, della legge 23 dicembre 2009, n. 191, Poste italiane Spa puo' acquistare partecipazioni, anche di controllo, nel capitale di banche. Restano ferme le autorizzazioni previste dal testo unico di cui al decreto legislativo 1° settembre 1993, n. 385, nonche' i provvedimenti previsti dalla legge 10 ottobre 1990, n. 287, ove richiesti.
 

@@ -8,9 +8,9 @@ codice_redazionale: 006G0178
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-vigenza_date: 2026-06-12
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-11-28
+zip_date: 2026-12-02
+fetched_at: 2026-12-02
 ---
 
 DECRETO LEGISLATIVO
@@ -368,7 +368,7 @@ I magistrati ordinari sono distinti secondo le funzioni esercitate.
 Le funzioni giudicanti sono: di primo grado, di secondo grado e di legittimita'; semidirettive di primo grado, semidirettive elevate di primo grado e semidirettive di secondo grado; direttive di primo grado, direttive elevate di primo grado, direttive di secondo grado, direttive di legittimita', direttive superiori e direttive apicali.
 Le funzioni requirenti sono: di primo grado, di secondo grado, di coordinamento nazionale e di legittimita'; semidirettive di primo grado, semidirettive elevate di primo grado e semidirettive di secondo grado; direttive di primo grado, direttive elevate di primo grado, direttive di secondo grado, direttive di coordinamento nazionale, direttive di legittimita', direttive superiori e direttive apicali.
 
-Le funzioni giudicanti di primo grado sono quelle di giudice presso il tribunale ordinario, presso il tribunale per le persone, per i minorenni e per le famiglie, presso l'ufficio di sorveglianza nonche' di magistrato addetto all'ufficio del massimario e del ruolo della Corte di cassazione; le funzioni requirenti di primo grado sono quelle di sostituto procuratore della Repubblica presso il tribunale ordinario e presso il tribunale per le persone, per i minorenni e per le famiglie. (15) (20) ((23))
+Le funzioni giudicanti di primo grado sono quelle di giudice presso il tribunale ordinario, presso il tribunale per le persone, per i minorenni e per le famiglie, presso l'ufficio di sorveglianza nonche' di magistrato addetto all'ufficio del massimario e del ruolo della Corte di cassazione; le funzioni requirenti di primo grado sono quelle di sostituto procuratore della Repubblica presso il tribunale ordinario e presso il tribunale per le persone, per i minorenni e per le famiglie. (15) (20) (23) ((24))
 
 Le funzioni giudicanti di secondo grado sono quelle di consigliere presso la corte di appello; le funzioni requirenti di secondo grado sono quelle di sostituto procuratore generale presso la corte di appello.
 
@@ -376,7 +376,7 @@ Le funzioni requirenti di coordinamento nazionale sono quelle di sostituto press
 
 Le funzioni giudicanti di legittimita' sono quelle di consigliere presso la Corte di cassazione; le funzioni requirenti di legittimita' sono quelle di sostituto procuratore generale presso la Corte di cassazione.
 
-Le funzioni semidirettive giudicanti di primo grado sono quelle di presidente di sezione presso il tribunale ordinario, di presidente e di presidente aggiunto della sezione dei giudici unici per le indagini preliminari, di presidente di sezione del tribunale per le persone, per i minorenni e per le famiglie; le funzioni semidirettive requirenti di primo grado sono quelle di procuratore aggiunto presso il tribunale. (15)(20) ((23))
+Le funzioni semidirettive giudicanti di primo grado sono quelle di presidente di sezione presso il tribunale ordinario, di presidente e di presidente aggiunto della sezione dei giudici unici per le indagini preliminari, di presidente di sezione del tribunale per le persone, per i minorenni e per le famiglie; le funzioni semidirettive requirenti di primo grado sono quelle di procuratore aggiunto presso il tribunale. (15)(20) (23) ((24))
 
 Le funzioni semidirettive requirenti di coordinamento nazionale sono quelle di procuratore nazionale aggiunto.
 
@@ -384,9 +384,9 @@ Le funzioni semidirettive giudicanti elevate di primo grado sono quelle di presi
 
 Le funzioni semidirettive giudicanti di secondo grado sono quelle di presidente di sezione presso la corte di appello; le funzioni semidirettive requirenti di secondo grado sono quelle di avvocato generale presso la corte di appello.
 
-Le funzioni direttive giudicanti di primo grado sono quelle di presidente del tribunale ordinario; le funzioni direttive requirenti di primo grado sono quelle di procuratore della Repubblica presso il tribunale ordinario. (15)(20) ((23))
+Le funzioni direttive giudicanti di primo grado sono quelle di presidente del tribunale ordinario; le funzioni direttive requirenti di primo grado sono quelle di procuratore della Repubblica presso il tribunale ordinario. (15)(20) (23) ((24))
 
-Le funzioni direttive giudicanti elevate di primo grado sono quelle di presidente del tribunale ordinario negli uffici aventi sede nelle citta' di cui all'articolo 1 del decreto-legge 25 settembre 1989, n. 327, convertito dalla legge 24 novembre 1989, n. 380, di presidente del tribunale per le persone, per i minorenni e per le famiglie e di presidente dei tribunali di sorveglianza di cui alla tabella A allegata alla legge 26 luglio 1975, n. 354, e successive modificazioni. Le funzioni direttive requirenti elevate di primo grado sono quelle di procuratore della Repubblica presso il tribunale ordinario nelle medesime citta' e di procuratore della Repubblica presso il tribunale per le persone, per i minorenni e per le famiglie. (15)(20) ((23))
+Le funzioni direttive giudicanti elevate di primo grado sono quelle di presidente del tribunale ordinario negli uffici aventi sede nelle citta' di cui all'articolo 1 del decreto-legge 25 settembre 1989, n. 327, convertito dalla legge 24 novembre 1989, n. 380, di presidente del tribunale per le persone, per i minorenni e per le famiglie e di presidente dei tribunali di sorveglianza di cui alla tabella A allegata alla legge 26 luglio 1975, n. 354, e successive modificazioni. Le funzioni direttive requirenti elevate di primo grado sono quelle di procuratore della Repubblica presso il tribunale ordinario nelle medesime citta' e di procuratore della Repubblica presso il tribunale per le persone, per i minorenni e per le famiglie. (15)(20) (23) ((24))
 
 Le funzioni direttive giudicanti di secondo grado sono quelle di presidente della corte di appello; le funzioni direttive requirenti di secondo grado sono quelle di procuratore generale presso la corte di appello.
 
@@ -409,7 +409,11 @@ Le funzioni direttive apicali giudicanti di legittimita' sono quelle di primo pr
                             ---------------
                             AGGIORNAMENTO (23)
                             
- Il D.Lgs. 10 ottobre 2022, n. 149, come modificato dal D.L. 8 agosto 2025, n. 117, ha disposto (con l'art. 49, comma 1) che "Le disposizioni previste dalla sezione settima del capo IV hanno effetto decorsi quattro anni dalla data della pubblicazione del presente decreto nella Gazzetta Ufficiale e si applicano ai procedimenti introdotti successivamente a tale data".
+ Il D.Lgs. 10 ottobre 2022, n. 149, come modificato dal D.L. 8 agosto 2025, n. 117, ha disposto (con l'art. 49, comma 1) che "Le disposizioni previste dalla sezione settima del capo IV hanno effetto decorsi quattro anni dalla data della pubblicazione del presente decreto nella Gazzetta Ufficiale e si applicano ai procedimenti introdotti successivamente a tale data". 
+                            ---------------
+                            AGGIORNAMENTO (24)
+                            
+ Il D.Lgs. 10 ottobre 2022, n. 149, come modificato dal D.L. 12 giugno 2026, n. 100, ha disposto (con l'art. 49, comma 1) che "Le disposizioni previste dalla sezione settima del capo IV hanno effetto decorsi cinque anni dalla data della pubblicazione del presente decreto nella Gazzetta Ufficiale e si applicano ai procedimenti introdotti successivamente a tale data".
 
 ## Art. 10-bis. — ((Fascicolo personale del magistrato))
 
@@ -1274,7 +1278,9 @@ Tale rilevanza puo' essere attribuita ai provvedimenti di non approvazione che e
 
 ## Art. 46-terdecies. — Limiti al conferimento di nuovi incarichi direttivi o semidirettivi
 
-Il magistrato cui sono state conferite funzioni direttive o semidirettive non puo' in ogni caso chiedere il conferimento di un ulteriore incarico direttivo o semidirettivo, ad esclusione di quelli di primo presidente della Corte di cassazione ((, di procuratore generale presso la Corte di cassazione, di presidente aggiunto della Corte di cassazione, di presidente del Tribunale superiore delle acque pubbliche e di procuratore generale aggiunto presso la Corte di cassazione)), prima di cinque anni dal giorno in cui ha assunto le funzioni. 
+Il magistrato cui sono state conferite funzioni direttive o semidirettive non puo' in ogni caso chiedere il conferimento di un ulteriore incarico direttivo o semidirettivo, ad esclusione di quelli ((indicati all'articolo 10, commi 14, 15 e 16)), prima di cinque anni dal giorno in cui ha assunto le funzioni.
+
+((Fermo restando quanto disposto dal comma 1 del presente articolo per l'accesso agli incarichi esclusi dal limite temporale ivi previsto, il magistrato che esercita le funzioni di cui all'articolo 10, comma 12, puo' chiedere il conferimento di un ulteriore incarico direttivo quando sono decorsi due anni dal giorno in cui ha assunto le funzioni)). 
  
  (18)
 

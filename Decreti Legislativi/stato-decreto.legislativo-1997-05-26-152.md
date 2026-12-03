@@ -8,9 +8,9 @@ codice_redazionale: 097G0188
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-06-28
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-02
+zip_date: 2026-12-02
+fetched_at: 2026-12-02
 ---
 
 DECRETO LEGISLATIVO
@@ -200,11 +200,7 @@ Le informazioni di cui al comma 1 sono conservate e rese accessibili al lavorato
 
 ## Art. 1-bis. — (Ulteriori obblighi informativi nel caso di utilizzo di sistemi decisionali o di monitoraggio automatizzati)
 
-((
 
-Il datore di lavoro o il committente pubblico e privato e' tenuto a informare il lavoratore dell'utilizzo di sistemi decisionali o di monitoraggio integralmente automatizzati deputati a fornire indicazioni rilevanti ai fini della assunzione o del conferimento dell'incarico, della gestione o della cessazione del rapporto di lavoro, dell'assegnazione di compiti o mansioni nonche' indicazioni incidenti sulla sorveglianza, la valutazione, le prestazioni e l'adempimento delle obbligazioni contrattuali dei lavoratori. Resta fermo quanto disposto dall'articolo 4 della legge 20 maggio 1970, n. 300.
-
-))
 
 2.
                     
@@ -262,7 +258,7 @@ Le informazioni e i dati di cui ai commi da 1 a 5 del presente articolo devono e
 
 Gli obblighi informativi di cui al presente articolo gravano anche sul committente nell'ambito dei rapporti di lavoro di cui all'articolo 409, n. 3, del codice di procedura civile e di cui all'articolo 2, comma 1, del decreto legislativo 15 giugno 2015, n. 81.
 
-((8. Gli obblighi informativi di cui al presente articolo non si applicano ai sistemi protetti da segreto industriale e commerciale))
+Gli obblighi informativi di cui al presente articolo non si applicano ai sistemi protetti da segreto industriale e commerciale.  (1)
 
 ---------------
                         AGGIORNAMENTO (1)

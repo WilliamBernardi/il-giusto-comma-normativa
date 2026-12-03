@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-01",
+  "zip_date": "2026-12-03",
   "entries": {
     "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19520215_328/1952-04-21_052U0328_VIGENZA_2026-05-26_V0.xml": {
       "sha256": "7af57cd54d85dc60384e35547e47ac9c0be99419b1fbffcbdc846c552cc21e08",
@@ -11,8 +11,8 @@
       "out": "Codici/stato-decreto.del.presidente.della.repubblica-1973-03-29-156.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1973-03-29;156"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19880922_447/1988-10-24_088G0492_VIGENZA_2026-11-20_V0.xml": {
-      "sha256": "e0cfcd631ae76e4abaeb68de9134d503eb59921a4468d9b986d83e54e780e275",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19880922_447/1988-10-24_088G0492_VIGENZA_2026-12-02_V0.xml": {
+      "sha256": "7caf3aaafcd3d432448edbce7a9c507a5d0e5b748a774bd0272253539262da72",
       "out": "Codici/stato-decreto.del.presidente.della.repubblica-1988-09-22-447.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447"
     },
@@ -26,8 +26,8 @@
       "out": "Codici/stato-decreto.del.presidente.della.repubblica-2010-10-05-207.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2010-10-05;207"
     },
-    "DECRETO LEGISLATIVO_19890728_271/1989-08-05_089G0340_VIGENZA_2026-11-11_V0.xml": {
-      "sha256": "2ab705d6dabbd978394930efc5533766d76a3505b6fbf8b93da6e9b1dc065d4a",
+    "DECRETO LEGISLATIVO_19890728_271/1989-08-05_089G0340_VIGENZA_2026-12-02_V0.xml": {
+      "sha256": "0ec2b897317458d2d9aeefafebc81c39f1fb6a95f30af8b5720bdafbd5e5fd0f",
       "out": "Codici/stato-decreto.legislativo-1989-07-28-271.md",
       "urn": "urn:nir:stato:decreto.legislativo:1989-07-28;271"
     },
@@ -111,8 +111,8 @@
       "out": "Codici/stato-decreto.legislativo-2011-05-23-79.md",
       "urn": "urn:nir:stato:decreto.legislativo:2011-05-23;79"
     },
-    "DECRETO LEGISLATIVO_20110906_159/2011-09-28_011G0201_VIGENZA_2026-11-11_V0.xml": {
-      "sha256": "56005fe9183a83dbe49e3344e178cfe418b613cabf14790fca5ef56b85120c1b",
+    "DECRETO LEGISLATIVO_20110906_159/2011-09-28_011G0201_VIGENZA_2026-12-02_V0.xml": {
+      "sha256": "a936a23d017b0b6876f11a0b4060e4f566f18907fab63c52dc4c086d5bbdab20",
       "out": "Codici/stato-decreto.legislativo-2011-09-06-159.md",
       "urn": "urn:nir:stato:decreto.legislativo:2011-09-06;159"
     },
@@ -136,13 +136,13 @@
       "out": "Codici/stato-decreto.legislativo-2018-01-02-1.md",
       "urn": "urn:nir:stato:decreto.legislativo:2018-01-02;1"
     },
-    "DECRETO LEGISLATIVO_20190112_14/2019-02-14_19G00007_VIGENZA_2026-09-23_V0.xml": {
-      "sha256": "d60b3415e27171ebdcf2b0477a4e3e179c5fb28e8bae6cfc7fecb89e7676a3a8",
+    "DECRETO LEGISLATIVO_20190112_14/2019-02-14_19G00007_VIGENZA_2026-12-02_V0.xml": {
+      "sha256": "e5a9ea8e4b87a8eed45214bcc8be57ae53ba300a27c1bc9ce36c6c260a771282",
       "out": "Codici/stato-decreto.legislativo-2019-01-12-14.md",
       "urn": "urn:nir:stato:decreto.legislativo:2019-01-12;14"
     },
-    "DECRETO LEGISLATIVO_20230331_36/2023-03-31_23G00044_VIGENZA_2026-09-23_V0.xml": {
-      "sha256": "3a16469a84a34ee8445c195e0e5542d922ac8b1e234bb42d4a317f93ff9f6a49",
+    "DECRETO LEGISLATIVO_20230331_36/2023-03-31_23G00044_VIGENZA_2026-12-02_V0.xml": {
+      "sha256": "64fe015657f432c4ae66329543a85b7f04ebf7fb3dc3c006accb718636d9e6e2",
       "out": "Codici/stato-decreto.legislativo-2023-03-31-36.md",
       "urn": "urn:nir:stato:decreto.legislativo:2023-03-31;36"
     },

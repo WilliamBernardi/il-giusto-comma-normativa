@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-01",
+  "zip_date": "2026-12-03",
   "entries": {
     "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19480101_122/1948-03-15_048U0122_ORIGINALE_V0.xml": {
       "sha256": "79c87a6401dd7f43c8a81464470a9cbaae7341c57aa5d841859bc3938521381a",
@@ -231456,8 +231456,8 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1988-09-09-443.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-09;443"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19880922_447/1988-10-24_088G0492_VIGENZA_2026-11-20_V0.xml": {
-      "sha256": "e0cfcd631ae76e4abaeb68de9134d503eb59921a4468d9b986d83e54e780e275",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19880922_447/1988-10-24_088G0492_VIGENZA_2026-12-02_V0.xml": {
+      "sha256": "7caf3aaafcd3d432448edbce7a9c507a5d0e5b748a774bd0272253539262da72",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1988-09-22-447.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447"
     },
@@ -235296,8 +235296,8 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2001-03-09-47.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2001-03-09;47"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20010314_144/2001-04-23_001G0197_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "57ce5a1bf76df6729fdfea1318024da88b04e39f36b631fca2fc9427f2bc4084",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20010314_144/2001-04-23_001G0197_VIGENZA_2026-12-03_V0.xml": {
+      "sha256": "84a99fb7834571ee4137d47246c44d32058961f74549db84906752f9aadc11bb",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2001-03-14-144.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2001-03-14;144"
     },

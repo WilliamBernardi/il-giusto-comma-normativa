@@ -8,9 +8,9 @@ codice_redazionale: 006G0037
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2025-01-25
-zip_date: 2026-11-12
-fetched_at: 2026-11-12
+vigenza_date: 2026-11-28
+zip_date: 2026-12-02
+fetched_at: 2026-12-02
 ---
 
 DECRETO LEGISLATIVO
@@ -522,14 +522,16 @@ Al termine delle sessioni presso la Scuola, il comitato direttivo trasmette al C
 
 ## Art. 21. — Contenuto e modalita' di svolgimento
 
-La sessione presso gli uffici giudiziari si articola in tre periodi: il primo periodo, della durata di quattro mesi, e' svolto presso i tribunali e consiste nella partecipazione all'attivita' giurisdizionale relativa alle controversie o ai reati rientranti nella competenza del tribunale in composizione collegiale e monocratica, compresa la partecipazione alla camera di consiglio, in maniera che sia garantita all' magistrato ordinario in tirocinio la formazione di una equilibrata esperienza nei diversi settori; il secondo periodo, della durata di due mesi, e' svolto presso le procure della Repubblica presso i tribunali; il terzo periodo, della durata di sei mesi, e' svolto presso un ufficio corrispondente a quello di prima destinazione dell' magistrato ordinario in tirocinio. ((4))
+La sessione presso gli uffici giudiziari si articola in tre periodi: il primo periodo, della durata di quattro mesi, e' svolto presso i tribunali e consiste nella partecipazione all'attivita' giurisdizionale relativa alle controversie o ai reati rientranti nella competenza del tribunale in composizione collegiale e monocratica, compresa la partecipazione alla camera di consiglio, in maniera che sia garantita all' magistrato ordinario in tirocinio la formazione di una equilibrata esperienza nei diversi settori; il secondo periodo, della durata di due mesi, e' svolto presso le procure della Repubblica presso i tribunali; il terzo periodo, della durata di sei mesi, e' svolto presso un ufficio corrispondente a quello di prima destinazione dell' magistrato ordinario in tirocinio. ((18))
+
+((Durante la sessione di tirocinio presso gli uffici giudiziari sono assicurate la formazione sulle tecniche di mediazione dei conflitti nonche' un'attivita' formativa, da svolgere all'interno degli istituti penitenziari, volta ad acquisire la conoscenza delle modalita' di esecuzione della pena)).
 
 Il comitato direttivo approva per ciascun magistrato ordinario in tirocinio il programma di tirocinio da svolgersi presso gli uffici giudiziari del capoluogo del distretto di residenza dell' magistrato ordinario in tirocinio, salva diversa autorizzazione dello stesso comitato direttivo per gravi e motivate esigenze; il programma garantisce all' magistrato ordinario in tirocinio un'adeguata formazione nei settori civile, penale e dell'ordinamento giudiziario e una specifica preparazione nelle funzioni che sara' chiamato a svolgere nella sede di prima destinazione.
 
 I magistrati affidatari presso i quali i magistrati ordinari svolgono i prescritti periodi di tirocinio sono designati dal Consiglio superiore della magistratura, su proposta del competente consiglio giudiziario.
 
 Al termine della sessione, i singoli magistrati affidatari compilano, per ciascun magistrato ordinario in tirocinio loro assegnato, una scheda valutativa che trasmettono al comitato direttivo ed al Consiglio superiore. 
- ((4))
+ (4)
 
 -----------
                             AGGIORNAMENTO (4)
@@ -538,7 +540,12 @@ Al termine della sessione, i singoli magistrati affidatari compilano, per ciascu
 Conseguentemente i tre periodi in cui si articola la sessione presso gli uffici giudiziari, a norma dell'articolo 21, comma 1, del citato decreto legislativo n. 26 del 2006, hanno la seguente durata: 
  a) tre mesi, per il primo periodo; 
  b) due mesi, per il secondo periodo; 
- c) sei mesi, per il terzo periodo".
+ c) sei mesi, per il terzo periodo". 
+                            -----------
+                            AGGIORNAMENTO (18)
+                            
+ E' stato ripristinato il testo gia' in vigore dal 30-10-2016 a seguito della modifica dell'art. 2, comma 1 del D.L. 29 settembre 2026, n. 168, che disponeva la modifica del presente articolo, ad opera della L. 27 novembre 2026, n. 218, di conversione del D.L.
+medesimo.
 
 ## - Capo IV Valutazione finale
 

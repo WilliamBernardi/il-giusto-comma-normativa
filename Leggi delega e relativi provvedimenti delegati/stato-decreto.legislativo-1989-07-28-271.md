@@ -8,9 +8,9 @@ codice_redazionale: 089G0340
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-vigenza_date: 2026-10-31
-zip_date: 2026-11-13
-fetched_at: 2026-11-13
+vigenza_date: 2026-11-28
+zip_date: 2026-12-02
+fetched_at: 2026-12-02
 ---
 
 DECRETO LEGISLATIVO
@@ -1561,13 +1561,14 @@ AGGIORNAMENTO (8)
 
 1. L'allontanamento del cittadino di uno Stato membro dell'Unione europea o di un suo familiare, di cui agli articoli 2, comma 1, lettera b), e 3, comma 2, ((...)) del decreto legislativo 6 febbraio 2007, n. 30, e' disposto in conformita' ai criteri ed alle modalita' fissati dall'articolo 20 del medesimo decreto legislativo.
 
-### Art. 183-quater. — (( (Esecuzione della confisca in casi particolari).))
+### Art. 183-quater. — Esecuzione della confisca in casi particolari
 
-((1. Competente a emettere i provvedimenti di confisca in casi particolari previsti dall'articolo 240-bis del codice penale o da altre disposizioni di legge che a questo articolo rinviano dopo l'irrevocabilita' della sentenza, e' il giudice di cui all'articolo 666, commi 1, 2 e 3, del codice. Il giudice, sulla richiesta di sequestro e contestuale confisca proposta dal pubblico ministero, provvede nelle forme previste dall'articolo 667, comma 4, del codice.
+1. Competente a emettere i provvedimenti di confisca in casi particolari previsti dall'articolo 240-bis del codice penale o da altre disposizioni di legge che a questo articolo rinviano dopo l'irrevocabilita' della sentenza, e' il giudice di cui all'articolo 666, commi 1, 2 e 3, del codice. Il giudice, sulla richiesta di sequestro e contestuale confisca proposta dal pubblico ministero, provvede nelle forme previste dall'articolo 667, comma 4, del codice.
 L'opposizione e' proposta, a pena di decadenza, entro trenta giorni dalla comunicazione o notificazione del decreto. 
  2. In caso di morte del soggetto nei cui confronti e' stata disposta la confisca con sentenza di condanna passata in giudicato, il relativo procedimento inizia o prosegue, a norma dell'articolo 666 del codice, nei confronti degli eredi o comunque degli aventi causa. 
  3. L'autorita' giudiziaria competente ad amministrare i beni sequestrati e' il giudice che ha disposto il sequestro ovvero, se organo collegiale, il giudice delegato nominato dal collegio stesso.
-L'opposizione ai provvedimenti adottati, ove consentita, e' presentata, nelle forme dell'articolo 666 del codice, allo stesso giudice ovvero, nel caso di provvedimento del giudice delegato, al collegio.))
+L'opposizione ai provvedimenti adottati, ove consentita, e' presentata, nelle forme dell'articolo 666 del codice, allo stesso giudice ovvero, nel caso di provvedimento del giudice delegato, al collegio. 
+ 3-bis. ((Nei casi di cui all'articolo 371-bis del codice, il procuratore nazionale antimafia e antiterrorismo esercita le proprie funzioni di coordinamento anche per le finalita' di cui al comma 1 del presente arti-colo. Quando la condanna riguarda uno dei delitti indicati all'articolo 371-bis, comma 1, del codice, la confisca puo' essere richiesta anche dal procuratore nazionale antimafia e antiterrorismo)).
 
 ### Art. 184.
 

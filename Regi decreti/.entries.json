@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-01",
+  "zip_date": "2026-12-02",
   "entries": {
     "REGIO DECRETO_18610317_206/1701-01-01_6100206R_VIGENZA_2026-01-07_V0.xml": {
       "sha256": "f298dee33a61eb7a965724818439abd794022aab55d3624f4524f70a7c7136db",
@@ -441111,8 +441111,8 @@
       "out": "Regi decreti/stato-regio.decreto-1941-01-30-119.md",
       "urn": "urn:nir:stato:regio.decreto:1941-01-30;119"
     },
-    "REGIO DECRETO_19410130_12/1941-02-04_041U0012_VIGENZA_2026-10-30_V0.xml": {
-      "sha256": "13ffda511f28b2159057c446ce93c60b32f67401d454aeb0c5acfc983b24767d",
+    "REGIO DECRETO_19410130_12/1941-02-04_041U0012_VIGENZA_2026-12-02_V0.xml": {
+      "sha256": "0a2b1d3c8fe4584ccb771bd4e08c5bb3b96d5b2cd6811f6c1a49442387b528ac",
       "out": "Regi decreti/stato-regio.decreto-1941-01-30-12.md",
       "urn": "urn:nir:stato:regio.decreto:1941-01-30;12"
     },

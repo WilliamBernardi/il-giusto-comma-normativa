@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-01",
+  "zip_date": "2026-12-03",
   "entries": {
     "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI_19960206_175/1996-03-30_096G0184_ORIGINALE_V0.xml": {
       "sha256": "b9e6909b6c24b5aa9423a811d28d930fd3228e63ed977c13f9fea8793daafd3e",
@@ -2946,8 +2946,8 @@
       "out": "Atti di recepimento direttive UE/stato-decreto.legislativo-2008-01-09-17.md",
       "urn": "urn:nir:stato:decreto.legislativo:2008-01-09;17"
     },
-    "DECRETO LEGISLATIVO_20080128_25/2008-02-16_008G0044_VIGENZA_2026-07-16_V0.xml": {
-      "sha256": "fd876dd03d6f5f552cf30412fa9925a77825501ed13b36f5907117eaf53716a7",
+    "DECRETO LEGISLATIVO_20080128_25/2008-02-16_008G0044_VIGENZA_2026-12-02_V0.xml": {
+      "sha256": "ce0edccb68043776e093e0bf34aa2e02b9b55e9495fab47bf8d9103951b69b23",
       "out": "Atti di recepimento direttive UE/stato-decreto.legislativo-2008-01-28-25.md",
       "urn": "urn:nir:stato:decreto.legislativo:2008-01-28;25"
     },
@@ -3736,8 +3736,8 @@
       "out": "Atti di recepimento direttive UE/stato-decreto.legislativo-2015-08-18-136.md",
       "urn": "urn:nir:stato:decreto.legislativo:2015-08-18;136"
     },
-    "DECRETO LEGISLATIVO_20150818_142/2015-09-15_15G00158_VIGENZA_2026-07-16_V0.xml": {
-      "sha256": "e67dfa0471a91cd032edb9f92444261613c9689a7ed9f27a139bceaeb34c6451",
+    "DECRETO LEGISLATIVO_20150818_142/2015-09-15_15G00158_VIGENZA_2026-12-02_V0.xml": {
+      "sha256": "f88a98b3ae93b2ccfeff0ec897525bdd9cd8ad71df1bcc5075dd2c8ba092635e",
       "out": "Atti di recepimento direttive UE/stato-decreto.legislativo-2015-08-18-142.md",
       "urn": "urn:nir:stato:decreto.legislativo:2015-08-18;142"
     },

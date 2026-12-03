@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-01",
+  "zip_date": "2026-12-03",
   "entries": {
     "DECRETO-LEGGE_19790924_467/1979-09-25_079U0467_VIGENZA_2025-06-12_V0.xml": {
       "sha256": "5de09c781e69d2d8dd0f8e098b4f535eca50a6596d914c85444b8a27412df4e3",
@@ -281,8 +281,8 @@
       "out": "DL proroghe/stato-decreto.legge-2009-12-30-194.md",
       "urn": "urn:nir:stato:decreto.legge:2009-12-30;194"
     },
-    "DECRETO-LEGGE_20101229_225/2010-12-29_010G0251_VIGENZA_2026-02-14_V0.xml": {
-      "sha256": "5129499950134dd76f8fb1745ab691b034f6469ddd3b10e40d41313ebf71e855",
+    "DECRETO-LEGGE_20101229_225/2010-12-29_010G0251_VIGENZA_2026-12-03_V0.xml": {
+      "sha256": "e6b04848820f2fa6f513f4aa29fb81937f6e2fdc7fba120baee2e3cbb1d0a134",
       "out": "DL proroghe/stato-decreto.legge-2010-12-29-225.md",
       "urn": "urn:nir:stato:decreto.legge:2010-12-29;225"
     },
@@ -371,8 +371,8 @@
       "out": "DL proroghe/stato-decreto.legge-2024-12-27-202.md",
       "urn": "urn:nir:stato:decreto.legge:2024-12-27;202"
     },
-    "DECRETO-LEGGE_20251231_200/2025-12-31_25G00213_VIGENZA_2026-05-12_V0.xml": {
-      "sha256": "64d7b35821053051136452f7c2f2104b13fc16186190e3cebb9f46a0ffb9b891",
+    "DECRETO-LEGGE_20251231_200/2025-12-31_25G00213_VIGENZA_2026-12-03_V0.xml": {
+      "sha256": "1dc0da7a6d50e2503104fce4d1f17e70a4f6da8b89b639dd2009af699eef99d7",
       "out": "DL proroghe/stato-decreto.legge-2025-12-31-200.md",
       "urn": "urn:nir:stato:decreto.legge:2025-12-31;200"
     }

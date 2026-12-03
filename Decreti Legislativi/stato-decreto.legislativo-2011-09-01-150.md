@@ -8,9 +8,9 @@ codice_redazionale: 011G0192
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2025-03-29
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-11-28
+zip_date: 2026-12-02
+fetched_at: 2026-12-02
 ---
 
 DECRETO LEGISLATIVO
@@ -381,7 +381,7 @@ E' competente il giudice di pace del luogo in cui risiede il debitore protestato
 
 Le controversie aventi ad oggetto l'opposizione al diniego di riabilitazione di cui all'articolo 17, comma 3, della legge 7 marzo 1996, n. 108, ovvero al decreto o all'atto di riabilitazione ai sensi del comma 4 del medesimo articolo sono regolate dal rito del lavoro, ove non diversamente disposto dal presente articolo. (12) ((13))
 
-E' competente il tribunale. (6) (10)
+E' competente il tribunale. (6) (10) (21) (23)
 
 Il ricorso e' proposto, a pena di inammissibilita', entro trenta giorni dalla comunicazione del diniego di riabilitazione o dalla pubblicazione del decreto o dell'atto di riabilitazione effettuata ai sensi dell'articolo 17, comma 4, della legge n. 108 del 1996, ovvero entro sessanta giorni se il ricorrente risiede all'estero.(12)((13))
 
@@ -395,6 +395,14 @@ Il provvedimento che accoglie il ricorso e' pubblicato nel registro informatico 
                             AGGIORNAMENTO (10)
                             
  Il D.Lgs. 13 luglio 2017, n. 116, come modificato dal D.L. 30 dicembre 2019, n. 162, convertito con modificazioni dalla L. 28 febbraio 2020, n. 8, ha disposto (con l'art. 32, comma 3) che la modifica di cui al comma 2 del presente articolo entra in vigore il 31 ottobre 2025. 
+                            ---------------
+                            AGGIORNAMENTO (21)
+                            
+ Il D.Lgs. 13 luglio 2017, n. 116, come modificato dal D.L. 8 agosto 2025, n. 117, convertito con modificazioni dalla L. 3 ottobre 2025, n. 148, ha disposto (con l'art. 32, comma 3) che la modifica di cui al comma 2 del presente articolo entra in vigore il 31 ottobre 2026. 
+                            ---------------
+                            AGGIORNAMENTO (23)
+                            
+ Il D.Lgs. 13 luglio 2017, n. 116, come modificato dal D.L. 12 giugno 2026, n. 100, ha disposto (con l'art. 32, comma 3) che "Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027" 
                             ---------------
                             AGGIORNAMENTO (12)
                             
@@ -429,10 +437,9 @@ Ai procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizio
 
 ## Art. 15. — Dell'opposizione a decreto di pagamento di spese di giustizia
 
-Le controversie previste dall'articolo 170 del decreto del Presidente della Repubblica 30 maggio 2002, n. 115, sono regolate dal rito semplificato di cognizione, ove non diversamente disposto dal presente articolo. (12) ((13))
+Le controversie previste dall'articolo 170 del decreto del Presidente della Repubblica 30 maggio 2002, n. 115, sono regolate dal rito semplificato di cognizione, ove non diversamente disposto dal presente articolo. (12) (13)
 
-Il ricorso e' proposto al capo dell'ufficio giudiziario cui appartiene il magistrato che ha emesso il provvedimento impugnato.
-Per i provvedimenti emessi da magistrati dell'ufficio del giudice di pace e del pubblico ministero presso il tribunale e' competente il presidente del tribunale. Per i provvedimenti emessi da magistrati dell'ufficio del pubblico ministero presso la corte di appello e' competente il presidente della corte di appello.
+Il ricorso e' proposto ((, entro trenta giorni dalla comunicazione del decreto di pagamento,)) al capo dell'ufficio giudiziario cui appartiene il magistrato che ha emesso il provvedimento impugnato. Per i provvedimenti emessi da magistrati dell'ufficio del giudice di pace e del pubblico ministero presso il tribunale e' competente il presidente del tribunale. Per i provvedimenti emessi da magistrati dell'ufficio del pubblico ministero presso la corte di appello e' competente il presidente della corte di appello.
 
 Nel giudizio di merito le parti possono stare in giudizio personalmente.
 
@@ -440,7 +447,7 @@ L'efficacia esecutiva del provvedimento impugnato puo' essere sospesa secondo qu
 
 5. Il presidente puo' chiedere a chi ha provveduto alla liquidazione o a chi li detiene, gli atti, i documenti e le informazioni necessari ai fini della decisione.
 
-La sentenza che definisce il giudizio non e' appellabile.(12)((13))
+La sentenza che definisce il giudizio non e' appellabile.(12)(13)
 
 ---------------
                             AGGIORNAMENTO (12)

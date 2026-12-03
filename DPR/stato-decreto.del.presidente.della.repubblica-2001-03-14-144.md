@@ -8,9 +8,9 @@ codice_redazionale: 001G0197
 vigente: true
 source: normattiva-opendata
 collection: DPR
-vigenza_date: 2025-01-01
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-01
+zip_date: 2026-12-03
+fetched_at: 2026-12-03
 ---
 
 DECRETO DEL PRESIDENTE DELLA REPUBBLICA
@@ -112,8 +112,7 @@ Sulla proposta del Ministro del tesoro, del bilancio e della programmazione econ
                             
                                 a-bis)
                                 
-                                    
-                                        ((raccolta delle somme di denaro ricevute dagli istituti di moneta elettronica per l'emissione di moneta elettronica e dagli istituti di pagamento per la prestazione di servizi di pagamento di cui agli articoli 114-quinquies.1 e 114-duodecies del testo unico bancario, nel rispetto delle condizioni ivi previste)); 
+                                    raccolta delle somme di denaro ricevute dagli istituti di moneta elettronica per l'emissione di moneta elettronica e dagli istituti di pagamento per la prestazione di servizi di pagamento di cui agli articoli 114-quinquies.1 e 114-duodecies del testo unico bancario, nel rispetto delle condizioni ivi previste; 
 
                                 
                             
@@ -162,13 +161,21 @@ Sulla proposta del Ministro del tesoro, del bilancio e della programmazione econ
                             
                                 f-ter)
                                 
-                                    esercizio in via professionale del commercio di oro, per conto proprio o per conto terzi, secondo quanto disciplinato dalla legge 17 gennaio 2000, n. 7.
+                                    esercizio in via professionale del commercio di oro, per conto proprio o per conto terzi, secondo quanto disciplinato dalla legge 17 gennaio 2000, n. 7; 
+
+                                
+                            
+                            
+                                f-quater)
+                                
+                                    
+                                        ((assunzione e gestione delle partecipazioni e delle interessenze di cui all'articolo 2, comma 17-undecies.1, del decreto-legge 29 dicembre 2010, n. 225, convertito, con modificazioni, dalla legge 26 febbraio 2011, n. 10)).
 
 Poste e' autorizzata a prestare tutti i servizi di bancoposta senza necessita' di iscrizione in albi od elenchi.
 
 Poste puo' stabilire succursali negli altri Stati comunitari ed extracomunitari nonche' esercitare le attivita' di bancoposta ammesse al mutuo riconoscimento in uno Stato comunitario senza stabilirvi succursali ed operare in uno Stato extracomunitario senza stabilirvi succursali.
 
-In quanto compatibili, si applicano alle attivita' di cui al comma 1 gli articoli 5, 12, 15, commi 1, 2 e 5, 16, commi 1, 2 e 5, da 19 a 24, 26, da 50 a 54, da 56 a 58, da 65 a 68, 78, 114-bis, 114-ter((, 114-octiesdecies)), da 115 a 120-bis, da 121, comma 3, a 126, con esclusivo riferimento all'attivita' di intermediario di cui al comma 1, lettera e), del presente articolo, da 126-bis a 128-quater, 129, 140, 144 e 145 del testo unico bancario.
+In quanto compatibili, si applicano alle attivita' di cui al comma 1 gli articoli 5, 12, 15, commi 1, 2 e 5, 16, commi 1, 2 e 5, da 19 a 24, 26, da 50 a 54, da 56 a 58 ((, 61)), ((da 65 a 67, 67-ter, 68)), 78, 114-bis, 114-ter, 114-octiesdecies, da 115 a 120-bis, da 121, comma 3, a 126, con esclusivo riferimento all'attivita' di intermediario di cui al comma 1, lettera e), del presente articolo, da 126-bis a 128-quater, 129, 140, 144 e 145 del testo unico bancario.
 
 Alla prestazione da parte di Poste di servizi e attivita' di investimento ed accessori si applicano, in quanto compatibili, i seguenti articoli del testo unico finanza: 5, 6, commi 2, 2-bis, 2-ter e 2-quater, 7, commi 1 e 2, 8, 10, da 21 a 23, 25, 25-bis, 30, 31, commi 1, 3 e 7, da 32 a 32-ter, 51, 59, 168, 190, commi 1, 3 e 4, 195.(3)
 

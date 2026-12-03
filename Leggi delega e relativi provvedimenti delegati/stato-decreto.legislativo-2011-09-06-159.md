@@ -8,9 +8,9 @@ codice_redazionale: 011G0201
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-vigenza_date: 2026-10-31
-zip_date: 2026-11-13
-fetched_at: 2026-11-13
+vigenza_date: 2026-11-28
+zip_date: 2026-12-02
+fetched_at: 2026-12-02
 ---
 
 DECRETO LEGISLATIVO
@@ -2908,8 +2908,9 @@ Il procuratore generale presso la Corte di cassazione esercita la sorveglianza s
 
 ## Art. 105. — Applicazione di magistrati del pubblico ministero in casi particolari
 
-Per la trattazione dei procedimenti relativi ai delitti indicati nell'articolo 51, comma 3-bis e comma 3-quater, del codice di procedura penale ((anche quando riguardano minorenni,)), il procuratore nazionale antimafia e antiterrorismo puo', quando si tratta di procedimenti di particolare complessita' o che richiedono specifiche esperienze e competenze professionali, applicare temporaneamente alle procure distrettuali ((e alle procure minorili)) i magistrati appartenenti alla Direzione nazionale antimafia e antiterrorismo e quelli appartenenti alle direzioni distrettuali antimafia oltre che quelli addetti presso le procure distrettuali alla trattazione di procedimenti in materia di terrorismo anche internazionale nonche', con il loro consenso, magistrati di altre procure della Repubblica presso i tribunali. L'applicazione e' disposta anche quando sussistono protratte vacanze di organico, inerzia nella conduzione delle indagini, ovvero specifiche e contingenti esigenze investigative o processuali. L'applicazione e' disposta con decreto motivato. Il decreto e' emesso sentiti i procuratori generali e i procuratori della Repubblica interessati.
-Quando si tratta di applicazioni alla procura distrettuale ((e alla procura minorile)) avente sede nel capoluogo del medesimo distretto, il decreto e' emesso dal procuratore generale presso la corte di appello. In tal caso il provvedimento e' comunicato al procuratore nazionale antimafia e antiterrorismo.
+Per la trattazione dei procedimenti relativi ai delitti indicati nell'articolo 51, comma 3-bis e comma 3-quater, del codice di procedura penale ((, anche)) quando riguardano ((minorenni)), il procuratore nazionale antimafia e antiterrorismo puo', quando si tratta di procedimenti di particolare complessita' o che richiedono specifiche esperienze e competenze professionali, applicare temporaneamente alle procure distrettuali e alle procure ((presso il tribunale per i minorenni)) i magistrati appartenenti alla Direzione nazionale antimafia e antiterrorismo e quelli appartenenti alle direzioni distrettuali antimafia oltre che quelli addetti presso le procure distrettuali alla trattazione di procedimenti in materia di terrorismo anche internazionale nonche', con il loro consenso, magistrati di altre procure della Repubblica presso i tribunali.
+L'applicazione e' disposta anche quando sussistono protratte vacanze di organico, inerzia nella conduzione delle indagini, ovvero specifiche e contingenti esigenze investigative o processuali.
+L'applicazione e' disposta con decreto motivato. Il decreto e' emesso sentiti i procuratori generali e i procuratori della Repubblica interessati. Quando si tratta di applicazioni alla procura distrettuale ((o alla procura presso il tribunale per i minorenni)) avente sede nel capoluogo del medesimo distretto, il decreto e' emesso dal procuratore generale presso la corte di appello. In tal caso il provvedimento e' comunicato al procuratore nazionale antimafia e antiterrorismo.
 
 L'applicazione non puo' superare la durata di un anno. Nei casi di necessita' dell'ufficio al quale il magistrato e' applicato, puo' essere rinnovata per un periodo non superiore a un anno.
 
@@ -2919,7 +2920,7 @@ Il capo dell'ufficio al quale il magistrato e' applicato non puo' designare il m
 
 ## Art. 106. — Applicazione di magistrati in materia di misure di prevenzione
 
-Il procuratore nazionale antimafia ((e antiterrorismo)) puo' disporre, nell'ambito dei poteri attribuitigli dall'articolo 371-bis del codice di procedura penale e sentito il competente procuratore distrettuale, l'applicazione temporanea di magistrati della Direzione nazionale antimafia ((e antiterrorismo)) alle procure distrettuali per la trattazione di singoli procedimenti di prevenzione patrimoniale. Si applica, in quanto compatibile, l'articolo 105.
+Il procuratore nazionale antimafia e antiterrorismo puo' disporre, nell'ambito dei poteri attribuitigli dall'articolo 371-bis del codice di procedura penale e sentito il competente procuratore distrettuale, l'applicazione temporanea ((alle procure distrettuali di magistrati appartenenti alla Direzione nazionale antimafia e antiterrorismo e alle direzioni distrettuali antimafia)) per la trattazione di singoli procedimenti di prevenzione patrimoniale. Si applica, in quanto compatibile, l'articolo 105.
 
 Se ne fa richiesta il procuratore distrettuale, il Procuratore generale presso la Corte d'appello puo', per giustificati motivi, disporre che le funzioni di pubblico ministero per la trattazione delle misure di prevenzione siano esercitate da un magistrato designato dal Procuratore della Repubblica presso il giudice competente.
 

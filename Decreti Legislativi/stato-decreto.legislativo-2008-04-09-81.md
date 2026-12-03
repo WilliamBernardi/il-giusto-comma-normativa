@@ -8,9 +8,9 @@ codice_redazionale: 008G0104
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-04-07
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-02
+zip_date: 2026-12-02
+fetched_at: 2026-12-02
 ---
 
 DECRETO LEGISLATIVO
@@ -53,14 +53,14 @@ Gli atti, i provvedimenti e gli adempimenti attuativi del presente decreto sono 
                             
                                 a)
                                 
-                                    "lavoratore": persona che, indipendentemente dalla tipologia contrattuale, svolge un'attivita' lavorativa nell'ambito dell'organizzazione di un datore di lavoro pubblico o privato, con o senza retribuzione, anche al solo fine di apprendere un mestiere, un'arte o una professione, esclusi gli addetti ai servizi domestici e familiari. Al lavoratore cosi' definito e' equiparato: il socio lavoratore di cooperativa o di societa', anche di fatto, che presta la sua attivita' per conto delle societa' e dell'ente stesso; l'associato in partecipazione di cui all'articolo 2549, e seguenti del codice civile; il soggetto beneficiario delle iniziative di tirocini formativi e di orientamento di cui all'articolo 18 della legge 24 giugno 1997, n. 196, e di cui a specifiche disposizioni delle leggi regionali promosse al fine di realizzare momenti di alternanza tra studio e lavoro o di agevolare le scelte professionali mediante la conoscenza diretta del mondo del lavoro; l'allievo degli istituti di istruzione ed universitari e il partecipante ai corsi di formazione professionale nei quali si faccia uso di laboratori, attrezzature di lavoro in genere, agenti chimici, fisici e biologici, ivi comprese le apparecchiature fornite di videoterminali limitatamente ai periodi in cui l'allievo sia effettivamente applicato alla strumentazioni o ai laboratori in questione; il volontario, come definito dalla legge 1° agosto 1991, n. 266; ((nei limiti di quanto previsto dall'articolo 3-bis, i volontari del Corpo nazionale dei vigili del fuoco e della protezione civile)); il lavoratore di cui al decreto legislativo 1° dicembre 1997, n. 468, e successive modificazioni; (6) 
+                                    "lavoratore": persona che, indipendentemente dalla tipologia contrattuale, svolge un'attivita' lavorativa nell'ambito dell'organizzazione di un datore di lavoro pubblico o privato ((anche mediante piattaforme digitali)), con o senza retribuzione, anche al solo fine di apprendere un mestiere, un'arte o una professione, esclusi gli addetti ai servizi domestici e familiari. Al lavoratore cosi' definito e' equiparato: il socio lavoratore di cooperativa o di societa', anche di fatto, che presta la sua attivita' per conto delle societa' e dell'ente stesso; l'associato in partecipazione di cui all'articolo 2549, e seguenti del codice civile; il soggetto beneficiario delle iniziative di tirocini formativi e di orientamento di cui all'articolo 18 della legge 24 giugno 1997, n. 196, e di cui a specifiche disposizioni delle leggi regionali promosse al fine di realizzare momenti di alternanza tra studio e lavoro o di agevolare le scelte professionali mediante la conoscenza diretta del mondo del lavoro; l'allievo degli istituti di istruzione ed universitari e il partecipante ai corsi di formazione professionale nei quali si faccia uso di laboratori, attrezzature di lavoro in genere, agenti chimici, fisici e biologici, ivi comprese le apparecchiature fornite di videoterminali limitatamente ai periodi in cui l'allievo sia effettivamente applicato alla strumentazioni o ai laboratori in questione; il volontario, come definito dalla legge 1° agosto 1991, n. 266; nei limiti di quanto previsto dall'articolo 3-bis, i volontari del Corpo nazionale dei vigili del fuoco e della protezione civile; il lavoratore di cui al decreto legislativo 1° dicembre 1997, n. 468, e successive modificazioni; (6) 
 
                                 
                             
                             
                                 b)
                                 
-                                    "datore di lavoro": il soggetto titolare del rapporto di lavoro con il lavoratore o, comunque, il soggetto che, secondo il tipo e l'assetto dell'organizzazione nel cui ambito il lavoratore presta la propria attivita', ha la responsabilita' dell'organizzazione stessa o dell'unita' produttiva in quanto esercita i poteri decisionali e di spesa. Nelle pubbliche amministrazioni di cui all'articolo 1, comma 2, del decreto legislativo 30 marzo 2001, n. 165, per datore di lavoro si intende il dirigente al quale spettano i poteri di gestione, ovvero il funzionario non avente qualifica dirigenziale, nei soli casi in cui quest'ultimo sia preposto ad un ufficio avente autonomia gestionale, individuato dall'organo di vertice delle singole amministrazioni tenendo conto dell'ubicazione e dell'ambito funzionale degli uffici nei quali viene svolta l'attivita', e dotato di autonomi poteri decisionali e di spesa. In caso di omessa individuazione, o di individuazione non conforme ai criteri sopra indicati, il datore di lavoro coincide con l'organo di vertice medesimo; 
+                                    "datore di lavoro": il soggetto titolare del rapporto di lavoro con il lavoratore o, comunque, il soggetto che, secondo il tipo e l'assetto dell'organizzazione nel cui ambito il lavoratore presta la propria attivita', ha la responsabilita' dell'organizzazione stessa o dell'unita' produttiva in quanto esercita i poteri decisionali e di spesa ((, anche nell'ambito delle piattaforme di lavoro digitali come definite ai sensi della legislazione vigente)). Nelle pubbliche amministrazioni di cui all'articolo 1, comma 2, del decreto legislativo 30 marzo 2001, n. 165, per datore di lavoro si intende il dirigente al quale spettano i poteri di gestione, ovvero il funzionario non avente qualifica dirigenziale, nei soli casi in cui quest'ultimo sia preposto ad un ufficio avente autonomia gestionale, individuato dall'organo di vertice delle singole amministrazioni tenendo conto dell'ubicazione e dell'ambito funzionale degli uffici nei quali viene svolta l'attivita', e dotato di autonomi poteri decisionali e di spesa. In caso di omessa individuazione, o di individuazione non conforme ai criteri sopra indicati, il datore di lavoro coincide con l'organo di vertice medesimo; 
 
                                 
                             
@@ -1363,8 +1363,16 @@ L'emissione del decreto di archiviazione per l'estinzione delle contravvenzioni,
                             
                                 a)
                                 
-                                    la valutazione di tutti i rischi per la salute e sicurezza; 
+                                    la valutazione di tutti i rischi per la salute e sicurezza ((, ivi compresi quelli derivanti dall'uso di sistemi di monitoraggio automatizzati o di sistemi decisionali automatizzati con particolare riferimento ai possibili rischi di infortuni sul lavoro e a quelli psicosociali ed ergonomici)); 
 
+                                
+                            
+                            
+                                a-bis)
+                                
+                                    
+                                        ((la valutazione della adeguatezza delle garanzie dei sistemi di monitoraggio automatizzati o dei sistemi decisionali automatizzati ai rischi individuati in considerazione delle caratteristiche specifiche dell'ambiente di lavoro;))
+                                    
                                 
                             
                             
@@ -1510,8 +1518,7 @@ L'emissione del decreto di archiviazione per l'estinzione delle contravvenzioni,
                             
                                 z-bis)
                                 
-                                    
-                                        ((la programmazione di misure di prevenzione di condotte violente o moleste nei confronti dei lavoratori, come definiti all'articolo 2, comma 1, lettera a), nei luoghi di lavoro di cui all'articolo 62.))
+                                    la programmazione di misure di prevenzione di condotte violente o moleste nei confronti dei lavoratori, come definiti all'articolo 2, comma 1, lettera a), nei luoghi di lavoro di cui all'articolo 62.
 
 Le misure relative alla sicurezza, all'igiene ed alla salute durante il lavoro non devono in nessun caso comportare oneri finanziari per i lavoratori.
 
@@ -2640,27 +2647,27 @@ Il datore di lavoro che svolge i compiti di cui al comma 1 e' altresi' tenuto a 
 1.
                         
                             
-                                Nelle aziende e nelle unita' produttive che occupano piu' di 15 lavoratori, il datore di lavoro, direttamente o tramite il servizio di prevenzione e protezione dai rischi, indice almeno una volta all'anno una riunione cui partecipano:
+                                Nelle aziende e nelle unita' produttive che occupano piu' di 15 lavoratori, il datore di lavoro, direttamente o tramite il servizio di prevenzione e protezione dai rischi, indice almeno una volta all'anno una riunione cui partecipano: 
  
                             
                             
                                 a)
                                 
-                                    il datore di lavoro o un suo rappresentante;
+                                    il datore di lavoro o un suo rappresentante; 
 
                                 
                             
                             
                                 b)
                                 
-                                    il responsabile del servizio di prevenzione e protezione dai rischi;
+                                    il responsabile del servizio di prevenzione e protezione dai rischi; 
 
                                 
                             
                             
                                 c)
                                 
-                                    il medico competente, ove nominato;
+                                    il medico competente, ove nominato; 
 
                                 
                             
@@ -2672,45 +2679,53 @@ Il datore di lavoro che svolge i compiti di cui al comma 1 e' altresi' tenuto a 
 2.
                         
                             
-                                Nel corso della riunione il datore di lavoro sottopone all'esame dei partecipanti:
+                                Nel corso della riunione il datore di lavoro sottopone all'esame dei partecipanti: 
  
                             
                             
                                 a)
                                 
-                                    il documento di valutazione dei rischi;
+                                    il documento di valutazione dei rischi; 
 
                                 
                             
                             
                                 b)
                                 
-                                    l'andamento degli infortuni e delle malattie professionali e della sorveglianza sanitaria;
+                                    l'andamento degli infortuni e delle malattie professionali e della sorveglianza sanitaria; 
 
                                 
                             
                             
                                 c)
                                 
-                                    i criteri di scelta, le caratteristiche tecniche e l'efficacia dei dispositivi di protezione individuale;
+                                    i criteri di scelta, le caratteristiche tecniche e l'efficacia dei dispositivi di protezione individuale; 
 
                                 
                             
                             
                                 d)
                                 
-                                    i programmi di informazione e formazione dei dirigenti, dei preposti e dei lavoratori ai fini della sicurezza e della protezione della loro salute.
+                                    i programmi di informazione e formazione dei dirigenti, dei preposti e dei lavoratori ai fini della sicurezza e della protezione della loro salute; 
+
+                                
+                            
+                            
+                                d-bis)
+                                
+                                    
+                                        ((le misure di prevenzione e di protezione per la tutela della salute e della sicurezza dei lavoratori delle piattaforme digitali, come definite ai sensi della legislazione vigente.))
 
 3.
                         
                             
-                                Nel corso della riunione possono essere individuati:
+                                Nel corso della riunione possono essere individuati: 
  
                             
                             
                                 a)
                                 
-                                    codici di comportamento e buone prassi per prevenire i rischi di infortuni e di malattie professionali;
+                                    codici di comportamento e buone prassi per prevenire i rischi di infortuni e di malattie professionali; 
 
                                 
                             

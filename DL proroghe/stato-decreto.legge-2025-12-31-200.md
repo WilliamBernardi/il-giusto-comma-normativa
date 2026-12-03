@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legge:2025-12-31;200
 vigente: true
 source: normattiva-opendata
 collection: DL proroghe
-vigenza_date: 2026-04-21
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-01
+zip_date: 2026-12-03
+fetched_at: 2026-12-03
 ---
 
 DECRETO-LEGGE
@@ -283,7 +283,7 @@ All'articolo 205, comma 1, del testo unico delle disposizioni legislative in mat
 
 All'articolo 16-sexies del decreto-legge 21 ottobre 2021, n. 146, convertito, con modificazioni, dalla legge 17 dicembre 2021, n. 215, relativo alla disciplina dei contratti di locazione passiva stipulati dalle Amministrazioni statali, al comma 1, alinea, relativo alle riduzioni del canone mensile, le parole: «31 dicembre 2025» sono sostituite dalle seguenti: «31 dicembre 2026».
 
-Nelle more del riordino della disciplina prevista dall'articolo 1, commi 2 e 3 della legge 31 dicembre 2009, n. 196, le disposizioni di cui all'articolo 16-sexies, comma 2, del decreto-legge 21 ottobre 2021, n. 146, convertito, con modificazioni, dalla legge 17 dicembre 2021, n. 215, si applicano sino al 30 settembre 2026. All'obbligo di comunicazione previsto dal secondo periodo del citato comma 2 dell'articolo 16-sexies del decreto-legge n. 146 del 2021 la societa' AMCO S.p.A. adempie mensilmente; in caso di inadempimento cessano gli effetti della disposizione di cui al primo periodo del presente comma.
+Nelle more del riordino della disciplina prevista dall'articolo 1, commi 2 e 3 della legge 31 dicembre 2009, n. 196, le disposizioni di cui all'articolo 16-sexies, comma 2, del decreto-legge 21 ottobre 2021, n. 146, convertito, con modificazioni, dalla legge 17 dicembre 2021, n. 215, si applicano sino al 30 settembre 2026. All'obbligo di comunicazione previsto dal secondo periodo del citato comma 2 dell'articolo 16-sexies del decreto-legge n. 146 del 2021 la societa' AMCO S.p.A. adempie mensilmente; in caso di inadempimento cessano gli effetti della disposizione di cui al primo periodo del presente comma. ((5))
 
 All'articolo 15-bis, comma 1, del decreto-legge 24 febbraio 2023, n. 13, convertito, con modificazioni, dalla legge 21 aprile 2023, n. 41, relativo al termine per la presentazione all'Agenzia del demanio delle istanze di regioni, comuni, province e citta' metropolitane per il trasferimento in proprieta', a titolo gratuito, dei beni immobili del demanio storico-artistico o del patrimonio disponibile dello Stato interessati da progetti di riqualificazione finanziati, o da finanziare, in tutto o in parte, con risorse del Piano nazionale di ripresa e resilienza, del Piano nazionale per gli investimenti complementari o del Piano nazionale integrato per l'energia e il clima, le parole: «31 dicembre 2025» sono sostituite dalle seguenti: «31 dicembre 2026».
 
@@ -291,7 +291,7 @@ All'articolo 36, comma 56-ter, del decreto legislativo 29 maggio 2017, n. 95, re
 
 All'articolo 1-ter, comma 1-bis, del decreto-legge 29 dicembre 2022, n. 198, convertito, con modificazioni, dalla legge 24 febbraio 2023, n. 14, relativo agli importi e ai quantitativi degli strumenti di acquisto e negoziazione di servizi di connettivita' del Sistema pubblico di connettivita' realizzati dalla societa' Consip S.p.A. e dai soggetti aggregatori, le parole: «31 dicembre 2025», ovunque ricorrono, sono sostituite dalle seguenti: «31 dicembre 2026».
 
-La durata dell'Accordo quadro avente ad oggetto l'affidamento di servizi applicativi in ottica cloud per le pubbliche amministrazioni centrali - seconda edizione - ID 2483 e' prorogata fino al 20 settembre 2026 ovvero fino all'effettiva aggiudicazione dell'Accordo quadro avente ad oggetto servizi applicativi in ottica cloud per le pubbliche amministrazioni centrali - ID 2860. ((1))
+La durata dell'Accordo quadro avente ad oggetto l'affidamento di servizi applicativi in ottica cloud per le pubbliche amministrazioni centrali - seconda edizione - ID 2483 e' prorogata fino al 20 settembre 2026 ovvero fino all'effettiva aggiudicazione dell'Accordo quadro avente ad oggetto servizi applicativi in ottica cloud per le pubbliche amministrazioni centrali - ID 2860. (1)
 
 Il termine di cui all'articolo 106, comma 7, del decreto-legge 17 marzo 2020, n. 18, convertito, con modificazioni, dalla legge 24 aprile 2020, n. 27, in materia di svolgimento delle assemblee di societa' ed enti, e' prorogato al 30 settembre 2026.
 
@@ -318,7 +318,11 @@ La disposizione di cui all'articolo 9 del decreto legislativo 4 dicembre 2025, n
 ---------------
                         AGGIORNAMENTO (1)
                         
- Il D.L. 19 febbraio 2026, n. 19, convertito con modificazioni dalla L. 20 aprile 2026, n. 50, ha disposto (con l'art. 2, comma 10-bis) che "La proroga dell'Accordo quadro avente a oggetto l'affidamento di servizi applicativi in ottica cloud per le pubbliche amministrazioni centrali - seconda edizione - ID 2483 di cui all'articolo 4, comma 10-bis, del decreto-legge 31 dicembre 2025, n. 200, convertito, con modificazioni, dalla legge 27 febbraio 2026, n. 26, si applica a tutti i lotti scaduti e in scadenza".
+ Il D.L. 19 febbraio 2026, n. 19, convertito con modificazioni dalla L. 20 aprile 2026, n. 50, ha disposto (con l'art. 2, comma 10-bis) che "La proroga dell'Accordo quadro avente a oggetto l'affidamento di servizi applicativi in ottica cloud per le pubbliche amministrazioni centrali - seconda edizione - ID 2483 di cui all'articolo 4, comma 10-bis, del decreto-legge 31 dicembre 2025, n. 200, convertito, con modificazioni, dalla legge 27 febbraio 2026, n. 26, si applica a tutti i lotti scaduti e in scadenza". 
+                        ---------------
+                        AGGIORNAMENTO (5)
+                        
+ Il D.L. 30 novembre 2026, n. 220 ha disposto (con l'art. 12, comma 1) che "Il termine previsto dall'articolo 4, comma 7, primo periodo, del decreto-legge 31 dicembre 2025, n. 200, convertito con modificazioni dalla legge 27 febbraio 2026, n. 26, e' differito al 31 marzo 2027".
 
 ## Art. 5. — Proroga di termini in materie di competenza del Ministero della salute
 
@@ -903,103 +907,56 @@ Agli oneri derivanti dalla lettera e) del comma 3, pari a 75.600 euro per l'anno
 
 ## Art. 14. — Proroga di termini in materie di competenza del Ministero del lavoro e delle politiche sociali e del Ministero delle imprese e del made in Italy
 
-All'articolo 15-bis, comma 1, del decreto-legge 18 ottobre 2023, n. 145, convertito, con modificazioni, dalla legge 15 dicembre 2023, n. 191, relativo alle modalita' operative del ((Fondo)) di garanzia per le piccole e medie imprese, le parole: «al 31 dicembre 2025» sono sostituite dalle seguenti: «al 31 dicembre 2026».
+All'articolo 15-bis, comma 1, del decreto-legge 18 ottobre 2023, n. 145, convertito, con modificazioni, dalla legge 15 dicembre 2023, n. 191, relativo alle modalita' operative del Fondo di garanzia per le piccole e medie imprese, le parole: «al 31 dicembre 2025» sono sostituite dalle seguenti: «al 31 dicembre 2026».
 
-1-bis.
-                    
-                        
-                            
-                                ((Al decreto-legge 7 maggio 2024, n. 60, convertito, con modificazioni, dalla legge 4 luglio 2024, n. 95, sono apportate le seguenti modificazioni:))
-                            
-                        
-                        
-                            a)
-                            
-                                
-                                    ((all'articolo 22, relativo a misure di esonero contributivo per l'assunzione di giovani (bonus giovani): 
- 1) al comma 1, le parole: "31 dicembre 2025" sono sostituite dalle seguenti: "30 aprile 2026" e le parole: "del 100 per cento dei complessivi contributi previdenziali a carico dei datori di lavoro privati" sono sostituite dalle seguenti: "dei complessivi contributi previdenziali a carico dei datori di lavoro privati, nella misura del 100 per cento per le assunzioni o le trasformazioni effettuate fino al 31 dicembre 2025 e del 70 per cento per le assunzioni o le trasformazioni effettuate con decorrenza successiva alla medesima data, fermo restando quanto stabilito dal comma 4-bis"; 
- 2) al comma 3, dopo le parole: "e Sardegna," sono inserite le seguenti: "nonche', per le assunzioni o le trasformazioni effettuate con decorrenza successiva al 31 dicembre 2025, anche nelle regioni Marche e Umbria,"; 
- 3) dopo il comma 4 e' inserito il seguente: 
- "4-bis. Per le assunzioni effettuate con decorrenza successiva al 31 dicembre 2025 la percentuale di esonero di cui al comma 1 e' elevata al 100 per cento qualora le medesime assunzioni comportino un incremento occupazionale netto, calcolato sulla base della differenza tra il numero dei lavoratori occupati rilevato in ciascun mese e il numero dei lavoratori mediamente occupati nei dodici mesi precedenti.
-Per i dipendenti con contratto di lavoro a tempo parziale, il calcolo e' ponderato in base al rapporto tra il numero delle ore pattuite e il numero delle ore che costituiscono l'orario normale di lavoro dei lavoratori a tempo pieno. L'incremento della base occupazionale e' considerato al netto delle diminuzioni del numero degli occupati verificatesi in societa' controllate o collegate ai sensi dell'articolo 2359 del codice civile o facenti capo, anche per interposta persona, allo stesso soggetto"; 
- 4) al comma 9 sono aggiunte, in fine, le seguenti parole: "per le assunzioni o le trasformazioni effettuate con decorrenza entro il 31 dicembre 2025";))
-                                
-                            
-                        
-                        
-                            b)
-                            
-                                
-                                    ((all'articolo 23, relativo a misure di esonero contributivo per l'assunzione di donne residenti nelle regioni della ZES unica per il Mezzogiorno (bonus donne): 
- 1) al comma 1, le parole: "31 dicembre 2025" sono sostituite dalle seguenti: "31 dicembre 2026"; 
- 2) al comma 6 sono aggiunte, in fine, le seguenti parole: "per le assunzioni effettuate con decorrenza entro il 31 dicembre 2025";))
-                                
-                            
-                        
-                        
-                            c)
-                            
-                                
-                                    ((all'articolo 24, relativo a misure di esonero contributivo per lo sviluppo occupazionale della ZES unica per il Mezzogiorno: 
- 1) al comma 1, le parole: "31 dicembre 2025" sono sostituite dalle seguenti: "30 aprile 2026" e le parole: "del 100 per cento dei complessivi contributi previdenziali a carico dei datori di lavoro" sono sostituite dalle seguenti: "dei complessivi contributi previdenziali a carico dei datori di lavoro, nella misura del 100 per cento per le assunzioni effettuate fino al 31 dicembre 2025 e del 70 per cento per le assunzioni effettuate con decorrenza successiva alla medesima data, fermo restando quanto stabilito dal comma 4-bis"; 
- 2) dopo il comma 4 e' inserito il seguente: 
- "4-bis. Per le assunzioni effettuate con decorrenza successiva al 31 dicembre 2025 la percentuale di esonero di cui al comma 1 e' elevata al 100 per cento qualora le medesime assunzioni comportino un incremento occupazionale netto, calcolato sulla base della differenza tra il numero dei lavoratori occupati rilevato in ciascun mese e il numero dei lavoratori mediamente occupati nei dodici mesi precedenti.
-Per i dipendenti con contratto di lavoro a tempo parziale, il calcolo e' ponderato in base al rapporto tra il numero delle ore pattuite e il numero delle ore che costituiscono l'orario normale di lavoro dei lavoratori a tempo pieno. L'incremento della base occupazionale e' considerato al netto delle diminuzioni del numero degli occupati verificatesi in societa' controllate o collegate ai sensi dell'articolo 2359 del codice civile o facenti capo, anche per interposta persona, allo stesso soggetto"; 
- 3) al comma 9 sono aggiunte, in fine, le seguenti parole: "per le assunzioni effettuate con decorrenza entro il 31 dicembre 2025".))
+((COMMA ABROGATO DAL D.L. 30 APRILE 2026, N. 62)).
 
 1-ter.
                     
                         
-                            
-                                ((Per effetto di quanto disposto dagli articoli 22, 23 e 24 del decreto-legge 7 maggio 2024, n. 60, convertito, con modificazioni, dalla legge 4 luglio 2024, n. 95, come modificati dal comma 1-bis del presente articolo, e a seguito delle risultanze emerse dall'attivita' di monitoraggio dell'Istituto nazionale della previdenza sociale:))
-                            
+                            Per effetto di quanto disposto dagli articoli 22, 23 e 24 del decreto-legge 7 maggio 2024, n. 60, convertito, con modificazioni, dalla legge 4 luglio 2024, n. 95, ((...)) e a seguito delle risultanze emerse dall'attivita' di monitoraggio dell'Istituto nazionale della previdenza sociale: 
+ 
                         
                         
                             a)
                             
-                                
-                                    ((l'autorizzazione di spesa di cui all'articolo 22, comma 7, primo periodo, del decreto-legge n. 60 del 2024 e' incrementata di 83,4 milioni di euro per l'anno 2026, di 100,1 milioni di euro per l'anno 2027 e di 16,7 milioni di euro per l'anno 2028;))
-                                
+                                l'autorizzazione di spesa di cui all'articolo 22, comma 7, primo periodo, del decreto-legge n. 60 del 2024 e' incrementata di 83,4 milioni di euro per l'anno 2026, di 100,1 milioni di euro per l'anno 2027 e di 16,7 milioni di euro per l'anno 2028; 
+
                             
                         
                         
                             b)
                             
-                                
-                                    ((l'autorizzazione di spesa di cui all'articolo 23, comma 4, primo periodo, del decreto-legge n. 60 del 2024 e' incrementata di 48,1 milioni di euro per l'anno 2028;))
-                                
+                                l'autorizzazione di spesa di cui all'articolo 23, comma 4, primo periodo, del decreto-legge n. 60 del 2024 e' incrementata di 48,1 milioni di euro per l'anno 2028; 
+
                             
                         
                         
                             c)
                             
-                                
-                                    ((l'autorizzazione di spesa di cui all'articolo 24, comma 7, primo periodo, del decreto-legge n. 60 del 2024 e' incrementata di 70,5 milioni di euro per l'anno 2026, di 84,7 milioni di euro per l'anno 2027 e di 14,1 milioni di euro per l'anno 2028.))
+                                l'autorizzazione di spesa di cui all'articolo 24, comma 7, primo periodo, del decreto-legge n. 60 del 2024 e' incrementata di 70,5 milioni di euro per l'anno 2026, di 84,7 milioni di euro per l'anno 2027 e di 14,1 milioni di euro per l'anno 2028.
 
-((Agli oneri derivanti dall'attuazione del comma 1-ter del presente articolo, pari a 153,9 milioni di euro per l'anno 2026, a 184,8 milioni di euro per l'anno 2027 e a 78,9 milioni di euro per l'anno 2028, si provvede mediante corrispondente riduzione dell'autorizzazione di spesa di cui all'articolo 1, comma 153, della legge 30 dicembre 2025, n. 199.))
+Agli oneri derivanti dall'attuazione del comma 1-ter del presente articolo, pari a 153,9 milioni di euro per l'anno 2026, a 184,8 milioni di euro per l'anno 2027 e a 78,9 milioni di euro per l'anno 2028, si provvede mediante corrispondente riduzione dell'autorizzazione di spesa di cui all'articolo 1, comma 153, della legge 30 dicembre 2025, n. 199.
 
 1-quinquies.
                     
                         
-                            
-                                ((Al decreto legislativo 3 maggio 2024, n. 62, sono apportate le seguenti modificazioni:))
-                            
+                            Al decreto legislativo 3 maggio 2024, n. 62, sono apportate le seguenti modificazioni: 
+ 
                         
                         
                             a)
                             
-                                
-                                    ((all'articolo 33, comma 3-bis, in materia di visite di revisione delle prestazioni gia' riconosciute ai soggetti con patologie oncologiche, le parole: "31 dicembre 2025" sono sostituite dalle seguenti: "31 dicembre 2026";))
-                                
+                                all'articolo 33, comma 3-bis, in materia di visite di revisione delle prestazioni gia' riconosciute ai soggetti con patologie oncologiche, le parole: "31 dicembre 2025" sono sostituite dalle seguenti: "31 dicembre 2026"; 
+
                             
                         
                         
                             b)
                             
-                                
-                                    ((all'articolo 33-bis, comma 1, in materia di semplificazione dei procedimenti di accertamento sanitario per l'invalidita' e l'inabilita', le parole: "31 dicembre 2025", ovunque ricorrono, sono sostituite dalle seguenti: "31 dicembre 2026".))
+                                all'articolo 33-bis, comma 1, in materia di semplificazione dei procedimenti di accertamento sanitario per l'invalidita' e l'inabilita', le parole: "31 dicembre 2025", ovunque ricorrono, sono sostituite dalle seguenti: "31 dicembre 2026".
 
-((Al fine di prorogare, per l'anno 2026, il trattamento di mobilita' in deroga per i lavoratori delle aree di crisi industriale complessa di cui all'articolo 53-ter del decreto-legge 24 aprile 2017, n. 50, convertito, con modificazioni, dalla legge 21 giugno 2017, n. 96, dopo il primo periodo del comma 165 dell'articolo 1 della legge 30 dicembre 2025, n. 199, e' inserito il seguente: "Per l'anno 2026, il Ministero del lavoro e delle politiche sociali puo' destinare le risorse stanziate, ai sensi del primo periodo, anche alle finalita' di cui all'articolo 53-ter del decreto-legge 24 aprile 2017, n. 50, convertito, con modificazioni, dalla legge 21 giugno 2017, n. 96")).
+Al fine di prorogare, per l'anno 2026, il trattamento di mobilita' in deroga per i lavoratori delle aree di crisi industriale complessa di cui all'articolo 53-ter del decreto-legge 24 aprile 2017, n. 50, convertito, con modificazioni, dalla legge 21 giugno 2017, n. 96, dopo il primo periodo del comma 165 dell'articolo 1 della legge 30 dicembre 2025, n. 199, e' inserito il seguente: "Per l'anno 2026, il Ministero del lavoro e delle politiche sociali puo' destinare le risorse stanziate, ai sensi del primo periodo, anche alle finalita' di cui all'articolo 53-ter del decreto-legge 24 aprile 2017, n. 50, convertito, con modificazioni, dalla legge 21 giugno 2017, n. 96".
 
 ## Art. 15.
 
