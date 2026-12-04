@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-02",
+  "zip_date": "2026-12-04",
   "entries": {
     "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19671222_1518/1968-06-06_067U1518_VIGENZA_2025-07-02_V0.xml": {
       "sha256": "c1560363a5beb4dbdb74fc07739d46510b65e30be9479e18c9c7e8d7fe694be2",
@@ -866,8 +866,8 @@
       "out": "Regolamenti di delegificazione/stato-decreto.del.presidente.della.repubblica-2001-02-13-213.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2001-02-13;213"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20010314_144/2001-04-23_001G0197_VIGENZA_2025-07-02_V0.xml": {
-      "sha256": "57ce5a1bf76df6729fdfea1318024da88b04e39f36b631fca2fc9427f2bc4084",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20010314_144/2001-04-23_001G0197_VIGENZA_2026-12-03_V0.xml": {
+      "sha256": "84a99fb7834571ee4137d47246c44d32058961f74549db84906752f9aadc11bb",
       "out": "Regolamenti di delegificazione/stato-decreto.del.presidente.della.repubblica-2001-03-14-144.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2001-03-14;144"
     },

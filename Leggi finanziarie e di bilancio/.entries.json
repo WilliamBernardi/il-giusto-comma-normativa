@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-02",
+  "zip_date": "2026-12-04",
   "entries": {
     "LEGGE_19781221_843/1978-12-29_078U0843_VIGENZA_2025-06-18_V0.xml": {
       "sha256": "589610d3400d7c6254e2d515f4b7967ff8cabc2980f11f101d96a6a875df04cc",
@@ -191,8 +191,8 @@
       "out": "Leggi finanziarie e di bilancio/stato-legge-2005-12-23-266.md",
       "urn": "urn:nir:stato:legge:2005-12-23;266"
     },
-    "LEGGE_20061227_296/2006-12-27_006G0318_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "105195c67a4e7e4943fe0f67349566d5d1a6092d02ed5c2fcca914324e265de8",
+    "LEGGE_20061227_296/2006-12-27_006G0318_VIGENZA_2026-12-04_V0.xml": {
+      "sha256": "5ba9aa5ea31498a74b0b29ee3f99913e1c1d029c9f257656a31b5e9e336b9f07",
       "out": "Leggi finanziarie e di bilancio/stato-legge-2006-12-27-296.md",
       "urn": "urn:nir:stato:legge:2006-12-27;296"
     },
@@ -286,8 +286,8 @@
       "out": "Leggi finanziarie e di bilancio/stato-legge-2024-12-30-207.md",
       "urn": "urn:nir:stato:legge:2024-12-30;207"
     },
-    "LEGGE_20251230_199/2025-12-30_25G00212_VIGENZA_2026-11-11_V0.xml": {
-      "sha256": "607b167c62aeefe18161179f8043e7236d2f1d60d4ece9eb84f7b96e26dc6b1d",
+    "LEGGE_20251230_199/2025-12-30_25G00212_VIGENZA_2026-12-03_V0.xml": {
+      "sha256": "b3223f1ebf32c5e09e5f290950e681c67fc820c70b7d863a1148cb87bdb4b65e",
       "out": "Leggi finanziarie e di bilancio/stato-legge-2025-12-30-199.md",
       "urn": "urn:nir:stato:legge:2025-12-30;199"
     }

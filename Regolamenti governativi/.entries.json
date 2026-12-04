@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-02",
+  "zip_date": "2026-12-04",
   "entries": {
     "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19480128_175/1948-03-29_048U0175_ORIGINALE_V0.xml": {
       "sha256": "0287b9f3d82321554ab8afeab064ad8059cd5926174170cab03feb6d7da7ebfd",
@@ -6756,8 +6756,8 @@
       "out": "Regolamenti governativi/stato-decreto.del.presidente.della.repubblica-2001-03-06-55.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2001-03-06;55"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20010314_144/2001-04-23_001G0197_VIGENZA_2025-10-14_V0.xml": {
-      "sha256": "57ce5a1bf76df6729fdfea1318024da88b04e39f36b631fca2fc9427f2bc4084",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20010314_144/2001-04-23_001G0197_VIGENZA_2026-12-03_V0.xml": {
+      "sha256": "84a99fb7834571ee4137d47246c44d32058961f74549db84906752f9aadc11bb",
       "out": "Regolamenti governativi/stato-decreto.del.presidente.della.repubblica-2001-03-14-144.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2001-03-14;144"
     },
