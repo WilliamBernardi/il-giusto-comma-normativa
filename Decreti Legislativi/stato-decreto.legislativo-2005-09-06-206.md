@@ -8,9 +8,9 @@ codice_redazionale: 005G0232
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-06-19
-zip_date: 2026-11-12
-fetched_at: 2026-11-12
+vigenza_date: 2026-12-06
+zip_date: 2026-12-06
+fetched_at: 2026-12-06
 ---
 
 DECRETO LEGISLATIVO
@@ -132,7 +132,8 @@ Sono riconosciuti e garantiti i diritti e gli interessi individuali e collettivi
                             
                                 d)
                                 
-                                    produttore: fatto salvo quanto stabilito ((...)) nell'articolo 115, comma 2-bis e nell'articolo 128, comma 2, lettera d), il fabbricante del bene o il fornitore del servizio, o un suo intermediario, nonche' l'importatore del bene o del servizio nel territorio dell'Unione europea o qualsiasi altra persona fisica o giuridica che si presenta come produttore identificando il bene o il servizio con il proprio nome, marchio o altro segno distintivo; (42) 
+                                    produttore: fatto salvo quanto stabilito ((...)) nell'articolo 128, comma 2, lettera d), il fabbricante del bene o il fornitore del servizio, o un suo intermediario, nonche' l'importatore del bene o del servizio nel territorio dell'Unione europea o qualsiasi altra persona fisica o giuridica che si presenta come produttore identificando il bene o il servizio con il proprio nome, marchio o altro segno distintivo; (42) 
+
                                 
                             
                             
@@ -4554,7 +4555,9 @@ Gli interessati possono presentare osservazioni scritte anche in seguito all'ema
 
 ((Le autorita' di vigilanza provvedono alle attivita' di propria competenza di cui al presente articolo con le risorse umane, strumentali e finanziarie disponibili a legislazione vigente.))
 
-## Art. 111. — Responsabilita' del produttore
+## Art. 111. — ((Responsabilita' dell'operatore economico))
+
+
 
 Sono fatte salve le disposizioni di cui al titolo secondo in materia di responsabilita' per danno da prodotti difettosi.
 
@@ -4580,195 +4583,981 @@ Sono fatte salve le disposizioni di cui al titolo secondo in materia di responsa
 
 Sono fatte salve le disposizioni regionali che disciplinano i controlli di competenza.
 
-## - - Titolo II RESPONSABILITA' PER DANNO DA PRODOTTI DIFETTOSI
+## - - ((Titolo II RESPONSABILITÀ PER DANNO
+DA PRODOTTI DIFETTOSI))
 
-## Art. 114. — Responsabilita' del produttore
+## Art. 114. — (( (Responsabilita' dell'operatore economico). ))
 
-Il produttore e' responsabile del danno cagionato da difetti del suo prodotto.
+((62))
 
-## Art. 115. — ((Prodotto e produttore))
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
 
-Prodotto, ai fini del presente titolo, e' ogni bene mobile, anche se incorporato in altro bene mobile o immobile.
+## Art. 115. — (( (Definizioni). ))
 
-Si considera prodotto anche l'elettricita'.
 
-((
 
-Produttore, ai fini del presente titolo, e' il fabbricante del prodotto finito o di una sua componente, il produttore della materia prima, nonche', per i prodotti agricoli del suolo e per quelli dell'allevamento, della pesca e della caccia, rispettivamente l'agricoltore, l'allevatore, il pescatore ed il cacciatore.
+((Si considerano prodotti anche: a) l'elettricita';b) i file per la fabbricazione digitale;c) le materie prime;d) il software, a esclusione del software libero e dell'open source sviluppato o fornito nel corso di un'attivita' non commerciale.))
 
-))
-
-## Art. 116. — Responsabilita' del fornitore
-
-Quando il produttore non sia individuato, e' sottoposto alla stessa responsabilita' il fornitore che abbia distribuito il prodotto nell'esercizio di un'attivita' commerciale, se ha omesso di comunicare al danneggiato, entro il termine di tre mesi dalla richiesta, l'identita' e il domicilio del produttore o della persona che gli ha fornito il prodotto.
-
-La richiesta deve essere fatta per iscritto e deve indicare il prodotto che ha cagionato il danno, il luogo e, con ragionevole approssimazione, la data dell'acquisto; deve inoltre contenere l'offerta in visione del prodotto, se ancora esistente.
-
-Se la notificazione dell'atto introduttivo del giudizio non e' stata preceduta dalla richiesta prevista dal comma 2, il convenuto puo' effettuare la comunicazione entro i tre mesi successivi.
-
-In ogni caso, su istanza del fornitore presentata alla prima udienza del giudizio di primo grado, il giudice, se le circostanze lo giustificano, puo' fissare un ulteriore termine non superiore a tre mesi per la comunicazione prevista dal comma 1.
-
-Il terzo indicato come produttore o precedente fornitore puo' essere chiamato nel processo a norma dell'articolo 106 del codice di procedura civile e il fornitore convenuto puo' essere estromesso, se la persona indicata comparisce e non contesta l'indicazione.
-Nell'ipotesi prevista dal comma 3, il convenuto puo' chiedere la condanna dell'attore al rimborso delle spese cagionategli dalla chiamata in giudizio.
-
-Le disposizioni del presente articolo si applicano al prodotto importato nella Unione europea, quando non sia individuato l'importatore, anche se sia noto il produttore.
-
-## Art. 117. — Prodotto difettoso
-
-1.
+3.
                         
                             
-                                Un prodotto e' difettoso quando non offre la sicurezza che ci si puo' legittimamente attendere tenuto conto di tutte le circostanze, tra cui:
- 
+                                
+                                    ((Ai soli fini del presente titolo si intende, altresi', per:))
+                                
                             
                             
                                 a)
                                 
-                                    il modo in cui il prodotto e' stato messo in circolazione, la sua presentazione, le sue caratteristiche palesi, le istruzioni e le avvertenze fornite;
-
+                                    
+                                        ((«file per la fabbricazione digitale»: una versione digitale di un bene mobile o un modello digitale per un bene mobile contenente le istruzioni funzionali necessarie per produrre un bene tangibile consentendo il controllo automatizzato di macchine o strumenti;))
+                                    
                                 
                             
                             
                                 b)
                                 
-                                    l'uso al quale il prodotto puo' essere ragionevolmente destinato e i comportamenti che, in relazione ad esso, si possono ragionevolmente prevedere;
-
+                                    
+                                        ((«servizio correlato»: un servizio digitale integrato in un prodotto o interconnesso con questo in modo tale che la sua assenza impedisce al prodotto di svolgere una o piu' delle sue funzioni;))
+                                    
                                 
                             
                             
                                 c)
                                 
-                                    il tempo in cui il prodotto e' stato messo in circolazione.
-
-Un prodotto non puo' essere considerato difettoso per il solo fatto che un prodotto piu' perfezionato sia stato in qualunque tempo messo in commercio.
-
-Un prodotto e' difettoso se non offre la sicurezza offerta normalmente dagli altri esemplari della medesima serie.
-
-## Art. 118. — Esclusione della responsabilita'
-
-1.
-                        
-                            
-                                La responsabilita' e' esclusa:
- 
-                            
-                            
-                                a)
-                                
-                                    se il produttore non ha messo il prodotto in circolazione;
-
-                                
-                            
-                            
-                                b)
-                                
-                                    se il difetto che ha cagionato il danno non esisteva quando il produttore ha messo il prodotto in circolazione;
-
-                                
-                            
-                            
-                                c)
-                                
-                                    se il produttore non ha fabbricato il prodotto per la vendita o per qualsiasi altra forma di distribuzione a titolo oneroso, ne' lo ha fabbricato o distribuito nell'esercizio della sua attivita' professionale;
-
+                                    
+                                        ((«componente»: qualsiasi articolo, tangibile o intangibile, materia prima o servizio correlato integrati in un prodotto o interconnessi con questo;))
+                                    
                                 
                             
                             
                                 d)
                                 
-                                    se il difetto e' dovuto alla conformita' del prodotto a una norma giuridica imperativa o a un provvedimento vincolante;
-
+                                    
+                                        ((«controllo del fabbricante»: la situazione in cui il fabbricante esegue o, per quanto riguarda le azioni di terzi, autorizza o consente l'integrazione, l'interconnessione o la fornitura di un componente, compresi aggiornamenti e migliorie del software, oppure la modifica del prodotto, incluse modifiche sostanziali, oppure e' in grado di fornire aggiornamenti o migliorie del software direttamente o tramite terzi;))
+                                    
                                 
                             
                             
                                 e)
                                 
-                                    se lo stato delle conoscenze scientifiche e tecniche, al momento in cui il produttore ha messo in circolazione il prodotto, non permetteva ancora di considerare il prodotto come difettoso;
-
+                                    
+                                        ((«dati»: i dati quali definiti dall'articolo 2, punto 1), del regolamento (UE) 2022/868 del Parlamento europeo e del Consiglio, del 30 maggio 2022;))
+                                    
                                 
                             
                             
                                 f)
                                 
-                                    nel caso del produttore o fornitore di una parte componente o di una materia prima, se il difetto e' interamente dovuto alla concezione del prodotto in cui e' stata incorporata la parte o materia prima o alla conformita' di questa alle istruzioni date dal produttore che la ha utilizzata.
+                                    
+                                        ((«messa a disposizione sul mercato»: la fornitura di un prodotto per la distribuzione, il consumo o l'uso sul mercato dell'Unione europea nel corso di un'attivita' commerciale, a titolo oneroso o gratuito;))
+                                    
+                                
+                            
+                            
+                                g)
+                                
+                                    
+                                        ((«immissione sul mercato»: la prima messa a disposizione di un prodotto sul mercato dell'Unione europea;))
+                                    
+                                
+                            
+                            
+                                h)
+                                
+                                    
+                                        ((«messa in servizio»: il primo utilizzo di un prodotto nell'Unione europea nel corso di un'attivita' commerciale, a titolo oneroso o gratuito, nei casi in cui il prodotto non e' stato immesso sul mercato anteriormente al suo primo utilizzo;))
+                                    
+                                
+                            
+                            
+                                i)
+                                
+                                    
+                                        ((«fabbricante»: qualsiasi persona fisica o giuridica che sviluppa, produce o fabbrica un prodotto, oppure fa progettare o fabbricare un prodotto o che, apponendo il proprio nome, marchio o altre caratteristiche distintive, si presenta come fabbricante, oppure sviluppa, produce o fabbrica un prodotto per uso proprio;))
+                                    
+                                
+                            
+                            
+                                l)
+                                
+                                    
+                                        ((«rappresentante autorizzato»: una persona fisica o giuridica stabilita nell'Unione europea che ha ricevuto da un fabbricante un mandato scritto che la autorizza ad agire per conto di tale fabbricante in relazione a determinati compiti;))
+                                    
+                                
+                            
+                            
+                                m)
+                                
+                                    
+                                        ((«importatore»: una persona fisica o giuridica che immette sul mercato dell'Unione europea un prodotto originario di un paese terzo;))
+                                    
+                                
+                            
+                            
+                                n)
+                                
+                                    
+                                        ((«fornitore di servizi di logistica»: una persona fisica o giuridica che offre, nel corso di un'attivita' commerciale, almeno due dei seguenti servizi: immagazzinamento, imballaggio, indirizzamento e spedizione di un prodotto, senza essere proprietario del prodotto, a esclusione dei servizi postali definiti all'articolo 2, punto 1), della direttiva 97/67/CE del Parlamento europeo e del Consiglio, del 15 dicembre 1997, dei servizi di consegna dei pacchi quali definiti all'articolo 2, punto 2), del regolamento (UE) 2018/644 del Parlamento europeo e del Consiglio, del 18 aprile 2018, nonche' di qualsiasi altro servizio postale o di trasporto merci;))
+                                    
+                                
+                            
+                            
+                                o)
+                                
+                                    
+                                        ((«distributore»: una persona fisica o giuridica nella catena di fornitura che mette a disposizione sul mercato un prodotto, diversa dal fabbricante o dall'importatore;))
+                                    
+                                
+                            
+                            
+                                p)
+                                
+                                    
+                                        ((«operatore economico»: un fabbricante di un prodotto o componente, un fornitore di un servizio correlato, un rappresentante autorizzato, un importatore, un fornitore di servizi di logistica o un distributore;))
+                                    
+                                
+                            
+                            
+                                q)
+                                
+                                    
+                                        ((«piattaforma online»: una piattaforma online quale definita all'articolo 3, lettera i), del regolamento (UE) 2022/2065 del Parlamento europeo e del Consiglio, del 19 ottobre 2022;))
+                                    
+                                
+                            
+                            
+                                r)
+                                
+                                    
+                                        ((«segreto commerciale»: un segreto commerciale quale definito all'articolo 2, punto 1), della direttiva (UE) 2016/943 del Parlamento europeo e del Consiglio, dell'8 giugno 2016;))
+                                    
+                                
+                            
+                            
+                                s)
+                                
+                                    
+                                        ((«modifica sostanziale»: una modifica apportata a un prodotto dopo che e' stato immesso sul mercato o messo in servizio che e' considerata sostanziale in virtu' delle pertinenti norme dell'Unione europea o italiane in materia di sicurezza dei prodotti e delle soglie dalle stesse stabilite, oppure, in assenza di tali norme, che muta le prestazioni, la finalita' o il tipo originari del prodotto, senza che tale modifica sia stata prevista nella valutazione del rischio iniziale del fabbricante e trasforma la natura del pericolo, genera un nuovo pericolo o aumenta il livello di rischio.))
 
-## Art. 119. — Messa in circolazione del prodotto
+((Restano ferme, per le finalita' proprie delle rispettive discipline, le definizioni, ivi compresa quella di «fabbricante», previste dalla normativa dell'Unione europea direttamente applicabile e dalle disposizioni nazionali di settore.))
+                                ((62))
 
-Il prodotto e' messo in circolazione quando sia consegnato all'acquirente, all'utilizzatore, o a un ausiliario di questi, anche in visione o in prova.
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
 
-La messa in circolazione avviene anche mediante la consegna al vettore o allo spedizioniere per l'invio all'acquirente o all'utilizzatore.
-
-La responsabilita' non e' esclusa se la messa in circolazione dipende da vendita forzata, salvo che il debitore abbia segnalato specificamente il difetto con dichiarazione resa all'ufficiale giudiziario all'atto del pignoramento o con atto notificato al creditore procedente e depositato presso la cancelleria del giudice dell'esecuzione entro quindici giorni dal pignoramento stesso.
-
-## Art. 120. — Prova
-
-Il danneggiato deve provare il difetto, il danno, e la connessione causale tra difetto e danno.
-
-Il produttore deve provare i fatti che possono escludere la responsabilita' secondo le disposizioni dell'articolo 118. Ai fini dell'esclusione da responsabilita' prevista nell'articolo 118, comma 1, lettera b), e' sufficiente dimostrare che, tenuto conto delle circostanze, e' probabile che il difetto non esistesse ancora nel momento in cui il prodotto e' stato messo in circolazione.
-
-Se e' verosimile che il danno sia stato causato da un difetto del prodotto, il giudice puo' ordinare che le spese della consulenza tecnica siano anticipate dal produttore.
-
-## Art. 121. — Pluralita' di responsabili
-
-Se piu' persone sono responsabili del medesimo danno, tutte sono obbligate in solido al risarcimento.
-
-Colui che ha risarcito il danno ha regresso contro gli altri nella misura determinata dalle dimensioni del rischio riferibile a ciascuno, dalla gravita' delle eventuali colpe e dalla entita' delle conseguenze che ne sono derivate. Nel dubbio la ripartizione avviene in parti uguali.
-
-## Art. 122. — Colpa del danneggiato
-
-Nelle ipotesi di concorso del fatto colposo del danneggiato il risarcimento si valuta secondo le disposizioni dell'articolo 1227 del codice civile.
-
-Il risarcimento non e' dovuto quando il danneggiato sia stato consapevole del difetto del prodotto e del pericolo che ne derivava e nondimeno vi si sia volontariamente esposto.
-
-Nell'ipotesi di danno a cosa, la colpa del detentore di questa e' parificata alla colpa del danneggiato.
-
-## Art. 123. — Danno risarcibile
+## Art. 116. — (( (Operatori economici responsabili).))
 
 1.
                         
                             
-                                E' risarcibile in base alle disposizioni del presente titolo:
- 
+                                
+                                    ((Sono responsabili del danno da prodotto difettoso, ai sensi del presente titolo:))
+                                
                             
                             
                                 a)
                                 
-                                    il danno cagionato dalla morte o da lesioni personali;
-
+                                    
+                                        ((il fabbricante di un prodotto difettoso;))
+                                    
                                 
                             
                             
                                 b)
                                 
-                                    la distruzione o il deterioramento di una cosa diversa dal prodotto difettoso, purche' di tipo normalmente destinato all'uso o consumo privato e cosi' principalmente utilizzata dal danneggiato.
+                                    
+                                        ((il fabbricante di un componente difettoso, se tale componente e' stato integrato in un prodotto o interconnesso con questo sotto il controllo del fabbricante e lo ha reso difettoso, ferma restando la responsabilita' del fabbricante di cui alla lettera a);))
+                                    
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((nel caso di un fabbricante di un prodotto o di un componente stabilito al di fuori dell'Unione europea, ferma restando la responsabilita' di tale fabbricante:)) 
+ 1) ((l'importatore del prodotto o componente difettoso;)) 
+ 2) ((il rappresentante autorizzato del fabbricante;)) 
+ 3) ((se non vi e' un importatore stabilito nell'Unione o un rappresentante autorizzato, il fornitore di servizi di logistica.))
 
-Il danno a cose e' risarcibile solo nella misura che ecceda la somma di euro trecentottantasette.
+((La responsabilita' del fabbricante di cui al comma 1, lettera a), comprende il danno causato da un componente difettoso integrato nel prodotto o interconnesso con questo sotto il controllo del medesimo fabbricante.))
 
-## Art. 124. — Clausole di esonero da responsabilita'
+((Chiunque apporti una modifica sostanziale a un prodotto al di fuori del controllo del fabbricante originario e lo metta successivamente a disposizione sul mercato o in servizio e' considerato fabbricante del prodotto ai fini del comma 1.))
 
-E' nullo qualsiasi patto che escluda o limiti preventivamente, nei confronti del danneggiato, la responsabilita' prevista dal presente titolo.
+((Se non e' possibile identificare un operatore economico tra quelli di cui al comma 1, stabilito nell'Unione europea, ciascun distributore del prodotto difettoso e' responsabile se il danneggiato gli chiede di identificare l'operatore economico, o il distributore che gli ha fornito il prodotto, e tale distributore non fornisce le informazioni richieste entro un mese dal ricevimento della richiesta stessa.))
 
-## Art. 125. — Prescrizione
+((Il comma 4 si applica altresi' al fornitore di piattaforma online, diverso da un operatore economico, che consente ai consumatori di concludere contratti a distanza con operatori commerciali, purche' siano soddisfatte le condizioni di cui all'articolo 6, paragrafo 3, del regolamento (UE) 2022/2065.))
 
-Il diritto al risarcimento si prescrive in tre anni dal giorno in cui il danneggiato ha avuto o avrebbe dovuto avere conoscenza del danno, del difetto e dell'identita' del responsabile.
+((La richiesta di cui al comma 4 e' formulata per iscritto con l'indicazione del prodotto, del luogo e della data approssimativa dell'acquisto nonche' con offerta in visione del prodotto se ancora esistente.))
 
-Nel caso di aggravamento del danno, la prescrizione non comincia a decorrere prima del giorno in cui il danneggiato ha avuto o avrebbe dovuto avere conoscenza di un danno di gravita' sufficiente a giustificare l'esercizio di un'azione giudiziaria.
+((Se la notificazione dell'atto introduttivo del giudizio non e' stata preceduta dalla richiesta prevista dal comma 6, il convenuto puo' effettuare la comunicazione entro il mese successivo.))
+                                ((62))
 
-## Art. 126. — Decadenza
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
 
-Il diritto al risarcimento si estingue alla scadenza di dieci anni dal giorno in cui il produttore o l'importatore nella Unione europea ha messo in circolazione il prodotto che ha cagionato il danno.
+## Art. 117. — (( (Prodotto difettoso).))
 
-La decadenza e' impedita solo dalla domanda giudiziale, salvo che il processo si estingua, dalla domanda di ammissione del credito in una procedura concorsuale o dal riconoscimento del diritto da parte del responsabile.
 
-L'atto che impedisce la decadenza nei confronti di uno dei responsabili non ha effetto riguardo agli altri.
 
-## Art. 127. — Responsabilita' secondo altre disposizioni di legge
+2.
+                        
+                            
+                                
+                                    ((Nel valutare il carattere difettoso di un prodotto sono prese in considerazione tutte le circostanze, tra cui:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((la presentazione e le caratteristiche del prodotto, compresi l'etichettatura, la progettazione, le caratteristiche tecniche, la composizione, l'imballaggio e le istruzioni per l'assemblaggio, l'installazione, l'uso e la manutenzione;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((l'uso ragionevolmente prevedibile del prodotto;))
+                                    
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((gli effetti sul prodotto della sua capacita' di continuare a imparare o acquisire nuove funzionalita' dopo la sua immissione sul mercato o messa in servizio;))
+                                    
+                                
+                            
+                            
+                                d)
+                                
+                                    
+                                        ((gli effetti ragionevolmente prevedibili sul prodotto di altri prodotti che ci si puo' attendere siano utilizzati insieme al prodotto, anche mediante l'interconnessione;))
+                                    
+                                
+                            
+                            
+                                e)
+                                
+                                    
+                                        ((il momento in cui il prodotto e' stato immesso sul mercato o messo in servizio oppure, se il fabbricante mantiene il controllo sul prodotto dopo tale momento, il momento in cui il prodotto e' uscito dal controllo del fabbricante;))
+                                    
+                                
+                            
+                            
+                                f)
+                                
+                                    
+                                        ((i pertinenti requisiti di sicurezza del prodotto, compresi i requisiti di cibersicurezza rilevanti per la sicurezza;))
+                                    
+                                
+                            
+                            
+                                g)
+                                
+                                    
+                                        ((qualunque richiamo del prodotto o qualunque altro intervento pertinente di un'autorita' competente o di un operatore economico di cui all'articolo 116 in relazione alla sicurezza del prodotto;))
+                                    
+                                
+                            
+                            
+                                h)
+                                
+                                    
+                                        ((le specifiche esigenze del gruppo di utenti cui e' destinato il prodotto;))
+                                    
+                                
+                            
+                            
+                                i)
+                                
+                                    
+                                        ((nel caso di un prodotto la cui finalita' e' quella di prevenire danni, l'eventuale mancato conseguimento di tale finalita' da parte del prodotto.))
 
-Le disposizioni del presente titolo non escludono ne' limitano i diritti attribuiti al danneggiato da altre leggi.
+((Un prodotto non e' considerato difettoso per il solo motivo dell'immissione sul mercato o in servizio, gia' avvenuta o futura, di un prodotto migliore, compresi aggiornamenti e migliorie dello stesso.))
 
-Le disposizioni del presente titolo non si applicano ai danni cagionati dagli incidenti nucleari previsti dalla legge 31 dicembre 1962, n. 1860, e successive modificazioni.
+((Si presume difettoso, salvo prova contraria, il prodotto appartenente alla medesima serie di produzione di altro prodotto del quale sia gia' stato accertato il carattere difettoso.))
+                                ((62))
 
-Le disposizioni del presente titolo non si applicano ai prodotti messi in circolazione prima del 30 luglio 1988.
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
+
+## Art. 118. — (( (Esclusione della responsabilita').))
+
+1.
+                        
+                            
+                                
+                                    ((L'operatore economico non e' responsabile del danno causato da un prodotto difettoso se prova una delle seguenti situazioni:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((nel caso del fabbricante o dell'importatore, che non ha immesso il prodotto sul mercato ne' lo ha messo in servizio;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((nel caso di un distributore, che non ha messo il prodotto a disposizione sul mercato;))
+                                    
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((che e' probabile che il difetto che ha causato il danno non esistesse al momento in cui il prodotto e' stato immesso sul mercato, messo in servizio o, nel caso di un distributore, messo a disposizione sul mercato, o che tale difetto e' sopravvenuto dopo tale momento;))
+                                    
+                                
+                            
+                            
+                                d)
+                                
+                                    
+                                        ((che il carattere difettoso che ha causato il danno e' dovuto alla conformita' del prodotto ai requisiti previsti dalla legge;))
+                                    
+                                
+                            
+                            
+                                e)
+                                
+                                    
+                                        ((che lo stato oggettivo delle conoscenze scientifiche e tecniche al momento dell'immissione del prodotto sul mercato o della sua messa in servizio oppure durante il periodo in cui il prodotto e' stato sotto il controllo del fabbricante non permetteva di scoprire l'esistenza del difetto;))
+                                    
+                                
+                            
+                            
+                                f)
+                                
+                                    
+                                        ((nel caso del fabbricante di un componente difettoso, che il carattere difettoso del prodotto in cui e' stato integrato il componente e' dovuto alla concezione del prodotto o alle istruzioni date dal fabbricante del prodotto;))
+                                    
+                                
+                            
+                            
+                                g)
+                                
+                                    
+                                        ((nel caso di una persona che abbia apportato una modifica sostanziale, che il difetto che ha causato il danno riguarda una parte del prodotto non interessata dalla modifica.))
+
+2.
+                        
+                            
+                                
+                                    ((In deroga al comma 1, lettera c), l'operatore economico non e' esentato dalla responsabilita' se il carattere difettoso del prodotto e' dovuto a uno dei seguenti elementi, a condizione che il prodotto sia sotto il controllo del fabbricante:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((un servizio correlato;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((software, compresi aggiornamenti o migliorie;))
+                                    
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((la mancanza degli aggiornamenti o delle migliorie del software necessari per mantenere la sicurezza;))
+                                    
+                                
+                            
+                            
+                                d)
+                                
+                                    
+                                        ((una modifica sostanziale del prodotto.))
+
+((La responsabilita' non e' esclusa se l'immissione sul mercato o in servizio dipende da una vendita forzata, salvo che il debitore abbia segnalato specificamente il difetto con dichiarazione resa all'ufficiale giudiziario all'atto del pignoramento o con atto notificato al creditore procedente e depositato presso la cancelleria del giudice dell'esecuzione entro quindici giorni dal pignoramento stesso.))
+                                ((62))
+
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
+
+## Art. 119. — (( (Esibizione degli elementi di prova). ))
+
+
+
+((Su richiesta del convenuto, che ha presentato fatti e prove sufficienti a dimostrare la necessita' di elementi di prova per contrastare la domanda, il giudice ordina all'attore di esibire i pertinenti elementi di prova a sua disposizione.))
+
+((L'esibizione degli elementi di prova ai sensi dei commi 1 e 2 e' limitata a quanto necessario e proporzionato. Nel determinare la necessita' e la proporzionalita' della esibizione il giudice tiene conto dei legittimi interessi di tutte le parti, compresi i terzi, in particolare con riguardo alla protezione delle informazioni riservate e dei segreti commerciali.))
+
+((Se l'esibizione ad opera del convenuto ha ad oggetto informazioni che costituiscono o si presumono costituire un segreto commerciale, il giudice adotta, d'ufficio o su richiesta motivata di una parte, le misure specifiche necessarie per tutelarne la riservatezza nel corso del procedimento e successivamente a esso.))
+
+((Su richiesta motivata di una parte o d'ufficio, il giudice ordina che gli elementi di prova esibiti siano presentati in modo facilmente accessibile e comprensibile, se tale presentazione e' proporzionata in termini di costo e di impegno.))
+                                ((62))
+
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
+
+## Art. 120. — (( (Onere della prova e presunzioni). ))
+
+
+
+2.
+                        
+                            
+                                
+                                    ((Si presume il carattere difettoso di un prodotto se ricorre una delle seguenti condizioni:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((il convenuto omette di esibire i pertinenti elementi di prova ai sensi dell'articolo 119;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((l'attore dimostra che il prodotto non rispetta i requisiti obbligatori di sicurezza, stabiliti dalla normativa dell'Unione europea o italiana, intesi a proteggere dal rischio del danno subito dal danneggiato;))
+                                    
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((l'attore dimostra che il danno e' stato causato da un malfunzionamento evidente del prodotto durante l'uso ragionevolmente prevedibile o in circostanze ordinarie.))
+
+((Si presume l'esistenza del nesso di causalita' tra il carattere difettoso del prodotto e il danno, se e' provato che il prodotto e' difettoso e che la natura del danno cagionato e' compatibile con il difetto in questione.))
+
+4.
+                        
+                            
+                                
+                                    ((Si presume altresi' il carattere difettoso del prodotto, il nesso di causalita' tra il carattere difettoso e il danno, oppure entrambi, se, nonostante l'esibizione di elementi di prova ai sensi dell'articolo 119 e tenuto conto di tutte le circostanze pertinenti, concorrono entrambe le seguenti circostanze:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((l'attore incontra difficolta' eccessive, in particolare a causa della complessita' tecnica o scientifica, nel provare il carattere difettoso del prodotto o il nesso di causalita', o entrambi;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((l'attore dimostra che e' probabile che il prodotto sia difettoso o che esista un nesso di causalita' tra il carattere difettoso del prodotto e il danno, o entrambi.))
+
+((Avverso le presunzioni di cui ai commi 2, 3 e 4 e' ammessa la prova contraria.))
+                                ((62))
+
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
+
+## Art. 121. — (( (Pluralita' di responsabili). ))
+
+
+
+((Colui che ha risarcito il danno ha regresso contro gli altri nella misura determinata dalle dimensioni del rischio riferibile a ciascuno, dalla gravita' delle eventuali colpe e dall'entita' delle conseguenze che ne sono derivate. Nel dubbio la ripartizione avviene in parti uguali.))
+
+((Il fabbricante che integra un software quale componente in un prodotto puo' concordare con il fabbricante del componente software di rinunciare al diritto di rivalsa nei suoi confronti se tale fabbricante del componente era, al momento dell'immissione sul mercato del software, una microimpresa o una piccola impresa. Ai fini del primo periodo, per microimpresa o piccola impresa si intende l'impresa che, se valutata insieme a tutte le sue eventuali imprese associate ai sensi dell'articolo 3, paragrafo 2, dell'allegato della raccomandazione 2003/361/CE della Commissione, e alle sue eventuali imprese collegate ai sensi dell'articolo 3, paragrafo 3, del medesimo allegato, appartiene, rispettivamente, alla categoria di cui all'articolo 2, paragrafo 3, del medesimo allegato o alla categoria di cui all'articolo 2, paragrafo 2, dello stesso allegato.))
+                                ((62))
+
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
+
+## Art. 122. — (( (Colpa del danneggiato e fatto del terzo). ))
+
+
+
+((Nell'ipotesi di danno a cosa, la colpa del detentore di questa e' parificata alla colpa del danneggiato.))
+
+((La responsabilita' dell'operatore economico non e' ridotta o esclusa quando il danno e' causato congiuntamente dal carattere difettoso di un prodotto e dall'azione o dall'omissione di un terzo, fatto salvo il diritto di rivalsa.))
+                                ((62))
+
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
+
+## Art. 123. — (( (Danno risarcibile). ))
+
+1.
+                        
+                            
+                                
+                                    ((E' risarcibile in base alle disposizioni del presente titolo, fermo quanto previsto dall'articolo 2059 del codice civile:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((il danno cagionato dalla morte o dalla lesione all'integrita' psico-fisica della persona, suscettibile di accertamento medico-legale;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((il danneggiamento o la distruzione di qualsiasi bene, eccettuati: 
+ 1) il prodotto difettoso stesso; 
+ 2) un prodotto danneggiato da un componente difettoso integrato in tale prodotto o interconnesso con esso dal fabbricante o sotto il suo controllo; 
+ 3) i beni usati esclusivamente a fini professionali;))
+                                    
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((la distruzione o la corruzione di dati non utilizzati a fini professionali, compresi i costi per il loro recupero o ripristino.))
+
+((E' fatta comunque salva la possibilita' per il danneggiato di chiedere il risarcimento secondo le disposizioni che regolano altri regimi di responsabilita'.))
+                                ((62))
+
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
+
+## Art. 124. — (( (Clausole di esonero della responsabilita'). ))
+
+((62))
+
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
+
+## Art. 125. — (( (Prescrizione). ))
+
+((62))
+
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
+
+## Art. 126. — (( (Decadenza). ))
+
+
+
+((n deroga al comma 1, se il danneggiato non ha potuto avviare un procedimento entro il termine di dieci anni dalla data di cui al comma 1 a causa del periodo di latenza delle lesioni personali, il diritto al risarcimento si estingue alla scadenza di venticinque anni dalla medesima data, salvo che il danneggiato abbia nel frattempo avviato un procedimento nei confronti di un operatore economico che possa essere ritenuto responsabile ai sensi dell'articolo 116.))
+
+((Ai fini dei commi 1 e 2, per avvio del procedimento si intende anche la domanda di ammissione del credito in una procedura concorsuale e l'avvio di una delle procedure di risoluzione alternativa delle controversie.))
+
+((La decadenza e' impedita dal riconoscimento del diritto da parte del responsabile.))
+                                ((62))
+
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
+
+## Art. 126-bis. — (( (Pubblicazione delle sentenze). ))
+
+((62))
+
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
+
+## Art. 127. — (( (Responsabilita' secondo altre disposizioni di legge). ))
+
+
+
+((Le disposizioni del presente titolo non si applicano ai danni cagionati dagli incidenti nucleari previsti dalla legge 31 dicembre 1962, n. 1860, e successive modificazioni.)). 
+ ((62))
+
+------------
+                            AGGIORNAMENTO (62)
+                            
+ Il D.Lgs. 6 novembre 2026, n. 211 ha disposto (con l'art. 3, comma 1) che "Le modifiche apportate al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1 del presente decreto si applicano ai prodotti immessi sul mercato o messi in servizio a decorrere dal 9 dicembre 2026. Ai prodotti immessi sul mercato o messi in servizio anteriormente a tale data continuano ad applicarsi le disposizioni previgenti".
+
+## - - ((Titolo IIbis DELLA RIPARAZIONE DEI BENI))
+
+## Art. 127-bis. — (( (Ambito di applicazione). ))
+
+
+
+((Gli articoli 127-quinquies e 127-sexies si applicano esclusivamente ai beni per i quali e nella misura in cui gli atti giuridici dell'Unione europea di cui all'allegato II-decies al presente codice prevedono specifiche di riparabilita'.))
+
+((Restano impregiudicate le disposizioni di cui al decreto legislativo 16 ottobre 2020, n. 142.))
+
+## Art. 127-ter. — (( (Definizioni). ))
+
+1.
+                        
+                            
+                                
+                                    ((Ai fini del presente titolo si intende per:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((consumatore: la persona fisica di cui all'articolo 3, comma 1, lettera a);))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((riparatore: qualsiasi persona fisica o giuridica che, nel quadro della propria attivita' commerciale, industriale, artigianale o professionale, fornisce un servizio di riparazione, compresi i fabbricanti e i venditori che forniscono servizi di riparazione e i fornitori di servizi di riparazione indipendenti o collegati a detti fabbricanti o venditori;))
+                                    
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((riparazione: la riparazione quale definita all'articolo 2, punto 20), del regolamento (UE) 2024/1781 del Parlamento europeo e del Consiglio, del 13 giugno 2024;))
+                                    
+                                
+                            
+                            
+                                d)
+                                
+                                    
+                                        ((venditore: la persona fisica o giuridica di cui all'articolo 128, comma 2, lettera c);))
+                                    
+                                
+                            
+                            
+                                e)
+                                
+                                    
+                                        ((fabbricante: il fabbricante quale definito all'articolo 2, punto 42), del regolamento (UE) 2024/1781;))
+                                    
+                                
+                            
+                            
+                                f)
+                                
+                                    
+                                        ((rappresentante autorizzato: il rappresentante autorizzato quale definito all'articolo 2, punto 43), del regolamento (UE) 2024/1781;))
+                                    
+                                
+                            
+                            
+                                g)
+                                
+                                    
+                                        ((importatore: l'importatore quale definito all'articolo 2, punto 44), del regolamento (UE) 2024/1781;))
+                                    
+                                
+                            
+                            
+                                h)
+                                
+                                    
+                                        ((distributore: il distributore quale definito all'articolo 2, punto 45), del regolamento (UE) 2024/1781;))
+                                    
+                                
+                            
+                            
+                                i)
+                                
+                                    
+                                        ((bene: 
+ 1) qualsiasi bene mobile materiale, ad eccezione dell'acqua, del gas e dell'energia elettrica; 
+ 2) qualsiasi bene mobile materiale che incorpora o e' interconnesso con un contenuto digitale o un servizio digitale in modo tale che la mancanza di detto contenuto digitale o servizio digitale impedirebbe lo svolgimento delle funzioni del bene;))
+                                    
+                                
+                            
+                            
+                                l)
+                                
+                                    
+                                        ((ricondizionamento: il ricondizionamento quale definito all'articolo 2, punto 18), del regolamento (UE) 2024/1781;))
+                                    
+                                
+                            
+                            
+                                m)
+                                
+                                    
+                                        ((specifiche di riparabilita': le specifiche previste dagli atti giuridici dell'Unione europea di cui all'allegato II-decies al presente codice che permettono di riparare un bene, comprese le specifiche per aumentare la facilita' di smontaggio e specifiche riguardanti l'accesso alle parti di ricambio, alle informazioni e agli strumenti relativi alla riparazione, applicabili ai beni o componenti specifici dei beni;))
+                                    
+                                
+                            
+                            
+                                n)
+                                
+                                    
+                                        ((supporto durevole: lo strumento di cui all'articolo 128, comma 2, lettera m).))
+
+## Art. 127-quater. — (( (Modulo europeo di informazioni sulla riparazione). ))
+
+
+
+((Il modulo europeo di informazioni sulla riparazione e' fornito gratuitamente.))
+
+((In deroga al comma 2, quando e' necessario un servizio di diagnostica, compreso un esame fisico o a distanza, per individuare la natura del difetto, il tipo di riparazione e per stimare il prezzo della riparazione, il riparatore puo' chiedere al consumatore di pagare i costi necessari di tale servizio. Fatto salvo quanto previsto dagli articoli 48, 49, 49-bis, 50 e 51, il riparatore informa il consumatore dei costi del servizio di diagnostica.))
+
+4.
+                        
+                            
+                                
+                                    ((Il modulo europeo di informazioni sulla riparazione specifica, in modo chiaro e comprensibile, le condizioni di riparazione seguenti:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((l'identita' del riparatore;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((l'indirizzo geografico dove il riparatore e' stabilito, il suo numero di telefono e il suo indirizzo di posta elettronica e, ove disponibile, qualsiasi altro mezzo di comunicazione elettronica che consenta al consumatore di contattare il riparatore e comunicare con lui in maniera rapida, efficiente e accessibile;))
+                                    
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((il bene da riparare;))
+                                    
+                                
+                            
+                            
+                                d)
+                                
+                                    
+                                        ((la natura del difetto e il tipo di riparazione proposta;))
+                                    
+                                
+                            
+                            
+                                e)
+                                
+                                    
+                                        ((il prezzo o, se questo non puo' essere ragionevolmente calcolato in anticipo, le relative modalita' di calcolo e il prezzo massimo per la riparazione;))
+                                    
+                                
+                            
+                            
+                                f)
+                                
+                                    
+                                        ((il tempo necessario per completare la riparazione;))
+                                    
+                                
+                            
+                            
+                                g)
+                                
+                                    
+                                        ((la disponibilita' di beni sostitutivi temporanei durante il periodo di riparazione e gli eventuali costi a carico del consumatore per la sostituzione temporanea;))
+                                    
+                                
+                            
+                            
+                                h)
+                                
+                                    
+                                        ((il luogo in cui il consumatore consegna il bene per la riparazione;))
+                                    
+                                
+                            
+                            
+                                i)
+                                
+                                    
+                                        ((se del caso, la disponibilita' di servizi accessori, quali la rimozione, l'installazione e il trasporto, offerti dal riparatore e gli eventuali costi dettagliati a carico del consumatore per tali servizi;))
+                                    
+                                
+                            
+                            
+                                l)
+                                
+                                    
+                                        ((il periodo di validita' del modulo europeo di informazioni sulla riparazione;))
+                                    
+                                
+                            
+                            
+                                m)
+                                
+                                    
+                                        ((se del caso, informazioni supplementari.))
+
+((Il riparatore non modifica le condizioni di riparazione specificate nel modulo europeo di informazioni sulla riparazione per un periodo di trenta giorni dalla data in cui ha fornito il modulo al consumatore. Il riparatore e il consumatore possono concordare un periodo di validita' piu' lungo per il modulo europeo di informazioni sulla riparazione. Se il consumatore accetta, entro il periodo di validita', le condizioni definite nel modulo, il riparatore esegue il servizio di riparazione conformemente a tali condizioni.))
+
+((Se il riparatore non esegue il servizio di riparazione dopo che il consumatore ha accettato il modulo di riparazione di cui al presente articolo, fermo restando quanto previsto dagli articoli da 18 a 27 del presente codice e dall'articolo 1469-bis del codice civile, il consumatore ha diritto al rimborso degli eventuali costi sostenuti per il servizio di diagnostica.))
+
+7.
+                        
+                            
+                                
+                                    ((Si considera che il riparatore che ha fornito al consumatore un modulo europeo di informazioni sulla riparazione completo e accurato ha adempiuto gli obblighi di informazione riguardanti:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((le caratteristiche principali del servizio di riparazione, di cui agli articoli 48, comma 1, lettera a), e 49, comma 1, lettera a), del presente codice e all'articolo 31, comma 1, lettera l), del decreto legislativo 26 marzo 2010, n. 59;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((l'identita' e le informazioni di contatto del riparatore, di cui agli articoli 48, comma 1, lettera b), e 49, comma 1, lettere b) e c), del presente codice, all'articolo 31, comma 1, lettera a), del decreto legislativo 26 marzo 2010, n. 59, e all'articolo 7, comma 1, lettere a), b), c), del decreto legislativo 9 aprile 2003, n. 70;))
+                                    
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((il prezzo, di cui agli articoli 48, comma 1, lettera c), e 49, comma 1, lettera e), del presente codice, e all'articolo 31, comma 1, lettera i), e comma 3, lettera a), del decreto legislativo 26 marzo 2010, n. 59;))
+                                    
+                                
+                            
+                            
+                                d)
+                                
+                                    
+                                        ((le modalita' e i tempi di esecuzione del servizio di riparazione, di cui agli articoli 48, comma 1, lettera d), e 49, comma 1, lettera g), del presente codice.))
+
+## Art. 127-quinquies. — (( (Obbligo di riparazione). ))
+
+
+
+2.
+                        
+                            
+                                
+                                    ((La riparazione di cui al comma 1 e' effettuata alle condizioni seguenti:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((e' eseguita a titolo gratuito o a un prezzo ragionevole;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((e' eseguita entro un periodo di tempo ragionevole dal momento in cui il fabbricante prende fisicamente possesso del bene, lo riceve o ne ottiene l'accesso da parte del consumatore;))
+                                    
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((il fabbricante puo' fornire al consumatore un bene sostitutivo, a titolo gratuito o a un costo ragionevole, per la durata della riparazione da restituire;))
+                                    
+                                
+                            
+                            
+                                d)
+                                
+                                    
+                                        ((nei casi in cui la riparazione e' impossibile, il fabbricante puo' offrire al consumatore un bene ricondizionato.))
+
+((Se il fabbricante obbligato alla riparazione ai sensi del comma 1 e' stabilito al di fuori dell'Unione europea, all'obbligo adempie il suo rappresentante autorizzato nell'Unione europea. Se il fabbricante non ha un rappresentante autorizzato nell'Unione europea, all'obbligo adempie l'importatore del bene. Se non vi e' alcun importatore, all'obbligo adempie il distributore del bene. Ai fini dell'adempimento dell'obbligo di riparazione il rappresentante autorizzato, l'importatore e il distributore possono affidare a terzi la riparazione.))
+
+((I fabbricanti che mettono a disposizione parti di ricambio e strumenti per i beni contemplati dagli atti giuridici dell'Unione europea di cui all'allegato II-decies offrono tali parti di ricambio e strumenti a un prezzo ragionevole che non scoraggi la riparazione.))
+
+((I fabbricanti o, se del caso, i rappresentanti autorizzati, gli importatori o i distributori soggetti all'obbligo di riparazione a norma del presente articolo garantiscono che i consumatori possano accedere, tramite un sito web ad accesso libero, a informazioni relative ai prezzi indicativi applicati per la normale riparazione dei beni contemplati dagli atti giuridici dell'Unione europea di cui all'allegato II-decies.))
+
+((I fabbricanti non adottano alcuna clausola contrattuale o tecnologia hardware o software che impedisce la riparazione dei beni contemplati dagli atti giuridici dell'Unione europea di cui all'allegato II-decies, salvo ove giustificato da fattori legittimi e oggettivi, tra cui la protezione dei diritti di proprieta' intellettuale a norma del diritto dell'Unione europea e nazionale. I fabbricanti, in particolare, non impediscono l'uso, da parte di riparatori indipendenti, di parti di ricambio originali, di seconda mano, compatibili o ottenute dalla stampa 3D se tali parti di ricambio sono conformi ai requisiti previsti dal diritto dell'Unione europea o nazionale, quali i requisiti in materia di sicurezza dei prodotti, o alle norme in materia di proprieta' intellettuale. Il presente comma non pregiudica gli specifici requisiti di cui agli atti giuridici dell'Unione europea di cui all'allegato II-decies ne' le disposizioni del diritto dell'Unione europea o nazionale in materia di protezione dei diritti di proprieta' intellettuale.))
+
+((I fabbricanti non rifiutano di riparare i beni contemplati dagli atti giuridici dell'Unione europea di cui all'allegato II-decies per il solo fatto che altri riparatori o altre persone hanno eseguito una riparazione precedente.))
+
+((Fatto salvo l'obbligo di riparazione stabilito dal presente articolo, i consumatori possono rivolgersi a qualsiasi riparatore di loro scelta per la riparazione.))
+
+## Art. 127-sexies. — (( (Informazioni sull'obbligo di riparazione). ))
+
+
+
+## Art. 127-septies. — (( (Sezione nazionale della piattaforma online europea per la riparazione). ))
+
+
+
+((L'utilizzo della sezione nazionale di cui al comma 1 e' gratuito per i consumatori.))
+
+## Art. 127-octies. — (( (Punto di contatto nazionale). ))
+
+
+
+((Il punto di contatto nazionale di cui al comma 1 e' incaricato di fornire l'accesso alla sezione nazionale per la registrazione da parte di riparatori, venditori di beni che sono stati oggetto di ricondizionamento, acquirenti di beni difettosi a fini di ricondizionamento e iniziative di riparazione di tipo partecipativo.
+Inoltre, assiste la Commissione europea per quanto riguarda il funzionamento della sezione nazionale della piattaforma online europea. Il punto di contatto nazionale esercita altresi' il monitoraggio sui dati contenuti nella sezione nazionale, al fine di rilevare, identificare e rimuovere le informazioni non valide, in conformita' al diritto dell'Unione europea e alla normativa nazionale.))
+
+## Art. 127-novies. — (( (Informazioni ai consumatori). ))
+
+
+
+## Art. 127-decies. — (( (Carattere imperativo delle disposizioni). ))
+
+
+
+((Il riparatore puo' sempre offrire al consumatore condizioni contrattuali di maggior tutela rispetto a quanto previsto dalle disposizioni del presente titolo. ))
+
+## Art. 127-undecies. — (( (Sanzioni). ))
+
+
+
+((Nei casi di particolare gravita' o di recidiva i limiti minimo e massimo della sanzione di cui al comma 1 sono raddoppiati.))
+
+((L'Autorita' garante della concorrenza e del mercato, d'ufficio o su istanza di ogni soggetto od organizzazione che ne abbia interesse, accerta le violazioni delle norme di cui al presente titolo, ne inibisce la continuazione e ne elimina gli effetti.))
+
+((Per quanto non previsto dal presente articolo, si applica l'articolo 27, commi da 2 a 15.))
+
+((L'Autorita' garante della concorrenza e del mercato esercita le attribuzioni disciplinate dal presente titolo anche quale autorita' competente per l'applicazione del regolamento (UE) 2017/2394 del Parlamento europeo e del Consiglio, del 12 dicembre 2017.))
+
+((I proventi delle sanzioni amministrative irrogate ai sensi del presente titolo sono versati all'entrata del bilancio dello Stato per essere riassegnati nella misura del 50 per cento ad apposito fondo del bilancio del Ministero delle imprese e del made in Italy per la realizzazione di iniziative volte a favorire il rispetto degli obblighi di cui agli articoli 127-quater, 127-quinquies e 127-sexies.))
 
 ## - - Titolo III GARANZIA LEGALE DI CONFORMITA' E GARANZIE COMMERCIALI PER I BENI DI CONSUMO Capo I ((Della vendita di beni))
 
@@ -4922,9 +5711,7 @@ Quando e' dubbio se la fornitura di un contenuto o di un servizio digitale incor
                             
  Il D.Lgs. 4 novembre 2021, n. 170 ha disposto (con l'art. 2, comma 1) che la presente modifica acquista efficacia a decorrere dal 1° gennaio 2022 e si applica ai contratti conclusi successivamente a tale data.
 
-## Art. 129. — (( (Conformita' dei beni al contratto). ))
-
-((
+## Art. 129. — (Conformita' dei beni al contratto)
 
 Il venditore fornisce al consumatore beni che soddisfano i requisiti di cui ai commi 2 e 3, nonche' le previsioni degli articoli 130 e 131 in quanto compatibili, fatto salvo quanto previsto dall'articolo 132.
 
@@ -4960,22 +5747,49 @@ Il venditore fornisce al consumatore beni che soddisfano i requisiti di cui ai c
                                 
                                     essere fornito con gli aggiornamenti come previsto dal contratto di vendita.
 
-3. Oltre a rispettare i requisiti soggettivi di conformita', per essere conforme al contratto di vendita il bene deve possedere i seguenti requisiti oggettivi, ove pertinenti:
+3.
+                        
+                            
+                                Oltre a rispettare i requisiti soggettivi di conformita', per essere conforme al contratto di vendita il bene deve possedere i seguenti requisiti oggettivi, ove pertinenti: 
+ 
+                            
+                            
+                                a)
+                                
+                                    essere idoneo agli scopi per i quali si impiegano di norma beni dello stesso tipo, tenendo eventualmente conto di altre disposizioni dell'ordinamento nazionale e del diritto dell'Unione, delle norme tecniche o, in mancanza di tali norme tecniche, dei codici di condotta dell'industria applicabili allo specifico settore; 
 
-a) essere idoneo agli scopi per i quali si impiegano di norma beni dello stesso tipo, tenendo eventualmente conto di altre disposizioni dell'ordinamento nazionale e del diritto dell'Unione, delle norme tecniche o, in mancanza di tali norme tecniche, dei codici di condotta dell'industria applicabili allo specifico settore;
+                                
+                            
+                            
+                                b)
+                                
+                                    ove pertinente, possedere la qualita' e corrispondere alla descrizione di un campione o modello che il venditore ha messo a disposizione del consumatore prima della conclusione del contratto; 
 
-b) ove pertinente, possedere la qualita' e corrispondere alla descrizione di un campione o modello che il venditore ha messo a disposizione del consumatore prima della conclusione del contratto;
+                                
+                            
+                            
+                                c)
+                                
+                                    ove pertinente essere consegnato assieme agli accessori, compresi imballaggio, istruzioni per l'installazione o altre istruzioni, che il consumatore puo' ragionevolmente aspettarsi di ricevere; e, 
 
-c) ove pertinente essere consegnato assieme agli accessori, compresi imballaggio, istruzioni per l'installazione o altre istruzioni, che il consumatore puo' ragionevolmente aspettarsi di ricevere; e,
-
-d) essere della quantita' e possedere le qualita' e altre caratteristiche, anche in termini di durabilita', funzionalita', compatibilita' e sicurezza, ordinariamente presenti in un bene del medesimo tipo e che il consumatore puo' ragionevolmente aspettarsi, tenuto conto della natura del bene e delle dichiarazioni pubbliche fatte dal o per conto del venditore, o da altre persone nell'ambito dei precedenti passaggi della catena di transazioni commerciali, compreso il produttore, in particolare nella pubblicita' o nell'etichetta.))
-
-((42))
+                                
+                            
+                            
+                                d)
+                                
+                                    
+                                        ((essere della quantita' e possedere le qualita' e altre caratteristiche, anche in termini di durabilita', riparabilita', funzionalita', compatibilita' e sicurezza, ordinariamente presenti in un bene del medesimo tipo e che il consumatore puo' ragionevolmente aspettarsi, tenuto conto della natura del bene e delle dichiarazioni pubbliche fatte dal o per conto del venditore, o da altre persone nell'ambito dei precedenti passaggi della catena di transazioni commerciali, compreso il produttore, in particolare nella pubblicita' o nell'etichetta)). ((61)) 
+ 
+ (42)
 
 -------------
                             AGGIORNAMENTO (42)
                             
- Il D.Lgs. 4 novembre 2021, n. 170 ha disposto (con l'art. 2, comma 1) che la presente modifica acquista efficacia a decorrere dal 1° gennaio 2022 e si applica ai contratti conclusi successivamente a tale data.
+ Il D.Lgs. 4 novembre 2021, n. 170 ha disposto (con l'art. 2, comma 1) che la presente modifica acquista efficacia a decorrere dal 1° gennaio 2022 e si applica ai contratti conclusi successivamente a tale data. 
+                            -------------
+                            AGGIORNAMENTO (61)
+                            
+ Il D.Lgs. 25 settembre 2026, n. 176 ha disposto (con l'art. 3, comma 1) che la presente modifica si applica ai contratti conclusi a decorrere dal 31 luglio 2026.
 
 ## Art. 130. — (( (Obblighi del venditore e condotta del consumatore). ))
 
@@ -5071,25 +5885,29 @@ d) essere della quantita' e possedere le qualita' e altre caratteristiche, anche
                             
  Il D.Lgs. 4 novembre 2021, n. 170 ha disposto (con l'art. 2, comma 1) che la presente modifica acquista efficacia a decorrere dal 1° gennaio 2022 e si applica ai contratti conclusi successivamente a tale data.
 
-## Art. 133. — (( (Responsabilita' del venditore). ))
-
-((
+## Art. 133. — (Responsabilita' del venditore)
 
 Il venditore e' responsabile nei confronti del consumatore di qualsiasi difetto di conformita' esistente al momento della consegna del bene eseguita ai sensi dell'articolo 61 e che si manifesta entro due anni da tale momento. Fermo quanto previsto dall'articolo 130, comma 2, il presente comma si applica anche ai beni con elementi digitali.
+
+((Se, ai sensi dell'articolo 135-bis, comma 2, si effettua una riparazione come rimedio per rendere conformi i beni, il periodo di responsabilita' e' esteso una volta di dodici mesi)). ((61))
 
 Nel caso di beni con elementi digitali, quando il contratto di vendita prevede la fornitura continuativa del contenuto digitale o del servizio digitale per un periodo di tempo, il venditore e' responsabile anche per qualsiasi difetto di conformita' del contenuto digitale o del servizio digitale che si verifica o si manifesta entro due anni dal momento della consegna dei beni con elementi digitali.
 Se il contratto prevede una fornitura continuativa per piu' di due anni, il venditore risponde di qualsiasi difetto di conformita' del contenuto digitale o del servizio digitale che si verifica o si manifesta nel periodo di tempo durante il quale il contenuto digitale o il servizio digitale deve essere fornito a norma del contratto di vendita.
 
 L'azione diretta a far valere i difetti non dolosamente occultati dal venditore si prescrive, in ogni caso, nel termine di ventisei mesi dalla consegna del bene; il consumatore, che sia convenuto per l'esecuzione del contratto, puo' tuttavia far valere sempre i diritti di cui all'articolo 135-bis.
 
-4. Nel caso di beni usati le parti possono limitare la durata della responsabilita' di cui ai commi 1 e 2 e il termine di prescrizione di cui al comma 3 ad un periodo di tempo non inferiore ad un anno.))
-
-((42))
+Nel caso di beni usati le parti possono limitare la durata della responsabilita' di cui ai commi 1 e 2 e il termine di prescrizione di cui al comma 3 ad un periodo di tempo non inferiore ad un anno. 
+ 
+ (42)
 
 -------------
                             AGGIORNAMENTO (42)
                             
- Il D.Lgs. 4 novembre 2021, n. 170 ha disposto (con l'art. 2, comma 1) che la presente modifica acquista efficacia a decorrere dal 1° gennaio 2022 e si applica ai contratti conclusi successivamente a tale data.
+ Il D.Lgs. 4 novembre 2021, n. 170 ha disposto (con l'art. 2, comma 1) che la presente modifica acquista efficacia a decorrere dal 1° gennaio 2022 e si applica ai contratti conclusi successivamente a tale data. 
+                            -------------
+                            AGGIORNAMENTO (61)
+                            
+ Il D.Lgs. 25 settembre 2026, n. 176 ha disposto (con l'art. 3, comma 1) che la presente modifica si applica ai contratti conclusi a decorrere dal 31 luglio 2026.
 
 ## Art. 134. — (( (Diritto di regresso). ))
 
@@ -5121,9 +5939,7 @@ Salvo prova contraria, si presume che qualsiasi difetto di conformita' che si ma
                             
  Il D.Lgs. 4 novembre 2021, n. 170 ha disposto (con l'art. 2, comma 1) che la presente modifica acquista efficacia a decorrere dal 1° gennaio 2022 e si applica ai contratti conclusi successivamente a tale data.
 
-## Art. 135-bis. — (( (Rimedi). ))
-
-((
+## Art. 135-bis. — (Rimedi)
 
 In caso di difetto di conformita' del bene, il consumatore ha diritto al ripristino della conformita', o a ricevere una riduzione proporzionale del prezzo, o alla risoluzione del contratto sulla base delle condizioni stabilite nei seguenti commi.
 
@@ -5151,6 +5967,8 @@ In caso di difetto di conformita' del bene, il consumatore ha diritto al riprist
                                 c)
                                 
                                     la possibilita' di esperire il rimedio alternativo senza notevoli inconvenienti per il consumatore.
+
+((Prima di fornire il rimedio per rendere conformi i beni, il venditore informa il consumatore del suo diritto di scegliere tra riparazione e sostituzione, nonche' in merito all'eventuale estensione del periodo di responsabilita' di cui all'articolo 133, comma 1-bis)). ((61))
 
 Il venditore puo' rifiutarsi di rendere conformi i beni se la riparazione e la sostituzione sono impossibili o se i costi che il venditore dovrebbe sostenere sono sproporzionati, tenuto conto di tutte le circostanze, comprese quelle di cui al comma 2, lettere a) e b).
 
@@ -5188,56 +6006,66 @@ Il venditore puo' rifiutarsi di rendere conformi i beni se la riparazione e la s
 
 Il consumatore non ha il diritto di risolvere il contratto se il difetto di conformita' e' solo di lieve entita'. L'onere della prova della lieve entita' del difetto e' a carico del venditore.
 
-6. Il consumatore puo' rifiutarsi di eseguire il pagamento di qualsiasi parte di prezzo fino a quando il venditore non abbia adempiuto agli obblighi previsti dal presente capo. Restano ferme le disposizioni del codice civile che disciplinano l'eccezione di inadempimento e il concorso del fatto del consumatore.))
-
-((42))
+Il consumatore puo' rifiutarsi di eseguire il pagamento di qualsiasi parte di prezzo fino a quando il venditore non abbia adempiuto agli obblighi previsti dal presente capo. Restano ferme le disposizioni del codice civile che disciplinano l'eccezione di inadempimento e il concorso del fatto del consumatore. 
+ 
+ (42)
 
 -------------
                             AGGIORNAMENTO (42)
                             
- Il D.Lgs. 4 novembre 2021, n. 170 ha disposto (con l'art. 2, comma 1) che la presente modifica acquista efficacia a decorrere dal 1° gennaio 2022 e si applica ai contratti conclusi successivamente a tale data.
+ Il D.Lgs. 4 novembre 2021, n. 170 ha disposto (con l'art. 2, comma 1) che la presente modifica acquista efficacia a decorrere dal 1° gennaio 2022 e si applica ai contratti conclusi successivamente a tale data. 
+                            -------------
+                            AGGIORNAMENTO (61)
+                            
+ Il D.Lgs. 25 settembre 2026, n. 176 ha disposto (con l'art. 3, comma 1) che la presente modifica si applica ai contratti conclusi a decorrere dal 31 luglio 2026.
 
-## Art. 135-ter. — (( (Riparazione o sostituzione). ))
-
-((
+## Art. 135-ter. — (Riparazione o sostituzione)
 
 1.
                         
                             
-                                La riparazione o la sostituzione sono effettuate: 
- 
+                                
+                                    ((La riparazione o la sostituzione sono effettuate:))
+                                
                             
                             
                                 a)
                                 
-                                    senza spese; 
-
+                                    
+                                        ((a titolo gratuito;))
+                                    
                                 
                             
                             
                                 b)
                                 
-                                    entro un congruo periodo di tempo dal momento in cui il venditore e' stato informato dal consumatore del difetto di conformita'; e 
-
+                                    
+                                        ((entro un periodo di tempo ragionevole dal momento in cui il venditore e' stato informato dal consumatore del difetto di conformita';))
+                                    
                                 
                             
                             
                                 c)
                                 
-                                    senza notevoli inconvenienti per il consumatore, tenuto conto della natura del bene e dello scopo per il quale il consumatore ha voluto il bene.
+                                    
+                                        ((senza notevoli inconvenienti per il consumatore, tenuto conto della natura del bene e dello scopo per il quale il consumatore ha richiesto il bene. Nel corso della riparazione, a seconda delle specificita' della pertinente categoria di beni, in particolare della necessita' del consumatore di avere a disposizione tali beni in modo permanente, il venditore puo' fornire gratuitamente al consumatore un bene sostitutivo, compreso un bene ricondizionato, da restituire. Il venditore puo' fornire, su esplicita richiesta del consumatore, un bene ricondizionato per adempiere al suo obbligo di sostituire il bene)). ((61))
 
 Qualora si debba rimediare al difetto di conformita' mediante riparazione o sostituzione dei beni, il consumatore deve metterli a disposizione del venditore. Il venditore riprende i beni sostituiti a proprie spese.
 
 Qualora la riparazione richieda la rimozione del bene installato in modo conforme alla natura e allo scopo dello stesso prima che si manifesti il difetto di conformita', o qualora si riveli necessario sostituire il bene, l'obbligo di riparare o sostituire il bene comprende la rimozione del bene non conforme e l'installazione del bene sostitutivo o riparato, oppure l'obbligo di sostenere le spese di rimozione o installazione.
 
-4. Il consumatore non e' tenuto a pagare per il normale uso del bene sostituito nel periodo precedente la sostituzione.))
-
-((42))
+Il consumatore non e' tenuto a pagare per il normale uso del bene sostituito nel periodo precedente la sostituzione. 
+ 
+ (42)
 
 -------------
                             AGGIORNAMENTO (42)
                             
- Il D.Lgs. 4 novembre 2021, n. 170 ha disposto (con l'art. 2, comma 1) che la presente modifica acquista efficacia a decorrere dal 1° gennaio 2022 e si applica ai contratti conclusi successivamente a tale data.
+ Il D.Lgs. 4 novembre 2021, n. 170 ha disposto (con l'art. 2, comma 1) che la presente modifica acquista efficacia a decorrere dal 1° gennaio 2022 e si applica ai contratti conclusi successivamente a tale data. 
+                            -------------
+                            AGGIORNAMENTO (61)
+                            
+ Il D.Lgs. 25 settembre 2026, n. 176 ha disposto (con l'art. 3, comma 1) che la presente modifica si applica ai contratti conclusi a decorrere dal 31 luglio 2026.
 
 ## Art. 135-quater. — (( (Riduzione del prezzo e risoluzione del contratto). ))
 
@@ -5884,6 +6712,14 @@ Il professionista effettua il rimborso utilizzando lo stesso mezzo di pagamento 
                             AGGIORNAMENTO (43)
                             
  Il D.Lgs. 4 novembre 2021, n. 173 ha disposto (con l'art. 2, comma 1) che "Le modifiche apportate al decreto legislativo 6 settembre 2005, n. 206, dall'articolo 1, comma 1 del presente decreto acquistano efficacia a decorrere dal 1° gennaio 2022 e si applicano alle forniture di contenuto digitale o di servizi digitali che avvengono a decorrere da tale data, fatta eccezione per gli articoli 135-quindecies e 135-vicies semel che si applicano ai contratti conclusi a decorrere da tale data".
+
+## Art. 135-vicies-quater. — (( (Sanzioni). ))
+
+
+
+((In materia di accertamento e sanzione delle violazioni, si applica l'articolo 27, commi da 2 a 15.))
+
+((L'Autorita' garante della concorrenza e del mercato esercita le attribuzioni disciplinate dal presente titolo anche quale autorita' competente per l'applicazione del regolamento (UE) 2017/2394 del Parlamento europeo e del Consiglio, del 12 dicembre 2017.))
 
 ## - Parte V ASSOCIAZIONI DEI CONSUMATORI E ACCESSO ALLA GIUSTIZIA - - Titolo I LE ASSOCIAZIONI RAPPRESENTATIVE A LIVELLO NAZIONALE
 
@@ -7477,16 +8313,16 @@ Ogni intervento normativo incidente sul codice, o sulle materie dallo stesso dis
                             
                                 c)
                                 
-                                    garanzia nella vendita dei beni di consumo, di cui alla parte IV, titolo III, capo I; 
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 25 SETTEMBRE 2026, N. 176)); 
 
                                 
                             
                             
                                 d)
                                 
-                                    
-                                        ((LETTERA ABROGATA DAL D.LGS. 31 DICEMBRE 2025, N. 212)); ((56))
-                                    
+                                    LETTERA ABROGATA DAL D.LGS. 31 DICEMBRE 2025, N. 212; (56) 
+
                                 
                             
                             
