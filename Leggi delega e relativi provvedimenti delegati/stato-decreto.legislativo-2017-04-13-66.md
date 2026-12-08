@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2017-04-13;66
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-vigenza_date: 2024-08-10
-zip_date: 2026-11-13
-fetched_at: 2026-11-13
+vigenza_date: 2026-11-28
+zip_date: 2026-12-08
+fetched_at: 2026-12-08
 ---
 
 DECRETO LEGISLATIVO
@@ -312,33 +312,36 @@ All'articolo 14, comma 2, della legge 8 novembre 2000, n. 328, dopo le parole «
                             
                                 a)
                                 
-                                    e' elaborato e approvato ((dal Gruppo di lavoro operativo per l'inclusione di cui all'articolo 9, comma 10;)); 
+                                    e' elaborato e approvato dal Gruppo di lavoro operativo per l'inclusione di cui all'articolo 9, comma 10; 
 
                                 
                             
                             
                                 b)
                                 
-                                    tiene conto dell'accertamento della condizione di disabilita' in eta' evolutiva ai fini dell'inclusione scolastica, di cui all'articolo 12, comma 5, della legge 5 febbraio 1992, n. 104, e del Profilo di funzionamento, avendo particolare riguardo all'indicazione dei facilitatori e delle barriere, secondo la prospettiva bio-psico-sociale alla base della classificazione ICF dell'OMS;
+                                    tiene conto dell'accertamento della condizione di disabilita' in eta' evolutiva ai fini dell'inclusione scolastica, di cui all'articolo 12, comma 5, della legge 5 febbraio 1992, n. 104, e del Profilo di funzionamento, avendo particolare riguardo all'indicazione dei facilitatori e delle barriere, secondo la prospettiva bio-psico-sociale alla base della classificazione ICF dell'OMS; 
+
                                 
                             
                             
                                 c)
                                 
-                                    individua ((obiettivi educativi e didattici,)) strumenti, strategie e modalita' per realizzare un ambiente di apprendimento nelle dimensioni della relazione, della socializzazione, della comunicazione, dell'interazione, dell'orientamento e delle autonomie ((, anche sulla base degli interventi di corresponsabilita' educativa intrapresi dall'intera comunita' scolastica per il soddisfacimento dei bisogni educativi individuati;)); 
+                                    individua obiettivi educativi e didattici, strumenti, strategie e modalita' per realizzare un ambiente di apprendimento nelle dimensioni della relazione, della socializzazione, della comunicazione, dell'interazione, dell'orientamento e delle autonomie, anche sulla base degli interventi di corresponsabilita' educativa intrapresi dall'intera comunita' scolastica per il soddisfacimento dei bisogni educativi individuati; 
 
                                 
                             
                             
                                 d)
                                 
-                                    esplicita le modalita' di sostegno didattico, compresa la proposta del numero di ore di sostegno alla classe, le modalita' di verifica, i criteri di valutazione, gli interventi di inclusione svolti dal personale docente nell'ambito della classe e in progetti specifici, la valutazione in relazione alla programmazione individualizzata, nonche' gli interventi di assistenza igienica e di base, svolti dal personale ausiliario nell'ambito del plesso scolastico e la proposta delle risorse professionali da destinare all'assistenza, all'autonomia e alla comunicazione, secondo le modalita' attuative e gli standard qualitativi previsti dall'accordo di cui al comma 5-bis dell'articolo 3;
+                                    
+                                        ((definisce, con adeguata motivazione, le modalita' di sostegno didattico, compreso il numero di ore di sostegno alla classe)), le modalita' di verifica, i criteri di valutazione, gli interventi di inclusione svolti dal personale docente nell'ambito della classe e in progetti specifici, la valutazione in relazione alla programmazione individualizzata, nonche' gli interventi di assistenza igienica e di base, svolti dal personale ausiliario nell'ambito del plesso scolastico e la proposta delle risorse professionali da destinare all'assistenza, all'autonomia e alla comunicazione, secondo le modalita' attuative e gli standard qualitativi previsti dall'accordo di cui al comma 5-bis dell'articolo 3; 
+
                                 
                             
                             
                                 e)
                                 
-                                    definisce gli strumenti per l'effettivo svolgimento ((dei percorsi per le competenze trasversali e per l'orientamento)), assicurando la partecipazione dei soggetti coinvolti nel progetto di inclusione; 
+                                    definisce gli strumenti per l'effettivo svolgimento dei percorsi per le competenze trasversali e per l'orientamento, assicurando la partecipazione dei soggetti coinvolti nel progetto di inclusione; 
 
                                 
                             
@@ -352,21 +355,33 @@ All'articolo 14, comma 2, della legge 8 novembre 2000, n. 328, dopo le parole «
                             
                                 g)
                                 
-                                    e' redatto in via provvisoria entro giugno e in via definitiva, di norma, non oltre il mese di ottobre, tenendo conto degli elementi previsti nel decreto ministeriale di cui al comma 2-ter; e' redatto a partire dalla scuola dell'infanzia ed e' aggiornato in presenza di nuove e sopravvenute condizioni di funzionamento della persona. Nel passaggio tra i gradi di istruzione, e' assicurata l'interlocuzione tra i docenti della scuola di provenienza e quelli della scuola di destinazione. Nel caso di trasferimento di iscrizione e' garantita l'interlocuzione tra le istituzioni scolastiche interessate ed e' ridefinito sulla base delle eventuali diverse condizioni contestuali della scuola di destinazione;
+                                    
+                                        ((per le bambine e i bambini, le alunne e gli alunni, le studentesse e gli studenti di nuova iscrizione o di nuova certificazione, e' redatto in via provvisoria entro il mese di giugno e, in via definitiva, entro il 15 ottobre, tenendo conto degli elementi previsti nel decreto ministeriale di cui al comma 2-ter; per le bambine e i bambini, le alunne e gli alunni, le studentesse e gli studenti gia' inseriti in un percorso di supporto scolastico alla disabilita' e gia' iscritti presso la medesima scuola, e' redatto in via definitiva entro il mese di giugno ed e' suscettibile di aggiornamenti, correttivi e integrazioni entro il 15 ottobre, ferma restando la possibilita' di modificarlo successivamente in presenza di nuove e sopravvenute condizioni di funzionamento della persona, di diverse condizioni di contesto rilevanti, delle barriere e dei facilitatori, dell'evoluzione dei bisogni educativi e didattici, nonche' di esigenze emerse in sede di definizione del progetto di vita; e' redatto a partire dalla scuola dell'infanzia ed e' aggiornato in presenza di nuove e sopravvenute condizioni di funzionamento della persona. Nel passaggio tra i gradi di istruzione, e' assicurata l'interlocuzione tra i docenti della scuola di provenienza e quelli della scuola di destinazione. Nel caso di trasferimento di iscrizione e' garantita l'interlocuzione tra le istituzioni scolastiche interessate e il PEI e' ridefinito sulla base delle eventuali diverse condizioni di contesto della scuola di destinazione. Nel passaggio tra i gradi di istruzione e nel caso di trasferimento di iscrizione e' assicurata la partecipazione di un docente individuato dall'istituzione scolastica di destinazione a una delle riunioni del Gruppo di lavoro operativo per l'inclusione della scuola di provenienza, secondo modalita' concordate dalle istituzioni scolastiche)); 
+
+                                
+                            
+                            
+                                g-bis)
+                                
+                                    
+                                        ((nel passaggio da un anno di corso a quello successivo, fermo restando l'aggiornamento dei profili di cui alle lettere c), d), e), f) e h), e' valutato, in via prioritaria, fatta salva l'assegnazione dell'organico, il mantenimento del numero di ore di sostegno nonche' del numero delle ore di assistenza per l'autonomia e la comunicazione previsti nell'anno precedente, salvi aggiornamenti motivati da nuove e sopravvenute condizioni della persona. Il numero di ore di sostegno nonche' il numero delle ore di assistenza per l'autonomia e la comunicazione di cui al primo periodo costituiscono riferimento ai fini della continuita' del percorso di inclusione, ferma restando la possibilita' di adeguarne la quantificazione sulla base della verifica dei risultati conseguiti, della valutazione sull'efficacia degli interventi e delle strategie adottati, nonche' dei cambiamenti connessi al contesto e allo sviluppo evolutivo della persona, come risultanti dalle valutazioni effettuate dal Gruppo di lavoro operativo per l'inclusione e riportate nel PEI. In occasione del passaggio tra i gradi di istruzione, a partire dalla scuola dell'infanzia, nonche' in presenza di nuove e sopravvenute condizioni della persona, in conformita' a quanto previsto dall'articolo 5, comma 4, lettera d), ovvero in presenza di diverse condizioni di contesto rilevanti ai sensi della lettera g), terzo periodo, il PEI e' aggiornato, anche ai fini della definizione del numero delle ore di sostegno da assegnare alla classe)); 
+
                                 
                             
                             
                                 h)
                                 
-                                    e' soggetto a verifiche periodiche nel corso dell'anno scolastico al fine di accertare il raggiungimento degli obiettivi e apportare eventuali modifiche ed integrazioni.
-
-((
+                                    e' soggetto a verifiche periodiche nel corso dell'anno scolastico al fine di accertare il raggiungimento degli obiettivi e apportare eventuali modifiche ed integrazioni. 
+((11))
 
 La realizzazione delle misure attuative, di cui al comma 2, avviene ad invarianza di spesa e nel rispetto del limite dell'organico docente ed ATA assegnato a livello regionale e la dotazione organica complessiva non puo' essere incrementata in conseguenza dell'attivazione degli interventi previsti dal predetto comma 2, ivi compreso l'adeguamento dell'organico delle istituzioni scolastiche alle situazioni di fatto.
 
 Con decreto del Ministro dell'istruzione, dell'universita' e della ricerca, di concerto con il Ministro dell'economia e delle finanze, da adottare entro sessanta giorni dalla data di entrata in vigore della presente disposizione, sono definite le modalita', anche tenuto conto dell'accertamento di cui all'articolo 4 della legge 5 febbraio 1992, n. 104, per l'assegnazione delle misure di sostegno di cui al presente articolo e il modello di PEI, da adottare da parte delle istituzioni scolastiche.
 
-))
+-----------
+                            AGGIORNAMENTO (11)
+                            
+ E' stato ripristinato il testo gia' in vigore dal 12-09-2019 a seguito della modifica del comma 2 dell'art. 1, comma 1, lettera a) del D.L. 30 settembre 2026, n. 170, che disponeva l'introduzione della lettera d-bis) al comma 2 del presente articolo, ad opera della L. 27 novembre 2026, n. 219, di conversione del D.L. medesimo
 
 ## Art. 8. — Piano per l'inclusione
 
@@ -404,17 +419,13 @@ Dall'individuazione dei CTS, di cui al comma 2-bis, non devono derivare nuovi e 
 
 ))
 
-## Art. 10. — (( (Individuazione e assegnazione delle misure di sostegno). ))
-
-((
+## Art. 10. — (Individuazione e assegnazione delle misure di sostegno)
 
 In attuazione di quanto previsto dall'articolo 15, commi 4 e 5, della legge 5 febbraio 1992, n. 104, il dirigente scolastico, sulla base del PEI di ciascun alunno, raccolte le osservazioni e i pareri del GLI, sentito il GIT, tenendo conto delle risorse didattiche, strumentali, strutturali presenti nella scuola, nonche' della presenza di altre misure di sostegno, al fine di realizzare un ambiente di apprendimento favorevole allo sviluppo dell'autonomia delle bambine e dei bambini, delle alunne e degli alunni, delle studentesse e degli studenti con accertata condizione di disabilita' in eta' evolutiva ai fini dell'inclusione scolastica, invia all'ufficio scolastico regionale la richiesta complessiva dei posti di sostegno.
 
-L'ufficio scolastico regionale assegna le risorse nell'ambito di quelle dell'organico dell'autonomia per i posti di sostegno.
+L'ufficio scolastico regionale ((attribuisce)) le risorse nell'ambito di quelle dell'organico dell'autonomia per i posti di sostegno.
 
 Il dirigente scolastico, in tempo utile per l'ordinario avvio dell'anno scolastico, trasmette, sulla base dei PEI, di cui all'articolo 7, comma 2, la richiesta complessiva delle misure di sostegno ulteriori rispetto a quelle didattiche agli enti preposti, i quali, relativamente all'assegnazione di dette misure, attribuiscono le risorse complessive secondo le modalita' attuative e gli standard qualitativi previsti nell'accordo di cui all'articolo 3, comma 5-bis.
-
-))
 
 ## Art. 11. — Sezioni per il sostegno didattico
 

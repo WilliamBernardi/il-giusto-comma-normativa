@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-07",
+  "zip_date": "2026-12-08",
   "entries": {
     "DECRETO LEGISLATIVO_19470327_1884/1948-12-29_047U1884_VIGENZA_2025-06-18_V0.xml": {
       "sha256": "d27aabe4592de387501987e3f17ae35af01f131202f271ded78b971cbeab3bd2",
@@ -5306,8 +5306,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1994-03-24-211.md",
       "urn": "urn:nir:stato:decreto.legislativo:1994-03-24;211"
     },
-    "DECRETO LEGISLATIVO_19940416_297/1994-05-19_094G0291_VIGENZA_2026-07-18_V0.xml": {
-      "sha256": "21353a162da1d8a63d4be2c4ff6e9c801697251639c0250bd1e9e67b38acd388",
+    "DECRETO LEGISLATIVO_19940416_297/1994-05-19_094G0291_VIGENZA_2026-12-08_V0.xml": {
+      "sha256": "96667f369c47b731927b0ac2b92027269d19f85166899a3e306f40612cd0e7e0",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1994-04-16-297.md",
       "urn": "urn:nir:stato:decreto.legislativo:1994-04-16;297"
     },
@@ -12246,8 +12246,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2016-11-14-227.md",
       "urn": "urn:nir:stato:decreto.legislativo:2016-11-14;227"
     },
-    "DECRETO LEGISLATIVO_20161125_218/2016-11-25_16G00235_VIGENZA_2026-02-13_V0.xml": {
-      "sha256": "d1278e470aa56a00ab4457c863659d09bd874cd79efb78b100697c4828fbfcbd",
+    "DECRETO LEGISLATIVO_20161125_218/2016-11-25_16G00235_VIGENZA_2026-12-08_V0.xml": {
+      "sha256": "4dc889ec1b338ab411d637e424af34660b802cd5ccf818467df3f9d28c7f3b26",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2016-11-25-218.md",
       "urn": "urn:nir:stato:decreto.legislativo:2016-11-25;218"
     },
@@ -12431,8 +12431,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2017-04-13-65.md",
       "urn": "urn:nir:stato:decreto.legislativo:2017-04-13;65"
     },
-    "DECRETO LEGISLATIVO_20170413_66/2017-05-16_17G00074_VIGENZA_2026-10-30_V0.xml": {
-      "sha256": "0ecd45b7ecb4db91b8a8e4db05410b41fb2cf286af16ad6f04a802b6606d9ea0",
+    "DECRETO LEGISLATIVO_20170413_66/2017-05-16_17G00074_VIGENZA_2026-12-08_V0.xml": {
+      "sha256": "bda5b0a004908df770de1673fbfeb3c6cce3527896581f3354b516305b63fb4e",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2017-04-13-66.md",
       "urn": "urn:nir:stato:decreto.legislativo:2017-04-13;66"
     },
@@ -12716,8 +12716,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2017-12-29-237.md",
       "urn": "urn:nir:stato:decreto.legislativo:2017-12-29;237"
     },
-    "DECRETO LEGISLATIVO_20180102_1/2018-01-22_18G00011_VIGENZA_2026-02-13_V0.xml": {
-      "sha256": "c980b12fddce068d5395597157edcaa13f208a1d1a8675016436e8b2442d29aa",
+    "DECRETO LEGISLATIVO_20180102_1/2018-01-22_18G00011_VIGENZA_2026-12-08_V0.xml": {
+      "sha256": "6247d7ef94d5d820dd8d9b71f600c5a330827a50f61bf1ad8fe66a657a6843fb",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2018-01-02-1.md",
       "urn": "urn:nir:stato:decreto.legislativo:2018-01-02;1"
     },

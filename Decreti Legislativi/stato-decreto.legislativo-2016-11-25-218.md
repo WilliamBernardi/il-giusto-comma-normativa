@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2016-11-25;218
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2025-08-02
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-11-28
+zip_date: 2026-12-08
+fetched_at: 2026-12-08
 ---
 
 DECRETO LEGISLATIVO
@@ -520,7 +520,10 @@ Gli Enti, previo nulla-osta del Ministro vigilante, possono assumere per chiamat
 
 Le assunzioni di cui al comma 1 sono effettuate, con contratto a tempo indeterminato, nell'ambito del 5 per cento dell'organico dei ricercatori e tecnologi nel limite del numero di assunzioni fatte nel medesimo anno per concorso e a condizione che siano contabilizzate entrate ulteriori a cio' appositamente destinate.
 
-((3. La valutazione del merito eccezionale per la chiamata diretta e' effettuata da apposite commissioni nominate con decreto del Ministro vigilante, composte da un minimo di tre fino ad un massimo di cinque esperti del settore di afferenza degli Enti che propongono l'assunzione per chiamata diretta. La durata delle commissioni non puo' essere superiore ad un anno dalla data di nomina. L'incarico di componente delle commissioni e' consentito solo per due mandati consecutivi. La partecipazione alle commissioni non da' diritto a compensi o gettoni di presenza. Il rimborso delle spese effettivamente sostenute e documentate e' proporzionalmente a carico dei bilanci degli Enti che propongono le assunzioni. Dall'attuazione del presente comma non devono derivare nuovi o maggiori oneri a carico della finanza pubblica))
+La valutazione del merito eccezionale per la chiamata diretta e' effettuata da apposite commissioni nominate con decreto del Ministro vigilante, composte da un minimo di tre fino ad un massimo di cinque esperti del settore di afferenza degli Enti che propongono l'assunzione per chiamata diretta. La durata delle commissioni non puo' essere superiore ad un anno dalla data di nomina. L'incarico di componente delle commissioni e' consentito solo per due mandati consecutivi. La partecipazione alle commissioni non da' diritto a compensi o gettoni di presenza. Il rimborso delle spese effettivamente sostenute e documentate e' proporzionalmente a carico dei bilanci degli Enti che propongono le assunzioni. Dall'attuazione del presente comma non devono derivare nuovi o maggiori oneri a carico della finanza pubblica.
+
+((Non e' richiesto il parere della commissione di cui al comma 3 nel caso di chiamate dirette di studiosi che sono risultati vincitori, in qualita' di Principal Investigator, di programmi di ricerca dello European Research Council (ERC) o di finanziamenti relativi al programma del Fondo italiano per la scienza (FIS). Le chiamate sono effettuate entro tre anni dalla vincita del programma.
+Resta fermo il rilascio del nulla osta da parte del Ministro vigilante)).
 
 Gli oneri per i contratti di cui al comma 1 sono a carico dei bilanci degli Enti che devono dimostrare di non aver superato il limite di cui al comma 2 dell'articolo 9, senza nuovi o maggiori oneri a carico della finanza pubblica.
 

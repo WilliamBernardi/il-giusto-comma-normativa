@@ -8,9 +8,9 @@ codice_redazionale: 094G0291
 vigente: true
 source: normattiva-opendata
 collection: Testi Unici
-vigenza_date: 2026-07-16
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-11-28
+zip_date: 2026-12-08
+fetched_at: 2026-12-08
 ---
 
 DECRETO LEGISLATIVO
@@ -5816,6 +5816,24 @@ Limitatamente all'anno scolastico 2015/2016, i docenti assunti a tempo indetermi
                             AGGIORNAMENTO (72)
                             
  Il D.L. 29 ottobre 2019, n. 126, convertito con modificazioni dalla L. 20 dicembre 2019, n. 159, ha disposto (con l'art. 1, comma 17-novies) che "Le disposizioni di cui ai commi 3 e 3-bis dell'articolo 399 del testo unico di cui al decreto legislativo 16 aprile 1994, n. 297, come modificato dal comma 17-octies del presente articolo, non sono derogabili dai contratti collettivi nazionali di lavoro. Sono fatti salvi i diversi regimi previsti per il personale immesso in ruolo con decorrenza precedente a quella indicata al comma 3 del medesimo articolo 399 del testo unico di cui al decreto legislativo n. 297 del 1994, come sostituito dal citato comma 17-octies del presente articolo".
+
+## Art. 399-bis. — (( (Reclutamento da graduatorie provinciali per le supplenze). ))
+
+
+
+((Il contratto a tempo determinato di cui al comma 1 e' proposto esclusivamente nella provincia nella quale il docente risulta incluso a pieno titolo nella prima fascia delle graduatorie provinciali per le supplenze o negli elenchi aggiuntivi citati al medesimo comma 1.))
+
+((Nel corso della vigenza del contratto a tempo determinato di cui al comma 1 del presente articolo, i candidati svolgono il percorso annuale di formazione e prova di cui all'articolo 13, comma 1, del decreto legislativo 13 aprile 2017, n. 59, con le integrazioni di cui al comma 4 del presente articolo.))
+
+((Il personale docente in periodo di prova svolge, altresi', una lezione simulata dinanzi al comitato per la valutazione dei docenti di cui all'articolo 11. Il comitato per la valutazione dei docenti e' integrato da un componente esterno individuato dall'ufficio scolastico regionale tra dirigenti scolastici, dirigenti amministrativi e dirigenti tecnici. Dalla partecipazione dei componenti esterni al comitato di valutazione non derivano nuovi o maggiori oneri a carico della finanza pubblica.))
+
+((In caso di positiva valutazione delle prove di cui ai commi 3 e 4, il docente e' assunto a tempo indeterminato e confermato in ruolo, con decorrenza giuridica dalla data di inizio del servizio con contratto a tempo determinato di cui al comma 1, nella medesima istituzione scolastica presso cui ha prestato servizio a tempo determinato.))
+
+(( A decorrere dall'anno scolastico 2027/2028, i docenti destinatari di nomina a tempo determinato ai sensi dei commi 1 e 2 possono chiedere il trasferimento, l'assegnazione provvisoria o l'utilizzazione in altra istituzione scolastica ovvero ricoprire incarichi di insegnamento a tempo determinato in altro ruolo o classe di concorso dopo tre anni scolastici di effettivo servizio nell'istituzione scolastica ove hanno svolto il percorso annuale di formazione e prova di cui ai commi 3 e 4, fatte salve le situazioni sopravvenute di esubero o soprannumero.))
+
+((Entro novanta giorni dalla data di entrata in vigore della presente disposizione, con decreto del Ministro dell'istruzione e del merito, con riferimento alla procedura di cui al comma 1, sono disciplinate le modalita' di attribuzione del contratto a tempo determinato a docenti iscritti nella prima fascia delle graduatorie provinciali per le supplenze e nei relativi elenchi aggiuntivi, nel limite dei posti vacanti e disponibili di cui al medesimo comma 1, e le modalita' di svolgimento delle prove di cui ai commi 3 e 4.))
+
+((La presenza di candidati assumibili dalla procedura di cui al comma 1 non rileva al fine della quantificazione dei posti da bandire nei successivi concorsi ordinari)).
 
 ## Art. 400. — Concorsi per titoli ed esami
 

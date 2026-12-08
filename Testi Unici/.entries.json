@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-07",
+  "zip_date": "2026-12-08",
   "entries": {
     "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19480205_26/1948-02-06_048U0026_VIGENZA_2025-06-17_V0.xml": {
       "sha256": "f53805fbf1f3445d31fe8f50ae7f58f93a0c93e7dde49d22fd7935639540a710",
@@ -281,8 +281,8 @@
       "out": "Testi Unici/stato-decreto.legislativo-1993-12-20-533.md",
       "urn": "urn:nir:stato:decreto.legislativo:1993-12-20;533"
     },
-    "DECRETO LEGISLATIVO_19940416_297/1994-05-19_094G0291_VIGENZA_2026-07-18_V0.xml": {
-      "sha256": "21353a162da1d8a63d4be2c4ff6e9c801697251639c0250bd1e9e67b38acd388",
+    "DECRETO LEGISLATIVO_19940416_297/1994-05-19_094G0291_VIGENZA_2026-12-08_V0.xml": {
+      "sha256": "96667f369c47b731927b0ac2b92027269d19f85166899a3e306f40612cd0e7e0",
       "out": "Testi Unici/stato-decreto.legislativo-1994-04-16-297.md",
       "urn": "urn:nir:stato:decreto.legislativo:1994-04-16;297"
     },

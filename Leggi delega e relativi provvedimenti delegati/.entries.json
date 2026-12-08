@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-07",
+  "zip_date": "2026-12-08",
   "entries": {
     "DECRETO LEGISLATIVO_19881109_478/1988-11-11_088G0566_ORIGINALE_V0.xml": {
       "sha256": "75d0c44467cdec57a1e802dceadfb953c5f37608d5175ecc916c0a4a549e438b",
@@ -2616,8 +2616,8 @@
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2017-04-13-65.md",
       "urn": "urn:nir:stato:decreto.legislativo:2017-04-13;65"
     },
-    "DECRETO LEGISLATIVO_20170413_66/2017-05-16_17G00074_VIGENZA_2026-10-30_V0.xml": {
-      "sha256": "0ecd45b7ecb4db91b8a8e4db05410b41fb2cf286af16ad6f04a802b6606d9ea0",
+    "DECRETO LEGISLATIVO_20170413_66/2017-05-16_17G00074_VIGENZA_2026-12-08_V0.xml": {
+      "sha256": "bda5b0a004908df770de1673fbfeb3c6cce3527896581f3354b516305b63fb4e",
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2017-04-13-66.md",
       "urn": "urn:nir:stato:decreto.legislativo:2017-04-13;66"
     },
@@ -2766,8 +2766,8 @@
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2017-12-22-234.md",
       "urn": "urn:nir:stato:decreto.legislativo:2017-12-22;234"
     },
-    "DECRETO LEGISLATIVO_20180102_1/2018-01-22_18G00011_VIGENZA_2025-10-10_V0.xml": {
-      "sha256": "c980b12fddce068d5395597157edcaa13f208a1d1a8675016436e8b2442d29aa",
+    "DECRETO LEGISLATIVO_20180102_1/2018-01-22_18G00011_VIGENZA_2026-12-08_V0.xml": {
+      "sha256": "6247d7ef94d5d820dd8d9b71f600c5a330827a50f61bf1ad8fe66a657a6843fb",
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2018-01-02-1.md",
       "urn": "urn:nir:stato:decreto.legislativo:2018-01-02;1"
     },
