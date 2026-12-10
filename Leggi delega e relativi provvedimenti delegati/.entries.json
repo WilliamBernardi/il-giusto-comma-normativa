@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-09",
+  "zip_date": "2026-12-10",
   "entries": {
     "DECRETO LEGISLATIVO_19881109_478/1988-11-11_088G0566_ORIGINALE_V0.xml": {
       "sha256": "75d0c44467cdec57a1e802dceadfb953c5f37608d5175ecc916c0a4a549e438b",
@@ -4280,6 +4280,11 @@
       "sha256": "ad9a5cd4bc77ce6a561f4a0f036a62a0ab08dc5cba54b5bce6b06cf75c419f87",
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2026-11-06-211.md",
       "urn": "urn:nir:stato:decreto.legislativo:2026-11-06;211"
+    },
+    "DECRETO LEGISLATIVO_20261118_227/2026-12-07_26G00245_ORIGINALE_V0.xml": {
+      "sha256": "7960ff5d142b918ad89940d4376372ac96988620c96bfdbf32430e6621e5768c",
+      "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2026-11-18-227.md",
+      "urn": "urn:nir:stato:decreto.legislativo:2026-11-18;227"
     },
     "DECRETO LEGISLATIVO_20261125_216/2026-11-25_26G00237_ORIGINALE_V0.xml": {
       "sha256": "bedf864a13d33dff07f815d63a15c1bae0dbb8aff0344c1e23f83d7a59107853",
