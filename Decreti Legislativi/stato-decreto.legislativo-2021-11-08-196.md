@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2021-11-08;196
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-10-09
-zip_date: 2026-11-12
-fetched_at: 2026-11-12
+vigenza_date: 2026-12-02
+zip_date: 2026-12-12
+fetched_at: 2026-12-12
 ---
 
 DECRETO LEGISLATIVO
@@ -349,14 +349,14 @@ A decorrere dalla data di pubblicazione sulla Gazzetta ufficiale dell'Unione eur
                         
                             a)
                             
-                                a partire dal 2025, fabbricate con polietilene tereftalato come componente principale («bottiglie in PET»), devono contenere almeno il 25 per cento di plastica riciclata, calcolato come media per tutte le bottiglie in PET immesse sul mercato nazionale; 
+                                a partire dal 2025, fabbricate con polietilene tereftalato come componente principale («bottiglie in PET»), devono contenere almeno il 25 per cento di plastica riciclata, calcolato come media per tutte le bottiglie in PET ((immesse nell'anno solare dal produttore sul mercato nazionale)); 
 
                             
                         
                         
                             b)
                             
-                                a partire dal 2030, devono contenere almeno il 30 per cento di plastica riciclata, calcolato come media per tutte tali bottiglie per bevande immesse sul mercato nazionale.
+                                a partire dal 2030, devono contenere almeno il 30 per cento di plastica riciclata, calcolato come media per tutte tali bottiglie per bevande ((immesse nell'anno solare dal produttore sul mercato nazionale)).
 
 Ai fini del raggiungimento degli obiettivi di cui al comma 3, i sistemi istituiti ai sensi dell'articolo 9, comma 1, assicurano il rientro in possesso del materiale post-consumo ai produttori per bottiglie per bevande elencate nella parte F dell'allegato, definendo la quota percentuale da restituire e le relative modalita' di restituzione.
 
@@ -364,22 +364,20 @@ Ai fini del raggiungimento degli obiettivi di cui al comma 3, i sistemi istituit
                     
                         
                             
-                                ((I produttori di bottiglie per bevande elencate nella parte F dell'allegato comunicano annualmente al Consorzio nazionale imballaggi di cui all'articolo 224 del decreto legislativo 3 aprile 2006, n. 152, tramite i sistemi istituiti ai sensi dell'articolo 9, comma 1, del presente decreto, il quantitativo di bottiglie immesse sul mercato, nonche' di plastica riciclata acquistata e contenuta nelle medesime, indicando la provenienza dall'Unione europea o da un Paese terzo del quantitativo stesso. Il Consorzio nazionale imballaggi trasmette con cadenza annuale i dati acquisiti ai sensi del primo periodo del presente comma:))
-                            
+                                ((Entro il 31 marzo di ciascun anno, con riferimento ai dati dell'anno precedente, i produttori)) di bottiglie per bevande elencate nella parte F dell'allegato comunicano annualmente al Consorzio nazionale imballaggi di cui all'articolo 224 del decreto legislativo 3 aprile 2006, n. 152, tramite i sistemi istituiti ai sensi dell'articolo 9, comma 1, del presente decreto, il quantitativo di bottiglie immesse ((sul mercato nonche')) di plastica riciclata acquistata e contenuta nelle medesime, indicando la provenienza ((del quantitativo stesso dall'Unione europea o da un Paese terzo)). Il Consorzio nazionale imballaggi trasmette con cadenza annuale i dati acquisiti ai sensi del primo periodo del presente comma: 
+ 
                         
                         
                             a)
                             
-                                
-                                    ((al Ministero dell'ambiente e della sicurezza energetica ai fini della comunicazione annuale di cui all'articolo 13, comma 1, lettera e);))
-                                
+                                al Ministero dell'ambiente e della sicurezza energetica ai fini della comunicazione annuale di cui all'articolo 13, comma 1, lettera e); 
+
                             
                         
                         
                             b)
                             
-                                
-                                    ((al Ministero dell'ambiente e della sicurezza energetica nonche' a ciascun altro soggetto competente ai fini della predisposizione dei piani e dei programmi di cui all'articolo 11, comma 1.))
+                                al Ministero dell'ambiente e della sicurezza energetica nonche' a ciascun altro soggetto competente ai fini della predisposizione dei piani e dei programmi di cui all'articolo 11, comma 1.
 
 ## Art. 7. — Requisiti di marcatura
 
@@ -605,7 +603,8 @@ I dati di cui al comma 1 sono comunicati per via elettronica secondo il formato 
 
 Salvo che il fatto costituisca reato, l'immissione sul mercato o la messa a disposizione di prodotti in violazione di quanto disposto all'articolo 5, comma 1 e' punita con la sanzione amministrativa pecuniaria da 2.500 euro a 25.000 euro. La medesima sanzione si applica nei casi di immissione sul mercato o di messa a disposizione di prodotti che presentano caratteristiche difformi da quelle indicate dall'articolo 6, comma 1 o privi dei requisiti di marcatura di cui all'articolo 7, commi 1 e 2. La sanzione e' aumentata fino al doppio del massimo in caso di immissione di un quantitativo di prodotti del valore superiore al 10 per cento del fatturato del trasgressore.
 
-I produttori che non adempiono all'obbligo di partecipazione ai sistemi di cui all'articolo 8, comma 7 sono puniti con la sanzione amministrativa pecuniaria di 5.000 euro, laddove la condotta non sia gia' sanzionata ai sensi dell'articolo 256, comma 8, secondo periodo, o dell'articolo 261, comma 1, del decreto legislativo 3 aprile 2006, n. 152.
+I produttori che non adempiono all'obbligo di partecipazione ai sistemi di cui all'articolo 8, comma 7 sono puniti con la sanzione amministrativa pecuniaria di 5.000 euro, laddove la condotta non sia gia' sanzionata ai sensi dell'articolo 256, comma 8, secondo periodo, o dell'articolo 261, comma 1, del decreto legislativo 3 aprile 2006, n. 152. ((I produttori di bottiglie di plastica per bevande che non raggiungono gli obiettivi indicati all'articolo 6, comma 4, lettere a) e b), sono puniti con la sanzione amministrativa pecuniaria di 500 euro per ciascuna tonnellata di plastica immessa sul mercato nazionale nell'anno solare. La sanzione e' aumentata fino a 1.500 euro per ciascuna tonnellata nel caso in cui il discostamento percentuale dai predetti obiettivi sia superiore al 5 per cento.
+L'entita' in termini percentuali del mancato raggiungimento degli obiettivi e' determinata prendendo come base di calcolo il peso complessivo in tonnellate delle bottiglie in PET immesse sul mercato nazionale dal produttore nell'anno solare di riferimento. I produttori che violano gli obblighi di cui all'articolo 6, comma 5-bis, sono puniti con la sanzione amministrativa pecuniaria da 1.000 euro a 10.000 euro, determinata tenendo conto del quantitativo di bottiglie di plastica per bevande immesso sul mercato dal trasgressore, per ogni mancata comunicazione)).
 
 Le sanzioni di cui ai commi 1 e 2 sono applicate ai sensi della legge 24 novembre 1981, n. 689; all'accertamento delle violazioni e all'irrogazione delle sanzioni amministrative pecuniarie si provvede ai sensi dell'articolo 262, comma 1, del decreto legislativo n. 152 del 2006.
 

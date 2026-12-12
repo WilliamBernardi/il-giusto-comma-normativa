@@ -8,9 +8,9 @@ codice_redazionale: 003G0053
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-11-12
-zip_date: 2026-11-12
-fetched_at: 2026-11-12
+vigenza_date: 2026-12-02
+zip_date: 2026-12-12
+fetched_at: 2026-12-12
 ---
 
 DECRETO LEGISLATIVO

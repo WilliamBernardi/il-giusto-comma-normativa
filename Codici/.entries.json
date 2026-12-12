@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-11",
+  "zip_date": "2026-12-12",
   "entries": {
     "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19520215_328/1952-04-21_052U0328_VIGENZA_2026-05-26_V0.xml": {
       "sha256": "7af57cd54d85dc60384e35547e47ac9c0be99419b1fbffcbdc846c552cc21e08",
@@ -81,8 +81,8 @@
       "out": "Codici/stato-decreto.legislativo-2005-09-07-209.md",
       "urn": "urn:nir:stato:decreto.legislativo:2005-09-07;209"
     },
-    "DECRETO LEGISLATIVO_20060403_152/2006-04-14_006G0171_VIGENZA_2026-11-12_V0.xml": {
-      "sha256": "f0aed8ef42b7589d1a35aee24dbcf683cde829b6b7ab86514f5df338ce65cafc",
+    "DECRETO LEGISLATIVO_20060403_152/2006-04-14_006G0171_VIGENZA_2026-12-12_V0.xml": {
+      "sha256": "f27f19fc2bebc82841313cc5132ffdabd4b87b946f4f9421c6688bb4f892cad1",
       "out": "Codici/stato-decreto.legislativo-2006-04-03-152.md",
       "urn": "urn:nir:stato:decreto.legislativo:2006-04-03;152"
     },

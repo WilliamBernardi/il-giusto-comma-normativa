@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-11",
+  "zip_date": "2026-12-12",
   "entries": {
     "DECRETO LEGISLATIVO_19470327_1884/1948-12-29_047U1884_VIGENZA_2025-06-18_V0.xml": {
       "sha256": "d27aabe4592de387501987e3f17ae35af01f131202f271ded78b971cbeab3bd2",
@@ -8091,8 +8091,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2002-12-27-302.md",
       "urn": "urn:nir:stato:decreto.legislativo:2002-12-27;302"
     },
-    "DECRETO LEGISLATIVO_20030113_36/2003-03-12_003G0053_VIGENZA_2026-11-12_V0.xml": {
-      "sha256": "65ba39b8b797d8df9459ebe9e57743ae6bf5203c40ebbf640002a36abcc734c0",
+    "DECRETO LEGISLATIVO_20030113_36/2003-03-12_003G0053_VIGENZA_2026-12-12_V0.xml": {
+      "sha256": "9a0bc8f022bc21976ff20efdd08b223f7d6a127c71d42b98359b4276f4371ae7",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2003-01-13-36.md",
       "urn": "urn:nir:stato:decreto.legislativo:2003-01-13;36"
     },
@@ -9336,8 +9336,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2006-03-27-161.md",
       "urn": "urn:nir:stato:decreto.legislativo:2006-03-27;161"
     },
-    "DECRETO LEGISLATIVO_20060403_152/2006-04-14_006G0171_VIGENZA_2026-11-12_V0.xml": {
-      "sha256": "f0aed8ef42b7589d1a35aee24dbcf683cde829b6b7ab86514f5df338ce65cafc",
+    "DECRETO LEGISLATIVO_20060403_152/2006-04-14_006G0171_VIGENZA_2026-12-12_V0.xml": {
+      "sha256": "f27f19fc2bebc82841313cc5132ffdabd4b87b946f4f9421c6688bb4f892cad1",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2006-04-03-152.md",
       "urn": "urn:nir:stato:decreto.legislativo:2006-04-03;152"
     },
@@ -13516,8 +13516,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2021-11-08-195.md",
       "urn": "urn:nir:stato:decreto.legislativo:2021-11-08;195"
     },
-    "DECRETO LEGISLATIVO_20211108_196/2021-11-30_21G00210_VIGENZA_2026-11-11_V0.xml": {
-      "sha256": "26ff67ff7fe87129ced8038ca7d857c927f0086099e193eb86743bbc75480f00",
+    "DECRETO LEGISLATIVO_20211108_196/2021-11-30_21G00210_VIGENZA_2026-12-12_V0.xml": {
+      "sha256": "3b52af5017927eb306875bc8998dae3d8a2aadc0fa0cb6737d979c58df80dd69",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2021-11-08-196.md",
       "urn": "urn:nir:stato:decreto.legislativo:2021-11-08;196"
     },
