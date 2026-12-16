@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2018-05-21;74
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-05-29
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-09
+zip_date: 2026-12-15
+fetched_at: 2026-12-15
 ---
 
 DECRETO LEGISLATIVO
@@ -20,8 +20,6 @@ DECRETO LEGISLATIVO
 Entrata in vigore del provvedimento: 08/07/2018
 
 Acquisiti i pareri della 9ª Commissione agricoltura del Senato e delle Commissioni parlamentari competenti per i profili finanziari;
-
-Sulla proposta del Presidente del Consiglio dei ministri e ad interim Ministro delle politiche agricole alimentari e forestali, di concerto con i Ministri dell'economia e delle finanze e per la semplificazione e la pubblica amministrazione;
 
 ## - Titolo I ((RIORDINO DELLE FUNZIONI DEL MINISTERO DELLE POLITICHE AGRICOLE ALIMENTARI E FORESTALI E DELL'AGENZIA PER LE EROGAZIONI IN AGRICOLTURA))
 
