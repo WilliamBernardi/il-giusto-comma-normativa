@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-03",
+  "zip_date": "2026-12-17",
   "entries": {
     "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI_19960206_175/1996-03-30_096G0184_ORIGINALE_V0.xml": {
       "sha256": "b9e6909b6c24b5aa9423a811d28d930fd3228e63ed977c13f9fea8793daafd3e",
@@ -3651,8 +3651,8 @@
       "out": "Atti di recepimento direttive UE/stato-decreto.legislativo-2014-03-04-54.md",
       "urn": "urn:nir:stato:decreto.legislativo:2014-03-04;54"
     },
-    "DECRETO LEGISLATIVO_20140314_49/2014-03-28_14G00064_VIGENZA_2026-02-27_V0.xml": {
-      "sha256": "fc33d2de3e955009bd098a05b7147710d13c92c56d73b363387d90e3e6d65dae",
+    "DECRETO LEGISLATIVO_20140314_49/2014-03-28_14G00064_VIGENZA_2026-12-17_V0.xml": {
+      "sha256": "e8b6a4b82d2b2947b9f2e5113a93b2670633123244f3a8eef7cf9de62a59ba2d",
       "out": "Atti di recepimento direttive UE/stato-decreto.legislativo-2014-03-14-49.md",
       "urn": "urn:nir:stato:decreto.legislativo:2014-03-14;49"
     },
@@ -4381,8 +4381,8 @@
       "out": "Atti di recepimento direttive UE/stato-decreto.legislativo-2021-11-08-195.md",
       "urn": "urn:nir:stato:decreto.legislativo:2021-11-08;195"
     },
-    "DECRETO LEGISLATIVO_20211108_196/2021-11-30_21G00210_VIGENZA_2026-11-12_V0.xml": {
-      "sha256": "26ff67ff7fe87129ced8038ca7d857c927f0086099e193eb86743bbc75480f00",
+    "DECRETO LEGISLATIVO_20211108_196/2021-11-30_21G00210_VIGENZA_2026-12-17_V0.xml": {
+      "sha256": "3b52af5017927eb306875bc8998dae3d8a2aadc0fa0cb6737d979c58df80dd69",
       "out": "Atti di recepimento direttive UE/stato-decreto.legislativo-2021-11-08-196.md",
       "urn": "urn:nir:stato:decreto.legislativo:2021-11-08;196"
     },
@@ -4750,6 +4750,11 @@
       "sha256": "ad9a5cd4bc77ce6a561f4a0f036a62a0ab08dc5cba54b5bce6b06cf75c419f87",
       "out": "Atti di recepimento direttive UE/stato-decreto.legislativo-2026-11-06-211.md",
       "urn": "urn:nir:stato:decreto.legislativo:2026-11-06;211"
+    },
+    "DECRETO LEGISLATIVO_20261118_227/2026-12-07_26G00245_ORIGINALE_V0.xml": {
+      "sha256": "7960ff5d142b918ad89940d4376372ac96988620c96bfdbf32430e6621e5768c",
+      "out": "Atti di recepimento direttive UE/stato-decreto.legislativo-2026-11-18-227.md",
+      "urn": "urn:nir:stato:decreto.legislativo:2026-11-18;227"
     },
     "DECRETO MINISTERIALE_19870124_91/1987-03-19_087U0091_VIGENZA_2025-06-12_V0.xml": {
       "sha256": "af35f2ce184a46ee40b77dd4b7f546f9f2f52671574400148ff16ef89cb91311",

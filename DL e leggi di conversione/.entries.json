@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-16",
+  "zip_date": "2026-12-17",
   "entries": {
     "LEGGE_18950804_470/1895-08-07_095U0470_VIGENZA_2026-02-14_V0.xml": {
       "sha256": "66354b39bd0e9aa76cfadb65c5ccac5c61e792d006f0e54ce13940f3b11bfac8",
@@ -48800,6 +48800,11 @@
       "sha256": "7e91e5623cc693b88ffef012dc25eb01a0d838236fc99db8c231d4514d23f30b",
       "out": "DL e leggi di conversione/stato-legge-2026-11-30-221.md",
       "urn": "urn:nir:stato:legge:2026-11-30;221"
+    },
+    "LEGGE_20261214_230/2026-12-15_26G00248_ORIGINALE_V0.xml": {
+      "sha256": "4ae7ea4e364411573b49388342498f21c2d05062f78d21c5bbc8b76d1c413a0e",
+      "out": "DL e leggi di conversione/stato-legge-2026-12-14-230.md",
+      "urn": "urn:nir:stato:legge:2026-12-14;230"
     }
   }
 }
