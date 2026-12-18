@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-17",
+  "zip_date": "2026-12-18",
   "entries": {
     "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI_19890804_296/1989-08-23_089G0372_ORIGINALE_V0.xml": {
       "sha256": "b4b68b6ec62847ac1692378e52f37d92f63ede4723c9c0a15afe7aaede011ce0",
@@ -846,8 +846,8 @@
       "out": "Regolamenti ministeriali/stato-decreto.del.presidente.del.consiglio.dei.ministri-2017-09-04-150.md",
       "urn": "urn:nir:stato:decreto.del.presidente.del.consiglio.dei.ministri:2017-09-04;150"
     },
-    "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI_20170915_169/2017-11-30_17G00182_ORIGINALE_V0.xml": {
-      "sha256": "73bb3583487a426fa11f95b9a2c80a51f814728af13d1b67970a4cd346dcd418",
+    "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI_20170915_169/2017-11-30_17G00182_VIGENZA_2026-12-18_V0.xml": {
+      "sha256": "342f1f15b087353a7b667c1a22d0db114c1c77ceda23c5ed25a79ca97a187fea",
       "out": "Regolamenti ministeriali/stato-decreto.del.presidente.del.consiglio.dei.ministri-2017-09-15-169.md",
       "urn": "urn:nir:stato:decreto.del.presidente.del.consiglio.dei.ministri:2017-09-15;169"
     },
@@ -10445,6 +10445,11 @@
       "sha256": "c9024ebe0006e328d6ca352c846e5b6f625b42800e24e6d0b6f550896b8ecabd",
       "out": "Regolamenti ministeriali/ministero.salute-decreto-2026-08-05-198.md",
       "urn": "urn:nir:ministero.salute:decreto:2026-08-05;198"
+    },
+    "DECRETO_20260924_232/2026-12-16_26G00249_ORIGINALE_V0.xml": {
+      "sha256": "de8e95e3dd315792ed785c35bf92e576c1ee133cbe923a3f4a9382b13f87080c",
+      "out": "Regolamenti ministeriali/cultura.ministero-decreto-2026-09-24-232.md",
+      "urn": "urn:nir:cultura.ministero:decreto:2026-09-24;232"
     }
   }
 }

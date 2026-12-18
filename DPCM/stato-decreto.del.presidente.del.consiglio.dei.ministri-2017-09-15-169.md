@@ -7,8 +7,9 @@ urn: urn:nir:stato:decreto.del.presidente.del.consiglio.dei.ministri:2017-09-15;
 vigente: true
 source: normattiva-opendata
 collection: DPCM
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-18
+zip_date: 2026-12-18
+fetched_at: 2026-12-18
 ---
 
 DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI
@@ -28,7 +29,15 @@ Udito il parere del Consiglio di Stato, espresso dalla Sezione consultiva per gl
 
 Il presente regolamento disciplina le procedure e le modalita' di effettuazione dell'analisi dell'impatto della regolamentazione (AIR) e della verifica dell'impatto della regolamentazione (VIR), nonche' delle correlate fasi di consultazione, ai sensi dell'articolo 14, comma 5, della legge 28 novembre 2005, n. 246 e successive modificazioni.
 
+((Il presente regolamento disciplina, inoltre, le procedure e le modalita' di effettuazione, all'interno dell'AIR, della valutazione di impatto generazionale (VIG) e della valutazione di impatto di genere (VIGE).))
+                                ((1))
+
 Il presente regolamento si applica alle Amministrazioni statali, di seguito Amministrazioni, ad esclusione delle autorita' amministrative indipendenti.
+
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
 
 ## Art. 2.
 
@@ -53,7 +62,12 @@ Competente a svolgere l'AIR e la VIR e' l'Amministrazione proponente il provvedi
 
 In materia di AIR, di VIR e delle relative attivita' di consultazione, il Dipartimento per gli affari giuridici e legislativi della Presidenza del Consiglio dei ministri, di seguito DAGL, verifica la qualita' dei processi valutativi e delle relazioni che li rendicontano, fornisce supporto metodologico e promuove il rafforzamento delle competenze del personale e delle capacita' istituzionali delle Amministrazioni, e' referente unico delle Amministrazioni per i rapporti in ambito interno, europeo e internazionale.
 
-Per le attivita' di cui al comma 9, il DAGL si avvale del Nucleo istituito presso la Presidenza del Consiglio dei ministri, ai sensi dell'articolo 1 della legge 17 maggio 1999, n. 144, le cui valutazioni sono pubblicate sul sito istituzionale del Governo contestualmente alle corrispondenti relazioni AIR e VIR.
+Per le attivita' di cui al comma 9, il DAGL si avvale del ((Nucleo di valutazione dell'impatto della regolamentazione di cui all'articolo 7-bis del decreto-legge 30 aprile 2022, n. 36, convertito, con modificazioni, dalla legge 29 giugno 2022, n. 79)), le cui valutazioni sono pubblicate sul sito istituzionale del Governo contestualmente alle corrispondenti relazioni AIR e VIR. ((1))
+
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
 
 ## Art. 3. — Metodi di analisi e modelli di relazioni AIR e VIR
 
@@ -61,67 +75,106 @@ Con direttiva del Presidente del Consiglio dei ministri, ai sensi dell'articolo 
 
 In sede di Conferenza unificata, di cui all'articolo 8 del decreto legislativo 28 agosto 1997, n. 281, in attuazione dell'articolo 2, comma 3, della legge 29 luglio 2003, n. 229, sono definite forme di cooperazione su tecniche, modelli e procedure di analisi e verifica dell'impatto della regolamentazione, nonche' in materia di scambio di esperienze, di messa a disposizione di strumenti e di basi informative, di procedure di valutazione congiunta, riferite anche alla regolazione europea.
 
-## Art. 4.
+## Art. 4. — (( (Programmazione dell'attivita' normativa).))
 
-Programmazione dell'attivita' normativa
 
-1.
+
+((Ciascuna Amministrazione, entro il 15 giugno e il 15 dicembre di ogni anno, comunica al Sottosegretario di Stato con funzioni di Segretario del Consiglio dei ministri, per il tramite del DAGL, il proprio programma normativo semestrale, che contiene l'elenco delle iniziative normative previste nel semestre successivo, fatti salvi i casi di necessita' e urgenza. La comunicazione di cui al primo periodo e' effettuata dalle Amministrazioni con modalita' digitale, mediante notifica del proprio programma normativo semestrale attraverso apposita piattaforma.))
+
+((La programmazione dell'attivita' normativa investe gli schemi di disegno di legge, anche costituzionale, gli schemi di decreto legislativo e i regolamenti di cui all'articolo 17 della legge 23 agosto 1988, n. 400.))
+
+4.
                         
                             
-                                Ciascuna Amministrazione, entro il 30 giugno e il 31 dicembre, comunica al Sottosegretario di Stato con funzioni di Segretario del Consiglio dei ministri, per il tramite del DAGL, il Programma normativo semestrale, che contiene l'elenco delle iniziative normative previste nel semestre successivo, fatti salvi i casi di necessita' ed urgenza, indicando per ciascuna di esse: 
- 
+                                
+                                    ((Per ciascun provvedimento inserito nel Programma normativo semestrale sono indicati:))
+                                
                             
                             
                                 a)
                                 
-                                    una sintetica descrizione dell'oggetto e degli obiettivi; 
-
+                                    
+                                        ((il titolo e la tipologia di atto;))
+                                    
                                 
                             
                             
                                 b)
                                 
-                                    la sussistenza di eventuali cause di esclusione dall'AIR, esplicitandone le motivazioni; 
-
+                                    
+                                        ((nel caso di decreti legislativi e di regolamenti, la legge di delega ovvero la disposizione di rango primario che prevede l'adozione del provvedimento;))
+                                    
                                 
                             
                             
                                 c)
                                 
-                                    le procedure di consultazione programmate.
-
-2.
-                        
-                            
-                                Ai fini dell'istruttoria normativa il Programma indica altresi': 
- 
-                            
-                            
-                                a)
-                                
-                                    le Amministrazioni coinvolte nel procedimento; 
-
+                                    
+                                        ((gli eventuali termini legislativamente previsti per l'adozione dell'atto;))
+                                    
                                 
                             
                             
-                                b)
+                                d)
                                 
-                                    i pareri da acquisire, inclusi quelle delle autorita' indipendenti; 
-
+                                    
+                                        ((la tempistica individuata per la sottoposizione del provvedimento all'esame del Consiglio dei ministri;))
+                                    
                                 
                             
                             
-                                c)
+                                e)
                                 
-                                    gli eventuali termini legislativamente previsti per l'adozione dell'atto.
+                                    
+                                        ((una sintetica descrizione dell'oggetto e degli obiettivi del provvedimento;))
+                                    
+                                
+                            
+                            
+                                f)
+                                
+                                    
+                                        ((le Amministrazioni coproponenti e quelle concertanti;))
+                                    
+                                
+                            
+                            
+                                g)
+                                
+                                    
+                                        ((le intese e i pareri da acquisire, inclusi quelli delle autorita' indipendenti;))
+                                    
+                                
+                            
+                            
+                                h)
+                                
+                                    
+                                        ((la sussistenza di eventuali cause di esclusione dall'AIR, esplicitandone le motivazioni;))
+                                    
+                                
+                            
+                            
+                                i)
+                                
+                                    
+                                        ((le procedure di consultazione programmate.))
 
-Il DAGL verifica la sussistenza delle cause di esclusione indicate nel Programma normativo e, qualora ritenga che le stesse non sussistano, ne da' comunicazione all'Amministrazione.
+((Il DAGL verifica i dati comunicati ai sensi del comma 4 e, ove necessario, richiede l'integrazione o la modifica degli stessi.
+Verifica, in particolare, la sussistenza delle cause di esclusione indicate nel Programma normativo e, qualora ritenga che le stesse non sussistano, ne da' comunicazione all'Amministrazione proponente.))
 
-Le iniziative normative previste, il cui procedimento di formazione e presentazione non si sia concluso nel semestre, vengono, a cura dell'Amministrazione proponente, riportate al semestre successivo aggiornandone i termini.
+((Le iniziative normative previste, il cui procedimento di formazione e presentazione non si sia concluso nel semestre, sono riportate, a cura dell'Amministrazione proponente, nel semestre successivo, con aggiornamento dei relativi termini.))
 
-Eventuali modifiche al Programma normativo nel corso del semestre di riferimento sono comunicate tempestivamente al Sottosegretario di Stato con funzioni di Segretario del Consiglio dei ministri, per il tramite del DAGL.
+((Eventuali modifiche e integrazioni al Programma normativo nel corso del semestre di riferimento sono comunicate tempestivamente al Sottosegretario di Stato con funzioni di Segretario del Consiglio dei ministri, per il tramite del DAGL, attraverso l'apposita piattaforma.))
 
-I Programmi normativi, comunicati ai sensi del comma 1, e le eventuali modifiche, sono pubblicati sul sito istituzionale del Governo e sui siti delle rispettive Amministrazioni proponenti.
+((I singoli programmi normativi, comunicati ai sensi del comma 2, e le eventuali modifiche e integrazioni sono pubblicati nei siti internet istituzionali delle rispettive Amministrazioni proponenti.
+Il Programma normativo semestrale del Governo e' pubblicato nel sito internet istituzionale del Governo.))
+                                ((1))
+
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
 
 ## - Capo II Analisi dell'impatto della regolamentazione
 
@@ -129,70 +182,130 @@ I Programmi normativi, comunicati ai sensi del comma 1, e le eventuali modifiche
 
 La disciplina dell'AIR si applica agli atti normativi del Governo, compresi gli atti normativi adottati dai singoli Ministri, i provvedimenti normativi interministeriali e i disegni di legge di iniziativa governativa.
 
-Per interventi normativi che riguardano diversi settori o materie, l'AIR e' svolta distintamente per ciascun settore o materia.
-In tal caso, l'Amministrazione proponente redige la relazione AIR generale che si compone delle singole relazioni AIR settoriali o per materia. Per interventi normativi proposti congiuntamente da due o piu' Amministrazioni, l'AIR e' svolta dalle amministrazioni co-proponenti per i rispettivi profili di competenza. Le stesse amministrazioni provvedono a redigere un'unica relazione AIR.
+((La relazione AIR e' redatta a cura dell'Amministrazione proponente. La relazione AIR e' riferita all'atto normativo nel suo complesso, salvo nei casi in cui il provvedimento rechi differenti contenuti regolatori. In caso di piu' Amministrazioni proponenti o concertanti, l'AIR e' svolta con il contributo di ciascuna di esse per i contenuti regolatori di rispettiva competenza e l'Amministrazione con competenza prevalente, di seguito denominata «Amministrazione capofila», provvede a redigere un'unica relazione AIR. L'Amministrazione capofila predispone la relazione AIR generale, coordinando le singole parti riferite ai differenti contenuti regolatori del provvedimento, curate dalle Amministrazioni coproponenti o concertanti, che sono comunque trasmesse tempestivamente al DAGL dalla stessa Amministrazione capofila non appena disponibili per la verifica di cui all'articolo 9, comma 2.))
+                                ((1))
+
+2-bis.
+                        
+                            
+                                
+                                    ((L'AIR dei provvedimenti di cui al comma 1 comprende la valutazione di impatto generazionale (VIG). Per i decreti-legge e nei casi di esclusione dall'AIR di cui all'articolo 6, la VIG e' svolta soltanto qualora il provvedimento presenti effetti significativi ai sensi dell'articolo 4, comma 4, della legge 10 novembre 2025, n. 167.
+La VIG analizza gli effetti ambientali o sociali che il provvedimento puo' generare sulle seguenti coorti generazionali:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((soggetti di eta' compresa tra i quattordici e i trenta anni;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((minori di quattordici anni;))
+                                    
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((generazioni future, che potranno subire gli effetti strutturali e di lungo periodo delle decisioni adottate.))
+                                        ((1))
+
+((Il limite massimo della coorte di cui al comma 2-bis, lettera a), puo' essere esteso ai soggetti di eta' fino a trentacinque anni in relazione a particolari contesti o determinate esigenze emergenti dal quadro socioeconomico nazionale o previste in specifici ambiti dall'Unione europea.))
+                                ((1))
+
+((Tra i profili di indagine e valutazione dell'AIR rientra la valutazione di impatto di genere (VIGE). La VIGE analizza gli effetti diretti o indiretti, positivi o negativi, che il provvedimento puo' generare in termini di parita' tra donne e uomini.))
+                                ((1))
+
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
 
 ## Art. 6. — Casi di esclusione dell'AIR
 
 1.
                         
                             
-                                L'AIR e' esclusa con riguardo a: 
- 
+                                
+                                    ((L'AIR e' esclusa con riguardo a:))
+                                
                             
                             
                                 a)
                                 
-                                    disegni di legge costituzionale; 
-
+                                    
+                                        ((disegni di legge costituzionale e leggi di modifica e definizione del sistema di elezione della Camera dei deputati, del Senato della Repubblica, degli enti locali e delle regioni;))
+                                    
                                 
                             
                             
                                 b)
                                 
-                                    norme di attuazione degli statuti delle Regioni a statuto speciale; 
-
+                                    
+                                        ((interventi normativi di attuazione degli statuti delle regioni a statuto speciale;))
+                                    
                                 
                             
                             
                                 c)
                                 
-                                    disposizioni direttamente incidenti su interessi fondamentali in materia di sicurezza interna ed esterna dello Stato; 
-
+                                    
+                                        ((interventi normativi incidenti su interessi fondamentali in materia di sicurezza interna o esterna dello Stato;))
+                                    
                                 
                             
                             
                                 d)
                                 
-                                    disegni di legge di autorizzazione alla ratifica di trattati internazionali; 
-
+                                    
+                                        ((interventi normativi urgenti adottati per far fronte a calamita' naturali e ad esigenze sanitarie in materia di profilassi internazionale;))
+                                    
                                 
                             
                             
                                 e)
                                 
-                                    norme di mero recepimento di disposizioni recate da accordi internazionali ratificati; 
-
+                                    
+                                        ((disegni di legge di autorizzazione alla ratifica di trattati internazionali e norme di mero recepimento di disposizioni recate da accordi internazionali ratificati;))
+                                    
                                 
                             
                             
                                 f)
                                 
-                                    leggi di approvazione di bilanci e rendiconti generali; 
-
+                                    
+                                        ((leggi di approvazione di bilanci e rendiconti generali;))
+                                    
                                 
                             
                             
                                 g)
                                 
-                                    testi unici meramente compilativi; 
-
+                                    
+                                        ((testi unici meramente compilativi;))
+                                    
                                 
                             
                             
                                 h)
                                 
-                                    provvedimenti adottati ai sensi dell'articolo 17, commi 4-bis e 4-ter, della legge 23 agosto 1988, n. 400 e successive modificazioni.
+                                    
+                                        ((interventi normativi di mera proroga di termini normativamente previsti;))
+                                    
+                                
+                            
+                            
+                                i)
+                                
+                                    
+                                        ((interventi normativi meramente attributivi di competenze ad amministrazioni pubbliche o concernenti l'organizzazione e la disciplina dei loro uffici.))
+                                        ((1))
 
 L'Amministrazione proponente, laddove non abbia indicato la sussistenza di una causa di esclusione dall'AIR nel Programma normativo, la comunica al DAGL almeno trenta giorni prima della richiesta di iscrizione del provvedimento all'ordine del giorno della riunione preparatoria del Consiglio dei ministri. Tale termine puo' essere ridotto su richiesta dell'Amministrazione per motivate ragioni di urgenza.
 
@@ -200,19 +313,28 @@ Il DAGL verifica la sussistenza della causa di esclusione e, qualora ritenga che
 
 In caso di esclusione dell'AIR, ove sia richiesto dalle Commissioni parlamentari o dal Consiglio dei ministri, la relazione illustrativa che accompagna il provvedimento viene integrata con l'indicazione degli impatti attesi su cittadini, imprese e pubbliche amministrazioni, nonche' della comparazione delle eventuali opzioni regolatorie considerate.
 
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
+
 ## Art. 7. — Richiesta di esenzione dall'AIR
 
 1.
                         
                             
-                                L'Amministrazione proponente, in attuazione della disposizione di cui all'articolo 2, comma 3, richiede al DAGL l'esenzione dall'AIR in relazione al ridotto impatto dell'intervento, in presenza delle seguenti condizioni, congiuntamente considerate: 
- 
+                                
+                                    ((L'Amministrazione proponente o, nel caso di piu' amministrazioni coproponenti, quella capofila, richiede al DAGL l'esenzione dall'AIR, motivando la richiesta in funzione del ridotto impatto dell'intervento normativo, dopo aver svolto un bilanciamento complessivo in relazione alla sussistenza delle seguenti condizioni:))
+                                    ((1))
+                                
                             
                             
                                 a)
                                 
-                                    costi di adeguamento attesi di scarsa entita' in relazione ai singoli destinatari, tenuto anche conto della loro estensione temporale; 
-
+                                    
+                                        ((costi di adeguamento attesi di scarsa entita' per i destinatari, sia in relazione alle singole categorie, sia alla collettivita' in generale, tenuto anche conto dell'estensione temporale di tali costi;))
+                                        ((1))
+                                    
                                 
                             
                             
@@ -232,19 +354,33 @@ In caso di esclusione dell'AIR, ove sia richiesto dalle Commissioni parlamentari
                             
                                 d)
                                 
-                                    limitata incidenza sugli assetti concorrenziali del mercato.
+                                    limitata incidenza sugli assetti concorrenziali del mercato. 
+
+                                
+                            
+                            
+                                d-bis)
+                                
+                                    
+                                        ((limitati effetti a carico dei giovani e delle generazioni future.))
+                                        ((1))
 
 I regolamenti da adottare ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, possono essere esentati dall'AIR, in ragione del ridotto impatto dell'intervento, con dichiarazione a firma del Ministro, da allegare alla richiesta di parere al Consiglio di Stato ed alla comunicazione al Presidente del Consiglio dei ministri di cui all'articolo 17, comma 3, della legge n. 400 del 1988.
 
-L'esenzione di cui al comma 1 puo' essere richiesta anche con riferimento a specifici aspetti della disciplina.
+L'esenzione di cui al comma 1 ((, qualora relativa a specifici contenuti regolatori della disciplina, e' motivata nella relazione AIR del medesimo atto normativo)). ((1))
 
-La richiesta di esenzione reca le motivazioni riferite a ciascuna delle condizioni di cui al comma 1.
+La richiesta di esenzione reca le motivazioni riferite ((alle condizioni)) di cui al comma 1. ((1))
 
-L'Amministrazione non puo' ottenere l'esenzione se la richiesta, corredata delle informazioni di cui al comma 1, non e' comunicata almeno trenta giorni prima della richiesta di iscrizione del provvedimento all'ordine del giorno della riunione preparatoria del Consiglio dei ministri, e pubblicata sul sito dell'Amministrazione.
+L'Amministrazione non puo' ottenere l'esenzione se la richiesta, corredata delle informazioni di cui al comma 1, non e' comunicata ((entro i quindici giorni antecedenti alla data individuata per l'iscrizione)) del provvedimento all'ordine del giorno della riunione preparatoria del Consiglio dei ministri ((ai sensi dell'articolo 4, comma 4, lettera d),)), e pubblicata sul sito dell'Amministrazione. ((1))
 
 In ogni caso, la relazione illustrativa che accompagna il provvedimento contiene il riferimento alla esenzione disposta e alle ragioni giustificative di cui al comma 1.
 
 In caso di esenzione dall'AIR, ove sia richiesto dalle Commissioni parlamentari o dal Consiglio dei ministri, la relazione illustrativa che accompagna il provvedimento viene integrata con l'indicazione degli impatti attesi su cittadini, imprese e pubbliche amministrazioni, nonche' della comparazione delle eventuali opzioni regolatorie considerate.
+
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
 
 ## Art. 8. — Fasi dell'AIR
 
@@ -301,17 +437,66 @@ L'Amministrazione avvia l'AIR contestualmente all'individuazione dell'esigenza d
                             
                                 g)
                                 
-                                    individuazione dell'opzione preferita, delle condizioni specifiche per la sua attuazione e delle modalita' di effettuazione del monitoraggio e della successiva valutazione.
+                                    individuazione dell'opzione preferita, delle condizioni specifiche per la sua attuazione e delle modalita' di effettuazione del monitoraggio e della successiva valutazione; 
 
-Nello svolgimento dell'AIR l'Amministrazione ricorre alla consultazione, secondo quanto stabilito dagli articoli 16 e 17, nonche' ad evidenze di tipo quantitativo, ivi comprese quelle desumibili da relazioni degli organi di controllo o di vigilanza.
+                                
+                            
+                            
+                                g-bis)
+                                
+                                    
+                                        ((per gli atti normativi con impatto generazionale di cui all'articolo 5, comma 2-bis, l'AIR include i risultati della valutazione di impatto generazionale (VIG);))
+                                        ((1))
+                                    
+                                
+                            
+                            
+                                g-ter)
+                                
+                                    
+                                        ((analisi degli effetti attesi in termini di parita' di genere e, nei casi di impatti significativi, un'analisi quantitativa basata su dati e indicatori pertinenti.))
+                                        ((1))
+
+2-bis.
+                        
+                            
+                                
+                                    ((La VIG, i cui risultati sono riportati in apposita scheda che costituisce sezione separata e autonoma rispetto alla relazione AIR, si articola nelle seguenti fasi:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((una fase preliminare, in cui, sulla base dell'identificazione delle coorti interessate e di un esame preliminare dell'impatto generazionale, si individuano le disposizioni normative da sottoporre alla eventuale fase di cui alla lettera b), motivando il mancato ricorso alla stessa in caso di assenza di impatti;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((una successiva fase di approfondimento, consistente nell'analisi degli effetti sociali o ambientali attesi sulle coorti di cui all'articolo 5, comma 2-bis.))
+                                        ((1))
+
+((All'esito della valutazione di cui al comma 2-bis, qualora l'intervento normativo presenti un impatto potenzialmente negativo o incerto sul divario generazionale o intergenerazionale, l'amministrazione e' tenuta a darne conto nell'AIR, descrivendo specifiche azioni per la mitigazione o il monitoraggio degli effetti prodotti.))
+                                ((1))
+
+Nello svolgimento dell'AIR l'Amministrazione ricorre alla consultazione, secondo quanto stabilito dagli articoli 16 e 17, nonche' ad evidenze di tipo quantitativo, ivi comprese quelle desumibili da relazioni degli organi di controllo o di vigilanza. ((La consultazione riguarda anche la VIG, in relazione alla quale puo' essere consultato il Consiglio nazionale dei giovani di cui all'articolo 1, comma 470, della legge 30 dicembre 2018, n. 145. Il medesimo Consiglio e' sempre consultato in relazione ai provvedimenti che hanno impatti significativi sulle coorti di cui all'articolo 5, comma 2-bis.))
+                                ((1))
 
 L'analisi di impatto tiene conto degli esiti delle VIR eventualmente realizzate, anche con riferimento a norme connesse per materia.
 
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
+
 ## Art. 9. — Presentazione e verifica della relazione AIR
 
-Fatto salvo quanto previsto dall'articolo 10 per i decreti-legge, per ogni iniziativa normativa, per la quale non sia stata verificata dal DAGL la sussistenza dei motivi di esclusione di cui all'articolo 6 o non sia stata concessa l'esenzione ai sensi dell'articolo 7, l'Amministrazione proponente elabora la relazione AIR, che documenta l'analisi di cui all'articolo 8 e i risultati delle valutazioni svolte.
+Fatto salvo quanto previsto dall'articolo 10 per i decreti-legge, per ogni iniziativa normativa, per la quale ((il DAGL abbia rilevato l'insussistenza di motivi di esclusione)) di cui all'articolo 6 o non sia stata concessa l'esenzione ai sensi dell'articolo 7, l'Amministrazione proponente elabora la relazione AIR, che documenta l'analisi di cui all'articolo 8 e i risultati delle valutazioni svolte. ((1))
 
-La relazione AIR e' trasmessa al DAGL, per la relativa verifica, contestualmente alla richiesta di iscrizione del provvedimento all'ordine del giorno della riunione preparatoria del Consiglio dei ministri.
+La relazione AIR e' trasmessa al DAGL, per la relativa verifica ((entro i quindici giorni antecedenti alla data individuata per l'iscrizione)) del provvedimento all'ordine del giorno della riunione preparatoria del Consiglio dei ministri ((, ai sensi dell'articolo 4, comma 4, lettera d), a cura dell'Ufficio legislativo del Ministero proponente, che si avvale dei dati e degli elementi di monitoraggio, analisi e valutazione raccolti ed elaborati dalle strutture amministrative competenti per materia)). ((1))
 
 Il DAGL, ai fini dell'iscrizione all'ordine del giorno del Consiglio dei ministri, verifica l'adeguatezza e la completezza delle attivita' di analisi, documentate nella relazione AIR, e la correttezza dei metodi di valutazione applicati. Il DAGL puo' richiedere integrazioni e chiarimenti alle Amministrazioni proponenti, formulando eventuale avviso ostativo in caso di mancato adeguamento della relazione AIR. L'avviso ostativo e' comunicato al Sottosegretario di Stato con funzioni di Segretario del Consiglio dei ministri, ai fini della decisione in ordine all'iscrizione del provvedimento all'ordine del giorno della riunione preparatoria del Consiglio dei ministri.
 
@@ -323,46 +508,42 @@ Per l'iscrizione all'ordine del giorno del Consiglio dei ministri le proposte di
 
 La relazione AIR che accompagna il provvedimento, verificata dal DAGL, e' trasmessa al Parlamento ed e' pubblicata sul sito istituzionale dell'Amministrazione proponente, nonche' sul sito istituzionale del Governo.
 
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
+
 ## Art. 10. — AIR sui decreti-legge
 
 1.
                         
                             
-                                L'AIR svolta a supporto della predisposizione dei decreti-legge, fatte salve le indicazioni contenute nella direttiva di cui all'articolo 3, comma 1, si articola almeno nelle seguenti fasi: 
- 
+                                
+                                    ((L'AIR svolta a supporto della predisposizione dei decreti-legge, fatte salve le indicazioni contenute nella direttiva di cui all'articolo 3, comma 1, si articola almeno nelle seguenti fasi:))
+                                
                             
                             
                                 a)
                                 
-                                    individuazione dei problemi da affrontare, con riferimento all'area o settore di regolamentazione in cui si inserisce l'iniziativa normativa, con illustrazione delle esigenze e delle criticita' di tipo normativo, amministrativo, economico e sociale constatate nella situazione attuale, che motivano l'intervento; 
-
+                                    
+                                        ((individuazione delle criticita' da affrontare e che motivano l'intervento normativo;))
+                                    
                                 
                             
                             
                                 b)
                                 
-                                    definizione degli obiettivi dell'intervento normativo, coerenti con l'analisi dei problemi di cui alla lettera a); 
-
+                                    
+                                        ((individuazione dei potenziali destinatari, pubblici e privati;))
+                                    
                                 
                             
                             
                                 c)
                                 
-                                    individuazione dei potenziali destinatari, pubblici e privati, dell'intervento e definizione della loro consistenza numerica; 
-
-                                
-                            
-                            
-                                d)
-                                
-                                    valutazione dell'intervento, con descrizione e, ove possibile, quantificazione dei principali impatti (benefici e costi attesi) per categoria di destinatari e per la collettivita' nel suo complesso; 
-
-                                
-                            
-                            
-                                e)
-                                
-                                    individuazione delle condizioni specifiche per l'attuazione dell'intervento e delle relative modalita' di effettuazione del monitoraggio e della successiva valutazione.
+                                    
+                                        ((Valutazione e, ove possibile, quantificazione dei principali impatti di natura sociale, economica e ambientale dell'intervento per le diverse categorie di destinatari.))
+                                        ((1))
 
 L'Amministrazione proponente elabora la relazione AIR che documenta l'analisi di cui al comma 1 e i risultati delle valutazioni svolte.
 
@@ -370,24 +551,26 @@ La relazione AIR che accompagna i decreti-legge e' presentata al DAGL per la rel
 
 La relazione AIR che accompagna i decreti-legge, verificata dal DAGL, e' trasmessa al Parlamento e pubblicata sul sito istituzionale del Governo.
 
-## Art. 11. — Partecipazione all'analisi dell'impatto dei progetti di atti dell'UE - AIR in fase ascendente
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
 
-Ai fini della relazione di cui all'articolo 6, comma 4, della legge 24 dicembre 2012, n. 234, le Amministrazioni svolgono un'analisi di impatto sui progetti di atti dell'Unione europea significativi per il loro impatto nazionale, secondo le indicazioni metodologiche e procedurali fornite dalla direttiva di cui all'articolo 3, comma 1.
+## Art. 11. — (( (Analisi dell'impatto dei progetti di atti dell'Unione europea e delle iniziative normative europee oggetto di consultazioni pubbliche). ))
 
-Obiettivo dell'analisi di cui al comma 1 e' fornire in tempo utile elementi informativi volti ad evidenziare gli effetti attesi delle proposte normative all'esame delle istituzioni dell'Unione europea e supportare il Governo nel corso delle procedure di consultazione avviate da tali istituzioni, nonche' nell'ambito dell'attivita' legislativa a livello europeo.
 
-Le Amministrazioni, entro trenta giorni dalla pubblicazione del programma di lavoro della Commissione europea, comunicano al DAGL l'elenco dei progetti di atti dell'Unione europea sui quali sara' svolta l'analisi di impatto di cui al comma 1, nonche', successivamente, le eventuali modifiche a tale elenco.
 
-L'analisi di impatto di cui al comma 1 e' avviata contestualmente alla comunicazione di cui al comma 3.
+((Nell'ambito della fase ascendente, ai fini della relazione di cui all'articolo 6, comma 4, lettera c), della legge 24 dicembre 2012, n. 234, le Amministrazioni svolgono, sotto l'impulso e con il supporto del Dipartimento per gli affari europei e del DAGL, un'analisi di impatto sui progetti di atti dell'Unione europea ritenuti piu' significativi per il loro impatto nazionale.))
 
-In riferimento ai progetti di atti dell'Unione europea di cui al comma 3, il Comitato tecnico di valutazione (CTV) comunica al DAGL le consultazioni promosse dalla Commissione europea a cui le Amministrazioni, nonche' lo stesso CTV, intendono partecipare.
+((Il Dipartimento per gli affari europei, ove ne ravvisi l'esigenza, provvede a convocare, anche su richiesta dell'Amministrazione competente, specifici tavoli di coordinamento ovvero riunioni del Comitato tecnico di valutazione (CTV) di cui all'articolo 19 della legge 24 dicembre 2012, n. 234, ai fini dello svolgimento delle valutazioni di impatto di cui al comma 2 nonche' della partecipazione ai negoziati sugli atti normativi europei.))
 
-Ai fini della consultazione delle parti sociali e delle categorie produttive nella fase di formazione della posizione italiana su iniziative dell'Unione europea, di cui all'articolo 28 della legge 24 dicembre 2012, n. 234, il CTV e le Amministrazioni competenti per materia, nei casi di svolgimento dell'analisi di impatto di cui al comma 1, seguono le indicazioni metodologiche e procedurali fornite dalla direttiva di cui all'articolo 3, comma 1.
-Le Amministrazioni si avvalgono dei risultati di tali consultazioni, nonche' degli altri elementi dell'analisi di impatto, per partecipare alle consultazioni promosse dalla Commissione europea.
+((Ai fini della redazione della relazione di cui al comma 2, i risultati dell'analisi d'impatto di cui al medesimo comma 2 sono trasmessi tempestivamente al DAGL per eventuali osservazioni. I risultati dell'analisi, eventualmente integrati dall'Amministrazione competente a seguito delle osservazioni del DAGL, sono inviati al Dipartimento degli affari europei e sono inseriti nella relazione di cui all'articolo 6, comma 4, della legge 24 dicembre 2012, n. 234.))
+                                ((1))
 
-Il DAGL, ove ne ravvisi l'esigenza, provvede a convocare, anche su richiesta dell'Amministrazione competente, nonche' del CTV, riunioni di coordinamento per lo svolgimento dell'analisi di impatto di cui al comma 1, inclusa la consultazione delle parti sociali e delle categorie produttive di cui al comma 6.
-
-Ai fini della redazione della relazione di cui all'articolo 6, comma 4, della legge 24 dicembre 2012, n. 234, i risultati dell'analisi d'impatto di cui al comma 1 sono trasmessi tempestivamente al DAGL per la loro verifica. I risultati dell'analisi, eventualmente integrati dall'Amministrazione competente a seguito di tale verifica, sono inviati al Dipartimento per le politiche europee e sono inseriti nella relazione di cui all'articolo 6, comma 4, della legge 24 dicembre 2012, n. 234.
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
 
 ## - Capo III Verifica di impatto della regolamentazione
 
@@ -397,7 +580,8 @@ Ogni Amministrazione predispone, sentito il DAGL, sulla base dei criteri di cui 
 
 Il piano biennale di cui al comma 1 e' adottato, tenuto conto degli esiti della consultazione di cui all'articolo 18 e della verifica di cui al comma 9, con decreto ministeriale, entro il 31 dicembre dell'anno precedente il biennio di riferimento. Con le stesse modalita' si procede all'adozione di eventuali aggiornamenti.
 
-Laddove il piano biennale non sia adottato nei termini previsti, lo stesso e' adottato entro trenta giorni dalla scadenza dei termini medesimi dal Presidente del Consiglio dei ministri, con proprio decreto.
+((Laddove il piano biennale non sia adottato nei termini previsti, il DAGL puo' richiedere all'Amministrazione competente lo svolgimento della VIR su specifici provvedimenti di particolare rilevanza.))
+                                ((1))
 
 Il DAGL, per provvedimenti di particolare rilevanza e impatto, puo' coordinare lo svolgimento della VIR, inclusa la consultazione.
 
@@ -483,6 +667,11 @@ Analogamente si procede per la pubblicazione degli eventuali aggiornamenti.
 
 Ove non prevista nel piano biennale, la VIR e' comunque effettuata ove sia richiesto dalle Commissioni parlamentari o dal Consiglio dei ministri.
 
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
+
 ## Art. 13. — Fasi della VIR
 
 1.
@@ -508,8 +697,9 @@ Ove non prevista nel piano biennale, la VIR e' comunque effettuata ove sia richi
                             
                                 c)
                                 
-                                    valutazione dell'intervento, applicando i seguenti criteri: 1) efficacia, verificando il grado di raggiungimento degli obiettivi e la misura in cui gli effetti osservati derivano dalla regolazione in esame o da ulteriori fattori che sono intervenuti nel tempo; 2) efficienza, in relazione alle risorse impiegate; 3) perdurante utilita' della regolazione rispetto alle esigenze e agli obiettivi delle politiche attuali; 4) coerenza dell'insieme delle norme che disciplinano l'area di regolazione in esame, anche con riferimento ad eventuali lacune, inefficienze, sovrapposizioni, eccesso di costi di regolazione; 
-
+                                    valutazione dell'intervento, applicando i seguenti criteri: 1) efficacia, verificando il grado di raggiungimento degli obiettivi e la misura in cui gli effetti osservati derivano dalla regolazione in esame o da ulteriori fattori che sono intervenuti nel tempo; 2) efficienza, in relazione alle risorse impiegate; 3) perdurante utilita' della regolazione rispetto alle esigenze e agli obiettivi delle politiche attuali; 4) coerenza dell'insieme delle norme che disciplinano l'area di regolazione in esame, anche con riferimento ad eventuali lacune, inefficienze, sovrapposizioni, eccesso di costi di regolazione; ((4-bis) effetti prodotti in termini di parita' di genere;))
+                                        ((1))
+                                    
                                 
                             
                             
@@ -521,6 +711,11 @@ Nello svolgimento della VIR l'Amministrazione ricorre alla consultazione, second
 
 Ai fini della VIR, l'Amministrazione tiene conto dei risultati di eventuali ulteriori analisi, comunque denominate, previste per il monitoraggio e la valutazione degli atti oggetto della stessa.
 
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
+
 ## Art. 14. — Presentazione e verifica della relazione VIR
 
 L'Amministrazione elabora la relazione VIR, che documenta l'analisi di cui all'articolo 13 e i risultati delle valutazioni svolte.
@@ -529,17 +724,19 @@ La relazione VIR e' inviata al DAGL, che verifica l'adeguatezza e la completezza
 
 La relazione VIR, una volta validata, e' pubblicata sul sito dell'Amministrazione che ha condotto la verifica di impatto, nonche' sul sito del Governo, e trasmessa al Parlamento.
 
-## Art. 15. — Partecipazione alle valutazioni d'impatto della normativa europea
+## Art. 15. — (( (Valutazioni d'impatto della normativa europea vigente). ))
 
-Le Amministrazioni partecipano, per le materie di rispettiva competenza e anche coinvolgendo altri livelli istituzionali, alle attivita' di valutazione della normativa promosse dalle istituzioni dell'Unione europea, con specifico riguardo a quelle relative a norme che disciplinano materie di particolare rilievo per le politiche nazionali. Della partecipazione e' data informazione preventiva al DAGL, al Dipartimento della funzione pubblica e al Dipartimento per le politiche europee.
 
-Ai fini di cui al comma 1, le Amministrazioni valutano gli effetti della normativa europea a livello nazionale, anche partecipando ai gruppi di lavoro e alle consultazioni che le istituzioni dell'Unione europea pongono in essere per valutare la normativa europea.
 
-Per lo svolgimento delle valutazioni di cui al comma 2, le Amministrazioni seguono le indicazioni fornite dalla direttiva di cui all'articolo 3, comma 1, e consultano preventivamente i destinatari nazionali della normativa europea.
+((Ai fini dello svolgimento delle valutazioni di cui al comma 1, le Amministrazioni possono consultare preventivamente i destinatari nazionali della normativa europea.))
 
-Il DAGL, ove ne ravvisi l'esigenza, provvede a convocare, anche su richiesta dell'Amministrazione competente, riunioni di coordinamento per lo svolgimento della valutazione di impatto della normativa europea, inclusa la consultazione.
+((Il DAGL, ove ne ravvisi l'esigenza, provvede a convocare, anche su richiesta dell'Amministrazione competente, riunioni di coordinamento per lo svolgimento della valutazione di impatto della normativa europea vigente, inclusa la consultazione.))
+                                ((1))
 
-I risultati delle valutazioni svolte ai sensi del presente articolo sono trasmessi tempestivamente al DAGL, ai fini della verifica, nonche' al Dipartimento della funzione pubblica e al Dipartimento per le politiche europee.
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
 
 ## - Capo IV Consultazioni
 
@@ -571,26 +768,33 @@ Per ogni consultazione aperta l'Amministrazione indica sul proprio sito istituzi
 
 L'Amministrazione garantisce adeguata e tempestiva pubblicita', anche attraverso il proprio sito istituzionale, alle iniziative di consultazione aperta in corso e concluse. Delle stesse e' data notizia anche in una apposita sezione del sito istituzionale del Governo.
 
-## Art. 18. — Consultazione aperta nella VIR
+## Art. 18.
 
-Prima dell'adozione, il piano di cui all'articolo 12 e' sottoposto a consultazione, mediante pubblicazione in apposita sezione del sito istituzionale dell'Amministrazione che ne ha curato l'elaborazione, per almeno quattro settimane. Dell'avvio della consultazione e' data contestuale comunicazione al DAGL.
+Consultazione ((...)) nella VIR ((1))
 
-Entro il termine di cui al comma 1, chiunque vi abbia interesse puo' inviare, attraverso le modalita' definite dall'Amministrazione proponente, commenti per via telematica riferiti agli atti inclusi nel piano e all'applicazione dei criteri di cui all'articolo 12, comma 8, nonche' proposte di ulteriori atti da includere nel piano.
+((Prima dell'adozione, il piano puo' essere sottoposto a consultazione aperta, mediante pubblicazione in apposita sezione del sito istituzionale dell'Amministrazione che ne ha curato l'elaborazione, per almeno tre settimane, ovvero a consultazione ristretta con le principali associazioni rappresentanti i destinatari dei provvedimenti contenuti nel piano di cui all'articolo 12.))
+                                ((1))
 
-L'Amministrazione responsabile della VIR ricorre alla consultazione aperta durante lo svolgimento della verifica di impatto, al fine di raccogliere opinioni, dati e valutazioni sull'efficacia degli atti sottoposti a verifica, sugli impatti prodotti sui destinatari e sui profili critici riscontrati.
-Dell'avvio della consultazione e' data contestuale comunicazione al DAGL.
+((n caso di consultazione aperta, entro il termine)) di cui al comma 1, chiunque vi abbia interesse puo' inviare, attraverso le modalita' definite dall'Amministrazione proponente, commenti per via telematica riferiti agli atti inclusi nel piano e all'applicazione dei criteri di cui all'articolo 12, comma 8, nonche' proposte di ulteriori atti da includere nel piano. ((1))
+
+L'Amministrazione responsabile della VIR ricorre alla ((consultazione, aperta o ristretta,)) durante lo svolgimento della verifica di impatto, al fine di raccogliere opinioni, dati e valutazioni sull'efficacia degli atti sottoposti a verifica, sugli impatti prodotti sui destinatari e sui profili critici riscontrati. ((PERIODO SOPPRESSO DAL D.P.C.M. 14 OTTOBRE 2026, N. 223)). ((1))
 
 Ai fini della consultazione aperta nel corso della VIR, l'Amministrazione pubblica, in una apposita sezione del proprio sito istituzionale, i documenti necessari e utilizza strumenti di indagine volti a raccogliere opinioni, dati e proposte dai destinatari degli atti sottoposti a valutazione.
 
-Chiunque vi abbia interesse puo' inviare, entro il termine di cui al comma 6, commenti per via telematica secondo le modalita' stabilite dall'Amministrazione.
+((Nei casi di cui al comma 4, chiunque vi abbia)) interesse puo' inviare, entro il termine di cui al comma 6, commenti per via telematica secondo le modalita' stabilite dall'Amministrazione. ((1))
 
-Il termine entro cui e' possibile inviare commenti e' di almeno quattro settimane. I contributi ricevuti dai soggetti che hanno partecipato alla consultazione aperta, svolta sia in riferimento al piano di cui all'articolo 12, comma 1, sia nel corso della VIR, sono pubblicati, salvo diversa richiesta degli autori e sempre che non sussistano ragioni di riservatezza, sul sito istituzionale dell'Amministrazione. Sono prese in considerazione solo le osservazioni e le proposte pertinenti all'oggetto della consultazione e rese in forma non anonima.
+((Nei casi di cui al comma 4, il termine entro cui)) e' possibile inviare commenti e' di almeno quattro settimane. I contributi ricevuti dai soggetti che hanno partecipato alla consultazione ((...)), svolta sia in riferimento al piano di cui all'articolo 12, comma 1, sia nel corso della VIR, sono pubblicati, ((...)) sempre che non sussistano ragioni di riservatezza, sul sito istituzionale dell'Amministrazione. Sono prese in considerazione solo le osservazioni e le proposte pertinenti all'oggetto della consultazione e rese in forma non anonima. ((1))
 
 Trascorsi dodici mesi dalla conclusione della consultazione aperta, gli atti ad essa relativi possono essere rimossi dai siti istituzionali.
 
-Per ogni consultazione aperta l'Amministrazione indica sul proprio sito istituzionale un indirizzo di posta elettronica a cui e' possibile rivolgersi per ottenere informazioni e chiarimenti sulle modalita' di consultazione.
+Per ogni consultazione aperta l'Amministrazione indica sul proprio sito istituzionale ((le modalita' attraverso cui si possono)) ottenere informazioni e chiarimenti sulle modalita' di consultazione. ((1))
 
-L'Amministrazione garantisce adeguata e tempestiva pubblicita', anche attraverso il proprio sito istituzionale, alle iniziative di consultazione aperta in corso e concluse. Delle stesse e' data notizia anche in apposita sezione del sito istituzionale del Governo.
+L'Amministrazione garantisce adeguata e tempestiva pubblicita', anche attraverso il proprio sito istituzionale, alle iniziative di consultazione aperta in corso e concluse. ((PERIODO SOPPRESSO DAL D.P.C.M. 14 OTTOBRE 2026, N. 223)). ((1))
+
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
 
 ## - Capo V Relazione al Parlamento
 
@@ -605,8 +809,8 @@ L'Amministrazione garantisce adeguata e tempestiva pubblicita', anche attraverso
                             
                                 a)
                                 
-                                    numero di AIR e di VIR concluse nell'anno; 
-
+                                    numero di AIR e di VIR concluse nell'anno ((, con indicazione delle AIR che hanno compreso la valutazione di impatto generazionale)); ((1))
+                                    
                                 
                             
                             
@@ -664,6 +868,11 @@ L'Amministrazione garantisce adeguata e tempestiva pubblicita', anche attraverso
                                     iniziative per la formazione e il miglioramento delle capacita' istituzionali nello svolgimento dell'AIR, della VIR e delle consultazioni.
 
 Entro il mese di febbraio ciascuna Amministrazione trasmette al DAGL una relazione con gli elementi informativi di cui al comma 1 relativi all'anno precedente. In particolare, il Dipartimento degli affari regionali, sentita, ove occorra, la Conferenza Unificata, fornisce le informazioni riguardanti le attivita' delle regioni e degli enti locali.
+
+--------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.C.M. 14 ottobre 2026, n. 223, ha disposto (con l'art. 4, comma 1) che "Il presente regolamento entra in vigore a decorrere dal giorno successivo alla pubblicazione nella Gazzetta Ufficiale della direttiva recante la Guida all'analisi e alla verifica dell'impatto della regolamentazione che sostituisce integralmente la Guida all'analisi e alla verifica dell'impatto della regolamentazione pubblicata con Direttiva del Presidente del Consiglio dei ministri il 16 febbraio 2018".
 
 ## - Capo VI Disposizioni finali
 

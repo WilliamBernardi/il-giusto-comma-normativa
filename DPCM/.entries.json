@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-17",
+  "zip_date": "2026-12-18",
   "entries": {
     "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI_19870408_227/1987-06-11_087U0227_ORIGINALE_V0.xml": {
       "sha256": "f51754d3f279937e1b69efd4cb14aee95bdfa3497e535f6314ee7d0168868c6e",
@@ -1271,8 +1271,8 @@
       "out": "DPCM/stato-decreto.del.presidente.del.consiglio.dei.ministri-2017-09-04-150.md",
       "urn": "urn:nir:stato:decreto.del.presidente.del.consiglio.dei.ministri:2017-09-04;150"
     },
-    "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI_20170915_169/2017-11-30_17G00182_ORIGINALE_V0.xml": {
-      "sha256": "73bb3583487a426fa11f95b9a2c80a51f814728af13d1b67970a4cd346dcd418",
+    "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI_20170915_169/2017-11-30_17G00182_VIGENZA_2026-12-18_V0.xml": {
+      "sha256": "342f1f15b087353a7b667c1a22d0db114c1c77ceda23c5ed25a79ca97a187fea",
       "out": "DPCM/stato-decreto.del.presidente.del.consiglio.dei.ministri-2017-09-15-169.md",
       "urn": "urn:nir:stato:decreto.del.presidente.del.consiglio.dei.ministri:2017-09-15;169"
     },
