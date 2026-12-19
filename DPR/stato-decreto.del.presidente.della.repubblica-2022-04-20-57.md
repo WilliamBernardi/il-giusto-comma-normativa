@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.del.presidente.della.repubblica:2022-04-20;57
 vigente: true
 source: normattiva-opendata
 collection: DPR
-vigenza_date: 2025-05-03
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-19
+zip_date: 2026-12-19
+fetched_at: 2026-12-19
 ---
 
 DECRETO DEL PRESIDENTE DELLA REPUBBLICA
@@ -425,9 +425,8 @@ Tutela della genitorialita'
                             
                                 d)
                                 
-                                    
-                                        ((esonero, a domanda, dal turno notturno per le situazioni monoparentali, ivi compreso il genitore unico affidatario ovvero, in caso di affidamento condiviso, il genitore collocatario nei termini del relativo provvedimento, sino al compimento del quattordicesimo anno di eta' del figlio convivente;))
-                                    
+                                    esonero, a domanda, dal turno notturno per le situazioni monoparentali, ivi compreso il genitore unico affidatario ovvero, in caso di affidamento condiviso, il genitore collocatario nei termini del relativo provvedimento, sino al compimento del quattordicesimo anno di eta' del figlio convivente; 
+
                                 
                             
                             
@@ -447,9 +446,8 @@ Tutela della genitorialita'
                             
                                 f-bis)
                                 
-                                    
-                                        ((esonero, a domanda, per la madre o, alternativamente, per il padre, in attesa del perfezionamento della concessione delle agevolazioni previste dalla legge 5 febbraio 1992, n. 104, dal servizio notturno per l'assistenza dei figli affetti da patologie gravi che richiedono terapie salvavita documentate dall'ufficio medico legale dell'azienda sanitaria competente per territorio o da struttura convenzionata;))
-                                    
+                                    esonero, a domanda, per la madre o, alternativamente, per il padre, in attesa del perfezionamento della concessione delle agevolazioni previste dalla legge 5 febbraio 1992, n. 104, dal servizio notturno per l'assistenza dei figli affetti da patologie gravi che richiedono terapie salvavita documentate dall'ufficio medico legale dell'azienda sanitaria competente per territorio o da struttura convenzionata; 
+
                                 
                             
                             
@@ -466,7 +464,26 @@ Tutela della genitorialita'
 
 Il personale genitore di studenti del primo ciclo dell'istruzione affetti da disturbi specifici di apprendimento in ambito scolastico di cui all'articolo 1 della legge 8 ottobre 2010, n. 170, ha diritto, salvo che sussistano specifiche esigenze di servizio, a usufruire di orari di lavoro flessibili per l'assistenza alle attivita' scolastiche a casa richiesta dal piano didattico personalizzato definito dalla scuola secondo le linee guida emanate dal Ministro dell'istruzione ai sensi dell'articolo 7 della legge n. 170 del 2010.
 
-Al lavoratore padre che ne faccia richiesta sono concessi, entro la prima settimana di nascita del figlio, due giorni di congedo per paternita'. Tale periodo e' escluso dal limite massimo di congedo straordinario di cui all'articolo 15 del decreto del Presidente della Repubblica 31 luglio 1995, n. 395.
+3.
+                        
+                            
+                                
+                                    ((Al lavoratore padre che ne faccia richiesta sono concessi i seguenti periodi di congedo straordinario:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((dal giorno della nascita del figlio, tre giorni computabili nel limite massimo di congedo straordinario di cui all'articolo 15 del decreto del Presidente della Repubblica 31 luglio 1995, n. 395;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((entro la prima settimana di nascita del figlio, due giorni non computabili nel limite massimo di congedo straordinario di cui all'articolo 15 del decreto del Presidente della Repubblica 31 luglio 1995, n. 395)).
 
 Nel caso di adozione o affidamento preadottivo, i benefici di cui al presente articolo si applicano dalla data di effettivo ingresso del bambino nella famiglia.
 
@@ -1058,9 +1075,8 @@ Tutela della genitorialita'
                             
                                 d)
                                 
-                                    
-                                        ((esonero, a domanda, dal turno notturno per le situazioni monoparentali, ivi compreso il genitore unico affidatario ovvero, in caso di affidamento condiviso, il genitore collocatario nei termini del relativo provvedimento, sino al compimento del quattordicesimo anno di eta' del figlio convivente;))
-                                    
+                                    esonero, a domanda, dal turno notturno per le situazioni monoparentali, ivi compreso il genitore unico affidatario ovvero, in caso di affidamento condiviso, il genitore collocatario nei termini del relativo provvedimento, sino al compimento del quattordicesimo anno di eta' del figlio convivente; 
+
                                 
                             
                             
@@ -1080,9 +1096,8 @@ Tutela della genitorialita'
                             
                                 f-bis)
                                 
-                                    
-                                        ((esonero, a domanda, per la madre o, alternativamente, per il padre, in attesa del perfezionamento della concessione delle agevolazioni previste dalla legge 5 febbraio 1992, n. 104, dal servizio notturno per l'assistenza dei figli affetti da patologie gravi che richiedono terapie salvavita documentate dall'azienda sanitaria competente per territorio o da struttura convenzionata.))
-                                    
+                                    esonero, a domanda, per la madre o, alternativamente, per il padre, in attesa del perfezionamento della concessione delle agevolazioni previste dalla legge 5 febbraio 1992, n. 104, dal servizio notturno per l'assistenza dei figli affetti da patologie gravi che richiedono terapie salvavita documentate dall'azienda sanitaria competente per territorio o da struttura convenzionata. 
+
                                 
                             
                             
@@ -1099,7 +1114,26 @@ Tutela della genitorialita'
 
 Il personale genitore di studenti del primo ciclo dell'istruzione affetti da disturbi specifici di apprendimento in ambito scolastico di cui all'articolo 1 della legge 8 ottobre 2010, n. 170, ha diritto, salvo che sussistano specifiche esigenze di servizio, a usufruire di orari di lavoro flessibili per l'assistenza alle attivita' scolastiche a casa richiesta dal piano didattico personalizzato definito dalla scuola secondo le linee guida emanate dal Ministro dell'istruzione ai sensi dell'articolo 7 della legge n. 170 del 2010.
 
-Al militare padre che ne faccia richiesta sono concessi, entro la prima settimana di nascita del figlio, due giorni di licenza straordinaria. Tale periodo e' escluso dal limite massimo di licenza straordinaria di cui all'articolo 48 del decreto del Presidente della Repubblica 31 luglio 1995, n. 395.
+3.
+                        
+                            
+                                
+                                    ((Al militare padre che ne faccia richiesta sono concessi i seguenti periodi di licenza straordinaria:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((dal giorno della nascita del figlio, tre giorni computabili nel limite massimo di licenza straordinaria di cui all'articolo 48 del decreto del Presidente della Repubblica 31 luglio 1995, n. 395;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((entro la prima settimana di nascita del figlio, due giorni non computabili nel limite massimo di licenza straordinaria di cui all'articolo 48 del decreto del Presidente della Repubblica 31 luglio 1995, n. 395)).
 
 Nel caso di adozione o affidamento preadottivo, i benefici di cui al presente articolo si applicano dalla data di effettivo ingresso del bambino nella famiglia.
 

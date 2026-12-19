@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.del.presidente.della.repubblica:2018-03-15;39
 vigente: true
 source: normattiva-opendata
 collection: DPR
-vigenza_date: 2025-05-03
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-19
+zip_date: 2026-12-19
+fetched_at: 2026-12-19
 ---
 
 DECRETO DEL PRESIDENTE DELLA REPUBBLICA
@@ -1738,8 +1738,7 @@ Previa valutazione del capo dell'ufficio, puo' essere concesso al dipendente che
 
 La richiesta del permesso deve essere formulata in tempo utile per consentire al capo dell'ufficio di adottare le misure organizzative necessarie.
 
-Il dipendente e' tenuto a recuperare le ore non lavorate entro il mese successivo, secondo le disposizioni del capo dell'ufficio.
-Nel caso in cui il recupero non venga effettuato, la retribuzione viene proporzionalmente decurtata.
+((Il dipendente e' tenuto a recuperare le ore non lavorate entro i sessanta giorni successivi, secondo le disposizioni del capo dell'ufficio. Nel caso in cui il recupero non venga effettuato, si procede alla corrispondente decurtazione di tali ore da quelle di lavoro straordinario eventualmente prestato, o, in subordine, alla proporzionale decurtazione della retribuzione.))
 
 Per le visite, terapie, prestazioni specialistiche o esami diagnostici di cui al comma 1, in caso di gravi motivi debitamente documentati, qualora l'esigenza comporti un'assenza di durata superiore alla meta' dell'orario di lavoro giornaliero, il dipendente puo' essere posto in congedo straordinario ai sensi dell'articolo 15 del decreto del Presidente della Repubblica 31 luglio 1995, n. 395.
 
@@ -1749,14 +1748,14 @@ Per le visite, terapie, prestazioni specialistiche o esami diagnostici di cui al
                         
                             
                                 
-                                    ((Al personale con figli minori di dodici anni che intende avvalersi del congedo parentale di cui dall'articolo 32 del decreto legislativo 26 marzo 2001, n. 151, sono concessi, alternativamente, a richiesta del dipendente e comunque per un periodo complessivamente non superiore a quello previsto dall'articolo 34, comma 1, primo periodo, del medesimo decreto:))
+                                    ((Al personale con figli minori di quattordici anni che intende avvalersi del congedo parentale di cui all'articolo 32 del decreto legislativo 26 marzo 2001, n. 151, sono concessi, alternativamente, a richiesta del dipendente e comunque per un periodo complessivamente non superiore a quello previsto dall'articolo 34, comma 1, primo periodo, del medesimo decreto:))
                                 
                             
                             
                                 a)
                                 
                                     
-                                        ((il congedo straordinario di cui all'articolo 15 del decreto del Presidente della Repubblica 31 luglio 1995, n. 395, sino alla misura complessiva di quarantacinque giorni, anche frazionati, nell'arco di dodici anni e comunque entro il limite massimo annuale previsto per il medesimo istituto;))
+                                        ((il congedo straordinario di cui all'articolo 15 del decreto del Presidente della Repubblica 31 luglio 1995, n. 395, sino alla misura complessiva di quarantacinque giorni, anche frazionati, nell'arco di quattordici anni e comunque entro il limite massimo annuale previsto per il medesimo istituto;))
                                     
                                 
                             
@@ -1764,15 +1763,15 @@ Per le visite, terapie, prestazioni specialistiche o esami diagnostici di cui al
                                 b)
                                 
                                     
-                                        ((il congedo parentale determinato ai sensi del citato articolo 34, comma 1, primo periodo)).
+                                        ((il congedo parentale determinato ai sensi del citato articolo 34, comma 1, primo periodo.))
 
 Ai fini dell'esercizio del diritto di cui al comma 1, il personale e' tenuto, salvo casi di oggettiva impossibilita', a preavvisare l'ufficio di appartenenza almeno cinque giorni prima della data di inizio del congedo.
 
 In caso di malattia del figlio di eta' non superiore a tre anni i periodi di congedo di cui all'articolo 47 del decreto legislativo 16 marzo 2001, n. 151, non comportano riduzione del trattamento economico, fino ad un massimo di cinque giorni lavorativi nell'arco di ciascun anno oltre il limite dei quarantacinque giorni di cui al comma 1.
 
-In caso di malattia del figlio di eta' compresa tra i tre e gli otto anni ciascun genitore ha diritto ad astenersi alternativamente dal lavoro nel limite di cinque giorni lavorativi annui per i quali non viene corrisposta alcuna retribuzione.
+((In caso di malattia del figlio di eta' compresa tra i tre e i quattordici anni ciascun genitore ha diritto ad astenersi alternativamente dal lavoro nel limite di dieci giorni lavorativi annui per i quali non viene corrisposta alcuna retribuzione.))
 
-((I periodi di assenza disciplinati dai commi 3 e 4 non riducono il congedo ordinario spettante ne' l'importo della tredicesima mensilita' e sono computati per intero nell'anzianita' di servizio)).
+I periodi di assenza disciplinati dai commi 3 e 4 non riducono il congedo ordinario spettante ne' l'importo della tredicesima mensilita' e sono computati per intero nell'anzianita' di servizio.
 
 In caso di parto prematuro alle lavoratrici madri spettano i periodi di congedo di maternita' non goduti prima della data presunta del parto che vengono aggiunti al periodo di astensione dopo il parto. Qualora il figlio nato prematuro abbia necessita' di un periodo di degenza presso strutture ospedaliere pubbliche o private, la madre ha facolta' di riprendere effettivo servizio richiedendo, previa presentazione di un certificato medico attestante la sua idoneita' al servizio, la fruizione del restante periodo di congedo obbligatorio post-partum e del periodo ante-partum, qualora non fruito, a decorrere dalla data di effettivo rientro a casa del bambino.
 
@@ -3599,7 +3598,7 @@ Previa valutazione del comandante di Corpo o di reparto, puo' essere concesso al
 
 La richiesta del permesso deve essere formulata in tempo utile per consentire al comandante di Corpo o di reparto di adottare le misure organizzative necessarie.
 
-Il personale e' tenuto a recuperare le ore non lavorate entro il mese successivo, secondo le disposizioni del comandante di Corpo o di reparto. Nel caso in cui il recupero non venga effettuato, la retribuzione viene proporzionalmente decurtata.
+((Il personale e' tenuto a recuperare le ore non lavorate entro i sessanta giorni successivi, secondo le disposizioni del Comandante di Reparto. Nel caso in cui il recupero non venga effettuato, si procede alla corrispondente decurtazione di tali ore da quelle di lavoro straordinario eventualmente prestato, o, in subordine, alla proporzionale decurtazione della retribuzione.))
 
 Per le visite, terapie, prestazioni specialistiche o esami diagnostici di cui al comma 1, in caso di gravi motivi debitamente documentati, qualora l'esigenza comporti un'assenza di durata superiore alla meta' dell'orario di lavoro giornaliero, il militare puo' essere posto in licenza straordinaria di cui all'articolo 48 del decreto del Presidente della Repubblica 31 luglio 1995, n. 395.
 
@@ -3609,14 +3608,14 @@ Per le visite, terapie, prestazioni specialistiche o esami diagnostici di cui al
                         
                             
                                 
-                                    ((Al personale con figli minori di dodici anni che intende avvalersi del congedo parentale di cui articolo 32 del decreto legislativo 26 marzo 2001, n. 151, sono concessi, alternativamente a richiesta del militare e comunque per un periodo complessivamente non superiore a quello previsto dall'articolo 34, comma 1, primo periodo, del medesimo decreto:))
+                                    ((Al personale con figli minori di quattordici anni che intende avvalersi del congedo parentale di cui all'articolo 32 del decreto legislativo 26 marzo 2001, n. 151, sono concessi, alternativamente a richiesta del militare e comunque per un periodo complessivamente non superiore a quello previsto dall'articolo 34, comma 1, primo periodo, del medesimo decreto:))
                                 
                             
                             
                                 a)
                                 
                                     
-                                        ((la licenza straordinaria di cui all'articolo 48 del decreto del Presidente della Repubblica 31 luglio 1995, n. 395, sino alla misura complessiva di quarantacinque giorni, anche frazionati, nell'arco di dodici anni e comunque entro il limite massimo annuale previsto per il medesimo istituto;))
+                                        ((la licenza straordinaria di cui all'articolo 48 del decreto del Presidente della Repubblica 31 luglio 1995, n. 395, sino alla misura complessiva di quarantacinque giorni, anche frazionati, nell'arco di quattordici anni e comunque entro il limite massimo annuale previsto per il medesimo istituto;))
                                     
                                 
                             
@@ -3624,15 +3623,15 @@ Per le visite, terapie, prestazioni specialistiche o esami diagnostici di cui al
                                 b)
                                 
                                     
-                                        ((il congedo parentale determinato ai sensi del citato articolo 34, comma 1, primo periodo)).
+                                        ((il congedo parentale determinato ai sensi del citato articolo 34, comma 1, primo periodo.))
 
 Ai fini dell'esercizio del diritto di cui al comma 1, il personale e' tenuto, salvo casi di oggettiva impossibilita', a preavvisare l'ufficio di appartenenza almeno cinque giorni prima della data di inizio della licenza.
 
 In caso di malattia del figlio di eta' non superiore a tre anni i periodi di congedo di cui all'articolo 47 del decreto legislativo 16 marzo 2001, n. 151, non comportano riduzione del trattamento economico, fino ad un massimo di cinque giorni lavorativi nell'arco di ciascun anno, oltre il limite dei quarantacinque giorni di cui al comma 1.
 
-In caso di malattia del figlio di eta' compresa tra i tre e gli otto anni ciascun genitore ha diritto ad astenersi alternativamente dal lavoro nel limite di cinque giorni lavorativi annui per i quali non viene corrisposta alcuna retribuzione.
+((In caso di malattia del figlio di eta' compresa tra i tre e i quattordici anni ciascun genitore ha diritto ad astenersi alternativamente dal lavoro nel limite di dieci giorni lavorativi annui per i quali non viene corrisposta alcuna retribuzione.))
 
-((I periodi di assenza disciplinati dai commi 3 e 4 non riducono la licenza ordinaria spettante ne' l'importo della tredicesima mensilita' e sono computati per intero nell'anzianita' di servizio.))
+I periodi di assenza disciplinati dai commi 3 e 4 non riducono la licenza ordinaria spettante ne' l'importo della tredicesima mensilita' e sono computati per intero nell'anzianita' di servizio.
 
 In caso di parto prematuro alle lavoratrici madri spettano i periodi di congedo di maternita' non goduti prima della data presunta del parto che vengono aggiunti al periodo di astensione dopo il parto. Qualora il figlio nato prematuro abbia necessita' di un periodo di degenza presso strutture ospedaliere pubbliche o private, la madre ha facolta' di riprendere effettivo servizio richiedendo, previa presentazione di un certificato medico attestante la sua idoneita' al servizio, la fruizione del restante periodo di congedo obbligatorio post-partum e del periodo ante-partum, qualora non fruito, a decorrere dalla data di effettivo rientro a casa del bambino.
 

@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-18",
+  "zip_date": "2026-12-19",
   "entries": {
     "DECRETO LEGISLATIVO_19470327_1884/1948-12-29_047U1884_VIGENZA_2025-06-18_V0.xml": {
       "sha256": "d27aabe4592de387501987e3f17ae35af01f131202f271ded78b971cbeab3bd2",
@@ -8211,8 +8211,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2003-05-23-167.md",
       "urn": "urn:nir:stato:decreto.legislativo:2003-05-23;167"
     },
-    "DECRETO LEGISLATIVO_20030530_193/2003-07-28_003G0201_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "6259a684f11344e4c63c62c0355656d976d6a337bc02ab4b604fc5bfe5c6ebf3",
+    "DECRETO LEGISLATIVO_20030530_193/2003-07-28_003G0201_VIGENZA_2026-12-19_V0.xml": {
+      "sha256": "0d5681191c38afbfbf4ba94f33a571644b5c398203de79e2b13fc56a126edca4",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2003-05-30-193.md",
       "urn": "urn:nir:stato:decreto.legislativo:2003-05-30;193"
     },

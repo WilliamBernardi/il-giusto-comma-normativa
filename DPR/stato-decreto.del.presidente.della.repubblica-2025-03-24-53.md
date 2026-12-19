@@ -7,8 +7,9 @@ urn: urn:nir:stato:decreto.del.presidente.della.repubblica:2025-03-24;53
 vigente: true
 source: normattiva-opendata
 collection: DPR
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-19
+zip_date: 2026-12-19
+fetched_at: 2026-12-19
 ---
 
 DECRETO DEL PRESIDENTE DELLA REPUBBLICA
@@ -113,6 +114,14 @@ Indennita' pensionabile
 A decorrere dal 1° gennaio 2024, le misure dell'indennita' pensionabile di cui all'articolo 4 del decreto del Presidente della Repubblica 20 aprile 2022, n. 57, sono incrementate e rideterminate nei seguenti importi mensili lordi: 
  
  Parte di provvedimento in formato grafico
+ 
+ ((1))
+
+-------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.R. 13 ottobre 2026, n. 226, ha disposto (con l'art. 4, comma 1) che a decorrere dal 1° gennaio 2026, le misure dell'indennita' pensionabile di cui al presente art. 4 sono incrementate e rideterminate negli importi lordi indicati nella tabella di cui all'art. 4, comma 1 del D.P.R. 13 ottobre 2026, n. 226 medesimo. 
+ Ha inoltre disposto (con l'art. 4, comma 2) che a decorrere dal 1° gennaio 2027, le misure dell'indennita' pensionabile di cui al presente art. 4 sono incrementate e rideterminate negli importi mensili lordi indicati nella tabella di cui all'art. 4, comma 2 del D.P.R. 13 ottobre 2026, n. 226 medesimo.
 
 ## Art. 5. — Fondo per l'efficienza dei servizi istituzionali
 
@@ -181,6 +190,16 @@ Le risorse assegnate e non utilizzate nell'esercizio di competenza sono riassegn
 Fermo restando quanto previsto dall'articolo 4, comma 4, del decreto del Presidente della Repubblica 18 giugno 2002, n. 164, a decorrere dal 1° gennaio 2024 le misure orarie del compenso per il lavoro straordinario fissate dall'articolo 8 del decreto del Presidente della Repubblica 20 aprile 2022, n. 57, sono rideterminate negli importi di cui alla presente tabella: 
  
  Parte di provvedimento in formato grafico
+ 
+ ((1))
+
+----------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.R. 13 ottobre 2026, n. 226, ha disposto: 
+ - (con l'art. 6, comma 1) che fermo restando quanto previsto dall'articolo 4, comma 4, del decreto del Presidente della Repubblica 18 giugno 2002, n. 164, a decorrere dal 1° gennaio 2025 le misure orarie del compenso per il lavoro straordinario fissate dall'articolo 6 del decreto del Presidente della Repubblica 24 marzo 2025, n. 53, sono rideterminate negli importi indicati nella tabella di cui all'art. 6, comma 1 del D.P.R. 13 ottobre 2026, n. 226 medesimo; 
+ - (con l'art. 6, comma 2) che fermo restando quanto previsto dall'articolo 4, comma 4, del decreto del Presidente della Repubblica 18 giugno 2002, n. 164, a decorrere dal 1° gennaio 2026 le misure orarie del compenso per il lavoro straordinario fissate dall'articolo 6 del decreto del Presidente della Repubblica 24 marzo 2025, n. 53, sono rideterminate negli importi indicati nella tabella di cui all'art. 6, comma 2 del D.P.R. 13 ottobre 2026, n. 226 medesimo; 
+ - (con l'art. 6, comma 3) che fermo restando quanto previsto dall'articolo 4, comma 4, del decreto del Presidente della Repubblica 18 giugno 2002, n. 164, a decorrere dal 1° gennaio 2027 le misure orarie del compenso per il lavoro straordinario fissate dall'articolo 6 del decreto del Presidente della Repubblica 24 marzo 2025, n. 53, sono rideterminate negli importi indicati nella tabella di cui all'art. 6, comma 3 del D.P.R. 13 ottobre 2026, n. 226 medesimo.
 
 ## Art. 7.
 
@@ -414,6 +433,15 @@ Indennita' pensionabile
 A decorrere dal 1° gennaio 2024, le misure dell'indennita' pensionabile di cui all'articolo 34 del decreto del Presidente della Repubblica 20 aprile 2022, n. 57, sono incrementate e rideterminate nei seguenti importi mensili lordi: 
  
  Parte di provvedimento in formato grafico
+ 
+ ((1))
+
+----------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.R. 13 ottobre 2026, n. 226, ha disposto: 
+ - (con l'art. 15, comma 1) che decorrere dal 1° gennaio 2026, dell'indennita' pensionabile di cui all'articolo 28 del decreto del Presidente della Repubblica 24 marzo 2025, n. 53, sono incrementate e rideterminate negli importi mensili lordi indicati nella tabella di cui all'art. 15, comma 1 del D.P.R. 13 ottobre 2026, n. 226 medesimo; 
+ - (con l'art. 15, comma 2) che decorrere dal 1° gennaio 2027, le misure dell'indennita' pensionabile di cui all'articolo 28 del decreto del Presidente della Repubblica 24 marzo 2025, n. 53, sono incrementate e rideterminate negli importi mensili lordi indicati nella tabella di cui all'art. 15, comma 2 del D.P.R. 13 ottobre 2026, n. 226 medesimo.
 
 ## Art. 29. — Fondo per l'efficienza dei servizi istituzionali
 
@@ -505,6 +533,16 @@ Le risorse assegnate e non utilizzate nell'esercizio di competenza sono riassegn
 Fermo restando quanto previsto dall'articolo 43, comma 4, del decreto del Presidente della Repubblica 18 giugno 2002, n. 164, a decorrere dal 1°gennaio 2024 le misure orarie del compenso per il lavoro straordinario fissate dall'articolo 38, comma 1, del decreto del Presidente della Repubblica 20 aprile 2022, n. 57, sono rideterminate negli importi di cui alla seguente tabella: 
  
  Parte di provvedimento in formato grafico
+ 
+ ((1))
+
+----------------
+                            AGGIORNAMENTO (1)
+                            
+ Il D.P.R. 13 ottobre 2026, n. 226, ha disposto: 
+ - (con l'art. 17, comma 1) che fermo restando quanto previsto dall'articolo 43, comma 4, del decreto del Presidente della Repubblica 18 giugno 2002, n. 164, a decorrere dal 1° gennaio 2025, le misure orarie del compenso per il lavoro straordinario fissate dall'articolo 30, del decreto del Presidente della Repubblica 24 marzo 2025, n. 53, sono rideterminate negli importi indicati nella tabella di cui all'art. 17, comma 1 del D.P.R. 13 ottobre 2026, n. 226 medesimo; 
+ - (con l'art. 17, comma 2) che fermo restando quanto previsto dall'articolo 43, comma 4, del decreto del Presidente della Repubblica 18 giugno 2002, n. 164, decorrere dal 1° gennaio 2026, le misure orarie del compenso per il lavoro straordinario fissate dall'articolo 30, del decreto del Presidente della Repubblica 24 marzo 2025, n. 53, sono rideterminate negli importi indicati nella tabella di cui all'art. 17, comma 2 del D.P.R. 13 ottobre 2026, n. 226 medesimo; 
+ - (con l'art. 17, comma 3) che fermo restando quanto previsto dall'articolo 43, comma 4, del decreto del Presidente della Repubblica 18 giugno 2002, n. 164, decorrere dal 1° gennaio 2027, le misure orarie del compenso per il lavoro straordinario fissate dall'articolo 30, del decreto del Presidente della Repubblica 24 marzo 2025, n. 53, sono rideterminate negli importi indicati nella tabella di cui all'art. 17, comma 3 del D.P.R. 13 ottobre 2026, n. 226 medesimo.
 
 ## Art. 31. — Orario di lavoro
 

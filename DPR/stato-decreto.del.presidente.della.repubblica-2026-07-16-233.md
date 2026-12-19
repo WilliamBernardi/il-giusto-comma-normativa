@@ -1,0 +1,93 @@
+---
+tipo: DECRETO DEL PRESIDENTE DELLA REPUBBLICA
+numero: 233
+data: 2026-07-16
+titolo: ""
+urn: urn:nir:stato:decreto.del.presidente.della.repubblica:2026-07-16;233
+vigente: true
+source: normattiva-opendata
+collection: DPR
+zip_date: 2026-12-19
+fetched_at: 2026-12-19
+---
+
+DECRETO DEL PRESIDENTE DELLA REPUBBLICA
+                16 luglio 2026
+                233
+                Esecuzione dell'Intesa fra il Ministero dell'interno e la Conferenza episcopale italiana per la nomina di un sacerdote a supporto del coordinamento dei sacerdoti che, a vario titolo, si dedicano all'assistenza spirituale dei fedeli cattolici in servizio presso i Comandi dei vigili del fuoco. (26G00250)
+
+Entrata in vigore del provvedimento: 01/01/2027
+
+## Art. 1.
+
+IL PRESIDENTE DELLA REPUBBLICA 
+ 
+ Visto l'articolo 87 della Costituzione; 
+ Vista la legge 25 marzo 1985, n. 121, recante ratifica ed esecuzione dell'accordo, con protocollo addizionale, firmato a Roma il 18 febbraio 1984, che apporta modificazioni al Concordato lateranense dell'11 febbraio 1929, tra la Repubblica italiana e la Santa Sede; 
+ Vista la legge 23 agosto 1988, n. 400, recante disciplina dell'attivita' di Governo e ordinamento della Presidenza del Consiglio dei ministri; 
+ Considerata l'esigenza manifestata dal Ministero dell'interno - Dipartimento dei vigili del fuoco, del soccorso pubblico e della difesa civile - di favorire il coordinamento delle attivita' dei sacerdoti che si dedicano, a vario titolo, all'assistenza spirituale dei fedeli cattolici in servizio presso i Comandi dei vigili del fuoco; 
+ Valutata l'opportunita' di definire le modalita' del servizio di assistenza spirituale mediante un'Intesa tra il Ministero dell'interno e la Conferenza episcopale italiana; 
+ Vista la deliberazione del Consiglio dei ministri, adottata in data 4 dicembre 2025, con la quale e autorizzata la sottoscrizione dell'intesa per la nomina di un sacerdote a supporto del coordinamento dei sacerdoti che, a vario titolo, si dedicano all'assistenza spirituale dei fedeli cattolici in servizio presso i Comandi dei vigili del fuoco, alla quale e delegato il Ministro dell'interno, previa comunicazione al Parlamento; 
+ Viste le comunicazioni rese, in data 26 gennaio 2026, dal Ministro dell'interno al Presidente della Camera dei deputati e al Presidente del Senato della Repubblica ai fini dell'informativa rispettivamente alla I Commissione affari costituzionali della Presidenza del Consiglio e Interni e alla I Commissione affari costituzionali, affari della Presidenza del Consiglio e dell'Interno, Ordinamento generale dello Stato e della Pubblica amministrazione, editoria, digitalizzazione; 
+ Vista l'Intesa fra il Ministero dell'interno e la Presidenza della Conferenza episcopale italiana, per assicurare l'assistenza spirituale al personale del Corpo nazionale dei vigili del fuoco di religione cattolica, firmata il 25 marzo 2026; 
+ Sulla proposta del Ministro dell'interno; 
+ 
+ Decreta: 
+ 
+ Piena ed intera esecuzione e' data all'Intesa fra il Ministero dell'interno e la Presidenza della Conferenza episcopale italiana, firmata il 25 marzo 2026, per la nomina di un sacerdote a supporto del coordinamento dei sacerdoti che, a vario titolo, si dedicano all'assistenza spirituale dei fedeli cattolici in servizio presso i Comandi dei vigili del fuoco. 
+ L'intesa si compone di otto articoli ed e' allegata al presente decreto, di cui costituisce parte integrante.
+
+### Art. 1.
+
+Allegato 
+ 
+INTESA TRA IL MINISTERO DELL'INTERNO E LA PRESIDENZA DELLA CONFERENZA EPISCOPALE ITALIANA PER LA NOMINA DI UN SACERDOTE A SUPPORTO DEL COORDINAMENTO DEI SACERDOTI CHE, A VARIO TITOLO, SI DEDICANO ALL'ASSISTENZA SPIRITUALE DEI FEDELI CATTOLICI IN SERVIZIO PRESSO I COMANDI DEI VIGILI DEL FUOCO 
+ 
+ Considerata l'esigenza manifestata dal Ministero dell'Interno - Dipartimento dei Vigili del Fuoco del soccorso pubblico e della difesa civile di favorire il coordinamento delle attivita' dei sacerdoti che si dedicano, a vario titolo, all'assistenza spirituale cattolica dei Comandi dei Vigili del Fuoco; 
+ Valutata l'opportunita' di definire le modalita' del servizio di assistenza spirituale mediante un'intesa con la Conferenza Episcopale Italiana; 
+ Tra il Ministero dell'Interno e la Conferenza Episcopale Italiana; 
+ In attuazione dell'articolo 11 dell'Accordo tra la Santa Sede e la Repubblica Italiana fatto a Roma il 18 febbraio 1984, che apporta modificazioni al Concordato lateranense; 
+ 
+ si conviene quanto segue: 
+ 
+ Art. 1. 
+ 
+ Il servizio di supporto al coordinamento delle attivita' dei sacerdoti che si dedicano, a vario titolo, all'assistenza spirituale dei Comandi dei Vigili del Fuoco e' assicurato da un sacerdote nominato con decreto del Ministro dell'Interno su designazione della Conferenza Episcopale Italiana.
+
+### Art. 2.
+
+Il sacerdote incaricato del servizio di supporto al coordinamento cura quanto attiene ad attivita' di assistenza spirituale, le celebrazioni liturgiche, la catechesi, la fondazione cristiana e momenti commemorativi, nonche' l'organizzazione di attivita' pastorali in supporto ai sacerdoti che, a vario titolo, si dedicano all'assistenza spirituale cattolica ai Comandi dei Vigili del Fuoco.
+Per tutto cio' che riguarda la materia propriamente spirituale e pastorale e' tenuto ad osservare le norme dell'ordinamento canonico e le direttive della Presidenza della Conferenza Episcopale Italiana.
+
+### Art. 3.
+
+L'incarico di assistente spirituale e' svolto a titolo gratuito.
+E fatto salvo il rimborso delle documentate spese di missione, nei limiti e con le modalita' previste per le qualifiche apicali del personale non dirigenziale del Ministero dell'Interno, per le attivita' sul territorio nazionale, preventivamente autorizzate dal Capo Dipartimento dei Vigili del Fuoco del soccorso pubblico e della difesa civile. Agli oneri relativi ai rimborsi spese di missione del sacerdote si provvede a valere sugli stanziamenti dei pertinenti capitoli di spesa del Ministero dell'Interno. Ferma restando la procedura sopra descritta, nonche' l'assenza di nuovi oneri per la finanza pubblica, lo stato giuridico dell'assistente spirituale e assimilabile a quello dei consulenti del Ministero dell'Interno.
+
+### Art. 4.
+
+L'incarico di assistente spirituale ha la durata di un anno e potra' essere rinnovato con le medesime modalita' previste per il conferimento, salvo revoca della designazione da parte della Conferenza Episcopale Italiana e ferma restando la disponibilita' finanziaria nei pertinenti capitoli di bilancio.
+
+### Art. 5.
+
+Nell'esercizio delle sue funzioni ministeriali il sacerdote incaricato si coordinera', laddove presenti, con i presbiteri che a livello territoriale gia' svolgono servizio di assistenza spirituale nei Comandi locali dei Vigili del Fuoco, nel pieno rispetto della normativa canonica e delle competenze di ciascuno, in particolare dei parroci del luogo e in conformita' con le disposizioni dell'Ordinario del luogo.
+
+### Art. 6.
+
+Fermo restando la dignita' e gli obblighi del proprio ministero, il sacerdote incaricato dovra' attenersi nello svolgimento del servizio di assistenza spirituale, agli obblighi previsti dal codice di comportamento dei dipendenti pubblici.
+
+### Art. 7.
+
+Nel caso in cui, per dimissioni dell'interessato o per altre ragioni, dovesse rendersi necessario o opportuno sostituire il sacerdote incaricato prima della scadenza, il Ministero dell'Interno e la Presidenza della Conferenza Episcopale Italiana avvieranno consultazioni per individuare, di comune intesa, soluzioni appropriate.
+
+### Art. 8.
+
+La presente intesa entra in vigore il quindicesimo giorno successivo alla data della pubblicazione nella Gazzetta Ufficiale del decreto del Presidente della Repubblica che l'approva, previa pubblicazione nel Notiziario della Conferenza Episcopale Italiana del decreto con il quale il Presidente della Conferenza medesima promulga l'intesa stessa. 
+ 
+ Roma, 25 marzo 2026 
+ 
+ Il Ministro dell'interno 
+ Piantedosi 
+Il presidente della C.E.I. 
+ Zuppi
+

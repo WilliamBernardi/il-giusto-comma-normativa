@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-18",
+  "zip_date": "2026-12-19",
   "entries": {
     "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19480101_122/1948-03-15_048U0122_ORIGINALE_V0.xml": {
       "sha256": "79c87a6401dd7f43c8a81464470a9cbaae7341c57aa5d841859bc3938521381a",
@@ -236951,8 +236951,8 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2007-09-11-170.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2007-09-11;170"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20070911_171/2007-10-18_007G0187_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "ea420ab7ed6e53b5991e32785645b0fc0296b855293d3bfdca48ed36e3fd0794",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20070911_171/2007-10-18_007G0187_VIGENZA_2026-12-19_V0.xml": {
+      "sha256": "8bf3e131edb6d57465dfb46b791616de50ecf91ce490e265b8b4bbc5b4f1b739",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2007-09-11-171.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2007-09-11;171"
     },
@@ -238281,13 +238281,13 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2018-02-08-27.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2018-02-08;27"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20180315_39/2018-05-02_18G00063_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "9401532f8a398064e421f2e85a0a61166c7ef7b36eb570e3b3385edaf7c8f699",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20180315_39/2018-05-02_18G00063_VIGENZA_2026-12-19_V0.xml": {
+      "sha256": "ceaa6e1da2d848957c4516aca23db590bf7e1a01bd19db06bcfd71bd49000524",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2018-03-15-39.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2018-03-15;39"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20180315_40/2018-05-02_18G00064_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "72c7925bce35a56d7724c21dca8c16757007d68a3bc555563f12b89fd9d2c01c",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20180315_40/2018-05-02_18G00064_VIGENZA_2026-12-19_V0.xml": {
+      "sha256": "86967f9f5e3e44ed9d28e09c6bf281314fe3dd4a38283bc44659c004deb75d6a",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2018-03-15-40.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2018-03-15;40"
     },
@@ -238491,13 +238491,13 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2022-01-27-26.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2022-01-27;26"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20220420_56/2022-05-31_22G00065_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "3e6b36b47bce530d8fc3f53c675ed92ea90c84651e0c0c8c25b5ff90db812fa2",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20220420_56/2022-05-31_22G00065_VIGENZA_2026-12-19_V0.xml": {
+      "sha256": "5d627450bcce37f66814feab772e9a53bab61c618b63cad9c31550ebe0a3b665",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2022-04-20-56.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2022-04-20;56"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20220420_57/2022-05-31_22G00066_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "32131527e1419c2442ae61b788e535684ef9d060bf7100a2720c2ce9cb53735b",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20220420_57/2022-05-31_22G00066_VIGENZA_2026-12-19_V0.xml": {
+      "sha256": "a03e007c89943eb6ed31299c6831a17f00d2a46ee4c6bfa8f8b0d4dd6f325115",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2022-04-20-57.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2022-04-20;57"
     },
@@ -238671,13 +238671,13 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2025-03-10-66.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2025-03-10;66"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20250324_52/2025-04-18_25G00045_ORIGINALE_V0.xml": {
-      "sha256": "ec36cdf6653da9a9b958a17fc8f0a502c6078d8f7dd6b4764727200528bd2e3c",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20250324_52/2025-04-18_25G00045_VIGENZA_2026-12-19_V0.xml": {
+      "sha256": "cd3db61cf382611b0fce3813e1838db57ff95d7bf2194ac3ecb6416a82c97c03",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2025-03-24-52.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2025-03-24;52"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20250324_53/2025-04-18_25G00046_ORIGINALE_V0.xml": {
-      "sha256": "7be2df42624d166802bb82544b35237b55c55df7bb1e866a115545464ee26643",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20250324_53/2025-04-18_25G00046_VIGENZA_2026-12-19_V0.xml": {
+      "sha256": "bfd629e5013a709801d507792419ea13eeb2d17cf692382a997266bbfb5aee71",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2025-03-24-53.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2025-03-24;53"
     },
@@ -238800,6 +238800,11 @@
       "sha256": "18e217c8d1a737e6bc7260c7599d7a7d814a98500b99b7996febb0432a32f245",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2026-06-19-155.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2026-06-19;155"
+    },
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20260716_233/2026-12-17_26G00250_ORIGINALE_V0.xml": {
+      "sha256": "57f831f7cffb4693c396c9b91fb320daffbfee793b770cbae11638d9e74a1391",
+      "out": "DPR/stato-decreto.del.presidente.della.repubblica-2026-07-16-233.md",
+      "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2026-07-16;233"
     },
     "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20260804_183/2026-10-13_26G00198_ORIGINALE_V0.xml": {
       "sha256": "1c9c9ca8d5249c5e171be9c12ba685398e9e40d3007c65d21f35ed84172cca67",

@@ -7,8 +7,9 @@ urn: urn:nir:stato:decreto.del.presidente.della.repubblica:2025-03-24;52
 vigente: true
 source: normattiva-opendata
 collection: DPR
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-19
+zip_date: 2026-12-19
+fetched_at: 2026-12-19
 ---
 
 DECRETO DEL PRESIDENTE DELLA REPUBBLICA
@@ -85,6 +86,12 @@ La corresponsione dei nuovi stipendi, derivanti dall'applicazione del presente d
 A decorrere dal 1° gennaio 2024, le misure dell'importo aggiuntivo pensionabile di cui all'articolo 4, comma 1, del decreto del Presidente della Repubblica 20 aprile 2022, n. 56, sono incrementate e rideterminate nei seguenti importi mensili lordi: 
  
  Parte di provvedimento in formato grafico
+ ((1))
+
+--------------
+                        AGGIORNAMENTO (1)
+                        
+ Il D.P.R. 13 ottobre 2026, n. 225 ha disposto (con l'art. 4, commi 1 e 2) che a decorrere dal 1° gennaio 2027, le misure dell'importo aggiuntivo pensionabile di cui al presente art. 4 e' incrementato e rideterminato negli importi mensili lordi indicati nelle tabelle di cui all'art. 4 del D.P.R. 13 ottobre 2026, n. 225 medesimo.
 
 ## Art. 5. — Fondo per l'efficienza dei servizi istituzionali
 
@@ -156,6 +163,15 @@ All'articolo 5 del decreto del Presidente della Repubblica 11 settembre 2007, n.
 Fermo restando quanto previsto dall'articolo 4, comma 4, del decreto del Presidente della Repubblica 13 giugno 2002, n. 163, a decorrere dal 1° gennaio 2024 le misure orarie del compenso per il lavoro straordinario fissate dall'articolo 8 del decreto del Presidente della Repubblica 20 aprile 2022, n. 56, sono rideterminate negli importi di cui alla seguente tabella: 
  
  Parte di provvedimento in formato grafico
+ ((1))
+
+--------------
+                        AGGIORNAMENTO (1)
+                        
+ Il D.P.R. 13 ottobre 2026, n. 225 ha disposto: 
+ - (con l'art. 6, comma 1) che a decorrere dal 1° gennaio 2025 le misure orarie del compenso per il lavoro straordinario fissate dal presente articolo sono rideterminate negli importi indicati nella tabelle di cui all'art. 6, comma 1 del D.P.R. 13 ottobre 2026, n. 225 medesimo; 
+ - (con l'art. 6, comma 2) che a decorrere dal 1° gennaio 2026 le misure orarie del compenso per il lavoro straordinario fissate dal presente articolo sono rideterminate negli importi indicati nella tabelle di cui all'art. 6, comma 2 del D.P.R. 13 ottobre 2026, n. 225 medesimo; 
+ - (con l'art. 6, comma 3) che a decorrere dal 1° gennaio 2027 le misure orarie del compenso per il lavoro straordinario fissate dal presente articolo sono rideterminate negli importi indicati nella tabelle di cui all'art. 6, comma 3 del D.P.R. 13 ottobre 2026, n. 225 medesimo.
 
 ## Art. 7. — Orario di lavoro
 

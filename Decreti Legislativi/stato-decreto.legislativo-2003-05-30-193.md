@@ -8,9 +8,9 @@ codice_redazionale: 003G0201
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2025-05-03
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-19
+zip_date: 2026-12-19
+fetched_at: 2026-12-19
 ---
 
 DECRETO LEGISLATIVO
@@ -131,8 +131,8 @@ I parametri correlati all'anzianita' nella qualifica o nel grado sono attribuiti
 
 A decorrere dal 1° gennaio 2005 il trattamento stipendiale e' determinato dal prodotto tra il valore del punto di parametro e i parametri riportati nelle tabelle 1 e 2.
 
-In sede di prima applicazione del presente decreto il valore del punto di parametro e' fissato in euro 149,15 annui lordi e l'attribuzione dei parametri di cui al comma 1 avviene in base alle qualifiche o ai gradi rivestiti, nonche' alle posizioni di provenienza al 1° gennaio 2005, individuate nelle tabelle 3, 4 e 5, che costituiscono parte integrante del presente decreto. Nelle medesime tabelle sono altresi' indicati gli stipendi annui lordi alla stessa data in applicazione del sistema di cui al presente articolo, salvo quanto previsto dall'articolo 6, comma 2. (1) (2) (3) (4) (8) (9) (10) (11) ((12))
-                                ((13))
+In sede di prima applicazione del presente decreto il valore del punto di parametro e' fissato in euro 149,15 annui lordi e l'attribuzione dei parametri di cui al comma 1 avviene in base alle qualifiche o ai gradi rivestiti, nonche' alle posizioni di provenienza al 1° gennaio 2005, individuate nelle tabelle 3, 4 e 5, che costituiscono parte integrante del presente decreto. Nelle medesime tabelle sono altresi' indicati gli stipendi annui lordi alla stessa data in applicazione del sistema di cui al presente articolo, salvo quanto previsto dall'articolo 6, comma 2. (1) (2) (3) (4) (8) (9) (10) (11) (12) (13) ((14))
+                                ((15))
 
 Fermi restando i parametri stabiliti dal presente decreto, la determinazione dei miglioramenti stipendiali derivanti dai rinnovi degli accordi sindacali e dalle procedure di concertazione, a decorrere dal biennio 2004-2005, si effettua aumentando il valore del punto di parametro.
 
@@ -209,7 +209,21 @@ Fermi restando i parametri stabiliti dal presente decreto, la determinazione dei
  - (con l'art. 2, comma 3) che "A decorrere dal 1° gennaio 2024, il valore del punto parametrale di cui all'articolo 2 del decreto legislativo 30 maggio 2003, n. 193, e' fissato in euro 195,50 annui lordi"; 
  - (con l'art. 26, comma 1) che "A decorrere dal 1° aprile 2022 al 30 giugno 2022, il valore del punto parametrale di cui all'articolo 2 del decreto legislativo 30 maggio 2003, n. 193, e' fissato in euro 183,6993 annui lordi"; 
  - (con l'art. 26, comma 2) che "A decorrere dal 1° luglio 2022 al 31 dicembre 2023, il valore del punto parametrale di cui all'articolo 2 del decreto legislativo 30 maggio 2003, n. 193, e' fissato in euro 184,0659 annui lordi"; 
- - (con l'art. 26, comma 3) che "A decorrere dal 1° gennaio 2024, il valore del punto parametrale di cui all'articolo 2 del decreto legislativo 30 maggio 2003, n. 193, e' fissato in euro 195,50 annui lordi".
+ - (con l'art. 26, comma 3) che "A decorrere dal 1° gennaio 2024, il valore del punto parametrale di cui all'articolo 2 del decreto legislativo 30 maggio 2003, n. 193, e' fissato in euro 195,50 annui lordi". 
+                            --------------
+                            AGGIORNAMENTO (14)
+                            
+ Il D.P.R. 13 ottobre 2026, n. 225 ha disposto: 
+ - (con l'art. 2, comma 1) che "A decorrere dal 1° gennaio 2025, il valore del punto parametrale di cui all'articolo 2 del decreto legislativo 30 maggio 2003, n. 193, e' fissato in euro 200,90 annui lordi"; 
+ - (con l'art. 2, comma 2) che "A decorrere dal 1° gennaio 2026, il valore del punto parametrale di cui all'articolo 2 del decreto legislativo 30 maggio 2003, n. 193, e' fissato in euro 205,40 annui lordi"; 
+ - (con l'art. 2, comma 3) che "A decorrere dal 1° gennaio 2027, il valore del punto parametrale di cui all'articolo 2 del decreto legislativo 30 maggio 2003, n. 193, e' fissato in euro 207,51 annui lordi". 
+                            --------------
+                            AGGIORNAMENTO (15)
+                            
+ Il D.P.R. 13 ottobre 2026, n. 225 ha disposto: 
+ - (con l'art. 2, comma 1) che "A decorrere dal 1° gennaio 2025, il valore del punto parametrale di cui all'articolo 2 del decreto legislativo 30 maggio 2003, n. 193, e' fissato in euro 200,90 annui lordi"; 
+ - (con l'art. 2, comma 2) che "A decorrere dal 1° gennaio 2026, il valore del punto parametrale di cui all'articolo 2 del decreto legislativo 30 maggio 2003, n. 193, e' fissato in euro 205,40 annui lordi"; 
+ - (con l'art. 2, comma 3) che "A decorrere dal 1° gennaio 2027, il valore del punto parametrale di cui all'articolo 2 del decreto legislativo 30 maggio 2003, n. 193, e' fissato in euro 207,51 annui lordi".
 
 ## Art. 3. — Effetti del sistema dei parametri stipendiali
 

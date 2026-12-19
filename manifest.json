@@ -2,13 +2,13 @@
   "source": "normattiva-opendata",
   "state": "V",
   "format": "AKN",
-  "built_at": "2026-12-18T09:57:10Z",
+  "built_at": "2026-12-19T09:31:41Z",
   "collections": {
     "Atti di attuazione Regolamenti UE": {
       "collection": "Atti di attuazione Regolamenti UE",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 39,
       "files": {
         "urn:nir:ministero.agricoltura.e.foreste:decreto.ministeriale:1990-02-08;34": {
@@ -12072,7 +12072,7 @@
       "collection": "Codici",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 40,
       "files": {
         "urn:nir:ministero.grazia.e.giustizia:decreto:1989-09-30;334": {
@@ -12691,7 +12691,7 @@
       "collection": "DL decaduti",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 1735,
       "files": {
         "urn:nir:stato:decreto.legge:1951-04-09;207": {
@@ -27107,7 +27107,7 @@
       "collection": "DL e leggi di conversione",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 7451,
       "files": {
         "urn:nir:stato:legge:1895-08-04;470": {
@@ -116130,7 +116130,7 @@
       "collection": "DL proroghe",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 75,
       "files": {
         "urn:nir:stato:decreto.legge:1979-09-24;467": {
@@ -116751,7 +116751,7 @@
       "collection": "DPCM",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 364,
       "files": {
         "urn:nir:stato:decreto.del.presidente.del.consiglio.dei.ministri:1987-04-08;227": {
@@ -119798,8 +119798,8 @@
       "collection": "DPR",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
-      "act_count": 47765,
+      "zip_date": "2026-12-19",
+      "act_count": 47766,
       "files": {
         "urn:nir:ministero.tesoro:decreto.del.presidente.della.repubblica:1997-09-09;336": {
           "path": "DPR/ministero.tesoro-decreto.del.presidente.della.repubblica-1997-09-09-336.md",
@@ -479696,9 +479696,9 @@
           "path": "DPR/stato-decreto.del.presidente.della.repubblica-2007-09-11-171.md",
           "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2007-09-11;171",
           "codice_redazionale": "007G0187",
-          "vigenza_date": "2025-05-03",
+          "vigenza_date": "2026-12-19",
           "articles": 22,
-          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20070911_171/2007-10-18_007G0187_VIGENZA_2025-07-30_V0.xml",
+          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20070911_171/2007-10-18_007G0187_VIGENZA_2026-12-19_V0.xml",
           "warnings": [
             "skipped non-article attachment \"Tabelle\""
           ]
@@ -482229,9 +482229,9 @@
         "urn:nir:stato:decreto.del.presidente.della.repubblica:2018-03-15;39": {
           "path": "DPR/stato-decreto.del.presidente.della.repubblica-2018-03-15-39.md",
           "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2018-03-15;39",
-          "vigenza_date": "2025-05-03",
+          "vigenza_date": "2026-12-19",
           "articles": 36,
-          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20180315_39/2018-05-02_18G00063_VIGENZA_2025-07-30_V0.xml",
+          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20180315_39/2018-05-02_18G00063_VIGENZA_2026-12-19_V0.xml",
           "warnings": [
             "skipped non-article attachment \"Addendum\""
           ]
@@ -482239,9 +482239,9 @@
         "urn:nir:stato:decreto.del.presidente.della.repubblica:2018-03-15;40": {
           "path": "DPR/stato-decreto.del.presidente.della.repubblica-2018-03-15-40.md",
           "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2018-03-15;40",
-          "vigenza_date": "2025-05-03",
+          "vigenza_date": "2026-12-19",
           "articles": 21,
-          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20180315_40/2018-05-02_18G00064_VIGENZA_2025-07-30_V0.xml",
+          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20180315_40/2018-05-02_18G00064_VIGENZA_2026-12-19_V0.xml",
           "warnings": [
             "skipped non-article attachment \"Addendum\""
           ]
@@ -482551,16 +482551,16 @@
         "urn:nir:stato:decreto.del.presidente.della.repubblica:2022-04-20;56": {
           "path": "DPR/stato-decreto.del.presidente.della.repubblica-2022-04-20-56.md",
           "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2022-04-20;56",
-          "vigenza_date": "2025-05-03",
+          "vigenza_date": "2026-12-19",
           "articles": 25,
-          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20220420_56/2022-05-31_22G00065_VIGENZA_2025-07-30_V0.xml"
+          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20220420_56/2022-05-31_22G00065_VIGENZA_2026-12-19_V0.xml"
         },
         "urn:nir:stato:decreto.del.presidente.della.repubblica:2022-04-20;57": {
           "path": "DPR/stato-decreto.del.presidente.della.repubblica-2022-04-20-57.md",
           "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2022-04-20;57",
-          "vigenza_date": "2025-05-03",
+          "vigenza_date": "2026-12-19",
           "articles": 60,
-          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20220420_57/2022-05-31_22G00066_VIGENZA_2025-07-30_V0.xml"
+          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20220420_57/2022-05-31_22G00066_VIGENZA_2026-12-19_V0.xml"
         },
         "urn:nir:stato:decreto.del.presidente.della.repubblica:2022-04-20;69": {
           "path": "DPR/stato-decreto.del.presidente.della.repubblica-2022-04-20-69.md",
@@ -482795,8 +482795,9 @@
         "urn:nir:stato:decreto.del.presidente.della.repubblica:2025-03-24;52": {
           "path": "DPR/stato-decreto.del.presidente.della.repubblica-2025-03-24-52.md",
           "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2025-03-24;52",
+          "vigenza_date": "2026-12-19",
           "articles": 36,
-          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20250324_52/2025-04-18_25G00045_ORIGINALE_V0.xml",
+          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20250324_52/2025-04-18_25G00045_VIGENZA_2026-12-19_V0.xml",
           "warnings": [
             "skipped non-article attachment \"Allegato 1\"",
             "skipped non-article attachment \"Allegato 2\"",
@@ -482810,8 +482811,9 @@
         "urn:nir:stato:decreto.del.presidente.della.repubblica:2025-03-24;53": {
           "path": "DPR/stato-decreto.del.presidente.della.repubblica-2025-03-24-53.md",
           "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2025-03-24;53",
+          "vigenza_date": "2026-12-19",
           "articles": 48,
-          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20250324_53/2025-04-18_25G00046_ORIGINALE_V0.xml",
+          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20250324_53/2025-04-18_25G00046_VIGENZA_2026-12-19_V0.xml",
           "warnings": [
             "skipped non-article attachment \"Allegato 1\"",
             "skipped non-article attachment \"Allegato 2\"",
@@ -482984,6 +482986,12 @@
           "articles": 2,
           "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20260619_155/2026-08-31_26G00171_ORIGINALE_V0.xml"
         },
+        "urn:nir:stato:decreto.del.presidente.della.repubblica:2026-07-16;233": {
+          "path": "DPR/stato-decreto.del.presidente.della.repubblica-2026-07-16-233.md",
+          "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2026-07-16;233",
+          "articles": 9,
+          "zip_entry": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20260716_233/2026-12-17_26G00250_ORIGINALE_V0.xml"
+        },
         "urn:nir:stato:decreto.del.presidente.della.repubblica:2026-08-04;183": {
           "path": "DPR/stato-decreto.del.presidente.della.repubblica-2026-08-04-183.md",
           "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2026-08-04;183",
@@ -483014,7 +483022,7 @@
       "collection": "Decreti Legislativi",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 2942,
       "files": {
         "urn:nir:stato:decreto.legislativo:1947-03-27;1884": {
@@ -497814,9 +497822,9 @@
           "path": "Decreti Legislativi/stato-decreto.legislativo-2003-05-30-193.md",
           "urn": "urn:nir:stato:decreto.legislativo:2003-05-30;193",
           "codice_redazionale": "003G0201",
-          "vigenza_date": "2025-05-03",
+          "vigenza_date": "2026-12-19",
           "articles": 16,
-          "zip_entry": "DECRETO LEGISLATIVO_20030530_193/2003-07-28_003G0201_VIGENZA_2025-06-18_V0.xml",
+          "zip_entry": "DECRETO LEGISLATIVO_20030530_193/2003-07-28_003G0201_VIGENZA_2026-12-19_V0.xml",
           "warnings": [
             "skipped non-article attachment \"Tabelle\""
           ]
@@ -509669,7 +509677,7 @@
       "collection": "Decreti legislativi luogotenenziali",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 1215,
       "files": {
         "urn:nir:stato:decreto.legislativo.luogotenenziale:1942-07-24;1879": {
@@ -519702,7 +519710,7 @@
       "collection": "Leggi contenenti deleghe",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 82,
       "files": {
         "urn:nir:stato:legge:1991-06-13;190": {
@@ -520346,7 +520354,7 @@
       "collection": "Leggi costituzionali",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 50,
       "files": {
         "urn:nir:stato:legge.costituzionale:1947-02-21;1": {
@@ -520681,7 +520689,7 @@
       "collection": "Leggi delega e relativi provvedimenti delegati",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 1172,
       "files": {
         "urn:nir:stato:decreto.legislativo:1988-11-09;478": {
@@ -530723,7 +530731,7 @@
       "collection": "Leggi di delegazione europea",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 32,
       "files": {
         "urn:nir:stato:legge:1989-03-09;86": {
@@ -531094,7 +531102,7 @@
       "collection": "Leggi di ratifica",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 2337,
       "files": {
         "urn:nir:stato:legge:1923-06-24;1473": {
@@ -559311,7 +559319,7 @@
       "collection": "Leggi finanziarie e di bilancio",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 58,
       "files": {
         "urn:nir:stato:legge:1978-12-21;843": {
@@ -560285,7 +560293,7 @@
       "collection": "Regi decreti",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 91346,
       "files": {
         "urn:nir:stato:regio.decreto:1861-03-17;206": {
@@ -1286760,7 +1286768,7 @@
       "collection": "Regi decreti legislativi",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 120,
       "files": {
         "urn:nir:stato:regio.decreto.legislativo:1946-05-10;262": {
@@ -1287668,7 +1287676,7 @@
       "collection": "Regolamenti di delegificazione",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 376,
       "files": {
         "urn:nir:presidenza.repubblica:decreto.del.presidente.della.repubblica:1999-12-01;503": {
@@ -1290757,7 +1290765,7 @@
       "collection": "Regolamenti governativi",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 1944,
       "files": {
         "urn:nir:ministero.tesoro:decreto.del.presidente.della.repubblica:1997-09-09;336": {
@@ -1307891,7 +1307899,7 @@
       "collection": "Regolamenti ministeriali",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 2083,
       "files": {
         "urn:nir:agricoltura.alimentare.foreste.ministero.sovranita:decreto:2023-08-29;233": {
@@ -1325617,7 +1325625,7 @@
       "collection": "Testi Unici",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-18",
+      "zip_date": "2026-12-19",
       "act_count": 257,
       "files": {
         "urn:nir:stato:decreto.del.presidente.della.repubblica:1948-02-05;26": {
