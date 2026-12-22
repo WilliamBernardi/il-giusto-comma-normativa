@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-21",
+  "zip_date": "2026-12-22",
   "entries": {
     "DECRETO LEGISLATIVO_19470327_1884/1948-12-29_047U1884_VIGENZA_2025-06-18_V0.xml": {
       "sha256": "d27aabe4592de387501987e3f17ae35af01f131202f271ded78b971cbeab3bd2",
@@ -14436,8 +14436,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2026-01-09-5.md",
       "urn": "urn:nir:stato:decreto.legislativo:2026-01-09;5"
     },
-    "DECRETO LEGISLATIVO_20260119_10/2026-01-30_26G00022_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "4131c2bb3ca24e2eceef01dc9885d36390029d5440e0504c77e3d8a222ac685d",
+    "DECRETO LEGISLATIVO_20260119_10/2026-01-30_26G00022_VIGENZA_2026-12-22_V0.xml": {
+      "sha256": "dd93e21a3144cc6087afb4c306a5c74de96322b562d3e0cd8b42d702858aed28",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2026-01-19-10.md",
       "urn": "urn:nir:stato:decreto.legislativo:2026-01-19;10"
     },

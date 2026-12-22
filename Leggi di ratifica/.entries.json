@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-21",
+  "zip_date": "2026-12-22",
   "entries": {
     "LEGGE_19230624_1473/1923-07-19_023U1473_VIGENZA_2025-10-14_V0.xml": {
       "sha256": "73cf60896e40529de27cee4419ba7ab848b5b70c6f069fa900f88534a0050a99",
@@ -11491,8 +11491,8 @@
       "out": "Leggi di ratifica/stato-legge-2024-11-18-184.md",
       "urn": "urn:nir:stato:legge:2024-11-18;184"
     },
-    "LEGGE_20250116_2/2025-01-24_25G00008_ORIGINALE_V0.xml": {
-      "sha256": "158d70801b21c74b4a58eb7ae8d01b03e2628561a57b658404f6be1f03635707",
+    "LEGGE_20250116_2/2025-01-24_25G00008_VIGENZA_2026-12-22_V0.xml": {
+      "sha256": "fe82e8260f34b4a5dcccffd814a82ea108b1c523135a3816d6cac3ef8baf8c01",
       "out": "Leggi di ratifica/stato-legge-2025-01-16-2.md",
       "urn": "urn:nir:stato:legge:2025-01-16;2"
     },

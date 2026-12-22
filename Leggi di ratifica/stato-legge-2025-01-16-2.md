@@ -7,8 +7,9 @@ urn: urn:nir:stato:legge:2025-01-16;2
 vigente: true
 source: normattiva-opendata
 collection: Leggi di ratifica
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-11
+zip_date: 2026-12-22
+fetched_at: 2026-12-22
 ---
 
 LEGGE
