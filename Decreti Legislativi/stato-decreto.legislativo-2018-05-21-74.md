@@ -7,39 +7,70 @@ urn: urn:nir:stato:decreto.legislativo:2018-05-21;74
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-12-09
-zip_date: 2026-12-15
-fetched_at: 2026-12-15
+vigenza_date: 2026-12-24
+zip_date: 2026-12-24
+fetched_at: 2026-12-24
 ---
 
 DECRETO LEGISLATIVO
                 21 maggio 2018
                 74
-                Riorganizzazione dell'Agenzia per le erogazioni in agricoltura - AGEA e per il riordino del sistema dei controlli nel settore agroalimentare, in attuazione dell'articolo 15, della legge 28 luglio 2016, n. 154. (18G00099)
+                Riorganizzazione dell'((Agenzia per le erogazioni in agricoltura,
+l'innovazione e la tecnologia)) - ((AGEAIT))
+e per il riordino del sistema dei controlli nel settore agroalimentare, in attuazione dell'articolo 15, della legge 28 luglio 2016, n. 154. (18G00099)
 
 Entrata in vigore del provvedimento: 08/07/2018
 
 Acquisiti i pareri della 9ª Commissione agricoltura del Senato e delle Commissioni parlamentari competenti per i profili finanziari;
 
-## - Titolo I ((RIORDINO DELLE FUNZIONI DEL MINISTERO DELLE POLITICHE AGRICOLE ALIMENTARI E FORESTALI E DELL'AGENZIA PER LE EROGAZIONI IN AGRICOLTURA))
+## - Titolo I RIORDINO DELLE FUNZIONI DEL MINISTERO   DELLE POLITICHE AGRICOLE ALIMENTARI E FORESTALI E   DELL'((AGENZIA PER LE EROGAZIONI IN AGRICOLTURA,   L'INNOVAZIONE E LA TECNOLOGIA))
 
 ## Art. 01. — (Attribuzione di funzioni al Ministero delle politiche agricole alimentari e forestali)
 
 COMMA ABROGATO DAL D.L. 22 GIUGNO 2023, N. 75, CONVERTITO CON MODIFICAZIONI DALLA L. 10 AGOSTO 2023, N. 112.
 
-Nell'ambito delle funzioni di cui al presente articolo, ((AGEA)) assume il ruolo di stazione appaltante con riferimento alla procedura ad evidenza pubblica di cui all'articolo 1, comma 6-bis, del decreto-legge 5 maggio 2015, n. 51, convertito, con modificazioni, dalla legge 2 luglio 2015, n. 91 e all'esecuzione dei relativi accordi quadro.
+Nell'ambito delle funzioni di cui al presente articolo, ((AGEAIT)) assume il ruolo di stazione appaltante con riferimento alla procedura ad evidenza pubblica di cui all'articolo 1, comma 6-bis, del decreto-legge 5 maggio 2015, n. 51, convertito, con modificazioni, dalla legge 2 luglio 2015, n. 91 e all'esecuzione dei relativi accordi quadro.
 
-Al Ministero sono attribuite le seguenti funzioni: 
- ((a) indirizzo, coordinamento e monitoraggio del SIAN di cui all'articolo 15. Ad AGEA sono attribuiti i compiti di organizzazione, governo e sviluppo del SIAN, fatti salvi gli ambiti di competenza del Ministero, come individuati in un decreto del Ministro dell'agricoltura, della sovranita' alimentare e delle foreste, da adottare entro sessanta giorni dalla data di entrata in vigore della presente disposizione)); 
- b) definizione del modello organizzativo e delle regole tecniche per l'interscambio e il tempestivo aggiornamento dei dati tra il SIAN e i sistemi informativi degli organismi pagatori, delle regioni e delle Province autonome di Trento e di Bolzano, con le procedure di cui all'articolo 9, comma 4; 
- c) LETTERA ABROGATA DAL D.L. 22 GIUGNO 2023, N. 75, CONVERTITO CON MODIFICAZIONI DALLA L. 10 AGOSTO 2023, N. 112; 
- d) LETTERA ABROGATA DAL D.L. 22 GIUGNO 2023, N. 75, CONVERTITO CON MODIFICAZIONI DALLA L. 10 AGOSTO 2023, N. 112.
+3.
+                        
+                            
+                                Al Ministero sono attribuite le seguenti funzioni: 
+ 
+                            
+                            
+                                a)
+                                
+                                    indirizzo, coordinamento e monitoraggio del SIAN di cui all'articolo 15. Ad ((AGEAIT)) sono attribuiti i compiti di organizzazione, governo e sviluppo del SIAN, fatti salvi gli ambiti di competenza del Ministero, come individuati in un decreto del Ministro dell'agricoltura, della sovranita' alimentare e delle foreste, da adottare entro sessanta giorni dalla data di entrata in vigore della presente disposizione; 
 
-Con decreto del Presidente del Consiglio dei ministri, adottato su proposta del Ministro delle politiche agricole alimentari e forestali, di concerto con il Ministro dell'economia e delle finanze e il Ministro per la pubblica amministrazione, si provvede alla puntuale individuazione delle risorse umane, strumentali e finanziarie da trasferire in attuazione di quanto previsto al comma 3, lettera a), nonche' alla disciplina per il trasferimento delle medesime risorse e alla conseguente rideterminazione della dotazione organica del Ministero delle politiche agricole alimentari e forestali e di AGEA, fermo restando che le eventuali successive modifiche della dotazione organica delle predette amministrazioni avvengono secondo le modalita' previste dai rispettivi ordinamenti.
+                                
+                            
+                            
+                                b)
+                                
+                                    definizione del modello organizzativo e delle regole tecniche per l'interscambio e il tempestivo aggiornamento dei dati tra il SIAN e i sistemi informativi degli organismi pagatori, delle regioni e delle Province autonome di Trento e di Bolzano, con le procedure di cui all'articolo 9, comma 4; 
 
-## Art. 1. — Riordino dell'Agenzia per le erogazioni in agricoltura
+                                
+                            
+                            
+                                c)
+                                
+                                    LETTERA ABROGATA DAL D.L. 22 GIUGNO 2023, N. 75, CONVERTITO CON MODIFICAZIONI DALLA L. 10 AGOSTO 2023, N. 112; 
 
-L'Agenzia per le erogazioni in agricoltura (AGEA), di seguito denominata Agenzia, e' ente di diritto pubblico non economico, sottoposto alla vigilanza del Ministero delle politiche agricole alimentari e forestali, di seguito denominato Ministero.
+                                
+                            
+                            
+                                d)
+                                
+                                    LETTERA ABROGATA DAL D.L. 22 GIUGNO 2023, N. 75, CONVERTITO CON MODIFICAZIONI DALLA L. 10 AGOSTO 2023, N. 112.
+
+Con decreto del Presidente del Consiglio dei ministri, adottato su proposta del Ministro delle politiche agricole alimentari e forestali, di concerto con il Ministro dell'economia e delle finanze e il Ministro per la pubblica amministrazione, si provvede alla puntuale individuazione delle risorse umane, strumentali e finanziarie da trasferire in attuazione di quanto previsto al comma 3, lettera a), nonche' alla disciplina per il trasferimento delle medesime risorse e alla conseguente rideterminazione della dotazione organica del Ministero delle politiche agricole alimentari e forestali e di ((AGEAIT)), fermo restando che le eventuali successive modifiche della dotazione organica delle predette amministrazioni avvengono secondo le modalita' previste dai rispettivi ordinamenti.
+
+## Art. 1.
+
+Riordino dell'((Agenzia per le erogazioni in agricoltura, l'innovazione e la tecnologia))
+
+L'((Agenzia per le erogazioni in agricoltura, l'innovazione e la tecnologia))
+                                (( (AGEAIT) )), di seguito denominata Agenzia, e' ente di diritto pubblico non economico, sottoposto alla vigilanza del Ministero delle politiche agricole alimentari e forestali, di seguito denominato Ministero.
 
 L'Agenzia e' dotata di autonomia statutaria, regolamentare, organizzativa, amministrativa, finanziaria e contabile e opera sulla base di principi di trasparenza, economicita' ed efficienza nell'erogazione dei servizi e nel sistema dei pagamenti.
 
@@ -53,14 +84,18 @@ L'Agenzia e' sottoposta al controllo della Corte dei conti ai sensi dell'articol
 
 L'Agenzia puo' avvalersi del patrocinio dell'Avvocatura dello Stato, ai sensi dell'articolo 43 del regio decreto 30 ottobre 1933, n. 1611.
 
-## Art. 2. — Funzioni dell'Agenzia per le erogazioni in agricoltura
+## Art. 2.
+
+Funzioni dell'((Agenzia per le erogazioni in agricoltura, l'innovazione e la tecnologia))
 
 L'Agenzia svolge le funzioni di organismo pagatore nazionale, cosi' come individuate all'articolo 4, per l'erogazione di aiuti, contributi e premi comunitari previsti dalla normativa nazionale, regionale e dell'Unione europea e finanziati dai Fondi agricoli comunitari, non attribuite ad altri organismi pagatori riconosciuti ai sensi dell'articolo 7, paragrafo 2, del regolamento (UE) n. 1306/2013 del Parlamento europeo e del Consiglio, del 17 dicembre 2013.
 
 L'Agenzia svolge le funzioni di organismo di coordinamento, individuate all'articolo 3, ai sensi dell'articolo 7, paragrafo 4, del regolamento (UE) n. 1306/2013.
 
-L'Agenzia assicura altresi', nell'esercizio delle sue funzioni di organismo pagatore, il rispetto dei criteri di riconoscimento previsti dall'allegato I del regolamento delegato (UE) n. 907/2014 della Commissione dell'11 marzo 2014 per quanto riguarda la ripartizione dei poteri e delle responsabilita' a tutti i livelli operativi. A tal fine l'Agenzia garantisce che nessun funzionario ha contemporaneamente piu' incarichi in materia di autorizzazione, pagamento o contabilizzazione delle somme imputate al Fondo europeo agricolo di garanzia (FEAGA) o al Fondo europeo agricolo per lo sviluppo rurale (FEASR) e che nessun funzionario svolge uno dei compiti predetti senza la supervisione di un secondo funzionario. Il bilancio dell'Agenzia contiene due distinte rubriche, una per l'organismo di coordinamento ed una per l'organismo pagatore, che costituiscono distinti centri di responsabilita' amministrativa e di costo. 
- 4.((COMMA ABROGATO DAL D.LGS. 4 OTTOBRE 2019, N. 116)). 
+L'Agenzia assicura altresi', nell'esercizio delle sue funzioni di organismo pagatore, il rispetto dei criteri di riconoscimento previsti dall'allegato I del regolamento delegato (UE) n. 907/2014 della Commissione dell'11 marzo 2014 per quanto riguarda la ripartizione dei poteri e delle responsabilita' a tutti i livelli operativi. A tal fine l'Agenzia garantisce che nessun funzionario ha contemporaneamente piu' incarichi in materia di autorizzazione, pagamento o contabilizzazione delle somme imputate al Fondo europeo agricolo di garanzia (FEAGA) o al Fondo europeo agricolo per lo sviluppo rurale (FEASR) e che nessun funzionario svolge uno dei compiti predetti senza la supervisione di un secondo funzionario. Il bilancio dell'Agenzia contiene due distinte rubriche, una per l'organismo di coordinamento ed una per l'organismo pagatore, che costituiscono distinti centri di responsabilita' amministrativa e di costo.
+
+((L'Agenzia svolge le funzioni di promozione dell'innovazione tecnologica nell'agricoltura e nella pesca, anche attraverso l'elaborazione e la valorizzazione del patrimonio informativo del Sistema informativo agricolo nazionale (SIAN) e del sistema dei controlli agroalimentari)). 
+ 4.COMMA ABROGATO DAL D.LGS. 4 OTTOBRE 2019, N. 116. 
  5. L'Agenzia prosegue la gestione di tutti i rapporti attivi e passivi gia' afferenti all'AIMA, soppressa con decreto legislativo 27 maggio 1999, n. 165.
 
 ## Art. 3. — Funzioni dell'organismo di coordinamento
@@ -408,21 +443,15 @@ Il SIAN e' il sistema informativo nazionale unico per la gestione dei servizi es
 
 Al fine di raggiungere una maggiore semplificazione amministrativa e una ottimizzazione nell'utilizzo delle risorse finanziarie il Ministro con propri decreti, sentita la Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e di Bolzano, puo' individuare ulteriori servizi, da realizzare nel SIAN ai sensi del comma 1.
 
-((
-
 L'Agenzia, in qualita' di organismo di coordinamento, svolge le funzioni di organizzazione, gestione e sviluppo del SIAN per i compiti previsti all'articolo 3, comma 5, lettere a), b), c), d), ed e).
 
-))
-
-((COMMA ABROGATO DAL D.LGS. 4 OTTOBRE 2019, N. 116)).
+COMMA ABROGATO DAL D.LGS. 4 OTTOBRE 2019, N. 116.
 
 Per l'esercizio delle funzioni e dei compiti di cui al presente decreto, ivi compresi i controlli preventivi integrati effettuati mediante telerilevamento previsti dalla normativa dell'Unione europea, l'Agenzia e gli altri organismi pagatori riconosciuti si avvalgono dei servizi del SIAN.
 
-Nell'ambito dei compiti di cui ((all'articolo 01, comma 3, lettera a),)), ((il Ministero)) assicura che i servizi del SIAN siano a disposizione degli utenti e, sulla base di apposite convenzioni, delle pubbliche amministrazioni interessate, incluse le regioni e gli altri enti territoriali.
+Nell'ambito dei compiti di cui all'articolo 01, comma 3, lettera a), il Ministero assicura che i servizi del SIAN siano a disposizione degli utenti e, sulla base di apposite convenzioni, delle pubbliche amministrazioni interessate, incluse le regioni e gli altri enti territoriali.
 
-((
-
-Fermo restando quanto previsto al comma 6, il Ministero, l'AGEA, le regioni, le Province autonome di Trento e di Bolzano e gli organismi pagatori sono rispettivamente titolari, ai sensi del decreto legislativo 7 marzo 2005, n. 82, dei dati e documenti dagli stessi formati e caricati a qualsiasi titolo sul SIAN nell'esercizio delle proprie funzioni.
+Fermo restando quanto previsto al comma 6, il Ministero, l'((AGEAIT)), le regioni, le Province autonome di Trento e di Bolzano e gli organismi pagatori sono rispettivamente titolari, ai sensi del decreto legislativo 7 marzo 2005, n. 82, dei dati e documenti dagli stessi formati e caricati a qualsiasi titolo sul SIAN nell'esercizio delle proprie funzioni.
 
 6-ter.
                         
@@ -433,7 +462,7 @@ Fermo restando quanto previsto al comma 6, il Ministero, l'AGEA, le regioni, le 
                             
                                 a)
                                 
-                                    i fornitori e gli eventuali terzi aventi causa rendono disponibili in via esclusiva al Ministero, ad AGEA, alle regioni, alle Province autonome di Trento e di Bolzano e agli organismi pagatori i dati raccolti o formati nel loro interesse o su loro incarico, che contribuiscano a qualsiasi titolo all'implementazione del SIAN; 
+                                    i fornitori e gli eventuali terzi aventi causa rendono disponibili in via esclusiva al Ministero, ad ((AGEAIT)), alle regioni, alle Province autonome di Trento e di Bolzano e agli organismi pagatori i dati raccolti o formati nel loro interesse o su loro incarico, che contribuiscano a qualsiasi titolo all'implementazione del SIAN; 
 
                                 
                             
@@ -442,16 +471,14 @@ Fermo restando quanto previsto al comma 6, il Ministero, l'AGEA, le regioni, le 
                                 
                                     e' fatto divieto ai terzi fornitori di servizi ed eventuali terzi aventi causa dai soggetti di cui al comma 6-bis di divulgare o, comunque, utilizzare, per qualsiasi finalita', i dati presenti nel SIAN ai quali essi abbiano accesso nello svolgimento delle proprie funzioni.
 
-Resta salva la possibilita' per AGEA, le regioni, le Province autonome di Trento e di Bolzano e gli organismi pagatori di accedere al SIAN e di operare e sviluppare lo stesso al fine di esercitare le funzioni agli stessi attribuite. E' fatta comunque salva in ogni caso la possibilita' per i CAA di utilizzare i dati presenti nel SIAN ai quali abbiano accesso su mandato delle imprese agricole, per lo svolgimento delle attivita' di assistenza alle medesime imprese.
-
-))
+Resta salva la possibilita' per ((AGEAIT)), le regioni, le Province autonome di Trento e di Bolzano e gli organismi pagatori di accedere al SIAN e di operare e sviluppare lo stesso al fine di esercitare le funzioni agli stessi attribuite. E' fatta comunque salva in ogni caso la possibilita' per i CAA di utilizzare i dati presenti nel SIAN ai quali abbiano accesso su mandato delle imprese agricole, per lo svolgimento delle attivita' di assistenza alle medesime imprese.
 
 ## Art. 15-bis. — (Trasformazione della societa' SIN S.p.a.)
 
 1.
                         
                             
-                                La SIN - Sistema Informativo Nazionale per lo sviluppo dell'Agricoltura - S.p.a., costituita ai sensi dell'articolo 14, comma 10-bis, del decreto legislativo 29 marzo 2004, n. 99, previa adozione dei necessari provvedimenti e delle modifiche statutarie che ne permettano la qualificazione quale societa' in house del Ministero e di AGEA, puo' svolgere le seguenti attivita': 
+                                La SIN - Sistema Informativo Nazionale per lo sviluppo dell'Agricoltura - S.p.a., costituita ai sensi dell'articolo 14, comma 10-bis, del decreto legislativo 29 marzo 2004, n. 99, previa adozione dei necessari provvedimenti e delle modifiche statutarie che ne permettano la qualificazione quale societa' in house del Ministero e di ((AGEAIT)), puo' svolgere le seguenti attivita': 
  
                             
                             
@@ -478,15 +505,14 @@ Resta salva la possibilita' per AGEA, le regioni, le Province autonome di Trento
                             
                                 d)
                                 
-                                    supporto tecnico e amministrativo, al Ministero e ad AGEA, nel governo e sviluppo del SIAN, anche in coordinamento con i CAA; 
+                                    supporto tecnico e amministrativo, al Ministero e ad ((AGEAIT)), nel governo e sviluppo del SIAN, anche in coordinamento con i CAA; 
 
                                 
                             
                             
                                 e)
                                 
-                                    
-                                        ((LETTERA ABROGATA DAL D.L. 22 GIUGNO 2023, N. 75, CONVERTITO CON MODIFICAZIONI DALLA L. 10 AGOSTO 2023, N. 112)); 
+                                    LETTERA ABROGATA DAL D.L. 22 GIUGNO 2023, N. 75, CONVERTITO CON MODIFICAZIONI DALLA L. 10 AGOSTO 2023, N. 112; 
 
                                 
                             
@@ -497,7 +523,7 @@ Resta salva la possibilita' per AGEA, le regioni, le Province autonome di Trento
 
 Lo svolgimento delle attivita' di cui al comma 1 puo' essere in ogni caso effettuato solo una volta espletata da parte di Consip S.p.a. la procedura ad evidenza pubblica di cui all'articolo 1, comma 6-bis, del decreto-legge 5 maggio 2015, n. 51, convertito, con modificazioni, dalla legge 2 luglio 2015, n. 91, e sottoscritti i relativi accordi quadro.
 
-Al fine di quanto previsto dai commi 1 e 2, le azioni di SIN S.p.a. detenute da AGEA sono trasferite da quest'ultima al Ministero a titolo gratuito al termine della procedura di cui al comma 2.
+Al fine di quanto previsto dai commi 1 e 2, le azioni di SIN S.p.a. detenute da ((AGEAIT)) sono trasferite da quest'ultima al Ministero a titolo gratuito al termine della procedura di cui al comma 2.
 
 ## - Titolo II ((TITOLO SOPPRESSO DAL D.L. 22 GIUGNO 2023, N. 75, CONVERTITO CON MODIFICAZIONI DALLA L. 10 AGOSTO 2023, N. 112))
 

@@ -2,13 +2,13 @@
   "source": "normattiva-opendata",
   "state": "V",
   "format": "AKN",
-  "built_at": "2026-12-22T10:38:45Z",
+  "built_at": "2026-12-24T10:48:47Z",
   "collections": {
     "Atti di attuazione Regolamenti UE": {
       "collection": "Atti di attuazione Regolamenti UE",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 39,
       "files": {
         "urn:nir:ministero.agricoltura.e.foreste:decreto.ministeriale:1990-02-08;34": {
@@ -12691,7 +12691,7 @@
       "collection": "DL decaduti",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 1735,
       "files": {
         "urn:nir:stato:decreto.legge:1951-04-09;207": {
@@ -27107,8 +27107,8 @@
       "collection": "DL e leggi di conversione",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
-      "act_count": 7451,
+      "zip_date": "2026-12-24",
+      "act_count": 7453,
       "files": {
         "urn:nir:stato:legge:1895-08-04;470": {
           "path": "DL e leggi di conversione/stato-legge-1895-08-04-470.md",
@@ -116123,6 +116123,24 @@
           "warnings": [
             "skipped non-article attachment \"Allegato\""
           ]
+        },
+        "urn:nir:stato:legge:2026-12-18;234": {
+          "path": "DL e leggi di conversione/stato-legge-2026-12-18-234.md",
+          "urn": "urn:nir:stato:legge:2026-12-18;234",
+          "articles": 1,
+          "zip_entry": "LEGGE_20261218_234/2026-12-21_26G00252_ORIGINALE_V0.xml",
+          "warnings": [
+            "skipped non-article attachment \"Allegato\""
+          ]
+        },
+        "urn:nir:stato:legge:2026-12-21;235": {
+          "path": "DL e leggi di conversione/stato-legge-2026-12-21-235.md",
+          "urn": "urn:nir:stato:legge:2026-12-21;235",
+          "articles": 1,
+          "zip_entry": "LEGGE_20261221_235/2026-12-21_26G00253_ORIGINALE_V0.xml",
+          "warnings": [
+            "skipped non-article attachment \"Allegato\""
+          ]
         }
       }
     },
@@ -116130,7 +116148,7 @@
       "collection": "DL proroghe",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 75,
       "files": {
         "urn:nir:stato:decreto.legge:1979-09-24;467": {
@@ -116751,7 +116769,7 @@
       "collection": "DPCM",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 364,
       "files": {
         "urn:nir:stato:decreto.del.presidente.del.consiglio.dei.ministri:1987-04-08;227": {
@@ -119798,7 +119816,7 @@
       "collection": "DPR",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 47766,
       "files": {
         "urn:nir:ministero.tesoro:decreto.del.presidente.della.repubblica:1997-09-09;336": {
@@ -483022,7 +483040,7 @@
       "collection": "Decreti Legislativi",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 2942,
       "files": {
         "urn:nir:stato:decreto.legislativo:1947-03-27;1884": {
@@ -498641,9 +498659,9 @@
           "path": "Decreti Legislativi/stato-decreto.legislativo-2004-03-29-99.md",
           "urn": "urn:nir:stato:decreto.legislativo:2004-03-29;99",
           "codice_redazionale": "004G0131",
-          "vigenza_date": "2021-07-31",
+          "vigenza_date": "2026-12-24",
           "articles": 18,
-          "zip_entry": "DECRETO LEGISLATIVO_20040329_99/2004-04-22_004G0131_VIGENZA_2025-06-18_V0.xml"
+          "zip_entry": "DECRETO LEGISLATIVO_20040329_99/2004-04-22_004G0131_VIGENZA_2026-12-24_V0.xml"
         },
         "urn:nir:stato:decreto.legislativo:2004-04-01;111": {
           "path": "Decreti Legislativi/stato-decreto.legislativo-2004-04-01-111.md",
@@ -499073,9 +499091,9 @@
           "path": "Decreti Legislativi/stato-decreto.legislativo-2005-03-07-82.md",
           "urn": "urn:nir:stato:decreto.legislativo:2005-03-07;82",
           "codice_redazionale": "005G0104",
-          "vigenza_date": "2026-11-06",
+          "vigenza_date": "2026-12-24",
           "articles": 123,
-          "zip_entry": "DECRETO LEGISLATIVO_20050307_82/2005-05-16_005G0104_VIGENZA_2026-11-11_V0.xml"
+          "zip_entry": "DECRETO LEGISLATIVO_20050307_82/2005-05-16_005G0104_VIGENZA_2026-12-24_V0.xml"
         },
         "urn:nir:stato:decreto.legislativo:2005-03-08;52": {
           "path": "Decreti Legislativi/stato-decreto.legislativo-2005-03-08-52.md",
@@ -501487,9 +501505,9 @@
           "path": "Decreti Legislativi/stato-decreto.legislativo-2008-04-09-81.md",
           "urn": "urn:nir:stato:decreto.legislativo:2008-04-09;81",
           "codice_redazionale": "008G0104",
-          "vigenza_date": "2026-12-02",
+          "vigenza_date": "2026-12-24",
           "articles": 321,
-          "zip_entry": "DECRETO LEGISLATIVO_20080409_81/2008-04-30_008G0104_VIGENZA_2026-12-02_V0.xml",
+          "zip_entry": "DECRETO LEGISLATIVO_20080409_81/2008-04-30_008G0104_VIGENZA_2026-12-24_V0.xml",
           "warnings": [
             "skipped non-article attachment \"Allegato I\"",
             "skipped non-article attachment \"Allegato I bis\"",
@@ -503921,9 +503939,9 @@
           "path": "Decreti Legislativi/stato-decreto.legislativo-2012-08-14-150.md",
           "urn": "urn:nir:stato:decreto.legislativo:2012-08-14;150",
           "codice_redazionale": "012G0171",
-          "vigenza_date": "2025-12-18",
+          "vigenza_date": "2026-12-24",
           "articles": 27,
-          "zip_entry": "DECRETO LEGISLATIVO_20120814_150/2012-08-30_012G0171_VIGENZA_2026-02-13_V0.xml",
+          "zip_entry": "DECRETO LEGISLATIVO_20120814_150/2012-08-30_012G0171_VIGENZA_2026-12-24_V0.xml",
           "warnings": [
             "skipped non-article attachment \"Allegato I\"",
             "skipped non-article attachment \"Allegato II\"",
@@ -506653,9 +506671,9 @@
         "urn:nir:stato:decreto.legislativo:2018-05-11;52": {
           "path": "Decreti Legislativi/stato-decreto.legislativo-2018-05-11-52.md",
           "urn": "urn:nir:stato:decreto.legislativo:2018-05-11;52",
-          "vigenza_date": "2026-05-29",
+          "vigenza_date": "2026-12-24",
           "articles": 15,
-          "zip_entry": "DECRETO LEGISLATIVO_20180511_52/2018-05-25_18G00076_VIGENZA_2026-06-05_V0.xml"
+          "zip_entry": "DECRETO LEGISLATIVO_20180511_52/2018-05-25_18G00076_VIGENZA_2026-12-24_V0.xml"
         },
         "urn:nir:stato:decreto.legislativo:2018-05-11;63": {
           "path": "Decreti Legislativi/stato-decreto.legislativo-2018-05-11-63.md",
@@ -506741,9 +506759,9 @@
         "urn:nir:stato:decreto.legislativo:2018-05-21;74": {
           "path": "Decreti Legislativi/stato-decreto.legislativo-2018-05-21-74.md",
           "urn": "urn:nir:stato:decreto.legislativo:2018-05-21;74",
-          "vigenza_date": "2026-12-09",
+          "vigenza_date": "2026-12-24",
           "articles": 24,
-          "zip_entry": "DECRETO LEGISLATIVO_20180521_74/2018-06-23_18G00099_VIGENZA_2026-12-15_V0.xml"
+          "zip_entry": "DECRETO LEGISLATIVO_20180521_74/2018-06-23_18G00099_VIGENZA_2026-12-24_V0.xml"
         },
         "urn:nir:stato:decreto.legislativo:2018-05-21;75": {
           "path": "Decreti Legislativi/stato-decreto.legislativo-2018-05-21-75.md",
@@ -507856,9 +507874,9 @@
         "urn:nir:stato:decreto.legislativo:2021-11-08;198": {
           "path": "Decreti Legislativi/stato-decreto.legislativo-2021-11-08-198.md",
           "urn": "urn:nir:stato:decreto.legislativo:2021-11-08;198",
-          "vigenza_date": "2024-07-14",
-          "articles": 14,
-          "zip_entry": "DECRETO LEGISLATIVO_20211108_198/2021-11-30_21G00202_VIGENZA_2025-06-18_V0.xml"
+          "vigenza_date": "2026-12-24",
+          "articles": 15,
+          "zip_entry": "DECRETO LEGISLATIVO_20211108_198/2021-11-30_21G00202_VIGENZA_2026-12-24_V0.xml"
         },
         "urn:nir:stato:decreto.legislativo:2021-11-08;199": {
           "path": "Decreti Legislativi/stato-decreto.legislativo-2021-11-08-199.md",
@@ -508289,9 +508307,9 @@
         "urn:nir:stato:decreto.legislativo:2023-03-17;42": {
           "path": "Decreti Legislativi/stato-decreto.legislativo-2023-03-17-42.md",
           "urn": "urn:nir:stato:decreto.legislativo:2023-03-17;42",
-          "vigenza_date": "2026-05-29",
+          "vigenza_date": "2026-12-24",
           "articles": 37,
-          "zip_entry": "DECRETO LEGISLATIVO_20230317_42/2023-04-21_23G00050_VIGENZA_2026-06-05_V0.xml"
+          "zip_entry": "DECRETO LEGISLATIVO_20230317_42/2023-04-21_23G00050_VIGENZA_2026-12-24_V0.xml"
         },
         "urn:nir:stato:decreto.legislativo:2023-03-31;36": {
           "path": "Decreti Legislativi/stato-decreto.legislativo-2023-03-31-36.md",
@@ -508412,8 +508430,9 @@
         "urn:nir:stato:decreto.legislativo:2023-10-06;148": {
           "path": "Decreti Legislativi/stato-decreto.legislativo-2023-10-06-148.md",
           "urn": "urn:nir:stato:decreto.legislativo:2023-10-06;148",
+          "vigenza_date": "2026-12-24",
           "articles": 32,
-          "zip_entry": "DECRETO LEGISLATIVO_20231006_148/2023-10-30_23G00159_ORIGINALE_V0.xml",
+          "zip_entry": "DECRETO LEGISLATIVO_20231006_148/2023-10-30_23G00159_VIGENZA_2026-12-24_V0.xml",
           "warnings": [
             "skipped non-article attachment \"Allegato I\"",
             "skipped non-article attachment \"Allegato II\"",
@@ -509677,7 +509696,7 @@
       "collection": "Decreti legislativi luogotenenziali",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 1215,
       "files": {
         "urn:nir:stato:decreto.legislativo.luogotenenziale:1942-07-24;1879": {
@@ -514625,9 +514644,9 @@
           "path": "Decreti legislativi luogotenenziali/stato-decreto.legislativo.luogotenenziale-1945-07-27-475.md",
           "urn": "urn:nir:stato:decreto.legislativo.luogotenenziale:1945-07-27;475",
           "codice_redazionale": "045U0475",
-          "vigenza_date": "2009-12-14",
-          "articles": 5,
-          "zip_entry": "DECRETO LEGISLATIVO LUOGOTENENZIALE_19450727_475/1945-08-30_045U0475_VIGENZA_2025-06-11_V0.xml"
+          "vigenza_date": "2026-12-24",
+          "articles": 6,
+          "zip_entry": "DECRETO LEGISLATIVO LUOGOTENENZIALE_19450727_475/1945-08-30_045U0475_VIGENZA_2026-12-24_V0.xml"
         },
         "urn:nir:stato:decreto.legislativo.luogotenenziale:1945-07-30;415": {
           "path": "Decreti legislativi luogotenenziali/stato-decreto.legislativo.luogotenenziale-1945-07-30-415.md",
@@ -519710,7 +519729,7 @@
       "collection": "Leggi contenenti deleghe",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 82,
       "files": {
         "urn:nir:stato:legge:1991-06-13;190": {
@@ -520354,7 +520373,7 @@
       "collection": "Leggi costituzionali",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 50,
       "files": {
         "urn:nir:stato:legge.costituzionale:1947-02-21;1": {
@@ -520689,7 +520708,7 @@
       "collection": "Leggi delega e relativi provvedimenti delegati",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 1172,
       "files": {
         "urn:nir:stato:decreto.legislativo:1988-11-09;478": {
@@ -523783,9 +523802,9 @@
           "path": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2008-04-09-81.md",
           "urn": "urn:nir:stato:decreto.legislativo:2008-04-09;81",
           "codice_redazionale": "008G0104",
-          "vigenza_date": "2026-12-02",
+          "vigenza_date": "2026-12-24",
           "articles": 321,
-          "zip_entry": "DECRETO LEGISLATIVO_20080409_81/2008-04-30_008G0104_VIGENZA_2026-12-02_V0.xml",
+          "zip_entry": "DECRETO LEGISLATIVO_20080409_81/2008-04-30_008G0104_VIGENZA_2026-12-24_V0.xml",
           "warnings": [
             "skipped non-article attachment \"Allegato I\"",
             "skipped non-article attachment \"Allegato I bis\"",
@@ -526751,9 +526770,9 @@
         "urn:nir:stato:decreto.legislativo:2021-11-08;198": {
           "path": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2021-11-08-198.md",
           "urn": "urn:nir:stato:decreto.legislativo:2021-11-08;198",
-          "vigenza_date": "2024-07-14",
-          "articles": 14,
-          "zip_entry": "DECRETO LEGISLATIVO_20211108_198/2021-11-30_21G00202_VIGENZA_2025-10-10_V0.xml"
+          "vigenza_date": "2026-12-24",
+          "articles": 15,
+          "zip_entry": "DECRETO LEGISLATIVO_20211108_198/2021-11-30_21G00202_VIGENZA_2026-12-24_V0.xml"
         },
         "urn:nir:stato:decreto.legislativo:2021-11-08;199": {
           "path": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2021-11-08-199.md",
@@ -527106,9 +527125,9 @@
         "urn:nir:stato:decreto.legislativo:2023-03-17;42": {
           "path": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2023-03-17-42.md",
           "urn": "urn:nir:stato:decreto.legislativo:2023-03-17;42",
-          "vigenza_date": "2026-05-29",
+          "vigenza_date": "2026-12-24",
           "articles": 37,
-          "zip_entry": "DECRETO LEGISLATIVO_20230317_42/2023-04-21_23G00050_VIGENZA_2026-06-05_V0.xml"
+          "zip_entry": "DECRETO LEGISLATIVO_20230317_42/2023-04-21_23G00050_VIGENZA_2026-12-24_V0.xml"
         },
         "urn:nir:stato:decreto.legislativo:2023-03-31;36": {
           "path": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2023-03-31-36.md",
@@ -527178,8 +527197,9 @@
         "urn:nir:stato:decreto.legislativo:2023-10-06;148": {
           "path": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2023-10-06-148.md",
           "urn": "urn:nir:stato:decreto.legislativo:2023-10-06;148",
+          "vigenza_date": "2026-12-24",
           "articles": 32,
-          "zip_entry": "DECRETO LEGISLATIVO_20231006_148/2023-10-30_23G00159_ORIGINALE_V0.xml",
+          "zip_entry": "DECRETO LEGISLATIVO_20231006_148/2023-10-30_23G00159_VIGENZA_2026-12-24_V0.xml",
           "warnings": [
             "skipped non-article attachment \"Allegato I\"",
             "skipped non-article attachment \"Allegato II\"",
@@ -530731,7 +530751,7 @@
       "collection": "Leggi di delegazione europea",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 32,
       "files": {
         "urn:nir:stato:legge:1989-03-09;86": {
@@ -531102,7 +531122,7 @@
       "collection": "Leggi di ratifica",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 2337,
       "files": {
         "urn:nir:stato:legge:1923-06-24;1473": {
@@ -559321,7 +559341,7 @@
       "collection": "Leggi finanziarie e di bilancio",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 58,
       "files": {
         "urn:nir:stato:legge:1978-12-21;843": {
@@ -560100,9 +560120,9 @@
         "urn:nir:stato:legge:2017-12-27;205": {
           "path": "Leggi finanziarie e di bilancio/stato-legge-2017-12-27-205.md",
           "urn": "urn:nir:stato:legge:2017-12-27;205",
-          "vigenza_date": "2026-11-12",
+          "vigenza_date": "2026-12-24",
           "articles": 19,
-          "zip_entry": "LEGGE_20171227_205/2017-12-29_17G00222_VIGENZA_2026-11-17_V0.xml",
+          "zip_entry": "LEGGE_20171227_205/2017-12-29_17G00222_VIGENZA_2026-12-24_V0.xml",
           "warnings": [
             "skipped non-article attachment \"Allegato 1\"",
             "skipped non-article attachment \"Allegato A\"",
@@ -560178,9 +560198,9 @@
         "urn:nir:stato:legge:2021-12-30;234": {
           "path": "Leggi finanziarie e di bilancio/stato-legge-2021-12-30-234.md",
           "urn": "urn:nir:stato:legge:2021-12-30;234",
-          "vigenza_date": "2026-11-28",
+          "vigenza_date": "2026-12-24",
           "articles": 22,
-          "zip_entry": "LEGGE_20211230_234/2021-12-31_21G00256_VIGENZA_2026-12-08_V0.xml",
+          "zip_entry": "LEGGE_20211230_234/2021-12-31_21G00256_VIGENZA_2026-12-24_V0.xml",
           "warnings": [
             "skipped non-article attachment \"Allegati-Allegato 1\"",
             "skipped non-article attachment \"Allegati-Allegato 2\"",
@@ -560213,9 +560233,9 @@
         "urn:nir:stato:legge:2022-12-29;197": {
           "path": "Leggi finanziarie e di bilancio/stato-legge-2022-12-29-197.md",
           "urn": "urn:nir:stato:legge:2022-12-29;197",
-          "vigenza_date": "2026-12-02",
+          "vigenza_date": "2026-12-24",
           "articles": 21,
-          "zip_entry": "LEGGE_20221229_197/2022-12-29_22G00211_VIGENZA_2026-12-17_V0.xml",
+          "zip_entry": "LEGGE_20221229_197/2022-12-29_22G00211_VIGENZA_2026-12-24_V0.xml",
           "warnings": [
             "skipped non-article attachment \"Allegato 1\"",
             "skipped non-article attachment \"Allegato 2\"",
@@ -560295,7 +560315,7 @@
       "collection": "Regi decreti",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 91346,
       "files": {
         "urn:nir:stato:regio.decreto:1861-03-17;206": {
@@ -1144594,9 +1144614,9 @@
           "path": "Regi decreti/stato-regio.decreto-1930-10-19-1398.md",
           "urn": "urn:nir:stato:regio.decreto:1930-10-19;1398",
           "codice_redazionale": "030U1398",
-          "vigenza_date": "2026-10-31",
+          "vigenza_date": "2026-12-10",
           "articles": 1004,
-          "zip_entry": "REGIO DECRETO_19301019_1398/1930-10-26_030U1398_VIGENZA_2026-11-12_V0.xml"
+          "zip_entry": "REGIO DECRETO_19301019_1398/1930-10-26_030U1398_VIGENZA_2026-12-23_V0.xml"
         },
         "urn:nir:stato:regio.decreto:1930-10-23;1424": {
           "path": "Regi decreti/stato-regio.decreto-1930-10-23-1424.md",
@@ -1286770,7 +1286790,7 @@
       "collection": "Regi decreti legislativi",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 120,
       "files": {
         "urn:nir:stato:regio.decreto.legislativo:1946-05-10;262": {
@@ -1287678,7 +1287698,7 @@
       "collection": "Regolamenti di delegificazione",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 376,
       "files": {
         "urn:nir:presidenza.repubblica:decreto.del.presidente.della.repubblica:1999-12-01;503": {
@@ -1290767,7 +1290787,7 @@
       "collection": "Regolamenti governativi",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 1944,
       "files": {
         "urn:nir:ministero.tesoro:decreto.del.presidente.della.repubblica:1997-09-09;336": {
@@ -1307901,7 +1307921,7 @@
       "collection": "Regolamenti ministeriali",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 2083,
       "files": {
         "urn:nir:agricoltura.alimentare.foreste.ministero.sovranita:decreto:2023-08-29;233": {
@@ -1325627,7 +1325647,7 @@
       "collection": "Testi Unici",
       "state": "V",
       "format": "AKN",
-      "zip_date": "2026-12-22",
+      "zip_date": "2026-12-24",
       "act_count": 257,
       "files": {
         "urn:nir:stato:decreto.del.presidente.della.repubblica:1948-02-05;26": {

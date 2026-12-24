@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2023-03-17;42
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-05-29
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-24
+zip_date: 2026-12-24
+fetched_at: 2026-12-24
 ---
 
 DECRETO LEGISLATIVO
@@ -844,7 +844,7 @@ Nelle ipotesi di cui al comma 1, in caso di forza maggiore o circostanze eccezio
 1.
                         
                             
-                                I beneficiari del contributo per l'intervento di cui all'articolo 58, paragrafo 1, lettera b), del regolamento (UE) 2021/2115 che non utilizzano un anticipo ricevuto sono soggetti alle seguenti sanzioni: 
+                                I beneficiari del contributo ((per gli interventi)) di cui all'articolo 58, paragrafo 1, (( lettere b) e m) )), del regolamento (UE) 2021/2115 che non utilizzano un anticipo ricevuto sono soggetti alle seguenti sanzioni: 
  
                             
                             
@@ -866,7 +866,7 @@ Nelle ipotesi di cui al comma 1, in caso di forza maggiore o circostanze eccezio
                                 
                                     tre anni di esclusione dall'aiuto se l'importo dell'anticipo non speso e' superiore o uguale al 50 per cento dell'anticipo erogato.
 
-((Ai beneficiari del contributo per l'intervento di cui all'articolo 58, paragrafo 1, lettera b), del regolamento (UE) 2021/2115 che non realizzano integralmente l'investimento, per motivi diversi da cause di forza maggiore o circostanze eccezionali, e' riconosciuto il contributo per un importo corrispondente alle singole azioni realizzate, decurtato dell'importo del contributo corrispondente alle azioni non realizzate, a condizione che l'obiettivo generale dell'investimento sia stato comunque raggiunto)).
+Ai beneficiari del contributo per l'intervento di cui all'articolo 58, paragrafo 1, lettera b), del regolamento (UE) 2021/2115 che non realizzano integralmente l'investimento, per motivi diversi da cause di forza maggiore o circostanze eccezionali, e' riconosciuto il contributo per un importo corrispondente alle singole azioni realizzate, decurtato dell'importo del contributo corrispondente alle azioni non realizzate, a condizione che l'obiettivo generale dell'investimento sia stato comunque raggiunto.
 
 In caso di mancato utilizzo dell'anticipo versato, si applicano le disposizioni previste dall'articolo 24 del regolamento (UE) 2022/127 e dall'articolo 56 del regolamento (UE) 2022/128.
 

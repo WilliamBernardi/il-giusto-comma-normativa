@@ -8,9 +8,9 @@ codice_redazionale: 012G0171
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2025-12-18
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-24
+zip_date: 2026-12-24
+fetched_at: 2026-12-24
 ---
 
 DECRETO LEGISLATIVO
@@ -626,24 +626,44 @@ Le Regioni e le Province autonome di Trento e di Bolzano mettono in atto procedu
 
 In situazioni di emergenza fitosanitaria, nel caso in cui non risultassero disponibili prodotti fitosanitari gia' registrati a seguito di autorizzazione rilasciata dal Ministero della salute per l'irrorazione aerea, le Regioni e le Province autonome di Trento e di Bolzano che intendano autorizzare il trattamento aereo conformemente al presente articolo, devono preventivamente individuare uno specifico prodotto fitosanitario per il quale l'impresa produttrice presenti al Ministero della salute domanda di autorizzazione eccezionale ai sensi dell'articolo 53 del regolamento (CE) n. 1107/2009 finalizzata alla produzione dei soli quantitativi necessari all'effettuazione del trattamento oggetto di autorizzazione in deroga ai sensi del comma 2.
 
-## Art. 13-bis. — (( (Irrorazione aerea con sistemi aeromobili a pilotaggio remoto). ))
+## Art. 13-bis. — (Irrorazione aerea con sistemi aeromobili a pilotaggio remoto)
 
+L'irrorazione aerea con sistemi aeromobili a pilotaggio remoto UAS (Unmanned Aircraft System), di cui al regolamento di esecuzione (UE) 2019/947 della Commissione, del 24 maggio 2019, e' consentita, in deroga alle norme vigenti e in via sperimentale, per un periodo di tre anni decorrenti dalla data ((di adozione del decreto di cui al comma 3)), su terreni qualificati agricoli dai vigenti strumenti urbanistici, se svolta nei limiti e con le modalita' di cui al presente articolo.
 
+2.
+                    
+                        
+                            L'irrorazione di cui al comma 1 e' effettuata: 
+ 
+                        
+                        
+                            a)
+                            
+                                con modalita' tali da garantire il rispetto dei principi generali previsti dal Piano d'azione nazionale per l'uso sostenibile dei prodotti fitosanitari, di cui all'articolo 6; 
 
-((L'irrorazione di cui al comma 1 e' effettuata: 
- a) con modalita' tali da garantire il rispetto dei principi generali previsti dal Piano d'azione nazionale per l'uso sostenibile dei prodotti fitosanitari, di cui all'articolo 6; 
-b) da un utilizzatore professionale di prodotti fitosanitari in possesso di specifiche competenze e adeguatamente formato conformemente a quanto disposto dal decreto di cui al comma 3; 
-c) nel rispetto della disciplina sull'impiego dello spazio aereo attraverso i sistemi aeromobili a pilotaggio remoto.))
+                            
+                        
+                        
+                            b)
+                            
+                                da un utilizzatore professionale di prodotti fitosanitari in possesso di specifiche competenze e adeguatamente formato conformemente a quanto disposto dal decreto di cui al comma 3; 
 
-((Con decreto del Ministro dell'agricoltura, della sovranita' alimentare e delle foreste, di concerto con il Ministro dell'ambiente e della sicurezza energetica, il Ministro della salute e il Ministro delle infrastrutture e dei trasporti, da adottare entro novanta giorni dalla data di entrata in vigore della presente disposizione, sono disciplinate l'individuazione della tipologia di terreni agricoli e di colture o degli organismi nocivi che richiedono l'effettuazione dell'intervento, la tipologia di prodotti utilizzabili, nonche' le modalita' di attuazione del presente articolo al fine di assicurare il minimo impatto sull'ambiente e prevenire danni alla salute umana e animale.))
+                            
+                        
+                        
+                            c)
+                            
+                                nel rispetto della disciplina sull'impiego dello spazio aereo attraverso i sistemi aeromobili a pilotaggio remoto.
 
-((L'effettuazione dell'irrorazione o di cicli di irrorazioni ai sensi del presente articolo e' preceduta dall'inoltro al competente servizio fitosanitario regionale di una segnalazione certificata di inizio attivita' (SCIA) ai sensi dell'articolo 19 della legge 7 agosto 1990, n. 241, che riporta la cadenza temporale dell'intervento, che puo' coincidere con l'intero periodo sperimentale, corredata di una relazione agronomica asseverante il rispetto delle condizioni di cui al presente articolo. La SCIA puo' essere presentata anche per il tramite di soggetti di natura associativa ai quali gli utilizzatori aderiscono.))
+Con decreto del Ministro dell'agricoltura, della sovranita' alimentare e delle foreste, di concerto con il Ministro dell'ambiente e della sicurezza energetica, il Ministro della salute e il Ministro delle infrastrutture e dei trasporti, da adottare entro novanta giorni dalla data di entrata in vigore della presente disposizione, sono disciplinate l'individuazione della tipologia di terreni agricoli e di colture o degli organismi nocivi che richiedono l'effettuazione dell'intervento, la tipologia di prodotti utilizzabili, nonche' le modalita' di attuazione del presente articolo al fine di assicurare il minimo impatto sull'ambiente e prevenire danni alla salute umana e animale.
 
-((I servizi fitosanitari regionali competenti per territorio monitorano i risultati della sperimentazione e vigilano sul rispetto delle condizioni stabilite dalla relazione agronomica di cui al comma 4 e dal decreto di cui al comma 3.))
+L'effettuazione dell'irrorazione o di cicli di irrorazioni ai sensi del presente articolo e' preceduta dall'inoltro al competente servizio fitosanitario regionale di una segnalazione certificata di inizio attivita' (SCIA) ai sensi dell'articolo 19 della legge 7 agosto 1990, n. 241, che riporta la cadenza temporale dell'intervento, che puo' coincidere con l'intero periodo sperimentale, corredata di una relazione agronomica asseverante il rispetto delle condizioni di cui al presente articolo. La SCIA puo' essere presentata anche per il tramite di soggetti di natura associativa ai quali gli utilizzatori aderiscono.
 
-((Ai sensi dell'articolo 11, comma 3, lettera h), della legge 6 dicembre 1991, n. 394, l'irrorazione tramite sorvolo con UAS su parchi naturali e aree protette e' autorizzata dall'ente responsabile, il quale adotta specifiche linee guida previo parere del Ministro dell'agricoltura, della sovranita' alimentare e delle foreste.))
+I servizi fitosanitari regionali competenti per territorio monitorano i risultati della sperimentazione e vigilano sul rispetto delle condizioni stabilite dalla relazione agronomica di cui al comma 4 e dal decreto di cui al comma 3.
 
-((All'attuazione delle disposizioni di cui al presente articolo si provvede con le risorse umane, strumentali e finanziarie disponibili a legislazione vigente e comunque senza nuovi o maggiori oneri a carico della finanza pubblica)).
+Ai sensi dell'articolo 11, comma 3, lettera h), della legge 6 dicembre 1991, n. 394, l'irrorazione tramite sorvolo con UAS su parchi naturali e aree protette e' autorizzata dall'ente responsabile, il quale adotta specifiche linee guida previo parere del Ministro dell'agricoltura, della sovranita' alimentare e delle foreste.
+
+All'attuazione delle disposizioni di cui al presente articolo si provvede con le risorse umane, strumentali e finanziarie disponibili a legislazione vigente e comunque senza nuovi o maggiori oneri a carico della finanza pubblica.
 
 ## Art. 14. — Misure specifiche per la tutela dell'ambiente acquatico e dell'acqua potabile
 

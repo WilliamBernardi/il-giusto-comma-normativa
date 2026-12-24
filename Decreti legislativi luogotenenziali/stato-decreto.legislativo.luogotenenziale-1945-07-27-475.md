@@ -8,9 +8,9 @@ codice_redazionale: 045U0475
 vigente: true
 source: normattiva-opendata
 collection: Decreti legislativi luogotenenziali
-vigenza_date: 2009-12-14
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-24
+zip_date: 2026-12-24
+fetched_at: 2026-12-24
 ---
 
 DECRETO LEGISLATIVO LUOGOTENENZIALE
@@ -29,6 +29,12 @@ Ritenuta la necessita' di vietare l'ingiustificato abbattimento degli alberi di 
 ## Art. 1. — ((E' vietato l'abbattimento degli alberi di olivo oltre il numero di cinque ogni biennio, salvo quanto e' previsto nell'art. 2.))
 
 ((Il divieto riguarda anche le piante danneggiate da operazioni belliche o in stato di deperimento per qualsiasi causa, sempre che possano essere ricondotte a produzione con speciali operazioni colturali)).
+
+## Art. 1-bis. — ((Al fine di tutelare la sicurezza alimentare, di salvaguardare il patrimonio olivicolo e forestale nazionale e di garantire la tutela delle produzioni nazionali, non sono consentiti l'espianto o l'eradicazione di piante di olivo destinate alla produzione di oli di oliva a denominazione di origine protetta o a indicazione geografica protetta o comunque rientranti nei regimi di qualita' riconosciuti dalla normativa dell'Unione europea e nazionale, qualora siano finalizzati alla realizzazione di impianti di produzione di energia da fonti rinnovabili.))
+
+
+
+((Le disposizioni del comma 1 non si applicano nel caso in cui le piante di olivo di cui al medesimo comma 1 siano reimpiantate nello stesso sito o siano trapiantate in terreni limitrofi al sito originario, secondo modalita' stabilite con leggi regionali)).
 
 ## Art. 2. — (L'abbattimento degli alberi di olivo per i quali sia accertata la morte fisiologica ovvero la permanente improduttivita', dovute a cause non rimovibili, e di quelli che, per eccessiva fittezza dell'impianto, rechino danno all'oliveto, puo' essere autorizzato dalla Camera di commercio, industria e agricoltura, che provvedera' con deliberazione della Giunta camerale, a seguito di accertamento sull'esistenza delle condizioni stesse, eseguito dall'Ispettorato provinciale dell'agricoltura)
 

@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-22",
+  "zip_date": "2026-12-24",
   "entries": {
     "DECRETO LEGISLATIVO_19881109_478/1988-11-11_088G0566_ORIGINALE_V0.xml": {
       "sha256": "75d0c44467cdec57a1e802dceadfb953c5f37608d5175ecc916c0a4a549e438b",
@@ -1711,8 +1711,8 @@
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2008-03-26-63.md",
       "urn": "urn:nir:stato:decreto.legislativo:2008-03-26;63"
     },
-    "DECRETO LEGISLATIVO_20080409_81/2008-04-30_008G0104_VIGENZA_2026-12-02_V0.xml": {
-      "sha256": "197fd80272cf3ff8f9a42b00201082106be441585c7b10d0e50012d78ecd0ba5",
+    "DECRETO LEGISLATIVO_20080409_81/2008-04-30_008G0104_VIGENZA_2026-12-24_V0.xml": {
+      "sha256": "603f17bb33ca4518cc7d23b9312d6492cdb7624657fad400d0a2f85a4920269f",
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2008-04-09-81.md",
       "urn": "urn:nir:stato:decreto.legislativo:2008-04-09;81"
     },
@@ -3341,8 +3341,8 @@
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2021-11-08-197.md",
       "urn": "urn:nir:stato:decreto.legislativo:2021-11-08;197"
     },
-    "DECRETO LEGISLATIVO_20211108_198/2021-11-30_21G00202_VIGENZA_2025-10-10_V0.xml": {
-      "sha256": "6ef19f2d6baa122d73d544a95d337e439222a81126dd9b9caa9bcb4c47631c64",
+    "DECRETO LEGISLATIVO_20211108_198/2021-11-30_21G00202_VIGENZA_2026-12-24_V0.xml": {
+      "sha256": "a6fce1588859059a733b0ec897ef09f9a35f5b14039ea659cfee402024330378",
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2021-11-08-198.md",
       "urn": "urn:nir:stato:decreto.legislativo:2021-11-08;198"
     },
@@ -3556,8 +3556,8 @@
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2023-03-10-31.md",
       "urn": "urn:nir:stato:decreto.legislativo:2023-03-10;31"
     },
-    "DECRETO LEGISLATIVO_20230317_42/2023-04-21_23G00050_VIGENZA_2026-06-05_V0.xml": {
-      "sha256": "27e68bb953085e8b69d48dd98063e0ede170be5f026e41bec66e482d6311091f",
+    "DECRETO LEGISLATIVO_20230317_42/2023-04-21_23G00050_VIGENZA_2026-12-24_V0.xml": {
+      "sha256": "59aa9c47b411b3f67e2fa38ee9959b06b3c0de3f1970e082ccae0bd9179d40c3",
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2023-03-17-42.md",
       "urn": "urn:nir:stato:decreto.legislativo:2023-03-17;42"
     },
@@ -3586,8 +3586,8 @@
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2023-07-24-107.md",
       "urn": "urn:nir:stato:decreto.legislativo:2023-07-24;107"
     },
-    "DECRETO LEGISLATIVO_20231006_148/2023-10-30_23G00159_ORIGINALE_V0.xml": {
-      "sha256": "627156636c38cda2ace08506be6a5bfd4a5d315c169cf2e59b6bee0f728bc867",
+    "DECRETO LEGISLATIVO_20231006_148/2023-10-30_23G00159_VIGENZA_2026-12-24_V0.xml": {
+      "sha256": "f9801239fd5d66c383af9749b7a56b671340b6d23fbb5f546330b4441f2b6aa5",
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2023-10-06-148.md",
       "urn": "urn:nir:stato:decreto.legislativo:2023-10-06;148"
     },

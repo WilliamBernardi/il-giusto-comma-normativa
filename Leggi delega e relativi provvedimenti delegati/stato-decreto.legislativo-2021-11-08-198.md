@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2021-11-08;198
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-vigenza_date: 2024-07-14
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-24
+zip_date: 2026-12-24
+fetched_at: 2026-12-24
 ---
 
 DECRETO LEGISLATIVO
@@ -628,15 +628,60 @@ Nei casi di reiterata violazione, la misura delle sanzioni di cui al presente ar
 
 Per l'irrogazione delle sanzioni previste dal presente articolo si applicano le disposizioni di cui al Capo I della legge 24 novembre 1981, n. 689. In ogni caso, non e' consentito il pagamento in misura ridotta di cui all'articolo 16 della medesima legge.
 
-((
-
 In deroga al comma 12, al contraente al quale sia stata contestata una pratica commerciale sleale ai sensi dell'articolo 14 della legge 24 novembre 1981, n. 689, e' consentito, entro il termine perentorio di trenta giorni dalla notifica dell'ordinanza di ingiunzione, procedere al pagamento della sanzione nella misura ridotta del 50 per cento, qualora dimostri di aver posto in essere tutte le attivita' idonee a elidere le conseguenze dannose dell'illecito. In relazione all'illecito di cui all'articolo 3, comma 2, costituisce attivita' idonea a elidere le conseguenze dannose dell'illecito la ripetizione in forma scritta del contratto concluso oralmente. In relazione all'illecito di cui all'articolo 5, comma 1, lettera b), costituisce attivita' idonea a elidere le conseguenze dannose dell'illecito la modifica delle condizioni contrattuali eccessivamente gravose, mediante offerta formale al fornitore della corresponsione di un prezzo superiore ai costi di produzione da quest'ultimo sostenuti e comunque del pagamento dell'intero importo convenuto nel contratto di cessione.
-
-))
 
 Al fine di rafforzare l'efficacia dell'attivita' di contrasto alle pratiche commerciali sleali di cui al presente decreto, i proventi ottenuti dal pagamento delle sanzioni amministrative pecuniarie sono versati all'entrata del bilancio dello Stato per essere riassegnati ai pertinenti capitoli di spesa del Dipartimento dell'Ispettorato centrale della tutela della qualita' e repressione frodi dei prodotti agroalimentari del Ministero delle politiche agricole alimentari e forestali. Con decreto del Ragioniere generale dello Stato sono apportate le occorrenti variazioni di bilancio.
 
 Sono fatte salve le azioni in giudizio per il risarcimento del danno derivante dalle violazioni dei precetti sanzionati dal presente articolo, anche ove promosse dai soggetti di cui all'articolo 9, comma 2. I predetti soggetti sono altresi' legittimati ad agire, a tutela degli interessi collettivi rappresentati, richiedendo l'inibitoria ai comportamenti in violazione dei precetti sanzionati dal presente articolo ai sensi degli articoli 840-bis e seguenti del codice di procedura civile.
+
+((Per le violazioni degli articoli 3, 4 e 5 del presente decreto si applica la disposizione di cui all'articolo 8, secondo comma, della legge 24 novembre 1981, n. 689)).
+
+## Art. 10-bis. — (( (Diffida per violazioni sanabili).))
+
+1.
+                    
+                        
+                            
+                                ((Nel caso in cui l'Autorita' di contrasto accerti l'esistenza di violazioni sanabili, diffida il contraente cui le medesime sono imputabili a porre in essere le attivita' idonee ad eliminare le conseguenze dannose derivanti dalla pratica commerciale sleale posta in essere. Si considerano sanabili, ai sensi del primo periodo, le violazioni delle seguenti disposizioni:))
+                            
+                        
+                        
+                            a)
+                            
+                                
+                                    ((articolo 3, commi 2 e 4;))
+                                
+                            
+                        
+                        
+                            b)
+                            
+                                
+                                    ((articolo 4, comma 1, lettera d), relativamente alla modifica unilaterale del prezzo;))
+                                
+                            
+                        
+                        
+                            c)
+                            
+                                
+                                    ((articolo 4, comma 4, lettera a);))
+                                
+                            
+                        
+                        
+                            d)
+                            
+                                
+                                    ((articolo 5, comma 1, lettere b), c), d), g) e i).))
+
+((Con la diffida di cui al comma 1, l'Autorita' di contrasto stabilisce le prescrizioni necessarie ad eliminare le conseguenze dannose della condotta illecita accertata, intima il pagamento della sanzione nella misura di un terzo del minimo edittale e assegna un termine, non superiore a sessanta giorni, per l'adempimento.))
+
+((In caso di ottemperanza alle prescrizioni contenute nella diffida e di pagamento della sanzione nel termine fissato ai sensi del comma 2, il procedimento sanzionatorio di cui all'articolo 10, comma 12, si estingue. In caso di mancata ottemperanza alle prescrizioni contenute nella diffida o di omesso pagamento della sanzione nel termine fissato ai sensi del comma 2, l'Autorita' di contrasto effettua la contestazione ai sensi dell'articolo 14 della legge 24 novembre 1981, n. 689, e, in caso di irrogazione della sanzione, non si applicano nei confronti del trasgressore le disposizioni dell'articolo 10, comma 12-bis.))
+
+((La diffida di cui al comma 1 del presente articolo interrompe i termini previsti dall'articolo 14, secondo comma, della legge 24 novembre 1981, n. 689.))
+
+((Le disposizioni del presente articolo si applicano anche alle violazioni commesse prima della data di entrata in vigore della presente disposizione, se non e' intervenuta la notificazione dell'ordinanza-ingiunzione ai sensi dell'articolo 18, secondo comma, della legge 24 novembre 1981, n. 689. Nei procedimenti in corso, in caso di mancata ottemperanza alle prescrizioni contenute nella diffida o di omesso pagamento della sanzione nei termini fissati ai sensi del comma 2, non e' necessario il rinnovo della contestazione)).
 
 ## Art. 11.
 

@@ -7,8 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2023-10-06;148
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-24
+zip_date: 2026-12-24
+fetched_at: 2026-12-24
 ---
 
 DECRETO LEGISLATIVO
@@ -1186,8 +1187,7 @@ Le autorita' competenti cancellano l'operatore dall'elenco di cui all'articolo 1
 
 Sistemi di tracciabilita'
 
-Al fine di garantire la tracciabilita' delle transazioni commerciali del prodotto biologico, nel rispetto della normativa dell'Unione europea e nazionale, e, in particolare, delle disposizioni in materia di sistema di identificazione e registrazione degli operatori, degli stabilimenti e degli animali di cui al decreto legislativo 5 agosto 2022, n. 134, il Ministero istituisce, senza nuovi o maggiori oneri a carico della finanza pubblica, una banca dati pubblica con accesso riservato, le cui modalita' di funzionamento sono definite con decreto del Ministro dell'agricoltura, della sovranita' alimentare e delle foreste, da adottare entro diciotto mesi dalla data di entrata in vigore del presente decreto, previa intesa in sede di Conferenza unificata di cui all'articolo 8 del decreto legislativo 28 agosto 1997, n. 281.
-Con il medesimo decreto di cui al primo periodo sono individuate le filiere produttive e le categorie di operatori biologici obbligate ad utilizzare tale banca dati, nonche' le soglie e gli altri parametri tecnico-economici da tenere in considerazione per l'individuazione delle transazioni ad alto rischio di frode.
+((COMMA ABROGATO DALLA LEGGE 26 NOVEMBRE 2026, N. 288)).
 
 Al fine di garantire il rafforzamento delle norme e degli strumenti di tutela dei consumatori, nel rispetto della normativa dell'Unione europea e nazionale, il Ministero istituisce, senza nuovi o maggiori oneri a carico della finanza pubblica, una infrastruttura digitale pubblica, le cui modalita' di funzionamento sono definite con decreto del Ministro dell'agricoltura, della sovranita' alimentare e delle foreste, da adottare entro diciotto mesi dalla data di entrata in vigore del presente decreto, previa intesa in sede di Conferenza unificata di cui all'articolo 8 del decreto legislativo 28 agosto 1997, n. 281. Con il medesimo decreto di cui al primo periodo sono individuati gli obblighi di fornitura delle informazioni circa la provenienza, la qualita' e la tracciabilita' dei prodotti biologici e le categorie di operatori biologici che devono attenersi a tale obbligo, nonche' le soglie e gli altri parametri tecnico-economici da tenere in considerazione per l'individuazione degli elementi da riportare in etichettatura.
 

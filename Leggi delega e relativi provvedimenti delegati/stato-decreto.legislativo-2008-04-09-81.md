@@ -8,9 +8,9 @@ codice_redazionale: 008G0104
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-vigenza_date: 2026-12-02
-zip_date: 2026-12-02
-fetched_at: 2026-12-02
+vigenza_date: 2026-12-24
+zip_date: 2026-12-24
+fetched_at: 2026-12-24
 ---
 
 DECRETO LEGISLATIVO
@@ -2874,8 +2874,7 @@ Ferme restando le disposizioni gia' in vigore in materia, la formazione di cui a
                             
                                 b-bis)
                                 
-                                    
-                                        ((dei periodi di cassa integrazione guadagni, sia in caso di sospensione che in caso di riduzione dell'orario di lavoro)); 
+                                    dei periodi di cassa integrazione guadagni, sia in caso di sospensione che in caso di riduzione dell'orario di lavoro; 
 
                                 
                             
@@ -2884,7 +2883,10 @@ Ferme restando le disposizioni gia' in vigore in materia, la formazione di cui a
                                 
                                     della introduzione di nuove attrezzature di lavoro o di nuove tecnologie, di nuove sostanze e miscele pericolose.
 
-((L'addestramento e' effettuato da persona esperta e sul luogo di lavoro. L'addestramento consiste nella prova pratica per l'uso corretto e in sicurezza di attrezzature, macchine, impianti, sostanze, dispositivi, anche di protezione individuale; include altresi' l'esercitazione applicata per le procedure di lavoro in sicurezza. Gli interventi di addestramento possono essere effettuati anche mediante l'uso di moderne tecnologie di simulazione in ambiente reale o virtuale e devono essere tracciati in apposito registro, anche informatizzato)).
+((Al fine di garantire la continuita' produttiva delle imprese impegnate in lavorazioni agricole a carattere stagionale, nelle imprese di cui all'articolo 2135 del codice civile, la formazione e l'eventuale addestramento specifico di cui al comma 4, relativi agli operai stagionali adibiti a lavorazioni generiche e semplici, non richiedenti particolari requisiti professionali, hanno inizio all'atto della costituzione del rapporto di lavoro ovvero dell'inizio dell'utilizzazione, qualora si tratti di somministrazione di lavoro, e sono completati entro trenta giorni dalla medesima data.
+Resta fermo l'obbligo del datore di lavoro di adempiere, anteriormente all'inizio della prestazione lavorativa, agli obblighi di informazione di cui all'articolo 36. Per i rapporti di lavoro di durata inferiore a trenta giorni, la formazione e l'eventuale addestramento sono completati entro un termine proporzionato alla durata del rapporto e, comunque, prima del compimento del 70 per cento delle giornate di effettiva prestazione lavorativa previste dal contratto)).
+
+L'addestramento e' effettuato da persona esperta e sul luogo di lavoro. L'addestramento consiste nella prova pratica per l'uso corretto e in sicurezza di attrezzature, macchine, impianti, sostanze, dispositivi, anche di protezione individuale; include altresi' l'esercitazione applicata per le procedure di lavoro in sicurezza. Gli interventi di addestramento possono essere effettuati anche mediante l'uso di moderne tecnologie di simulazione in ambiente reale o virtuale e devono essere tracciati in apposito registro, anche informatizzato.
 
 La formazione dei lavoratori e dei loro rappresentanti deve essere periodicamente ripetuta in relazione all'evoluzione dei rischi o all'insorgenza di nuovi rischi.
 

@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2018-05-11;52
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-05-29
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-24
+zip_date: 2026-12-24
+fetched_at: 2026-12-24
 ---
 
 DECRETO LEGISLATIVO
@@ -139,13 +139,78 @@ Le attivita' inerenti la raccolta dei dati in allevamento, finalizzate alla real
                                 
                                     riconoscimento, da parte del Ministero, quale Autorita' nazionale competente, ai sensi dell'articolo 27, paragrafo 3, del regolamento (UE) n. 2016/1012.
 
+((Al fine di semplificare gli adempimenti amministrativi gravanti sulle imprese agricole esercenti attivita' di allevamento, migliorare l'interoperabilita' dei sistemi informativi del comparto zootecnico e favorire il perseguimento degli obiettivi di sostenibilita' ambientale, economica e sanitaria del settore, la Banca dati unica zootecnica e' l'infrastruttura nazionale per la raccolta, l'integrazione, l'interoperabilita' e la gestione dei dati del comparto zootecnico. La Banca dati unica zootecnica e' tenuta dal Ministero della salute e gestita attraverso il Centro nazionale servizi dell'Istituto zooprofilattico sperimentale dell'Abruzzo e del Molise.))
+
+2-ter.
+                        
+                            
+                                
+                                    ((Con decreto del Ministro dell'agricoltura, della sovranita' alimentare e delle foreste, di concerto con il Ministro della salute, previa intesa in sede di Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e di Bolzano, da adottare entro novanta giorni dalla data di entrata in vigore della presente disposizione, sono disciplinati:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((l'assetto organizzativo e le modalita' di funzionamento della Banca dati unica zootecnica;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((le modalita' di interoperabilita' tra la Banca dati unica zootecnica, la Banca dati nazionale dell'anagrafe zootecnica e gli ulteriori sistemi informativi operanti nel settore agricolo, veterinario e zootecnico;))
+                                    
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((le specifiche tecniche e infrastrutturali della piattaforma;))
+                                    
+                                
+                            
+                            
+                                d)
+                                
+                                    
+                                        ((le eventuali modalita' di raccolta dei dati produttivi e riproduttivi in allevamento, ulteriori rispetto a quelli finalizzati alla realizzazione del programma genetico di cui al comma 1, nonche' di conferimento, trattamento, validazione, conservazione e accesso ai medesimi dati;))
+                                    
+                                
+                            
+                            
+                                e)
+                                
+                                    
+                                        ((le misure di sicurezza informatica e di protezione dei dati personali, nel rispetto della vigente normativa nazionale e dell'Unione europea;))
+                                    
+                                
+                            
+                            
+                                f)
+                                
+                                    
+                                        ((le modalita' di istituzione e gestione del fascicolo zootecnico elettronico, integrato con il fascicolo aziendale di cui all'articolo 13 del decreto legislativo 29 marzo 2004, n. 99, nell'ambito del Sistema informativo agricolo nazionale;))
+                                    
+                                
+                            
+                            
+                                g)
+                                
+                                    
+                                        ((i criteri e le modalita' di coinvolgimento dei soggetti pubblici e privati operanti nel settore della raccolta e gestione dei dati zootecnici)).
+
 La raccolta dei dati in allevamento finalizzata ad alimentare la Banca dati unica zootecnica, al fine di arricchire le informazioni da mettere a disposizione per l'erogazione della consulenza aziendale, puo' essere svolta senza maggiori oneri per la finanza pubblica anche su iniziativa di soggetti diversi da quelli indicati al comma 2, a condizione che gli stessi abbiano sede in Italia, siano in possesso dei requisiti di cui alle lettere a), c), d), e) ed f) del comma 2 e siano validati con parere favorevole dal Comitato di cui al comma 4.
 
 Il Ministero, entro tre mesi dalla data di entrata in vigore del presente decreto, istituisce con proprio decreto, senza nuovi o maggiori oneri e con le risorse umane, finanziarie e strumentali a disposizione a legislazione vigente, il Comitato nazionale zootecnico, di seguito Comitato, che puo' essere articolato per attitudine produttiva, composto da rappresentanti dello stesso Ministero, da un rappresentante del Ministero della salute e da rappresentanti delle regioni e province autonome di Trento e di Bolzano, con compiti di regolazione, standardizzazione e indirizzo dell'attivita' di raccolta dati negli allevamenti. Per la partecipazione al Comitato non spettano ai componenti compensi, gettoni di presenza, indennita', rimborsi spese ne' emolumenti comunque denominati.
 
-I dati di cui ai commi 1 e 3 sono registrati, organizzati, conservati e divulgati secondo le regole stabilite dal Comitato, anche con riguardo alla compatibilita' delle modalita' di registrazione e validazione dei dati, nella Banca dati unica zootecnica a livello nazionale, la quale e' realizzata, anche tramite meccanismi di cooperazione applicativa con la Banca dati nazionale dell'anagrafe zootecnica (BDN) del Ministero della salute, garantendo l'interoperabilita' con altre banche dati esistenti e l'accessibilita' ai soggetti riconosciuti dalle regioni e province autonome ai fini della consulenza aziendale, e nel rispetto della normativa vigente in materia di protezione dei dati personali.
+((Nell'ambito del Sistema informativo agricolo nazionale, conformemente a quanto previsto dal comma 2-ter, lettera f), e' istituito il fascicolo zootecnico elettronico, i cui dati fanno fede nei confronti delle pubbliche amministrazioni per i rapporti instaurati dalle imprese di allevamento con le medesime amministrazioni, anche per il tramite dei Centri autorizzati di assistenza agricola (CAA), di cui all'articolo 6 del decreto legislativo 21 maggio 2018, n. 74, secondo quanto previsto dalla normativa vigente. Il fascicolo zootecnico e la Banca dati unica zootecnica assicurano la completa interoperabilita' dei dati in essi contenuti.))
 
-Con decreto del Ministro delle politiche agricole alimentari e forestali, di concerto con il Ministro della salute e previa intesa in sede di Conferenza permanente per i rapporti fra lo Stato, le regioni e le province autonome di Trento e di Bolzano, da adottare entro sei mesi dalla data di entrata in vigore del presente decreto, sono stabilite le modalita' ed i tempi con i quali sono resi accessibili i dati di cui al comma 1 ai soggetti riconosciuti ai sensi dell'articolo 1-ter del decreto-legge 24 giugno 2014, n. 91, convertito, con modificazioni, dalla legge 11 agosto 2014, n. 116, i quali non partecipano alla raccolta dei dati in allevamento di cui al comma 1. Resta ferma la disciplina di cui al capo V della legge 7 agosto 1990, n. 241, e di cui agli articoli 5 e 5-bis del decreto legislativo 14 marzo 2013, n. 33.
+((Per le attivita' di cui al comma 5, l'Agenzia per le erogazioni in agricoltura, l'innovazione e la tecnologia puo' stipulare convenzioni con i CAA per lo svolgimento delle attivita' di aggiornamento e gestione del fascicolo zootecnico elettronico nonche' per l'espletamento degli adempimenti amministrativi spettanti ai titolari del fascicolo zootecnico)).
+
+((Per la realizzazione della Banca dati unica zootecnica di cui al comma 2-bis e' autorizzata la spesa di euro 500.000, quale limite massimo di spesa, per ciascuno degli anni 2027 e 2028. Agli oneri derivanti dal primo periodo, pari a euro 500.000 per ciascuno degli anni 2027 e 2028, si provvede mediante corrispondente riduzione delle proiezioni dello stanziamento del fondo speciale di conto capitale iscritto, ai fini del bilancio triennale 2026-2028, nell'ambito del programma "Fondi di riserva e speciali" della missione "Fondi da ripartire" dello stato di previsione del Ministero dell'economia e delle finanze per l'anno 2026, allo scopo parzialmente utilizzando l'accantonamento relativo al Ministero dell'agricoltura, della sovranita' alimentare e delle foreste. Le amministrazioni competenti provvedono alla gestione e alla manutenzione della Banca dati unica zootecnica di cui al comma 2-bis, con le risorse umane, strumentali e finanziarie disponibili a legislazione vigente, senza nuovi o maggiori oneri a carico della finanza pubblica)).
 
 ## Art. 5. — Linee guida per lo svolgimento dei programmi genetici
 

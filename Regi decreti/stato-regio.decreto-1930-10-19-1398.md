@@ -8,9 +8,9 @@ codice_redazionale: 030U1398
 vigente: true
 source: normattiva-opendata
 collection: Regi decreti
-vigenza_date: 2026-10-31
-zip_date: 2026-11-13
-fetched_at: 2026-11-13
+vigenza_date: 2026-12-10
+zip_date: 2026-12-24
+fetched_at: 2026-12-24
 ---
 
 REGIO DECRETO
@@ -2006,7 +2006,7 @@ Salva la disposizione dell'ultimo comma dell'art. 164, la sospensione condiziona
 
 ### Art. 168-bis. — Sospensione del procedimento con messa alla prova dell'imputato
 
-Nei procedimenti per reati puniti con la sola pena edittale pecuniaria o con la pena edittale detentiva non superiore nel massimo a quattro anni, sola, congiunta o alternativa alla pena pecuniaria, nonche' per i delitti indicati dal comma 2 dell'articolo 550 del codice di procedura penale, l'imputato, anche su proposta del pubblico ministero, puo' chiedere la sospensione del processo con messa alla prova. ((374)) 
+Nei procedimenti per reati puniti con la sola pena edittale pecuniaria o con la pena edittale detentiva non superiore nel massimo a quattro anni, sola, congiunta o alternativa alla pena pecuniaria, nonche' per i delitti indicati dal comma 2 dell'articolo 550 del codice di procedura penale, l'imputato, anche su proposta del pubblico ministero, puo' chiedere la sospensione del processo con messa alla prova. (374) ((405)) 
  
  La messa alla prova comporta la prestazione di condotte volte all'eliminazione delle conseguenze dannose o pericolose derivanti dal reato, nonche', ove possibile, il risarcimento del danno dallo stesso cagionato. Comporta altresi' l'affidamento dell'imputato al servizio sociale, per lo svolgimento di un programma che puo' implicare, tra l'altro, attivita' di volontariato di rilievo sociale, ovvero l'osservanza di prescrizioni relative ai rapporti con il servizio sociale o con una struttura sanitaria, alla dimora, alla liberta' di movimento, al divieto di frequentare determinati locali. 
  
@@ -2023,7 +2023,11 @@ Nei procedimenti per reati puniti con la sola pena edittale pecuniaria o con la 
                                 ---------------
                                 AGGIORNAMENTO (374)
                                 
- La Corte Costituzionale, con sentenza 11 giugno - 1 luglio 2025, n. 90 (in G.U. 1ª s.s. 2/07/2025, n. 27), ha dichiarato "l'illegittimita' costituzionale dell'art. 168-bis, primo comma, del codice penale, nella parte in cui non consente la sospensione del procedimento con messa alla prova per il reato previsto dall'art. 73, comma 5, del decreto del Presidente della Repubblica 9 ottobre 1990, n. 309 (Testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza)".
+ La Corte Costituzionale, con sentenza 11 giugno - 1 luglio 2025, n. 90 (in G.U. 1ª s.s. 2/07/2025, n. 27), ha dichiarato "l'illegittimita' costituzionale dell'art. 168-bis, primo comma, del codice penale, nella parte in cui non consente la sospensione del procedimento con messa alla prova per il reato previsto dall'art. 73, comma 5, del decreto del Presidente della Repubblica 9 ottobre 1990, n. 309 (Testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza)". 
+                                ---------------
+                                AGGIORNAMENTO (405)
+                                
+ La Corte Costituzionale, con sentenza 19 ottobre - 3 dicembre 2026, n. 209 (in G.U. 1ª s.s. 9/12/2026, n. 49), ha dichiarato "l'illegittimita' costituzionale dell'art. 168-bis, primo comma, del codice penale, nella parte in cui non consente la sospensione del procedimento con messa alla prova per il reato previsto dall'art. 379 cod. pen. (Favoreggiamento reale)".
 
 ### Art. 168-ter. — (( (Effetti della sospensione del procedimento con messa alla prova).))
 
@@ -8995,7 +8999,7 @@ Danneggiamento.
  
  Nei casi previsti dal primo comma , nonche' dal secondo comma, numero 1), limitatamente ai fatti commessi su cose esposte per necessita' o per consuetudine o per destinazione alla pubblica fede, ai sensi dell'articolo 625, primo comma, numero 7), il delitto e' punibile a querela della persona offesa. Si procede tuttavia d'ufficio se il fatto e' commesso in occasione del delitto previsto dall'articolo 331 ovvero se la persona offesa e' incapace, per eta' o per infermita'. 
  
- (355)
+ (404) (355)
 
 ------------
                                 AGGIORNAMENTO (7)
@@ -9029,6 +9033,10 @@ Danneggiamento.
  Il D.Lgs. 6 settembre 2011, n. 159 ha disposto: 
  - (con l'art. 71, comma 1) che le pene stabilite per il delitto previsto dal presente articolo sono aumentate da un terzo alla meta' se il fatto e' commesso da persona sottoposta con provvedimento definitivo ad una misura di prevenzione personale durante il periodo previsto di applicazione e sino a tre anni dal momento in cui ne e' cessata l'esecuzione; 
  - (con l'art. 71, comma 3) che alla pena e' aggiunta una misura di sicurezza detentiva. 
+                                ------------
+                                AGGIORNAMENTO (404)
+                                
+ Successivamente la Corte Costituzionale con sentenza 5 ottobre - 12 novembre 2026, n. 196 (in G.U. 1ª s.s. 18/11/2026, n. 46) ha dichiarato "l'illegittimita' costituzionale dell'art. 2, comma 1, lettera l), del decreto legislativo 15 gennaio 2016, n. 7 (Disposizioni in materia di abrogazione di reati e introduzione di illeciti con sanzioni pecuniarie civili, a norma dell'articolo 2, comma 3, della legge 28 aprile 2014, n. 67), nella parte in cui, sostituendo il primo comma dell'art. 635 del codice penale, fa riferimento alle manifestazioni che si svolgono in luogo pubblico o aperto al pubblico". 
                                 ------------
                                 AGGIORNAMENTO (355)
                                 
