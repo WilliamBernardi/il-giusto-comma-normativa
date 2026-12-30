@@ -8,9 +8,9 @@ codice_redazionale: 099G0441
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-05-14
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-30
+zip_date: 2026-12-30
+fetched_at: 2026-12-30
 ---
 
 DECRETO LEGISLATIVO
@@ -708,7 +708,7 @@ Entro il 30 giugno del terzo anno il Ministro della sanita', di concerto con il 
 
 In relazione al decreto di cui al comma 1, il Ministro dell'universita' e della ricerca scientifica e tecnologica, acquisito il parere del Ministro della sanita', determina il numero dei posti da assegnare a ciascuna scuola di specializzazione accreditata ai sensi dell'articolo 43, tenuto conto della capacita' ricettiva e del volume assistenziale delle strutture sanitarie inserite nella rete formativa della scuola stessa.
 
-Nell'ambito dei posti risultanti dalla programmazione di cui al comma 1, e' stabilita, ((d'intesa con il Ministero dell'interno, una riserva di posti complessivamente non superiore al cinque per cento per le esigenze di sanita' e formazione specialistica della Polizia di Stato e, qualora non coperti, d'intesa con il Ministero dell'economia e delle finanze, per le esigenze di sanita' e formazione specialistica del Corpo della guardia di finanza)), nonche' d'intesa con il Ministero degli affari esteri, il numero dei posti da riservare ai medici stranieri provenienti dai Paesi in via di sviluppo. La ripartizione tra le singole scuole dei posti riservati e' effettuata con il decreto di cui al comma 2, sentito, per gli aspetti relativi alla sanita' militare, il Ministero della difesa.((Per il personale della Polizia di Stato e del Corpo della guardia di finanza si applicano, in quanto compatibili, le previsioni di cui agli articoli 757, comma 3, 758, 964 e 965 del decreto legislativo 15 marzo 2010, n. 66.)) (10)
+Nell'ambito dei posti risultanti dalla programmazione di cui al comma 1, e' stabilita, d'intesa con il Ministero dell'interno, una riserva di posti complessivamente non superiore al cinque per cento per le esigenze di sanita' e formazione specialistica della Polizia di Stato ((e del Corpo nazionale dei vigili del fuoco)) e, qualora non coperti, d'intesa con il Ministero dell'economia e delle finanze, per le esigenze di sanita' e formazione specialistica del Corpo della guardia di finanza, nonche' d'intesa con il Ministero degli affari esteri, il numero dei posti da riservare ai medici stranieri provenienti dai Paesi in via di sviluppo. La ripartizione tra le singole scuole dei posti riservati e' effettuata con il decreto di cui al comma 2, sentito, per gli aspetti relativi alla sanita' militare, il Ministero della difesa. Per il personale della Polizia di Stato ((e del Corpo nazionale dei vigili del fuoco)) e del Corpo della guardia di finanza si applicano, in quanto compatibili, le previsioni di cui agli articoli 757, comma 3, 758, 964 e 965 del decreto legislativo 15 marzo 2010, n. 66. (10) ((25))
 
 Il Ministro dell'universita' e della ricerca scientifica e tecnologica, su proposta del Ministro della sanita', puo' autorizzare, per specifiche esigenze del servizio sanitario nazionale, l'ammissione, alle scuole, nel limite di un dieci per cento in piu' del numero di cui al comma 1 e della capacita' recettiva delle singole scuole, di personale medico di ruolo, appartenente a specifiche categorie, in servizio in strutture sanitarie diverse da quelle inserite nella rete formativa della scuola.
 
@@ -717,7 +717,11 @@ Per usufruire dei posti riservati di cui al comma 3 e per accedere in soprannume
 ---------------
                             AGGIORNAMENTO (10)
                             
- Il D.Lgs. 15 marzo 2010, n. 66 ha disposto (con l'art. 2268, comma 1, numero 966)) che e' abrogato l'art. 35, comma 3, limitatamente alle parole "sentito, per gli aspetti relativi alla sanita' militare, il Ministro della difesa".
+ Il D.Lgs. 15 marzo 2010, n. 66 ha disposto (con l'art. 2268, comma 1, numero 966)) che e' abrogato l'art. 35, comma 3, limitatamente alle parole "sentito, per gli aspetti relativi alla sanita' militare, il Ministro della difesa". 
+                            ------------
+                            AGGIORNAMENTO (25)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che gli effetti giuridici ed economici delle presenti modifiche decorrono dalla data del 1° gennaio 2026.
 
 ## Art. 36.
 

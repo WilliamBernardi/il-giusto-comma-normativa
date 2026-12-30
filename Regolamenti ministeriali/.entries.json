@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-29",
+  "zip_date": "2026-12-30",
   "entries": {
     "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI_19890804_296/1989-08-23_089G0372_ORIGINALE_V0.xml": {
       "sha256": "b4b68b6ec62847ac1692378e52f37d92f63ede4723c9c0a15afe7aaede011ce0",
@@ -1255,6 +1255,11 @@
       "sha256": "728c94788ac2025c004527833b06e11ad0d08b664d784ab680485108c92c5b61",
       "out": "Regolamenti ministeriali/stato-decreto.del.presidente.del.consiglio.dei.ministri-2026-07-07-156.md",
       "urn": "urn:nir:stato:decreto.del.presidente.del.consiglio.dei.ministri:2026-07-07;156"
+    },
+    "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI_20261113_237/2026-12-28_26G00254_ORIGINALE_V0.xml": {
+      "sha256": "9d2b3ccec83dc6b9469de577eff0a712617b817221195a345a600638b1fb2a1c",
+      "out": "Regolamenti ministeriali/stato-decreto.del.presidente.del.consiglio.dei.ministri-2026-11-13-237.md",
+      "urn": "urn:nir:stato:decreto.del.presidente.del.consiglio.dei.ministri:2026-11-13;237"
     },
     "DECRETO MINISTERIALE_19890309_172/1989-05-13_089G0203_ORIGINALE_V0.xml": {
       "sha256": "0e33899d2ab1105312fca725a0e2a798b500e2f20fd6afc087d9741560e0c384",

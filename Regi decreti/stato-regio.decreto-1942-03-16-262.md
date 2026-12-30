@@ -8,9 +8,9 @@ codice_redazionale: 042U0262
 vigente: true
 source: normattiva-opendata
 collection: Regi decreti
-vigenza_date: 2026-11-19
-zip_date: 2026-11-20
-fetched_at: 2026-11-20
+vigenza_date: 2026-12-30
+zip_date: 2026-12-30
+fetched_at: 2026-12-30
 ---
 
 REGIO DECRETO
@@ -8605,15 +8605,16 @@ Usucapione speciale per la piccola proprieta' rurale.
  
  La legge speciale stabilisce la procedura, le modalita' e le agevolazioni per la regolarizzazione del titolo di proprieta'. 
  
- Le disposizioni di cui ai commi precedenti si applicano anche ai fondi rustici con annessi fabbricati, situati in comuni non classificati montani dalla legge, aventi un reddito non superiore ai limiti fissati dalla legge speciale.(43)((96))
-
+ Le disposizioni di cui ai commi precedenti si applicano anche ai fondi rustici con annessi fabbricati, situati in comuni non classificati montani dalla legge, aventi un reddito non superiore ai limiti fissati dalla legge speciale.(43)((96)) 
+ 
 ----------------
-                                AGGIORNAMENTO (43)
-                                
+ 
+AGGIORNAMENTO (43) 
  La L. 10 maggio 1976, n. 346 ha disposto (con l'art. 2, comma 1) che "Le disposizioni dell'articolo 1159-bis del codice civile si applicano ai fondi rustici con annessi fabbricati situati in comuni classificati montani ai sensi della legge 3 dicembre 1971, n. 1102, qualunque siano la loro estensione ed il loro reddito, nonche' ai fondi rustici con annessi fabbricati situati in comuni non classificati montani, quando il loro reddito dominicale iscritto in catasto ai sensi del regio decreto-legge 4 aprile 1939, n. 589, convertito nella legge 29 giugno 1939, n. 976, non supera complessivamente le lire cinquemila." 
-                                ----------------
-                                AGGIORNAMENTO (96)
-                                
+ 
+----------------
+ 
+AGGIORNAMENTO (96) 
 La L. 10 maggio 1976, n. 346, come modificata dalla L. 31 gennaio 1994, n. 97 ha disposto (con l'art. 2, comma 1) che "Le disposizioni dell'articolo 1159-bis del codice civile si applicano ai fondi rustici con annessi fabbricati situati in comuni classificati montani ai sensi della legge 3 dicembre 1971, n. 1102, qualunque siano la loro estensione ed il loro reddito, nonche' ai fondi rustici con annessi fabbricati situati in comuni non classificati montani, quando il loro reddito dominicale iscritto in catasto ai sensi del regio decreto-legge 4 aprile 1939, n. 589, convertito nella legge 29 giugno 1939, n. 976, non supera complessivamente le lire 350.000".
 
 ### Art. 1160. — Usucapione delle universalita' di mobili
@@ -9342,7 +9343,7 @@ In mancanza di usi contrari, gli interessi scaduti possono produrre interessi so
 
 ### Art. 1284. — Saggio degli interessi
 
-Il saggio degli interessi legali e' determinato in misura pari al 5 per cento in ragione d'anno. Il Ministro del tesoro, con proprio decreto pubblicato nella Gazzetta Ufficiale della Repubblica italiana non oltre il 15 dicembre dell'anno precedente a quello cui il saggio si riferisce, puo' modificarne annualmente la misura, sulla base del rendimento medio annuo lordo dei titoli di Stato di durata non superiore a dodici mesi e tenuto conto del tasso di inflazione registrato nell'anno. Qualora entro il 15 dicembre non sia fissata una nuova misura del saggio, questo rimane invariato per l'anno successivo. (129a) (140a) (151a) (161a) (193a) (211a) (221a) (237a) (244a) (252a) (260a)(276) (280) (299) (307) (314) (321a) (327)(336a) ((348)) 
+Il saggio degli interessi legali e' determinato in misura pari al 5 per cento in ragione d'anno. Il Ministro del tesoro, con proprio decreto pubblicato nella Gazzetta Ufficiale della Repubblica italiana non oltre il 15 dicembre dell'anno precedente a quello cui il saggio si riferisce, puo' modificarne annualmente la misura, sulla base del rendimento medio annuo lordo dei titoli di Stato di durata non superiore a dodici mesi e tenuto conto del tasso di inflazione registrato nell'anno. Qualora entro il 15 dicembre non sia fissata una nuova misura del saggio, questo rimane invariato per l'anno successivo. (129a) (140a) (151a) (161a) (193a) (211a) (221a) (237a) (244a) (252a) (260a)(276) (280) (299) (307) (314) (321a) (327)(336a) (348) ((356)) 
  
  Allo stesso saggio si computano gli interessi convenzionali, se le parti non ne hanno determinato la misura. 
  
@@ -9439,7 +9440,11 @@ Il saggio degli interessi legali e' determinato in misura pari al 5 per cento in
                                 ---------------
                                 AGGIORNAMENTO (348)
                                 
- Il Decreto 10 dicembre 2025 (in G.U. 13/12/2025, n. 289) ha disposto (con l'art. 1, comma 1) che "La misura del saggio degli interessi legali di cui all'art. 1284 del codice civile e' fissata all'1,60 per cento in ragione d'anno, con decorrenza dal 1° gennaio 2026".
+ Il Decreto 10 dicembre 2025 (in G.U. 13/12/2025, n. 289) ha disposto (con l'art. 1, comma 1) che "La misura del saggio degli interessi legali di cui all'art. 1284 del codice civile e' fissata all'1,60 per cento in ragione d'anno, con decorrenza dal 1° gennaio 2026". 
+                                ---------------
+                                AGGIORNAMENTO (356)
+                                
+ Il Decreto 14 dicembre 2026 (in G.U. 15/12/2026, n. 291) ha disposto (con l'art. 1, comma 1) che "La misura del saggio degli interessi legali di cui all'art. 1284 del codice civile e' fissata al 3,40 per cento in ragione d'anno, con decorrenza dal 1° gennaio 2027".
 
 ### Art. 1285. — Obbligazione alternativa
 

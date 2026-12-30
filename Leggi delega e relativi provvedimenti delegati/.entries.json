@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-29",
+  "zip_date": "2026-12-30",
   "entries": {
     "DECRETO LEGISLATIVO_19881109_478/1988-11-11_088G0566_ORIGINALE_V0.xml": {
       "sha256": "75d0c44467cdec57a1e802dceadfb953c5f37608d5175ecc916c0a4a549e438b",
@@ -1516,8 +1516,8 @@
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2005-08-19-197.md",
       "urn": "urn:nir:stato:decreto.legislativo:2005-08-19;197"
     },
-    "DECRETO LEGISLATIVO_20051013_217/2005-10-25_005G0244_VIGENZA_2026-05-22_V0.xml": {
-      "sha256": "a5860169e0a91df1b17a333cb62f178b121b25c55cdfbb551951338b0de8a4a8",
+    "DECRETO LEGISLATIVO_20051013_217/2005-10-25_005G0244_VIGENZA_2026-12-30_V0.xml": {
+      "sha256": "5b9bf4aca9a78a542b559c1f5674ab917c6fa10dc65b50a13edeb46f54c770ae",
       "out": "Leggi delega e relativi provvedimenti delegati/stato-decreto.legislativo-2005-10-13-217.md",
       "urn": "urn:nir:stato:decreto.legislativo:2005-10-13;217"
     },

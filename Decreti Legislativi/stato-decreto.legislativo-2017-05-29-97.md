@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2017-05-29;97
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2024-07-14
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-30
+zip_date: 2026-12-30
+fetched_at: 2026-12-30
 ---
 
 DECRETO LEGISLATIVO
@@ -747,9 +747,7 @@ La tabella B, allegata al decreto legislativo 13 ottobre 2005, n. 217, e' sostit
 
 ## - Capo III ((Ruoli ad esaurimento))
 
-## Art. 13. — (( (Ruoli speciali antincendio boschivo (AIB) ad esaurimento del Corpo nazionale dei vigili del fuoco). ))
-
-((
+## Art. 13. — (Ruoli speciali antincendio boschivo (AIB) ad esaurimento del Corpo nazionale dei vigili del fuoco)
 
 1.
                         
@@ -760,22 +758,25 @@ La tabella B, allegata al decreto legislativo 13 ottobre 2005, n. 217, e' sostit
                             
                                 a)
                                 
-                                    ruolo dei vigili del fuoco AIB, distinto nelle qualifiche di vigile del fuoco AIB, vigile del fuoco esperto AIB e vigile del fuoco coordinatore AIB; 
-
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 15 DICEMBRE 2026, N. 231)); ((11))
+                                    
                                 
                             
                             
                                 b)
                                 
-                                    ruolo dei capi squadra e dei capi reparto AIB, distinto nelle qualifiche di capo squadra AIB, capo squadra esperto AIB e capo reparto AIB; 
-
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 15 DICEMBRE 2026, N. 231)); ((11))
+                                    
                                 
                             
                             
                                 c)
                                 
-                                    ruolo degli ispettori antincendi AIB, distinto nelle qualifiche di ispettore antincendi AIB, ispettore antincendi esperto AIB e ispettore antincendi coordinatore AIB; 
-
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 15 DICEMBRE 2026, N. 231)); ((11))
+                                    
                                 
                             
                             
@@ -795,27 +796,83 @@ La tabella B, allegata al decreto legislativo 13 ottobre 2005, n. 217, e' sostit
                             
                                 f)
                                 
-                                    ruolo dei direttivi speciali antincendi AIB, distinto nelle qualifiche di vice direttore speciale antincendi AIB, direttore speciale antincendi AIB e direttore coordinatore speciale antincendi AIB.
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))
 
-Il personale gia' inquadrato nei ruoli ad esaurimento AIB secondo le corrispondenze indicate nella tabella B allegata al decreto legislativo 19 agosto 2016, n. 177, e' reinquadrato nei ruoli e nelle qualifiche istituite con il presente articolo ai sensi del titolo VI, capo I, del decreto legislativo 13 ottobre 2005, n. 217, e mantiene la stessa anzianita' di servizio e lo stesso ordine di ruolo. Al predetto personale si applicano le disposizioni vigenti per i corrispondenti ruoli e qualifiche del personale che espleta funzioni operative del Corpo nazionale in materia di stato giuridico, polizia giudiziaria, progressione in carriera e trattamento economico. Il medesimo personale continua a svolgere le funzioni previste dall'articolo 9 del decreto legislativo 19 agosto 2016, n. 177.
+((PERIODO SOPPRESSO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). Al predetto personale si applicano le disposizioni vigenti per i corrispondenti ruoli e qualifiche del personale che espleta funzioni operative del Corpo nazionale in materia di stato giuridico, polizia giudiziaria, progressione in carriera e trattamento economico. Il medesimo personale continua a svolgere le funzioni previste dall'articolo 9 del decreto legislativo 19 agosto 2016, n. 177. ((11))
+
+((Al personale di cui al comma 1, lettera d) del presente articolo, viene attribuito un primo scatto convenzionale alla data del 1° gennaio 2026. Al medesimo personale e' attribuito un ulteriore scatto convenzionale alla data del 1° gennaio 2034. Gli scatti convenzionali non sono attribuiti al personale che, nel triennio precedente, abbia riportato una valutazione inferiore a sufficiente, secondo le modalita' stabilite dall'articolo 172, o una sanzione disciplinare piu' grave di quella pecuniaria o sia stato sospeso cautelarmente dal servizio, rinviato a giudizio o ammesso ai riti alternativi per i delitti di cui all'articolo 10, comma 1, del testo unico delle disposizioni in materia di incandidabilita' e di divieto di ricoprire cariche elettive e di Governo conseguenti a sentenze definitive di condanna per delitti non colposi, a norma dell'articolo 1, comma 63, della legge 6 novembre 2012, n. 190, di cui al decreto legislativo 31 dicembre 2012, n. 235, ovvero sottoposto a procedimento disciplinare per l'applicazione di una sanzione disciplinare piu' grave di quella pecuniaria. In caso di proscioglimento, l'attribuzione degli scatti convenzionali avviene anche con effetto retroattivo.))
+                                ((11))
 
 In relazione alle cessazioni progressivamente determinatesi nei ruoli ad esaurimento AIB di cui al presente articolo, restano ferme le disposizioni di cui all'articolo 15, comma 3, del decreto legislativo 19 agosto 2016, n. 177.
 
-4. Al fine di assicurare la funzionalita' del servizio AIB, eventuali carenze del personale proveniente dai ruoli ad esaurimento AIB possono essere temporaneamente coperte con impiego del personale dei ruoli ordinari del Corpo nazionale, senza pregiudizio della progressione in carriera del personale dei ruoli ad esaurimento AIB.))
-
-((2))
-
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))  (2) 
+ 
+ 
 -----------------
-                            AGGIORNAMENTO (2)
-                            
+ 
+AGGIORNAMENTO (2) 
  Il D.Lgs. 6 ottobre 2018, n. 127 ha disposto (con l'art. 12, comma 1) che gli effetti giuridici ed economici di cui al presente articolo decorrono dalla data del 1° gennaio 2018.
 
-## Art. 13-bis. — (( (Istituzione di ulteriori ruoli ad esaurimento). ))
+-----------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
+
+## Art. 13-bis. — (Istituzione di ulteriori ruoli ad esaurimento)
+
+1.
+                        
+                            
+                                In relazione alla soppressione di ruoli e qualifiche del personale del Corpo nazionale dei vigili del fuoco disposta nel presente decreto, fermo restando quanto previsto dall'articolo 13, sono istituiti i seguenti ruoli, nei quali viene inquadrato il personale in servizio alla data di entrata in vigore del presente decreto: 
+ 
+                            
+                            
+                                a)
+                                
+                                    ruolo ad esaurimento dei direttivi speciali che espletano funzioni operative; 
+
+                                
+                            
+                            
+                                b)
+                                
+                                    ruoli ad esaurimento dei direttivi speciali del personale specialista; 
+
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((ruoli ad esaurimento dei direttivi speciali del personale tecnico dei settori d'impiego amministrativo-contabile e informatico;))
+                                        ((11))
+                                    
+                                
+                            
+                            
+                                d)
+                                
+                                    ruoli professionali ad esaurimento dei direttivi e dei dirigenti medici; 
+
+                                
+                            
+                            
+                                e)
+                                
+                                    ruoli professionali ad esaurimento dei direttivi e dei dirigenti ginnico-sportivi. 
+ (2) 
+ 
+ 
+-----------------
+ 
+AGGIORNAMENTO (2) 
+ Il D.Lgs. 6 ottobre 2018, n. 127 ha disposto (con l'art. 12, comma 1) che gli effetti giuridici ed economici di cui al presente articolo decorrono dalla data del 1° gennaio 2018.
 
 -----------------
-                            AGGIORNAMENTO (2)
+                            AGGIORNAMENTO (11)
                             
- Il D.Lgs. 6 ottobre 2018, n. 127 ha disposto (con l'art. 12, comma 1) che gli effetti giuridici ed economici di cui al presente articolo decorrono dalla data del 1° gennaio 2018.
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
 ## Art. 13-ter. — (Ruolo ad esaurimento dei direttivi speciali che espletano funzioni operative)
 
@@ -842,11 +899,12 @@ Gli inquadramenti sono effettuati secondo l'ordine del ruolo di provenienza.
 
 Il personale inquadrato ai sensi dei commi 4 e 5 conserva, ai fini della progressione alla qualifica superiore, l'anzianita' eccedente quella minima richiesta per l'inquadramento.
 
-La promozione alla qualifica di direttore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, ai vice direttori speciali che abbiano maturato due anni di effettivo servizio nella qualifica e che nel triennio precedente non abbiano riportato una sanzione disciplinare pari o piu' grave della sanzione pecuniaria.
+La promozione alla qualifica di direttore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, ai vice direttori speciali che abbiano maturato due anni di effettivo servizio nella qualifica e che nel triennio precedente non abbiano riportato una sanzione disciplinare ((...)) piu' grave della sanzione pecuniaria. ((11))
 
-La promozione alla qualifica di direttore coordinatore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, ai direttori speciali che abbiano maturato cinque anni e sei mesi di effettivo servizio nella qualifica e che nel triennio precedente non abbiano riportato una sanzione disciplinare pari o piu' grave della sanzione pecuniaria.
+La promozione alla qualifica di direttore coordinatore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, ai direttori speciali che abbiano maturato cinque anni e sei mesi di effettivo servizio nella qualifica e che nel triennio precedente non abbiano riportato una sanzione disciplinare ((...)) piu' grave della sanzione pecuniaria. ((11))
 
-Al personale di cui al presente articolo che abbia maturato sedici anni di effettivo servizio nelle qualifiche del ruolo ad esaurimento e' attribuito uno scatto convenzionale; al medesimo personale e' attribuito un ulteriore scatto convenzionale, dopo ventisei anni di effettivo servizio. Gli scatti convenzionali non sono attribuiti al personale che, nel triennio precedente, abbia riportato una valutazione inferiore a sufficiente, secondo i criteri di cui al comma 19, o una sanzione disciplinare pari o piu' grave della sanzione pecuniaria o sia stato sospeso cautelarmente dal servizio, rinviato a giudizio o ammesso ai riti alternativi per i delitti di cui all'articolo 10, comma 1, del decreto legislativo 31 dicembre 2012, n. 235, ovvero sottoposto a procedimento disciplinare per l'applicazione di una sanzione disciplinare pari o piu' grave della sanzione pecuniaria. In caso di proscioglimento, l'attribuzione degli scatti convenzionali avviene anche con effetto retroattivo.
+((Al personale di cui al presente articolo viene attribuito un primo scatto convenzionale alla data del 1° gennaio 2026. Al medesimo personale e' attribuito un ulteriore scatto convenzionale alla data del 1° gennaio 2034. Gli scatti convenzionali non sono attribuiti al personale che, nel triennio precedente, abbia riportato una valutazione inferiore a sufficiente, secondo le modalita' stabilite dalla normativa vigente, o una sanzione disciplinare piu' grave di quella pecuniaria o sia stato sospeso cautelarmente dal servizio, rinviato a giudizio o ammesso ai riti alternativi per i delitti di cui all'articolo 10, comma 1, del testo unico delle disposizioni in materia di incandidabilita' e di divieto di ricoprire cariche elettive e di Governo conseguenti a sentenze definitive di condanna per delitti non colposi, a norma dell'articolo 1, comma 63, della legge 6 novembre 2012, n. 190, di cui al decreto legislativo 31 dicembre 2012, n. 235, ovvero sottoposto a procedimento disciplinare per l'applicazione di una sanzione disciplinare piu' grave di quella pecuniaria. In caso di proscioglimento, l'attribuzione degli scatti convenzionali avviene anche con effetto retroattivo.))
+                                ((11))
 
 E' escluso dall'inquadramento nel ruolo di cui al comma 1 il personale sottoposto a procedimento penale o a procedimento disciplinare per l'applicazione di una sanzione disciplinare pari o piu' grave della sanzione pecuniaria. In caso di proscioglimento o di applicazione di una sanzione meno grave della sanzione pecuniaria, l'inquadramento nel ruolo sara' effettuato con effetto retroattivo.
 
@@ -854,13 +912,13 @@ E' altresi' escluso dall'inquadramento nel ruolo di cui al comma 1 il personale 
 
 Il personale escluso dall'inquadramento di cui al presente articolo ai sensi dei commi 14 e 15 e' inquadrato nel ruolo degli ispettori antincendi ai sensi dell'articolo 247 del decreto legislativo 13 ottobre 2005, n. 217.
 
-Il personale di cui al presente articolo, ferme restando le disposizioni di cui all'articolo 222, comma 1, del decreto legislativo 13 ottobre 2005, n. 217, svolge, anche in relazione alla qualificazione professionale posseduta, le funzioni implicanti autonoma responsabilita' decisionale e specifica professionalita' inerenti ai compiti istituzionali del Corpo nazionale, secondo i livelli di responsabilita' e gli ambiti di competenza correlati alla qualifica ricoperta. Il personale del ruolo dei direttivi speciali riveste la qualifica di ufficiale di polizia giudiziaria, nei limiti di competenza previsti per il ruolo di appartenenza. Il medesimo personale esercita le predette funzioni coadiuvando per gli aspetti organizzativi, procedurali e di gestione generali; svolge, nell'ambito dell'ufficio cui e' assegnato, funzioni di direzione di unita' organizzative, previste per il ruolo di appartenenza, e di distretti; esercita compiti di pianificazione, coordinamento e controllo di piu' unita' organiche nell'ufficio cui e' assegnato, con diretta responsabilita' per le direttive impartite, per i risultati conseguiti e per gli atti, anche a rilevanza esterna, delegati dal dirigente; svolge gli incarichi per i quali e' richiesta una specifica competenza professionale direttamente attinente o collegata ai titoli abilitativi posseduti; partecipa alle attivita' di soccorso tecnico urgente e, ove necessario, ne assume la direzione; nell'attivita' di soccorso, di difesa civile e di protezione civile propone piani di intervento ed effettua con piena autonomia gli interventi nell'ambito di competenza; in caso di emergenze di protezione civile, puo' essergli affidata la responsabilita' di gruppi operativi di tipo articolato e complesso; svolge attivita' di indirizzo, coordinamento e gestione connesse al funzionamento di servizi specialistici e specializzati, anche a seguito del superamento di percorsi di qualificazione e professionalizzazione nelle specifiche discipline; puo' essere delegato al rilascio di atti a rilevanza esterna in materia di prevenzione incendi; svolge, in relazione alla qualificazione professionale posseduta, attivita' di studio e di ricerca, attivita' ispettive e specialistiche di particolare rilevanza nel settore di propria competenza e ne segue le fasi di sperimentazione, implementazione, verifica e controllo; predispone piani e studi di fattibilita', monitorandone risultati e costi; partecipa alle procedure contrattuali per l'affidamento di lavori, servizi e forniture e alle procedure di acquisto, alle attivita' di indagine di mercato ed a quelle di collaudo; svolge, in relazione alla professionalita' posseduta, compiti di gestione ed attuazione dell'attivita' di istruzione e formazione del personale del Corpo nazionale e partecipa in qualita' di componente alle commissioni d'esame.
+Il personale di cui al presente articolo ((...)) svolge, anche in relazione alla qualificazione professionale posseduta, le funzioni implicanti autonoma responsabilita' decisionale e specifica professionalita' inerenti ai compiti istituzionali del Corpo nazionale, secondo i livelli di responsabilita' e gli ambiti di competenza correlati alla qualifica ricoperta. Il personale del ruolo dei direttivi speciali riveste la qualifica di ufficiale di polizia giudiziaria, nei limiti di competenza previsti per il ruolo di appartenenza. Il medesimo personale esercita le predette funzioni coadiuvando per gli aspetti organizzativi, procedurali e di gestione generali; svolge, nell'ambito dell'ufficio cui e' assegnato, funzioni di direzione di unita' organizzative, previste per il ruolo di appartenenza, e di distretti; esercita compiti di pianificazione, coordinamento e controllo di piu' unita' organiche nell'ufficio cui e' assegnato, con diretta responsabilita' per le direttive impartite, per i risultati conseguiti e per gli atti, anche a rilevanza esterna, delegati dal dirigente; svolge gli incarichi per i quali e' richiesta una specifica competenza professionale direttamente attinente o collegata ai titoli abilitativi posseduti; partecipa alle attivita' di soccorso tecnico urgente e, ove necessario, ne assume la direzione; nell'attivita' di soccorso, di difesa civile e di protezione civile propone piani di intervento ed effettua con piena autonomia gli interventi nell'ambito di competenza; in caso di emergenze di protezione civile, puo' essergli affidata la responsabilita' di gruppi operativi di tipo articolato e complesso; svolge attivita' di indirizzo, coordinamento e gestione connesse al funzionamento di servizi specialistici e specializzati, anche a seguito del superamento di percorsi di qualificazione e professionalizzazione nelle specifiche discipline; puo' essere delegato al rilascio di atti a rilevanza esterna in materia di prevenzione incendi; svolge, in relazione alla qualificazione professionale posseduta, attivita' di studio e di ricerca, attivita' ispettive e specialistiche di particolare rilevanza nel settore di propria competenza e ne segue le fasi di sperimentazione, implementazione, verifica e controllo; predispone piani e studi di fattibilita', monitorandone risultati e costi; partecipa alle procedure contrattuali per l'affidamento di lavori, servizi e forniture e alle procedure di acquisto, alle attivita' di indagine di mercato ed a quelle di collaudo; svolge, in relazione alla professionalita' posseduta, compiti di gestione ed attuazione dell'attivita' di istruzione e formazione del personale del Corpo nazionale e partecipa in qualita' di componente alle commissioni d'esame. ((11))
 
 Fino alla cessazione dal servizio del personale inquadrato ai sensi del presente articolo e' reso indisponibile un numero finanziariamente equivalente di posti nel ruolo dei direttivi aggiunti e, per le unita' in eccedenza rispetto alla dotazione organica del predetto ruolo dei direttivi aggiunti, e' reso indisponibile un numero finanziariamente equivalente di posti nella qualifica iniziale del ruolo degli ispettori antincendi.
 
-Il personale di cui al presente articolo e' valutato annualmente dall'amministrazione, ai sensi dell'articolo 134 del decreto legislativo 13 ottobre 2005, n. 217.
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))
 
-((COMMA ABROGATO DAL D.L. 22 APRILE 2023, N. 44, CONVERTITO, CON MODIFICAZIONI, DALLA L. 21 GIUGNO 2023, N. 74)). ((7)) 
+COMMA ABROGATO DAL D.L. 22 APRILE 2023, N. 44, CONVERTITO, CON MODIFICAZIONI, DALLA L. 21 GIUGNO 2023, N. 74. (7) 
  (2)
 
 ------------
@@ -870,11 +928,13 @@ Il personale di cui al presente articolo e' valutato annualmente dall'amministra
                             ------------
                             AGGIORNAMENTO (7)
                             
- Il D.L. 22 aprile 2023, n. 44 aveva precedentemente disposto (con l'art. 15, comma 32) la soppressione del comma 20 del presente articolo a decorrere dall'1/07/2023.
+ Il D.L. 22 aprile 2023, n. 44 aveva precedentemente disposto (con l'art. 15, comma 32) la soppressione del comma 20 del presente articolo a decorrere dall'1/07/2023. 
+                            -----------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
-## Art. 13-quater. — (( (Ruoli ad esaurimento dei direttivi speciali del personale specialista aeronavigante). ))
-
-((
+## Art. 13-quater. — (Ruoli ad esaurimento dei direttivi speciali del personale specialista aeronavigante)
 
 1.
                         
@@ -916,11 +976,12 @@ Il personale con la qualifica di sostituto direttore antincendi capo denominato 
 
 Gli inquadramenti sono effettuati secondo l'ordine del ruolo di provenienza. Il personale inquadrato ai sensi dei commi 4 e 5 conserva, ai fini della progressione alle qualifiche superiori, l'anzianita' eccedente quella minima richiesta per l'inquadramento.
 
-La promozione alle qualifiche di pilota di aeromobile direttore speciale e di specialista di aeromobile direttore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, rispettivamente, ai piloti di aeromobile vice direttori speciali e agli specialisti di aeromobile vice direttori speciali che abbiano maturato due anni di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare pari o piu' grave della sanzione pecuniaria.
+La promozione alle qualifiche di pilota di aeromobile direttore speciale e di specialista di aeromobile direttore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, rispettivamente, ai piloti di aeromobile vice direttori speciali e agli specialisti di aeromobile vice direttori speciali che abbiano maturato due anni di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare ((...)) piu' grave della sanzione pecuniaria. ((11))
 
-La promozione alle qualifiche di pilota di aeromobile direttore coordinatore speciale e di specialista di aeromobile direttore coordinatore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, rispettivamente, ai piloti di aeromobile direttori speciali e agli specialisti di aeromobile direttori speciali che abbiano maturato cinque anni e sei mesi di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare pari o piu' grave della sanzione pecuniaria.
+La promozione alle qualifiche di pilota di aeromobile direttore coordinatore speciale e di specialista di aeromobile direttore coordinatore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, rispettivamente, ai piloti di aeromobile direttori speciali e agli specialisti di aeromobile direttori speciali che abbiano maturato cinque anni e sei mesi di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare ((...)) piu' grave della sanzione pecuniaria. ((11))
 
-Al personale di cui al presente articolo che abbia maturato sedici anni di effettivo servizio nelle qualifiche dei ruoli ad esaurimento e' attribuito uno scatto convenzionale; al medesimo personale e' attribuito un ulteriore scatto convenzionale, dopo ventisei anni di effettivo servizio. Gli scatti convenzionali non sono attribuiti al personale che, nel triennio precedente, abbia riportato una valutazione inferiore a sufficiente, secondo i criteri di cui al comma 19, o una sanzione disciplinare pari o piu' grave della sanzione pecuniaria o sia stato sospeso cautelarmente dal servizio, rinviato a giudizio o ammesso ai riti alternativi per i delitti di cui all'articolo 10, comma 1, del decreto legislativo 31 dicembre 2012, n. 235, ovvero sottoposto a procedimento disciplinare per l'applicazione di una sanzione disciplinare pari o piu' grave della sanzione pecuniaria. In caso di proscioglimento, l'attribuzione degli scatti convenzionali avviene anche con effetto retroattivo.
+((Al personale di cui al presente articolo viene attribuito un primo scatto convenzionale alla data del 1° gennaio 2026. Al medesimo personale e' attribuito un ulteriore scatto convenzionale alla data del 1° gennaio 2034. Gli scatti convenzionali non sono attribuiti al personale che, nel triennio precedente, abbia riportato una valutazione inferiore a sufficiente, secondo le modalita' stabilite dalla normativa vigente, o una sanzione disciplinare piu' grave di quella pecuniaria o sia stato sospeso cautelarmente dal servizio, rinviato a giudizio o ammesso ai riti alternativi per i delitti di cui all'articolo 10, comma 1, del testo unico delle disposizioni in materia di incandidabilita' e di divieto di ricoprire cariche elettive e di Governo conseguenti a sentenze definitive di condanna per delitti non colposi, a norma dell'articolo 1, comma 63, della legge 6 novembre 2012, n. 190, di cui al decreto legislativo 31 dicembre 2012, n. 235, ovvero sottoposto a procedimento disciplinare per l'applicazione di una sanzione disciplinare piu' grave di quella pecuniaria. In caso di proscioglimento, l'attribuzione degli scatti convenzionali avviene anche con effetto retroattivo.))
+                                ((11))
 
 E' escluso dall'inquadramento nel ruolo di cui al comma 1 il personale sottoposto a procedimento penale o a procedimento disciplinare per l'applicazione di una sanzione disciplinare pari o piu' grave della sanzione pecuniaria. In caso di proscioglimento o di applicazione di una sanzione meno grave della sanzione pecuniaria, l'inquadramento nel ruolo sara' effettuato con effetto retroattivo.
 
@@ -953,17 +1014,24 @@ Il personale escluso dall'inquadramento di cui al presente articolo ai sensi dei
                                 
                                     sostituto direttore antincendi capo e di sostituto direttore antincendi capo denominato "esperto", in possesso del brevetto e della licenza di pilota o di specialista di aeromobile, e' inquadrato, rispettivamente, nelle istituite qualifiche di pilota di aeromobile ispettore coordinatore o di specialista di aeromobile ispettore coordinatore con l'attribuzione di uno scatto convenzionale.
 
-Il personale specialista aeronavigante ad esaurimento presta servizio presso i reparti volo e puo' essere impiegato presso gli uffici del servizio aereo della direzione centrale per l'emergenza, il soccorso tecnico e l'antincendio boschivo del Dipartimento dei vigili del fuoco, del soccorso pubblico e della difesa civile; svolge le funzioni di cui all'articolo 31 del decreto legislativo 13 ottobre 2005, n. 217, nell'ambito delle materie attinenti alla specialita' posseduta.
+Il personale specialista aeronavigante ad esaurimento presta servizio presso i reparti volo e puo' essere impiegato presso gli uffici del servizio aereo della direzione centrale per l'emergenza, il soccorso tecnico e l'antincendio boschivo del Dipartimento dei vigili del fuoco, del soccorso pubblico e della difesa civile ((...)). ((11))
 
 Fino alla cessazione dal servizio del personale inquadrato nei ruoli di cui al comma 1, e' reso indisponibile un numero finanziariamente equivalente di posti nella qualifica iniziale dei ruoli delle specialita' aeronaviganti.
 
-19. Il personale di cui al presente articolo e' valutato annualmente dall'amministrazione, ai sensi dell'articolo 134 del decreto legislativo 13 ottobre 2005, n. 217.))
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))  (2) 
+ 
+ 
+-----------------
+ 
+AGGIORNAMENTO (2) 
+ Il D.Lgs. 6 ottobre 2018, n. 127 ha disposto (con l'art. 12, comma 1) che gli effetti giuridici ed economici di cui al presente articolo decorrono dalla data del 1° gennaio 2018.
 
-((2))
+-----------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
-## Art. 13-quinquies. — (( (Ruolo ad esaurimento dei direttivi speciali del personale specialista elisoccorritore). ))
-
-((
+## Art. 13-quinquies. — (Ruolo ad esaurimento dei direttivi speciali del personale specialista elisoccorritore)
 
 In un'apposita sezione del comparto di negoziazione del personale direttivo e dirigente del Corpo nazionale dei vigili del fuoco e' istituito il ruolo ad esaurimento dei direttivi speciali del personale specialista elisoccorritore, articolato in tre qualifiche: 
  1) elisoccorritore vice direttore speciale; 
@@ -984,11 +1052,12 @@ Il personale con la qualifica di sostituto direttore antincendi capo denominato 
 
 Gli inquadramenti sono effettuati secondo l'ordine del ruolo di provenienza. Il personale inquadrato ai sensi dei commi 3 e 4 conserva, ai fini della promozione alle qualifiche superiori, l'anzianita' eccedente quella minima richiesta per l'inquadramento.
 
-La promozione alla qualifica di elisoccorritore direttore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, agli elisoccorritori vice direttori speciali che abbiano maturato due anni di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare pari o piu' grave della sanzione pecuniaria.
+La promozione alla qualifica di elisoccorritore direttore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, agli elisoccorritori vice direttori speciali che abbiano maturato due anni di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare ((...)) piu' grave della sanzione pecuniaria. ((11))
 
-La promozione alla qualifica di elisoccorritore direttore coordinatore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, agli elisoccorritori direttori speciali che abbiano maturato cinque anni e sei mesi di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare pari o piu' grave della sanzione pecuniaria.
+La promozione alla qualifica di elisoccorritore direttore coordinatore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, agli elisoccorritori direttori speciali che abbiano maturato cinque anni e sei mesi di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare ((...)) piu' grave della sanzione pecuniaria. ((11))
 
-Al personale di cui al presente articolo che abbia maturato sedici anni di effettivo servizio nelle qualifiche del ruolo ad esaurimento e' attribuito uno scatto convenzionale; al medesimo personale e' attribuito un ulteriore scatto convenzionale, dopo ventisei anni di effettivo servizio. Gli scatti convenzionali non sono attribuiti al personale che, nel triennio precedente, abbia riportato una valutazione inferiore a sufficiente, secondo i criteri di cui al comma 17, o una sanzione disciplinare pari o piu' grave della sanzione pecuniaria o sia stato sospeso cautelarmente dal servizio, rinviato a giudizio o ammesso ai riti alternativi per i delitti di cui all'articolo 10, comma 1, del decreto legislativo 31 dicembre 2012, n. 235, ovvero sottoposto a procedimento disciplinare per l'applicazione di una sanzione disciplinare pari o piu' grave della sanzione pecuniaria. In caso di proscioglimento, l'attribuzione degli scatti convenzionali avviene anche con effetto retroattivo.
+((Al personale di cui al presente articolo viene attribuito un primo scatto convenzionale alla data del 1° gennaio 2026. Al medesimo personale e' attribuito un ulteriore scatto convenzionale alla data del 1° gennaio 2034. Gli scatti convenzionali non sono attribuiti al personale che, nel triennio precedente, abbia riportato una valutazione inferiore a sufficiente, secondo le modalita' stabilite dalla normativa vigente, o una sanzione disciplinare piu' grave di quella pecuniaria o sia stato sospeso cautelarmente dal servizio, rinviato a giudizio o ammesso ai riti alternativi per i delitti di cui all'articolo 10, comma 1, del testo unico delle disposizioni in materia di incandidabilita' e di divieto di ricoprire cariche elettive e di Governo conseguenti a sentenze definitive di condanna per delitti non colposi, a norma dell'articolo 1, comma 63, della legge 6 novembre 2012, n. 190, di cui al decreto legislativo 31 dicembre 2012, n. 235, ovvero sottoposto a procedimento disciplinare per l'applicazione di una sanzione disciplinare piu' grave di quella pecuniaria. In caso di proscioglimento, l'attribuzione degli scatti convenzionali avviene anche con effetto retroattivo.))
+                                ((11))
 
 E' escluso dall'inquadramento nel ruolo di cui al comma 1 il personale sottoposto a procedimento penale o a procedimento disciplinare per l'applicazione di una sanzione disciplinare pari o piu' grave della sanzione pecuniaria. In caso di proscioglimento o di applicazione di una sanzione meno grave della sanzione pecuniaria, l'inquadramento nel ruolo sara' effettuato con effetto retroattivo.
 
@@ -996,22 +1065,24 @@ E' altresi' escluso dall'inquadramento nel ruolo di cui al comma 1 il personale 
 
 Il personale escluso dall'inquadramento di cui al presente articolo ai sensi dei commi 12 e 13 e' inquadrato nel ruolo degli ispettori antincendi, ai sensi dell'articolo 247 del decreto legislativo 13 ottobre 2005, n. 217.
 
-Il personale specialista elisoccorritore ad esaurimento presta servizio presso i reparti volo e puo' essere impiegato presso gli uffici del servizio aereo della direzione centrale per l'emergenza, il soccorso tecnico e l'antincendio boschivo del Dipartimento dei vigili del fuoco, del soccorso pubblico e della difesa civile; svolge le funzioni di cui all'articolo 31 del decreto legislativo 13 ottobre 2005, n. 217, nell'ambito delle materie attinenti alla specialita' posseduta.
+Il personale specialista elisoccorritore ad esaurimento presta servizio presso i reparti volo e puo' essere impiegato presso gli uffici del servizio aereo della direzione centrale per l'emergenza, il soccorso tecnico e l'antincendio boschivo del Dipartimento dei vigili del fuoco, del soccorso pubblico e della difesa civile ((...)). ((11))
 
 Fino alla cessazione dal servizio del personale inquadrato nel ruolo di cui al comma 1, e' reso indisponibile un numero finanziariamente equivalente di posti nella qualifica iniziale del ruolo degli specialisti elisoccorritori.
 
-17. Il personale di cui al presente articolo e' valutato annualmente dall'amministrazione, ai sensi dell'articolo 134 del decreto legislativo 13 ottobre 2005, n. 217.))
-
-((2))
-
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))  (2) 
+ 
+ 
 -----------------
-                            AGGIORNAMENTO (2)
-                            
+ 
+AGGIORNAMENTO (2) 
  Il D.Lgs. 6 ottobre 2018, n. 127 ha disposto (con l'art. 12, comma 1) che gli effetti giuridici ed economici di cui al presente articolo decorrono dalla data del 1° gennaio 2018.
 
-## Art. 13-sexies. — (( (Ruoli ad esaurimento dei direttivi speciali del personale specialista nautico). ))
+-----------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
-((
+## Art. 13-sexies. — (Ruoli ad esaurimento dei direttivi speciali del personale specialista nautico)
 
 1.
                         
@@ -1051,11 +1122,12 @@ Il personale con la qualifica di sostituto direttore antincendi capo denominato 
 
 Gli inquadramenti sono effettuati secondo l'ordine del ruolo di provenienza. Il personale inquadrato ai sensi dei commi 3 e 4 conserva, ai fini della promozione alle qualifiche superiori, l'anzianita' eccedente quella minima richiesta per l'inquadramento.
 
-La promozione alle qualifiche di nautico di coperta direttore speciale e di nautico di macchina direttore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, rispettivamente, ai nautici di coperta vice direttori speciali e ai nautici di macchina vice direttori speciali che abbiano maturato due anni di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare pari o piu' grave della sanzione pecuniaria.
+La promozione alle qualifiche di nautico di coperta direttore speciale e di nautico di macchina direttore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, rispettivamente, ai nautici di coperta vice direttori speciali e ai nautici di macchina vice direttori speciali che abbiano maturato due anni di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare ((...)) piu' grave della sanzione pecuniaria. ((11))
 
-La promozione alle qualifiche di nautico di coperta direttore coordinatore speciale e di nautico di macchina direttore coordinatore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, rispettivamente, ai nautici di coperta direttori speciali e ai nautici di macchina direttori speciali che abbiano maturato cinque anni e sei mesi di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare pari o piu' grave della sanzione pecuniaria.
+La promozione alle qualifiche di nautico di coperta direttore coordinatore speciale e di nautico di macchina direttore coordinatore speciale e' conferita a ruolo aperto, secondo l'ordine di ruolo, rispettivamente, ai nautici di coperta direttori speciali e ai nautici di macchina direttori speciali che abbiano maturato cinque anni e sei mesi di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare ((...)) piu' grave della sanzione pecuniaria. ((11))
 
-Al personale di cui al presente articolo che abbia maturato sedici anni di effettivo servizio nelle qualifiche dei ruoli ad esaurimento e' attribuito uno scatto convenzionale; al medesimo personale e' attribuito un ulteriore scatto convenzionale, dopo ventisei anni di effettivo servizio. Gli scatti convenzionali non sono attribuiti al personale che, nel triennio precedente, abbia riportato una valutazione inferiore a sufficiente, secondo i criteri di cui al comma 17, o una sanzione disciplinare pari o piu' grave della sanzione pecuniaria o sia stato sospeso cautelarmente dal servizio, rinviato a giudizio o ammesso ai riti alternativi per i delitti di cui all'articolo 10, comma 1, del decreto legislativo 31 dicembre 2012, n. 235, ovvero sottoposto a procedimento disciplinare per l'applicazione di una sanzione disciplinare pari o piu' grave della sanzione pecuniaria. In caso di proscioglimento, l'attribuzione degli scatti convenzionali avviene anche con effetto retroattivo.
+((Al personale di cui al presente articolo viene attribuito un primo scatto convenzionale alla data del 1° gennaio 2026. Al medesimo personale e' attribuito un ulteriore scatto convenzionale alla data del 1° gennaio 2034. Gli scatti convenzionali non sono attribuiti al personale che, nel triennio precedente, abbia riportato una valutazione inferiore a sufficiente, secondo le modalita' stabilite dalla normativa vigente, o una sanzione disciplinare piu' grave di quella pecuniaria o sia stato sospeso cautelarmente dal servizio, rinviato a giudizio o ammesso ai riti alternativi per i delitti di cui all'articolo 10, comma 1, del testo unico delle disposizioni in materia di incandidabilita' e di divieto di ricoprire cariche elettive e di Governo conseguenti a sentenze definitive di condanna per delitti non colposi, a norma dell'articolo 1, comma 63, della legge 6 novembre 2012, n. 190, di cui al decreto legislativo 31 dicembre 2012, n. 235, ovvero sottoposto a procedimento disciplinare per l'applicazione di una sanzione disciplinare piu' grave di quella pecuniaria. In caso di proscioglimento, l'attribuzione degli scatti convenzionali avviene anche con effetto retroattivo.))
+                                ((11))
 
 E' escluso dall'inquadramento nel ruolo di cui al comma 1 il personale sottoposto a procedimento penale o a procedimento disciplinare per l'applicazione di una sanzione disciplinare pari o piu' grave della sanzione pecuniaria. In caso di proscioglimento o di applicazione di una sanzione meno grave della sanzione pecuniaria, l'inquadramento nel ruolo sara' effettuato con effetto retroattivo.
 
@@ -1063,22 +1135,24 @@ E' altresi' escluso dall'inquadramento nel ruolo di cui al comma 1 il personale 
 
 Il personale escluso dall'inquadramento di cui al presente articolo ai sensi dei commi 12 e 13 e' inquadrato nel ruolo degli ispettori antincendi, ai sensi dell'articolo 247 del decreto legislativo 13 ottobre 2005, n. 217.
 
-Il personale specialista nautico ad esaurimento presta servizio presso i distaccamenti portuali e puo' essere impiegato presso gli uffici del servizio nautico della direzione centrale per l'emergenza, il soccorso tecnico e l'antincendio boschivo del Dipartimento dei vigili del fuoco, del soccorso pubblico e della difesa civile; svolge le funzioni di cui all'articolo 48 del decreto legislativo 13 ottobre 2005, n. 217, nell'ambito delle materie attinenti alla specialita' posseduta.
+Il personale specialista nautico ad esaurimento presta servizio presso i distaccamenti portuali e puo' essere impiegato presso gli uffici del servizio nautico della direzione centrale per l'emergenza, il soccorso tecnico e l'antincendio boschivo del Dipartimento dei vigili del fuoco, del soccorso pubblico e della difesa civile ((...)). ((11))
 
 Fino alla cessazione dal servizio del personale inquadrato nei ruoli di cui al comma 1, e' reso indisponibile un numero finanziariamente equivalente di posti nella qualifica iniziale dei ruoli delle specialita' nautiche.
 
-17. Il personale di cui al presente articolo e' valutato annualmente dall'amministrazione, ai sensi dell'articolo 134 del decreto legislativo 13 ottobre 2005, n. 217.))
-
-((2))
-
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))  (2) 
+ 
+ 
 -----------------
-                            AGGIORNAMENTO (2)
-                            
+ 
+AGGIORNAMENTO (2) 
  Il D.Lgs. 6 ottobre 2018, n. 127 ha disposto (con l'art. 12, comma 1) che gli effetti giuridici ed economici di cui al presente articolo decorrono dalla data del 1° gennaio 2018.
 
-## Art. 13-septies. — (( (Ruolo ad esaurimento dei direttivi speciali del personale specialista sommozzatore). ))
+-----------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
-((
+## Art. 13-septies. — (Ruolo ad esaurimento dei direttivi speciali del personale specialista sommozzatore)
 
 In un'apposita sezione del comparto di negoziazione del personale direttivo e dirigente del Corpo nazionale dei vigili del fuoco e' istituito il ruolo ad esaurimento dei direttivi speciali del personale specialista sommozzatore, articolato in tre qualifiche: 
  1) sommozzatore vice direttore speciale; 
@@ -1099,7 +1173,8 @@ Il personale con la qualifica di sostituto direttore antincendi capo denominato 
 
 Gli inquadramenti sono effettuati secondo l'ordine del ruolo di provenienza. Il personale inquadrato ai sensi dei commi 3 e 4 conserva, ai fini della promozione alle qualifiche superiori, l'anzianita' eccedente quella minima richiesta per l'inquadramento.
 
-Al personale di cui al presente articolo si applicano le disposizioni degli altri ruoli dei direttivi speciali del personale specialista in materia di progressione in carriera e attribuzione degli scatti convenzionali.
+((Al personale di cui al presente articolo si applicano le disposizioni degli altri ruoli dei direttivi speciali del personale specialista in materia di progressione in carriera ed e' attribuito un primo scatto alla data del 1° gennaio 2026. Al medesimo personale e' attribuito un ulteriore scatto convenzionale alla data del 1° gennaio 2034. Gli scatti convenzionali non sono attribuiti al personale che, nel triennio precedente, abbia riportato una valutazione inferiore a sufficiente, secondo le modalita' stabilite dalla normativa vigente, o una sanzione disciplinare piu' grave di quella pecuniaria o sia stato sospeso cautelarmente dal servizio, rinviato a giudizio o ammesso ai riti alternativi per i delitti di cui all'articolo 10, comma 1, del testo unico delle disposizioni in materia di incandidabilita' e di divieto di ricoprire cariche elettive e di Governo conseguenti a sentenze definitive di condanna per delitti non colposi, a norma dell'articolo 1, comma 63, della legge 6 novembre 2012, n. 190, di cui al decreto legislativo 31 dicembre 2012, n. 235, ovvero sottoposto a procedimento disciplinare per l'applicazione di una sanzione disciplinare piu' grave di quella pecuniaria. In caso di proscioglimento, l'attribuzione degli scatti convenzionali avviene anche con effetto retroattivo.))
+                                ((11))
 
 E' escluso dall'inquadramento nel ruolo di cui al comma 1 il personale sottoposto a procedimento penale o a procedimento disciplinare per l'applicazione di una sanzione disciplinare pari o piu' grave della sanzione pecuniaria. In caso di proscioglimento o di applicazione di una sanzione meno grave della sanzione pecuniaria, l'inquadramento nel ruolo sara' effettuato con effetto retroattivo.
 
@@ -1107,46 +1182,37 @@ E' altresi' escluso dall'inquadramento nel ruolo di cui al comma 1 il personale 
 
 Il personale escluso dall'inquadramento di cui al presente articolo e' inquadrato nel ruolo degli ispettori antincendi, ai sensi dell'articolo 247 del decreto legislativo 13 ottobre 2005, n. 217.
 
-Il personale specialista sommozzatore ad esaurimento presta servizio presso i nuclei sommozzatori e puo' essere impiegato presso gli uffici del servizio sommozzatori della direzione centrale per l'emergenza, il soccorso tecnico e l'antincendio boschivo del Dipartimento dei vigili del fuoco, del soccorso pubblico e della difesa civile; svolge le funzioni di cui all'articolo 48 del decreto legislativo 13 ottobre 2005, n. 217, nell'ambito delle materie attinenti alla specialita' posseduta.
+Il personale specialista sommozzatore ad esaurimento presta servizio presso i nuclei sommozzatori e puo' essere impiegato presso gli uffici del servizio sommozzatori della direzione centrale per l'emergenza, il soccorso tecnico e l'antincendio boschivo del Dipartimento dei vigili del fuoco, del soccorso pubblico e della difesa civile ((...)). ((11))
 
 Fino alla cessazione dal servizio del personale inquadrato nel ruolo di cui al comma 1, e' reso indisponibile un numero finanziariamente equivalente di posti nella qualifica iniziale del ruolo degli specialisti sommozzatori.
 
-15. Il personale di cui al presente articolo e' valutato annualmente dall'amministrazione, ai sensi dell'articolo 134 del decreto legislativo 13 ottobre 2005, n. 217.))
-
-((2))
-
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))  (2) 
+ 
+ 
 -----------------
-                            AGGIORNAMENTO (2)
-                            
+ 
+AGGIORNAMENTO (2) 
  Il D.Lgs. 6 ottobre 2018, n. 127 ha disposto (con l'art. 12, comma 1) che gli effetti giuridici ed economici di cui al presente articolo decorrono dalla data del 1° gennaio 2018.
 
-## Art. 13-octies. — (( (Ruoli ad esaurimento dei direttivi speciali del personale tecnico-professionale che espleta funzioni logistico-gestionali e informatiche). ))
+-----------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
-((
+## Art. 13-octies. — ((Ruoli ad esaurimento dei direttivi speciali del personale tecnico, settori d'impiego amministrativo-contabile e informatico))
 
-1.
-                        
-                            
-                                In un'apposita sezione del comparto di negoziazione del personale direttivo e dirigente del Corpo nazionale dei vigili del fuoco sono istituiti i seguenti ruoli ad esaurimento del personale tecnico-professionale, che espleta funzioni logistico-gestionali e informatiche: 
- 
-                            
-                            
-                                a)
-                                
-                                    Ruolo ad esaurimento dei direttivi speciali del personale tecnico-professionale che espleta funzioni logistico-gestionali, articolato nelle seguenti qualifiche: 
- 1) vice direttore speciale logistico-gestionale; 
- 2) direttore speciale logistico-gestionale; 
- 3) direttore coordinatore speciale logistico-gestionale; 
 
-                                
-                            
-                            
-                                b)
-                                
-                                    Ruolo ad esaurimento dei direttivi speciali del personale tecnico-professionale che espleta funzioni informatiche, articolato nelle seguenti qualifiche: 
- 1) vice direttore speciale informatico; 
- 2) direttore speciale informatico; 
- 3) direttore coordinatore speciale informatico.
+
+((In un'apposita sezione del comparto di negoziazione del personale direttivo e dirigente del Corpo nazionale dei vigili del fuoco sono istituiti i seguenti ruoli ad esaurimento del personale tecnico, settore d'impego amministrativo-contabile e informatico: 
+ a)Ruolo ad esaurimento dei direttivi speciali del personale tecnico, settore d'impiego amministrativo-contabile, articolato nelle seguenti qualifiche: 
+ 1)vicedirettore tecnico speciale, settore d'impiego amministrativo-contabile; 
+ 2)direttore tecnico speciale, settore d'impiego amministrativo-contabile; 
+ 3)direttore coordinatore tecnico speciale, settore d'impiego amministrativo- contabile; 
+ b)Ruolo ad esaurimento dei direttivi speciali del personale tecnico, settore d'impiego informatico, articolato nelle seguenti qualifiche: 
+ 1)vicedirettore tecnico speciale, settore d'impiego informatico; 
+ 2)direttore tecnico speciale, settore d'impiego informatico; 
+ 3)direttore coordinatore tecnico speciale, settore d'impiego informatico.))
+                                ((11))
 
 Il personale con la qualifica di collaboratore amministrativo-contabile esperto o di collaboratore tecnico-informatico esperto, che abbia maturato trenta anni di effettivo servizio e che sia in possesso di laurea, e' inquadrato, rispettivamente, nelle istituite qualifiche ad esaurimento di vice direttore speciale logistico-gestionale e vice direttore speciale informatico, collocandosi nel ruolo dopo il personale di cui al comma 3.
 
@@ -1164,11 +1230,14 @@ Gli inquadramenti sono effettuati secondo l'ordine del ruolo di provenienza.
 
 Il personale inquadrato ai sensi dei commi 3 e 4 conserva, ai fini della progressione alle qualifiche superiori, l'anzianita' eccedente quella minima richiesta per l'inquadramento.
 
-La promozione alle qualifiche di direttore speciale logistico-gestionale e di direttore speciale informatico e' conferita a ruolo aperto, secondo l'ordine di ruolo, rispettivamente, ai vice direttori speciali logistico-gestionali e ai vice direttori speciali informatici che abbiano maturato due anni di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare pari o piu' grave della sanzione pecuniaria.
+((La promozione alle qualifiche di direttore tecnico speciale dei settori d'impiego amministrativo-contabile e informatico e' conferita a ruolo aperto, secondo l'ordine di ruolo, rispettivamente, ai vicedirettori tecnici speciali dei settori d'impiego amministrativo- contabile e informatico che abbiano maturato due anni di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare piu' grave di quella pecuniaria.))
+                                ((11))
 
-La promozione alle qualifiche di direttore coordinatore speciale logistico-gestionale e di direttore coordinatore speciale informatico e' conferita a ruolo aperto, secondo l'ordine di ruolo, rispettivamente, ai direttori speciali logistico-gestionali e ai direttori speciali informatici che abbiano maturato cinque anni e sei mesi di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare pari o piu' grave della sanzione pecuniaria.
+((La promozione alle qualifiche di direttore coordinatore tecnico speciale dei settori d'impiego amministrativo-contabile e informatico e' conferita a ruolo aperto, secondo l'ordine di ruolo, rispettivamente, ai direttori tecnici speciali dei settori d'impiego amministrativo-contabile e informatico che abbiano maturato cinque anni e sei mesi di effettivo servizio nella qualifica e che, nel triennio precedente, non abbiano riportato una sanzione disciplinare piu' grave di quella pecuniaria.))
+                                ((11))
 
-Al personale di cui al presente articolo che abbia maturato sedici anni di effettivo servizio nelle qualifiche dei ruoli ad esaurimento e' attribuito uno scatto convenzionale; al medesimo personale e' attribuito un ulteriore scatto convenzionale, dopo ventisei anni di effettivo servizio. Gli scatti convenzionali non sono attribuiti al personale che, nel triennio precedente, abbia riportato una valutazione inferiore a sufficiente, secondo i criteri di cui al comma 20, o una sanzione disciplinare pari o piu' grave della sanzione pecuniaria o sia stato sospeso cautelarmente dal servizio, rinviato a giudizio o ammesso ai riti alternativi per i delitti di cui all'articolo 10, comma 1, del decreto legislativo 31 dicembre 2012, n. 235, ovvero sottoposto a procedimento disciplinare per l'applicazione di una sanzione disciplinare pari o piu' grave della sanzione pecuniaria. In caso di proscioglimento, l'attribuzione degli scatti convenzionali avviene anche con effetto retroattivo.
+((Al personale di cui al presente articolo viene attribuito un primo scatto convenzionale alla data del 1° gennaio 2026. Al medesimo personale e' attribuito un ulteriore scatto convenzionale alla data del 1° gennaio 2034. Gli scatti convenzionali non sono attribuiti al personale che, nel triennio precedente, abbia riportato una valutazione inferiore a sufficiente, secondo le modalita' stabilite dalla normativa vigente, o una sanzione disciplinare piu' grave di quella pecuniaria o sia stato sospeso cautelarmente dal servizio, rinviato a giudizio o ammesso ai riti alternativi per i delitti di cui all'articolo 10, comma 1, del testo unico delle disposizioni in materia di incandidabilita' e di divieto di ricoprire cariche elettive e di Governo conseguenti a sentenze definitive di condanna per delitti non colposi, a norma dell'articolo 1, comma 63, della legge 6 novembre 2012, n. 190, di cui al decreto legislativo 31 dicembre 2012, n. 235, ovvero sottoposto a procedimento disciplinare per l'applicazione di una sanzione disciplinare piu' grave di quella pecuniaria. In caso di proscioglimento, l'attribuzione degli scatti convenzionali avviene anche con effetto retroattivo.))
+                                ((11))
 
 E' escluso dall'inquadramento nel ruolo di cui al comma 1 il personale sottoposto a procedimento penale o a procedimento disciplinare per l'applicazione di una sanzione disciplinare pari o piu' grave della sanzione pecuniaria. In caso di proscioglimento o di applicazione di una sanzione meno grave della sanzione pecuniaria, l'inquadramento nel ruolo sara' effettuato con effetto retroattivo.
 
@@ -1178,24 +1247,26 @@ Il personale escluso dall'inquadramento di cui al presente articolo ai sensi dei
 
 Il personale di cui al presente articolo espleta le funzioni proprie della qualifica di appartenenza anche a integrazione delle attivita' svolte dalle strutture operative, sia ordinariamente sia nei casi di calamita' pubbliche o in altre situazioni di emergenza.
 
-Il personale di cui al comma 1, lettera a), ferma restando la sovraordinazione funzionale del personale appartenente ai ruoli di cui all'articolo 153 del decreto legislativo 13 ottobre 2005, n. 217, esercita funzioni logistico-gestionali, implicanti specifica professionalita', connesse all'assolvimento dei compiti istituzionali del Corpo nazionale, secondo i livelli di responsabilita' e gli ambiti di competenza correlati alla qualifica ricoperta, collaborando con il dirigente responsabile dell'ufficio cui e' assegnato e con i direttivi logistico-gestionali; svolge funzioni di direzione di unita' organizzative nell'ambito dell'ufficio cui e' assegnato ed esercita, nel quadro degli indirizzi ricevuti, compiti di pianificazione, coordinamento e controllo delle attivita' amministrative e contabili, con autonomia organizzativa e responsabilita' dei risultati conseguiti; predispone l'attivita' istruttoria ed elabora atti e provvedimenti attribuiti alla propria competenza e con grado di complessita' commisurato alla qualifica posseduta; svolge gli incarichi per i quali e' richiesta una specifica competenza professionale direttamente attinente al titolo di studio posseduto; svolge attivita' di studio, ricerca e verifica per l'applicazione delle normative vigenti; firma congiuntamente al funzionario delegato gli atti contabili; collabora alla predisposizione del bilancio preventivo e consuntivo, in riferimento al proprio settore di competenza; svolge funzioni di consegnatario o economo e agente di cassa; partecipa alle procedure contrattuali per l'affidamento di lavori, servizi e forniture e alle procedure di acquisto, provvedendo anche alle attivita' di indagine di mercato e collaborando a quelle di collaudo; svolge, in relazione alla professionalita' posseduta, compiti di gestione ed attuazione dell'attivita' di formazione del personale del Corpo nazionale e partecipa in qualita' di componente alle commissioni d'esame.
+Il personale di cui al comma 1, lettera a) ((...)) esercita funzioni ((amministrativo-contabili,)) implicanti specifica professionalita', connesse all'assolvimento dei compiti istituzionali del Corpo nazionale, secondo i livelli di responsabilita' e gli ambiti di competenza correlati alla qualifica ricoperta, collaborando con il dirigente responsabile dell'ufficio cui e' assegnato e con i direttivi logistico-gestionali; svolge funzioni di direzione di unita' organizzative nell'ambito dell'ufficio cui e' assegnato ed esercita, nel quadro degli indirizzi ricevuti, compiti di pianificazione, coordinamento e controllo delle attivita' amministrative e contabili, con autonomia organizzativa e responsabilita' dei risultati conseguiti; predispone l'attivita' istruttoria ed elabora atti e provvedimenti attribuiti alla propria competenza e con grado di complessita' commisurato alla qualifica posseduta; svolge gli incarichi per i quali e' richiesta una specifica competenza professionale direttamente attinente al titolo di studio posseduto; svolge attivita' di studio, ricerca e verifica per l'applicazione delle normative vigenti; firma congiuntamente al funzionario delegato gli atti contabili; collabora alla predisposizione del bilancio preventivo e consuntivo, in riferimento al proprio settore di competenza; svolge funzioni di consegnatario o economo e agente di cassa; partecipa alle procedure contrattuali per l'affidamento di lavori, servizi e forniture e alle procedure di acquisto, provvedendo anche alle attivita' di indagine di mercato e collaborando a quelle di collaudo; svolge, in relazione alla professionalita' posseduta, compiti di gestione ed attuazione dell'attivita' di formazione del personale del Corpo nazionale e partecipa in qualita' di componente alle commissioni d'esame. ((11))
 
-Il personale di cui al comma 1, lettera b), ferma restando la sovraordinazione funzionale del personale appartenente ai ruoli di cui all'articolo 162 del decreto legislativo 13 ottobre 2005, n. 217, esercita funzioni informatiche, implicanti specifica professionalita', connesse all'assolvimento dei compiti istituzionali del Corpo nazionale, secondo i livelli di responsabilita' e gli ambiti di competenza correlati alla qualifica ricoperta, collaborando con il dirigente responsabile dell'ufficio cui e' assegnato e con i direttivi informatici; svolge funzioni di direzione di unita' organizzative nell'ambito dell'ufficio cui e' assegnato ed esercita, nel quadro degli indirizzi ricevuti, compiti di pianificazione, coordinamento e controllo delle attivita' del settore di competenza con autonomia organizzativa e responsabilita' dei risultati conseguiti; cura la progettazione, la realizzazione e il collaudo di lavorazioni inerenti al proprio indirizzo tecnico-professionale; svolge gli incarichi per i quali e' richiesta una specifica competenza professionale direttamente attinente al titolo di studio posseduto; nell'ambito del settore di competenza, svolge attivita' di studio e ricerca, elabora proposte e progetti e ne segue le fasi di sperimentazione, implementazione e verifica; effettua, anche avvalendosi di collaboratori, l'analisi tecnica di processi di lavoro, prefigura la struttura hardware e cura le specifiche tecniche e le funzioni relative al software, al sistema e alla rete; valuta prodotti di software e soluzioni hardware; controlla gli standard di funzionamento; pianifica, coordina e segue le attivita' di sviluppo dei sistemi informatici; partecipa alle procedure contrattuali per l'affidamento di lavori, servizi e forniture e alle procedure di acquisto, cooperando alle attivita' di indagine di mercato e a quelle di collaudo; svolge, in relazione alla professionalita' posseduta, compiti di gestione ed attuazione dell'attivita' di formazione del personale del Corpo nazionale e partecipa in qualita' di componente alle commissioni d'esame.
+Il personale di cui al comma 1, lettera b) ((...)) esercita funzioni informatiche, implicanti specifica professionalita', connesse all'assolvimento dei compiti istituzionali del Corpo nazionale, secondo i livelli di responsabilita' e gli ambiti di competenza correlati alla qualifica ricoperta, collaborando con il dirigente responsabile dell'ufficio cui e' assegnato e con i direttivi informatici; svolge funzioni di direzione di unita' organizzative nell'ambito dell'ufficio cui e' assegnato ed esercita, nel quadro degli indirizzi ricevuti, compiti di pianificazione, coordinamento e controllo delle attivita' del settore di competenza con autonomia organizzativa e responsabilita' dei risultati conseguiti; cura la progettazione, la realizzazione e il collaudo di lavorazioni inerenti al proprio indirizzo tecnico-professionale; svolge gli incarichi per i quali e' richiesta una specifica competenza professionale direttamente attinente al titolo di studio posseduto; nell'ambito del settore di competenza, svolge attivita' di studio e ricerca, elabora proposte e progetti e ne segue le fasi di sperimentazione, implementazione e verifica; effettua, anche avvalendosi di collaboratori, l'analisi tecnica di processi di lavoro, prefigura la struttura hardware e cura le specifiche tecniche e le funzioni relative al software, al sistema e alla rete; valuta prodotti di software e soluzioni hardware; controlla gli standard di funzionamento; pianifica, coordina e segue le attivita' di sviluppo dei sistemi informatici; partecipa alle procedure contrattuali per l'affidamento di lavori, servizi e forniture e alle procedure di acquisto, cooperando alle attivita' di indagine di mercato e a quelle di collaudo; svolge, in relazione alla professionalita' posseduta, compiti di gestione ed attuazione dell'attivita' di formazione del personale del Corpo nazionale e partecipa in qualita' di componente alle commissioni d'esame. ((11))
 
 Fino alla cessazione dal servizio del personale inquadrato nei ruoli di cui al comma 1, e' reso indisponibile un numero finanziariamente equivalente di posti nelle qualifiche iniziali del ruolo degli ispettori logistico-gestionali e del ruolo degli ispettori informatici.
 
-20. Il personale di cui al presente articolo e' valutato annualmente dall'amministrazione, ai sensi dell'articolo 134 del decreto legislativo 13 ottobre 2005, n. 217.))
-
-((2))
-
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))  (2) 
+ 
+ 
 -----------------
-                            AGGIORNAMENTO (2)
-                            
+ 
+AGGIORNAMENTO (2) 
  Il D.Lgs. 6 ottobre 2018, n. 127 ha disposto (con l'art. 12, comma 1) che gli effetti giuridici ed economici di cui al presente articolo decorrono dalla data del 1° gennaio 2018.
 
-## Art. 13-novies. — (( (Ruoli professionali ad esaurimento dei direttivi e dirigenti medici). ))
+-----------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
-((
+## Art. 13-novies. — (Ruoli professionali ad esaurimento dei direttivi e dirigenti medici)
 
 1.
                         
@@ -1215,18 +1286,21 @@ Fino alla cessazione dal servizio del personale inquadrato nei ruoli di cui al c
                                 
                                     Ruolo professionale ad esaurimento dei dirigenti medici, articolato nelle qualifiche di primo dirigente medico e dirigente superiore medico.
 
-2. Al personale di cui al comma 1 si applicano e continuano ad applicarsi le disposizioni in materia di trattamenti retributivi e previdenziali previsti per il personale del Corpo nazionale dei vigili del fuoco che espleta funzioni operative, nonche' gli incrementi retributivi previsti dall'articolo 15. Il medesimo personale conserva il diritto ad indossare le uniformi e i fregi e svolge le funzioni di cui all'articolo 179 del decreto legislativo 13 ottobre 2005, n. 217.))
-
-((2))
-
+Al personale di cui al comma 1 si applicano e continuano ad applicarsi le disposizioni in materia di trattamenti retributivi e previdenziali previsti per il personale del Corpo nazionale dei vigili del fuoco che espleta funzioni operative, nonche' gli incrementi retributivi previsti dall'articolo 15. ((PERIODO SOPPRESSO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11)) 
+ (2) 
+ 
+ 
 -----------------
-                            AGGIORNAMENTO (2)
-                            
+ 
+AGGIORNAMENTO (2) 
  Il D.Lgs. 6 ottobre 2018, n. 127 ha disposto (con l'art. 12, comma 1) che gli effetti giuridici ed economici di cui al presente articolo decorrono dalla data del 1° gennaio 2018.
 
-## Art. 13-decies. — (( (Progressione in carriera dei ruoli professionali ad esaurimento dei direttivi e dirigenti medici). ))
+-----------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
-((
+## Art. 13-decies. — (Progressione in carriera dei ruoli professionali ad esaurimento dei direttivi e dirigenti medici)
 
 L'accesso alla qualifica di primo dirigente medico avviene, nel limite dei posti disponibili al 31 dicembre di ogni anno nel corrispondente ruolo tecnico-professionale dei dirigenti sanitari, mediante scrutinio per merito comparativo e superamento di un corso di formazione della durata di tre mesi con esame finale. Allo scrutinio sono ammessi i direttori medici-vicedirigenti che, alla data di cui al periodo precedente, abbiano maturato due anni di effettivo servizio nella qualifica.
 
@@ -1239,15 +1313,17 @@ L'accesso alla qualifica di primo dirigente medico avviene, nel limite dei posti
                             
                                 a)
                                 
-                                    nei tre anni precedenti lo scrutinio abbia riportato nella valutazione annuale di cui all'articolo 202 del decreto legislativo 13 ottobre 2005, n. 217, un punteggio inferiore a ottanta; 
-
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 15 DICEMBRE 2026, N. 231)); ((11))
+                                    
                                 
                             
                             
                                 b)
                                 
-                                    nell'anno precedente lo scrutinio abbia riportato la sanzione disciplinare della sanzione pecuniaria; 
-
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 15 DICEMBRE 2026, N. 231)); ((11))
+                                    
                                 
                             
                             
@@ -1259,24 +1335,28 @@ E' sospeso dagli scrutini il personale di cui al comma 1 rinviato a giudizio o a
 
 La nomina a primo dirigente medico decorre a tutti gli effetti dal 1° gennaio dell'anno successivo a quello nel quale si sono verificate le carenze organiche ed e' conferita secondo l'ordine della graduatoria formata sulla base della media tra i punteggi conseguiti in sede di scrutinio per merito comparativo per l'ammissione al corso di formazione e nell'esame finale del corso.
 
-Il corso di formazione dirigenziale si svolge presso l'Istituto superiore antincendi, ha un indirizzo prevalentemente professionale ed e' finalizzato a perfezionare le conoscenze di carattere organizzativo e gestionale necessarie all'esercizio delle funzioni dirigenziali.
+((Il corso di formazione dirigenziale e' finalizzato a perfezionare le conoscenze di carattere tecnico necessarie all'esercizio delle funzioni dirigenziali.))
+                                ((11))
 
 Con decreto del capo del Dipartimento sono dettate le modalita' di svolgimento del corso di formazione dirigenziale e dell'esame finale, nonche' le disposizioni per la formazione della graduatoria di fine corso, in applicazione del criterio direttivo indicato al comma 4.
 
-La promozione alla qualifica di dirigente superiore medico si consegue, nel limite dei posti disponibili al 31 dicembre di ogni anno nel corrispondente ruolo tecnico-professionale dei dirigenti sanitari, mediante scrutinio per merito comparativo al quale sono ammessi i primi dirigenti medici che, alla stessa data, abbiano maturato tre anni di effettivo servizio nella qualifica e che non siano incorsi in alcuna delle cause di esclusione di cui al comma 2.
+La promozione alla qualifica di dirigente superiore medico si consegue, nel limite dei posti disponibili al 31 dicembre di ogni anno nel corrispondente ruolo ((tecnico)) dei dirigenti ((medici)), mediante scrutinio per merito comparativo al quale sono ammessi i primi dirigenti medici che, alla stessa data, abbiano maturato tre anni di effettivo servizio nella qualifica e che non siano incorsi in alcuna delle cause di esclusione di cui al comma 2. ((11))
 
-8. Le promozioni decorrono a tutti gli effetti dal 1° gennaio dell'anno successivo a quello nel quale si sono verificate le carenze.))
-
-((2))
-
+Le promozioni decorrono a tutti gli effetti dal 1° gennaio dell'anno successivo a quello nel quale si sono verificate le carenze. 
+ (2) 
+ 
+ 
 -----------------
-                            AGGIORNAMENTO (2)
-                            
+ 
+AGGIORNAMENTO (2) 
  Il D.Lgs. 6 ottobre 2018, n. 127 ha disposto (con l'art. 12, comma 1) che gli effetti giuridici ed economici di cui al presente articolo decorrono dalla data del 1° gennaio 2018.
 
-## Art. 13-undecies. — (( (Ruoli professionali ad esaurimento dei direttivi e dirigenti ginnico-sportivi). ))
+-----------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
-((
+## Art. 13-undecies. — (Ruoli professionali ad esaurimento dei direttivi e dirigenti ginnico-sportivi)
 
 1.
                         
@@ -1296,20 +1376,23 @@ La promozione alla qualifica di dirigente superiore medico si consegue, nel limi
                                 
                                     Ruolo professionale ad esaurimento dei dirigenti ginnico-sportivi, articolato nelle qualifiche di primo dirigente ginnico-sportivo e dirigente superiore ginnico-sportivo.
 
-2. Al personale di cui al comma 1 si applicano e continuano ad applicarsi le disposizioni in materia di trattamenti retributivi e previdenziali previsti per il personale del Corpo nazionale dei vigili del fuoco che espleta funzioni operative, nonche' gli incrementi retributivi previsti dall'articolo 15. Il medesimo personale conserva il diritto ad indossare le uniformi e i fregi e svolge le funzioni di cui all'articolo 189 del decreto legislativo 13 ottobre 2005, n. 217.))
-
-((2))
-
+Al personale di cui al comma 1 si applicano e continuano ad applicarsi le disposizioni in materia di trattamenti retributivi e previdenziali previsti per il personale del Corpo nazionale dei vigili del fuoco che espleta funzioni operative, nonche' gli incrementi retributivi previsti dall'articolo 15. ((PERIODO SOPPRESSO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11)) 
+ (2) 
+ 
+ 
 -----------------
-                            AGGIORNAMENTO (2)
-                            
+ 
+AGGIORNAMENTO (2) 
  Il D.Lgs. 6 ottobre 2018, n. 127 ha disposto (con l'art. 12, comma 1) che gli effetti giuridici ed economici di cui al presente articolo decorrono dalla data del 1° gennaio 2018.
 
-## Art. 13-duodecies. — (( (Progressione in carriera dei ruoli professionali ad esaurimento dei direttivi e dei dirigenti ginnico-sportivi). ))
+-----------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
-((
+## Art. 13-duodecies. — (Progressione in carriera dei ruoli professionali ad esaurimento dei direttivi e dei dirigenti ginnico-sportivi)
 
-L'accesso alla qualifica di primo dirigente ginnico-sportivo avviene, nel limite dei posti disponibili al 31 dicembre di ogni anno nel corrispondente ruolo tecnico-professionale dei dirigenti ginnico-sportivi, mediante scrutinio per merito comparativo e superamento di un corso di formazione della durata di tre mesi con esame finale. Allo scrutinio sono ammessi i direttori ginnico-sportivi vicedirigenti che, alla data di cui al periodo precedente, abbiano maturato due anni di effettivo servizio nella qualifica.
+L'accesso alla qualifica di primo dirigente ginnico-sportivo avviene, nel limite dei posti disponibili al 31 dicembre di ogni anno nel corrispondente ruolo ((tecnico)) dei dirigenti ginnico-sportivi, mediante scrutinio per merito comparativo e superamento di un corso di formazione della durata di tre mesi con esame finale. Allo scrutinio sono ammessi i direttori ginnico-sportivi vicedirigenti che, alla data di cui al periodo precedente, abbiano maturato due anni di effettivo servizio nella qualifica.((11))
 
 2.
                         
@@ -1320,15 +1403,17 @@ L'accesso alla qualifica di primo dirigente ginnico-sportivo avviene, nel limite
                             
                                 a)
                                 
-                                    nei tre anni precedenti lo scrutinio abbia riportato nella valutazione annuale di cui all'articolo 202 del decreto legislativo 13 ottobre 2005, n. 217, un punteggio inferiore a ottanta; 
-
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 15 DICEMBRE 2026, N. 231)); ((11))
+                                    
                                 
                             
                             
                                 b)
                                 
-                                    nell'anno precedente lo scrutinio abbia riportato la sanzione disciplinare della sanzione pecuniaria; 
-
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 15 DICEMBRE 2026, N. 231)); ((11))
+                                    
                                 
                             
                             
@@ -1340,98 +1425,151 @@ E' sospeso dagli scrutini il personale di cui al comma 1 rinviato a giudizio o a
 
 La nomina a primo dirigente ginnico-sportivo decorre a tutti gli effetti dal 1° gennaio dell'anno successivo a quello nel quale si sono verificate le carenze organiche ed e' conferita secondo l'ordine della graduatoria formata sulla base della media tra i punteggi conseguiti in sede di scrutinio per merito comparativo per l'ammissione al corso di formazione e nell'esame finale del corso.
 
-Il corso di formazione dirigenziale si svolge presso l'Istituto superiore antincendi, ha un indirizzo prevalentemente professionale ed e' finalizzato a perfezionare le conoscenze di carattere organizzativo e gestionale necessarie all'esercizio delle funzioni dirigenziali.
+((Il corso di formazione dirigenziale e' finalizzato a perfezionare le conoscenze necessarie all'esercizio delle funzioni dirigenziali.))
+                                ((11))
 
 Con decreto del capo del Dipartimento sono dettate le modalita' di svolgimento del corso di formazione dirigenziale e dell'esame finale, nonche' le disposizioni per la formazione della graduatoria di fine corso, in applicazione del criterio direttivo indicato al comma 4.
 
-La promozione alla qualifica di dirigente superiore ginnico-sportivo si consegue, nel limite dei posti disponibili al 31 dicembre di ogni anno nel corrispondente ruolo tecnico-professionale dei dirigenti ginnico-sportivi, mediante scrutinio per merito comparativo al quale sono ammessi i primi dirigenti ginnico-sportivi che, alla stessa data, abbiano maturato tre anni di effettivo servizio nella qualifica e che non siano incorsi in alcuna delle cause di esclusione di cui al comma 2.
+La promozione alla qualifica di dirigente superiore ginnico-sportivo si consegue, nel limite dei posti disponibili al 31 dicembre di ogni anno nel corrispondente ruolo ((tecnico)) dei dirigenti ginnico-sportivi, mediante scrutinio per merito comparativo al quale sono ammessi i primi dirigenti ginnico-sportivi che, alla stessa data, abbiano maturato tre anni di effettivo servizio nella qualifica e che non siano incorsi in alcuna delle cause di esclusione di cui al comma 2. ((11))
 
-8. Le promozioni decorrono a tutti gli effetti dal 1° gennaio dell'anno successivo a quello nel quale si sono verificate le carenze.))
-
-((2))
+Le promozioni decorrono a tutti gli effetti dal 1° gennaio dell'anno successivo a quello nel quale si sono verificate le carenze. 
+ (2) 
+ 
+ 
+-----------------
+ 
+AGGIORNAMENTO (2) 
+ Il D.Lgs. 6 ottobre 2018, n. 127 ha disposto (con l'art. 12, comma 1) che gli effetti giuridici ed economici di cui al presente articolo decorrono dalla data del 1° gennaio 2018.
 
 -----------------
-                            AGGIORNAMENTO (2)
+                            AGGIORNAMENTO (11)
                             
- Il D.Lgs. 6 ottobre 2018, n. 127 ha disposto (con l'art. 12, comma 1) che gli effetti giuridici ed economici di cui al presente articolo decorrono dalla data del 1° gennaio 2018.
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
+
+## Art. 13-terdecies. — (( (Ruolo ad esaurimento degli ispettori e dei sostituti direttori della specialita' delle telecomunicazioni) ))
+
+((In una apposita sezione del comparto di negoziazione del personale operativo, specialista, tecnico e di rappresentanza e' istituito il ruolo ad esaurimento degli ispettori della specialita' delle telecomunicazioni, articolato nelle seguenti qualifiche: 
+ a)ispettore specialista delle telecomunicazioni ad esaurimento;  b)ispettore capo specialista delle telecomunicazioni ad esaurimento; 
+ c)sostituto direttore specialista delle telecomunicazioni ad esaurimento.))
+
+((Il personale immesso nel ruolo degli ispettori negli anni 2024 e 2025, che alla data del 1° gennaio 2026 riveste la qualifica di ispettore informatico che espleta le funzioni specialistiche nel settore delle telecomunicazioni, e' inquadrato nella istituita qualifica di ispettore capo specialista delle telecomunicazioni ad esaurimento.))
+
+((Il personale immesso nel ruolo degli ispettori dall'anno 2019 all'anno 2023, che alla data del 1° gennaio 2026 riveste la qualifica di ispettore informatico che espleta le funzioni specialistiche nel settore delle telecomunicazioni, e' inquadrato nella istituita qualifica di ispettore capo specialista delle telecomunicazioni ad esaurimento con l'attribuzione di uno scatto convenzionale.))
+
+((Il personale con la qualifica di ispettore esperto, ispettore esperto con l'attribuzione di uno scatto convenzionale, ispettore coordinatore e ispettore coordinatore con l'attribuzione di uno scatto convenzionale informatico che espleta le funzioni specialistiche nel settore delle telecomunicazioni, e' inquadrato nella istituita qualifica di sostituto direttore specialista delle telecomunicazioni ad esaurimento con l'attribuzione di uno scatto convenzionale.))
+
+((Gli inquadramenti sono effettuati secondo l'ordine del ruolo di provenienza.))
+
+((La promozione alla qualifica di specialista delle telecomunicazioni ispettore capo ad esaurimento e' conferita a ruolo aperto, secondo l'ordine di ruolo, al personale che, alla data dello scrutinio, abbia maturato quattro anni di effettivo servizio nella qualifica di specialista delle telecomunicazioni ispettore ad esaurimento, abbia frequentato con profitto i corsi di aggiornamento professionale individuati nei contenuti e nella durata con decreto del Capo del Dipartimento e che, nel triennio precedente il relativo scrutinio non abbia riportato una sanzione disciplinare piu' grave di quella pecuniaria e una valutazione media inferiore a sufficiente, secondo le modalita' stabilite dalla normativa vigente in materia.))
+
+((E' attribuito uno scatto convenzionale al personale con la qualifica di ispettore capo specialista delle telecomunicazioni ad esaurimento che abbia maturato sei anni di effettivo servizio nella qualifica e che nel triennio precedente non abbia riportato una sanzione disciplinare piu' grave di quella pecuniaria, e che non sia stato sospeso cautelarmente dal servizio, rinviato a giudizio o ammesso ai riti alternativi per i delitti di cui all'articolo 10, comma 1, del testo unico delle disposizioni in materia di incandidabilita' e di divieto di ricoprire cariche elettive e di Governo conseguenti a sentenze definitive di condanna per delitti non colposi, a norma dell'articolo 1, comma 63, della legge 6 novembre 2012, n. 190, di cui al decreto legislativo 31 dicembre 2012, n. 235, ovvero sottoposto a procedimento disciplinare per l'applicazione di una sanzione disciplinare piu' grave di quella pecuniaria, in caso di proscioglimento, l'attribuzione dello scatto convenzionale avviene anche con effetto retroattivo.))
+
+((La promozione alla qualifica di sostituto direttore specialista delle telecomunicazioni ad esaurimento e' conferita a ruolo aperto, secondo l'ordine di ruolo, al personale con la qualifica di ispettore capo specialista delle telecomunicazioni ad esaurimento che nel triennio precedente lo scrutinio, non abbia riportato una sanzione disciplinare piu' grave di quella pecuniaria e una valutazione media inferiore a sufficiente, secondo le modalita' stabilite dalla normativa vigente in materia e che alla data del medesimo scrutinio sia in possesso dei seguenti requisiti: 
+ a)abbia maturato quattordici anni di effettivo servizio nella qualifica; 
+ b)abbia frequentato con profitto i corsi di abilitazione e qualificazione professionale individuati nei contenuti e nella durata con decreto del Capo del Dipartimento.))
+
+((E' attribuito uno scatto convenzionale al sostituto direttore specialista delle telecomunicazioni ad esaurimento che abbia maturato dodici anni di effettivo servizio nella qualifica, che nel triennio precedente non abbia riportato una sanzione disciplinare piu' grave di quella pecuniaria, che non sia stato sospeso cautelarmente dal servizio, rinviato a giudizio o ammesso ai riti alternativi per i delitti di cui all'articolo 10, comma 1, del testo unico di cui al decreto legislativo 31 dicembre 2012, n. 235, ovvero sottoposto a procedimento disciplinare per l'applicazione di una sanzione disciplinare piu' grave di quella pecuniaria. In caso di proscioglimento, l'attribuzione dello scatto convenzionale avviene anche con effetto retroattivo.))
+
+((Il personale di cui al presente articolo, al compimento di sessanta anni di eta', su domanda, puo' essere dispensato dal servizio di soccorso tecnico urgente.))
+
+((Il personale di cui al presente articolo espleta le funzioni proprie della qualifica di appartenenza anche ad integrazione delle attivita' svolte dalle strutture operative sia ordinariamente sia nei casi di calamita' pubbliche o in altre situazioni di emergenza.))
+
+((Fino alla cessazione dal servizio del personale inquadrato nel ruolo di cui al comma 1, e' reso indisponibile un numero finanziariamente equivalente di posti nelle qualifiche iniziali nel ruolo degli ispettori tecnici settore d'impiego informatico.))
+                                ((11))
+
+-----------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
 ## - Capo IV Norme transitorie in materia di personale di ruolo e volontario
 
-## Art. 14. — Norma transitoria per passaggi di qualifica e disposizioni per il personale di ruolo e volontario
+## Art. 14. — ((Norma transitoria per i passaggi di qualifica))
 
-I passaggi di qualifica, conseguenti all'attribuzione giuridica delle qualifiche superiori, disposti in attuazione delle norme ordinamentali vigenti sino alla data di entrata in vigore del presente decreto legislativo, non determinano nuovi o maggiori oneri e le relative spese restano a carico degli ordinari stanziamenti di bilancio. ((Si applica l'articolo 243, comma 3, del decreto legislativo 13 ottobre 2005, n. 217)).
 
-Nelle more dell'adozione del regolamento di cui all'articolo 8, comma 2, del novellato decreto legislativo 8 marzo 2006, n. 139, sono istituiti, presso ciascun Comando provinciale dei vigili del fuoco, i due elenchi di cui all'articolo 6, comma 1, del decreto legislativo n. 139 del 2006, come modificato dal presente decreto legislativo, rispettivamente per le necessita' dei distaccamenti volontari del Corpo nazionale e per le necessita' delle strutture centrali e periferiche del Corpo nazionale. In detti elenchi confluiscono, a domanda, in via alternativa, i volontari del Corpo nazionale dei vigili del fuoco gia' iscritti nell'unico elenco attualmente in vigore, tenuto presso i Comandi provinciali dei vigili del fuoco, il quale e' contestualmente soppresso.
 
-L'elenco relativo al personale volontario richiamato in servizio ed assegnato presso le strutture centrali e periferiche del Corpo nazionale dei vigili del fuoco e' ad esaurimento e vi possono confluire i volontari del Corpo nazionale dei vigili del fuoco che siano iscritti da almeno tre anni negli elenchi in vigore tenuti presso i Comandi provinciali dei vigili del fuoco e che abbiano effettuato non meno di centoventi giorni di servizio.
+I passaggi di qualifica, conseguenti all'attribuzione giuridica delle qualifiche superiori, disposti in attuazione delle norme ordinamentali vigenti sino alla data di entrata in vigore del presente decreto legislativo, non determinano nuovi o maggiori oneri e le relative spese restano a carico degli ordinari stanziamenti di bilancio. ((PERIODO SOPPRESSO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))
 
-L'impiego del personale inserito negli elenchi di cui al comma 2 e' disposto nei limiti dell'autorizzazione annuale di spesa indicata all'articolo 6-bis, comma 2, ultimo periodo, del decreto-legge 24 giugno 2016, n. 113, convertito con modificazioni dalla legge 7 agosto 2016, n. 160.
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))
 
-In relazione agli specifici interventi di soccorso pubblico e dei servizi di prevenzione incendi, il Corpo nazionale puo' prevedere l'assunzione di ulteriori profili professionali tecnici e specialistici.
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))
 
-## Art. 14-bis. — (( (Disposizioni transitorie per il personale dei ruoli delle specialita' nautiche). ))
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))
 
-((
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))
 
-Fermo restando quanto previsto dall'articolo 250 del decreto legislativo 13 ottobre 2005, n. 217, al fine di garantire la continuita' del servizio di soccorso pubblico, il personale specialista nautico in possesso sia del brevetto di nautico di coperta sia del brevetto di nautico di macchina puo' essere impiegato, temporaneamente, per un periodo non superiore a cinque anni, in attivita' specialistiche nautiche non ricomprese nel ruolo di appartenenza.
+-------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
-))
+## Art. 14-bis. — (ARTICOLO ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)
 
-## Art. 14-ter. — (( (Disposizioni transitorie per il personale dei ruoli delle specialita' aeronaviganti). ))
+((11))
 
-((
+-------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
-In prima applicazione, il personale inquadrato nei ruoli delle specialita' aeronaviganti e' posto alle dipendenze, con riferimento alle sedi ove il medesimo personale presta servizio, delle direzioni regionali ed interregionali dei vigili del fuoco, del soccorso pubblico e della difesa civile competenti per territorio o delle competenti direzioni centrali del Dipartimento dei vigili del fuoco, del soccorso pubblico e della difesa civile.
+## Art. 14-ter. — (ARTICOLO ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)
 
-))
+((11))
 
-## Art. 14-quater. — (( (Disposizioni transitorie in materia di progressione in carriera).))
+-------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
-((
+## Art. 14-quater. — (Disposizioni transitorie in materia di progressione in carriera)
 
-Le disposizioni dell'articolo 150 del decreto legislativo 13 ottobre 2005, n. 217, non si applicano per un quinquennio al personale appartenente ai ruoli speciali antincendio boschivo (AIB) ad esaurimento del Corpo nazionale dei vigili del fuoco.
 
-Le disposizioni degli articoli 161, 170, 187 e 197 del decreto legislativo 13 ottobre 2005, n. 217, in materia di percorso di carriera per l'ammissione allo scrutinio per l'accesso, rispettivamente, alle qualifiche di primo dirigente logistico-gestionale, primo dirigente informatico, primo dirigente sanitario e primo dirigente ginnico-sportivo non si applicano per un quinquennio.
 
-Ai fini del computo del periodo di nove anni e sei mesi di effettivo servizio previsto dal comma 1 degli articoli 160 e 169 e dal comma 2 dell'articolo 148 del decreto legislativo 13 ottobre 2005, n. 217, per il personale in servizio alla data di entrata in vigore del decreto legislativo di cui all'articolo 8, comma 6, della legge 7 agosto 2015, n. 124, si tiene conto anche del servizio prestato nei rispettivi ruoli dei funzionari amministrativo-contabili direttori e dei funzionari tecnico-informatici direttori del previgente ordinamento.
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))
 
-))
+((Ai fini del computo del periodo di nove anni di effettivo servizio previsto per l'ammissione allo scrutinio per merito comparativo per l'accesso al ruolo dei dirigenti tecnici del settore amministrativo-contabile, del settore informatico e della comunicazione, per il personale in servizio alla data di entrata in vigore del decreto legislativo di cui all'articolo 8, comma 6, della legge 7 agosto 2015, n. 124, si tiene conto anche del servizio prestato nei rispettivi ruoli dei funzionari amministrativo-contabili direttori e dei funzionari tecnico-informatici direttori del previgente ordinamento)). ((11))
 
-## Art. 14-quinquies. — (( (Disposizioni transitorie in materia di corsi di formazione per la progressione in carriera). ))
+-------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
-((
+## Art. 14-quinquies. — (ARTICOLO ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)
 
-Le disposizioni degli articoli 15, 27, 40, 45, 57, 62, 86, 98, 110 e 122 del decreto legislativo 13 ottobre 2005, n. 217, concernenti la frequenza di corsi di formazione per il passaggio alle qualifiche superiori, si applicano decorso un triennio dalla data di adozione dei decreti del capo del Dipartimento dei vigili del fuoco, del soccorso pubblico e della difesa civile previsti nei medesimi articoli.
+((11))
 
-))
+-------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
 ## Art. 14-sexies. — (Clausola di salvaguardia e ulteriori disposizioni per il personale appartenente al gruppo sportivo vigili del fuoco Fiamme Rosse e alla banda musicale del Corpo nazionale)
 
 Al personale appartenente al gruppo sportivo vigili del fuoco Fiamme Rosse e alla banda musicale del Corpo nazionale si applicano e continuano ad applicarsi, laddove piu' favorevoli, le disposizioni in materia di trattamenti retributivi e previdenziali previsti per il personale del Corpo nazionale che espleta funzioni operative, nonche' gli incrementi retributivi previsti dall'articolo 15.
 
-Nelle more dell'adozione del regolamento previsto dall'articolo 126, comma 1, lettera b), del decreto legislativo 13 ottobre 2005, n. 217, i vigenti limiti di eta' per l'accesso ai ruoli della banda musicale del Corpo nazionale non si applicano alle procedure assunzionali non ancora concluse alla data di entrata in vigore del presente decreto.
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))
 
-Nelle more dell'adozione del regolamento previsto dall'articolo 131, comma 1, lettera b), del decreto legislativo 13 ottobre 2005, n. 217, per particolari discipline sportive il bando di concorso puo' individuare l'eta' per l'accesso al ruolo degli atleti del gruppo sportivo vigili del fuoco Fiamme Rosse entro un limite minimo di diciassette anni e un limite massimo di trentacinque anni. 
- ((5))
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))  
+ (5)
 
 ---------------
                             AGGIORNAMENTO (5)
                             
  Il D.L. 16 luglio 2020, n. 76, convertito con modificazioni dalla L. 11 settembre 2020, n. 120, ha disposto (con l'art. 20, comma 12) che "L'articolo 14-sexies del decreto legislativo 29 maggio 2017, n. 97, si interpreta nel senso che al personale appartenente al gruppo sportivo vigili del fuoco Fiamme rosse e alla banda musicale del Corpo nazionale dei vigili del fuoco in servizio alla data del 31 dicembre 2017, in occasione degli inquadramenti di cui agli articoli 124 e 129 del decreto legislativo 13 ottobre 2005, n. 217, si applica l'articolo 261 del medesimo decreto legislativo 13 ottobre 2005, n. 217". 
- Ha inoltre disposto (con l'art. 20, comma 15) che "Gli effetti giuridici ed economici di cui al presente articolo decorrono dal 1° gennaio 2020 ed ai fini previdenziali tali incrementi hanno effetto esclusivamente con riferimento ai periodi contributivi maturati a decorrere dalla medesima data".
-
-## Art. 14-septies. — (Disposizioni per l'espletamento dei concorsi)
-
-La procedura concorsuale per l'accesso alla qualifica di ispettore antincendi di cui all'articolo 19, comma 1, lettera b), del decreto legislativo 13 ottobre 2005, n. 217, e' attivata non oltre il 30 giugno 2019.
-
-Il personale in servizio alla data di entrata in vigore del decreto legislativo di cui all'articolo 8, comma 6, della legge 7 agosto 2015, n. 124, in possesso del diploma di istruzione secondaria di secondo grado ad indirizzo tecnico-scientifico e degli altri requisiti ivi previsti, puo' partecipare alle procedure concorsuali per l'accesso alla qualifica di ispettore antincendi di cui all'articolo 19, comma 1, lettera b), del decreto legislativo 13 ottobre 2005, n. 217.
-
-Nel termine di trenta giorni dalla data di entrata in vigore del decreto legislativo di cui all'articolo 8, comma 6, della legge 7 agosto 2015, n. 124, e' autorizzata una procedura concorsuale straordinaria per l'accesso alla qualifica di capo squadra con decorrenza 1° gennaio 2018, per un numero di posti corrispondenti a quelli vacanti al 31 dicembre 2017 nel ruolo dei capi squadra e dei capo reparto, nonche' per i cinquecento posti portati in incremento nel medesimo ruolo di cui alla tabella A allegata al decreto legislativo 13 ottobre 2005, n. 217. Per l'espletamento della suddetta procedura concorsuale si applica il decreto del Ministro dell'interno 12 ottobre 2007, n. 236, nonche' l'articolo 3, comma 6, del decreto-legge 20 giugno 2012, n. 79, convertito, con modificazioni, dalla legge 7 agosto 2012, n. 131. ((3))
-
----------------
-                            AGGIORNAMENTO (3)
+ Ha inoltre disposto (con l'art. 20, comma 15) che "Gli effetti giuridici ed economici di cui al presente articolo decorrono dal 1° gennaio 2020 ed ai fini previdenziali tali incrementi hanno effetto esclusivamente con riferimento ai periodi contributivi maturati a decorrere dalla medesima data". 
+                            -------------
+                            AGGIORNAMENTO (11)
                             
- Il D.L. 14 giugno 2019, n. 53, convertito con modificazioni dalla L. 8 agosto 2019, n. 77, ha disposto (con l'art. 17-bis, comma 1) che "Le disposizioni di cui all'articolo 14-septies, comma 3, del decreto legislativo 29 maggio 2017, n. 97, si applicano anche alla procedura concorsuale per l'accesso alla qualifica di capo squadra del Corpo nazionale dei vigili del fuoco con decorrenza dal 1° gennaio 2019 per un numero di posti corrispondente a quelli vacanti al 31 dicembre 2018 nel ruolo dei capi squadra e dei capi reparto".
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
+
+## Art. 14-septies. — (ARTICOLO ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)
+
+((11))
+
+-------------
+                            AGGIORNAMENTO (11)
+                            
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
 ## - Capo V Disposizioni economico-finanziarie e finali
 
@@ -1578,6 +1716,8 @@ I fondi di incentivazione del personale del Corpo nazionale dei vigili del fuoco
 
 ## Art. 17-ter. — (( (Valorizzazione retributiva e interpretazione dell'articolo 15).))
 
+((12))
+
 ---------------
                             AGGIORNAMENTO (12)
                             
@@ -1585,16 +1725,16 @@ I fondi di incentivazione del personale del Corpo nazionale dei vigili del fuoco
 
 ## Art. 18. — Disposizioni finali
 
-Entro centottanta giorni dalla data di entrata in vigore del presente decreto, sono modificati il decreto del Presidente della Repubblica 23 dicembre 2002, n. 314, e il decreto del Presidente della Repubblica 28 febbraio 2012, n. 64, al fine di armonizzarli con le disposizioni introdotte dal presente decreto legislativo. ((2))
 
-All'articolo 13, comma 1, della legge 5 dicembre 1988, n. 521, le parole: «Ministro dell'interno» sono sostituite dalle seguenti: «capo del Corpo nazionale dei vigili del fuoco».
+
+All'articolo 13, comma 1, della legge 5 dicembre 1988, n. 521, le parole: «Ministro dell'interno» sono sostituite dalle seguenti: «((Comandante generale del Corpo nazionale dei vigili del fuoco))». ((11))
 
 L'articolo 33, comma 1, della legge 23 dicembre 1980, n. 930, e' sostituito dal seguente: «1. Lo stato giuridico, l'orario di lavoro e il trattamento economico del personale del Corpo nazionale dei vigili del fuoco che espleta funzioni tecniche, amministrativo-contabili e tecnico-informatiche sono regolati dalle vigenti disposizioni concernenti il personale in regime di diritto pubblico di cui all'articolo 3 del decreto legislativo 30 marzo 2001, n. 165, e successive modificazioni.».
 
-I provvedimenti adottati in attuazione delle disposizioni di cui ai decreti legislativi 8 marzo 2006, n. 139 e 13 ottobre 2005, n. 217, continuano ad applicarsi fino all'adozione dei corrispondenti provvedimenti previsti dalle medesime disposizioni sostituite, modificate o integrate dal presente decreto legislativo.
+((COMMA ABROGATO DAL D.LGS. 15 DICEMBRE 2026, N. 231)). ((11))
 
----------------
-                            AGGIORNAMENTO (2)
+-------------
+                            AGGIORNAMENTO (11)
                             
- Il D.Lgs. 6 ottobre 2018, n. 127 ha disposto (con l'art. 12, comma 2) che "Il termine previsto dall'articolo 18, comma 1, del decreto legislativo 29 maggio 2017, n. 97, decorre dalla data di entrata in vigore del presente decreto".
+ Il D.Lgs. 15 dicembre 2026, n. 231 ha disposto (con l'art. 248, comma 1) che "gli effetti giuridici ed economici derivanti dal presente decreto decorrono dalla data del 1° gennaio 2026".
 
