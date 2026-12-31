@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-30",
+  "zip_date": "2026-12-31",
   "entries": {
     "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI_19890804_296/1989-08-23_089G0372_ORIGINALE_V0.xml": {
       "sha256": "b4b68b6ec62847ac1692378e52f37d92f63ede4723c9c0a15afe7aaede011ce0",
@@ -4186,8 +4186,8 @@
       "out": "Regolamenti ministeriali/ministero.finanze-decreto-1997-12-05-494.md",
       "urn": "urn:nir:ministero.finanze:decreto:1997-12-05;494"
     },
-    "DECRETO_19971211_507/1998-02-12_098G0053_VIGENZA_2025-10-14_V0.xml": {
-      "sha256": "3ef19ae493b57bd63e0cf035ad1a2f5687b66692d0692dbb801e408bbc1abd79",
+    "DECRETO_19971211_507/1998-02-12_098G0053_VIGENZA_2026-12-31_V0.xml": {
+      "sha256": "b44ef7f4e9dbe9ce891a124b0fc6e6481f2eef0d283431c943bf763c9297c8c2",
       "out": "Regolamenti ministeriali/ministero.i.beni.culturali.e.ambientali-decreto-1997-12-11-507.md",
       "urn": "urn:nir:ministero.i.beni.culturali.e.ambientali:decreto:1997-12-11;507"
     },

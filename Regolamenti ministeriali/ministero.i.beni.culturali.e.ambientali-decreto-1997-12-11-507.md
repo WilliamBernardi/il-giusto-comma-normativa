@@ -8,9 +8,9 @@ codice_redazionale: 098G0053
 vigente: true
 source: normattiva-opendata
 collection: Regolamenti ministeriali
-vigenza_date: 2021-03-07
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2026-12-31
+zip_date: 2026-12-31
+fetched_at: 2026-12-31
 ---
 
 DECRETO
@@ -102,13 +102,9 @@ Le convenzioni di cui al comma 5 e gli accordi di cui al comma 7 possono anche r
 
 E' autorizzato il libero ingresso agli istituti ed ai luoghi della cultura di cui all'articolo 1, comma 1, quando gli introiti derivanti dalla vendita dei titoli di legittimazione siano inferiori alle spese di riscossione, calcolate sulla base dei costi diretti ed indiretti sostenuti dal Ministero nell'anno precedente.
 
-Il competente Direttore ((della Direzione regionale Musei)), e, con riferimento ai musei dotati di autonomia speciale, il Direttore del museo possono stabilire, d'intesa con il Direttore generale Musei, che agli istituti e ai luoghi di cui al comma 1 di rispettiva competenza si acceda liberamente in occasione di particolari avvenimenti o in attuazione di specifiche direttive del Ministro. La prima domenica ((di ogni mese)) e' in ogni caso libero l'accesso a tutti gli istituti ed ai luoghi della cultura di cui all'articolo 1, comma 1, ivi inclusi, in assenza di un percorso espositivo separato e di un biglietto distinto, gli spazi in cui sono allestite mostre o esposizioni temporanee. (4)
-
-((
+Il competente Direttore della Direzione regionale Musei, e, con riferimento ai musei dotati di autonomia speciale, il Direttore del museo possono stabilire, d'intesa con il Direttore generale Musei, che agli istituti e ai luoghi di cui al comma 1 di rispettiva competenza si acceda liberamente in occasione di particolari avvenimenti o in attuazione di specifiche direttive del Ministro. La prima domenica di ogni mese e' in ogni caso libero l'accesso a tutti gli istituti ed ai luoghi della cultura di cui all'articolo 1, comma 1, ivi inclusi, in assenza di un percorso espositivo separato e di un biglietto distinto, gli spazi in cui sono allestite mostre o esposizioni temporanee. (4)
 
 Il competente Direttore della Direzione regionale Musei e, con riferimento ai musei e istituti dotati di autonomia speciale, il Direttore possono stabilire, d'intesa con la Direzione generale Musei, ulteriori giornate di libero accesso o, in alternativa, fasce orarie di libero accesso, tenendo conto delle esigenze degli utenti e delle caratteristiche dell'ambito territoriale di riferimento. Il relativo calendario e' pubblicato sui siti internet dell'istituto o luogo della cultura e della Direzione regionale interessati, nonche' sul sito internet del Ministero.
-
-))
 
 3.
                     
@@ -135,6 +131,14 @@ Il competente Direttore della Direzione regionale Musei e, con riferimento ai mu
                             
                                 al personale del Ministero; 
 
+                            
+                        
+                        
+                            c-bis)
+                            
+                                
+                                    ((al personale dipendente della societa' A.L.E.S. Arte Lavoro e Servizi S.p.A.;))
+                                
                             
                         
                         
@@ -191,6 +195,8 @@ Il competente Direttore della Direzione regionale Musei e, con riferimento ai mu
                             
                                 agli operatori delle associazioni di volontariato che svolgano, in base a convenzioni in essere stipulate con il Ministero ai sensi dell'articolo 112, comma 8, del Codice, attivita' di promozione e diffusione della conoscenza dei beni culturali.
 
+((Gli istituti e i luoghi della cultura di cui all'articolo 1, comma 1, monitorano annualmente il numero degli accessi effettuati in regime di gratuita' ai sensi del comma 3 nonche' i relativi effetti sugli introiti da bigliettazione, adottando, ove necessario idonee misure correttive al fine di garantirne la sostenibilita' finanziaria.))
+
 Per ragioni di studio o di ricerca, attestate da istituzioni scolastiche o universitarie, da accademie, da istituti di ricerca e di cultura italiani o stranieri nonche' da organi del Ministero, ovvero per particolari e motivate esigenze, i direttori degli istituti o dei luoghi della cultura possono consentire ai soggetti che ne facciano richiesta l'ingresso gratuito per periodi determinati.
 
 Per le ragioni e le esigenze di cui al comma 4, il Direttore generale Musei puo' rilasciare a singoli soggetti tessere di durata annuale di ingresso gratuito a tutti gli istituti ed i luoghi di cui al comma 1, nonche' individuare categorie di soggetti alle quali consentire, per determinati periodi, l'ingresso gratuito ai medesimi luoghi.
@@ -201,7 +207,7 @@ Per i cittadini dell'Unione europea di eta' compresa tra i diciotto ed i ventici
 
 Ai cittadini di Stati non facenti parte dell'Unione europea, si applicano, a condizione di reciprocita', le disposizioni sulle riduzioni di cui al comma 6.
 
-Con cadenza ((annuale)) la Direzione generale Musei predispone una relazione al Ministro concernente l'attuazione delle disposizioni di cui ai commi 2 e 2-bis ((...)).
+Con cadenza annuale la Direzione generale Musei predispone una relazione al Ministro concernente l'attuazione delle disposizioni di cui ai commi 2 e 2-bis.
 
 ---------------
                         AGGIORNAMENTO (4)
