@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-31",
+  "zip_date": "2027-01-01",
   "entries": {
     "LEGGE_19910613_190/1991-06-28_091G0229_ORIGINALE_V0.xml": {
       "sha256": "4baef4a6f6503a3792e5df69b4ab27379e0021a8c39e45a1a63aab5154dd60ec",
@@ -46,8 +46,8 @@
       "out": "Leggi contenenti deleghe/stato-legge-2004-08-02-210.md",
       "urn": "urn:nir:stato:legge:2004-08-02;210"
     },
-    "LEGGE_20040823_239/2004-09-13_004G0259_VIGENZA_2025-06-16_V0.xml": {
-      "sha256": "791a33df632b50edd31e526da77793c3ab8e61a7f45030df64781c3ae2040f66",
+    "LEGGE_20040823_239/2004-09-13_004G0259_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "c9a3fab4d57590899ee8de7e5616f289338e57fccd9e56a6f2459cc87dadb54a",
       "out": "Leggi contenenti deleghe/stato-legge-2004-08-23-239.md",
       "urn": "urn:nir:stato:legge:2004-08-23;239"
     },

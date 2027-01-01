@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legge:2014-12-31;192
 vigente: true
 source: normattiva-opendata
 collection: DL proroghe
-vigenza_date: 2023-12-31
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO-LEGGE
@@ -120,6 +120,8 @@ L'intervento di cui all'articolo 1, comma 6, del decreto-legge 1º luglio 2009, 
 
 ## Art. 2-ter. — (( (Proroga della disciplina transitoria per l'esame di abilitazione all'esercizio della professione di avvocato). ))
 
+
+
 ## Art. 3. — Proroga di termini in materia di sviluppo economico
 
 Il comma 5 dell'articolo 3-quinquies del decreto-legge 2 marzo 2012, n. 16, convertito, con modificazioni, dalla legge 26 aprile 2012, n. 44, e successive modificazioni, e' sostituito dal seguente: 
@@ -150,6 +152,8 @@ L'onere derivante dal periodo precedente e' posto a carico del Fondo sociale per
 
 ## Art. 3-bis. — (( (Disposizioni concernenti il Fondo di garanzia a favore delle piccole e medie imprese). ))
 
+
+
 ## Art. 4. — Proroghe di termini di competenza del Ministero dell'interno
 
 E' prorogata, per l'anno 2015, l'applicazione delle disposizioni di cui all'articolo 1, comma 1-bis, del decreto-legge 30 dicembre 2004, n. 314, convertito, con modificazioni, dalla legge 1° marzo 2005, n. 26.
@@ -175,6 +179,12 @@ Per l'anno 2015 sono confermate le modalita' di riparto tra le province del Fond
 All'articolo 1, comma 418, secondo periodo, della legge 23 dicembre 2014, n. 190, dopo le parole: "al periodo precedente" sono inserite le seguenti: ", ripartite nelle misure del 90 per cento fra gli enti appartenenti alle regioni a statuto ordinario e del restante 10 per cento fra gli enti della Regione siciliana e della regione Sardegna".
 
 5-quater. All'articolo 1 della legge 27 dicembre 2013, n. 147, e successive modificazioni, sono apportate le seguenti modificazioni:
+
+a) al comma 573: 
+ 1) al primo periodo: 
+ 1.1) le parole: "Per l'esercizio 2014, gli enti locali che hanno avuto il diniego d'approvazione da parte del consiglio comunale del piano di riequilibrio finanziario, come previsto dall'articolo 243-quater, comma 7, del testo unico di cui al decreto legislativo 18 agosto 2000, n. 267," sono sostituite dalle seguenti: "Gli enti locali che, alla data di entrata in vigore della presente disposizione, non abbiano presentato il piano di riequilibrio entro il termine di cui all'articolo 243-bis, comma 5, del testo unico di cui al decreto legislativo 18 agosto 2000, n. 267, e successive modificazioni,"; 
+ 1.2) le parole: "entro il termine perentorio di centoventi giorni dalla data di entrata in vigore della presente disposizione" sono sostituite dalle seguenti: "entro il 30 giugno 2015"; 
+ 2) al secondo periodo, le parole: "di centoventi giorni" sono soppresse;
 
 b) al comma 573-bis, primo periodo, le parole: "entro il termine perentorio di centoventi giorni dalla data di entrata in vigore della presente disposizione" sono sostituite dalle seguenti: "entro il 30 giugno 2015"))
 
@@ -442,6 +452,8 @@ La proroga di cui al comma 4-ter e' disposta nelle more della riorganizzazione d
 
 ## Art. 9-bis. — (( (Proroga della Commissione istruttoria per l'autorizzazione ambientale integrata -- IPPC). ))
 
+
+
 ## Art. 10. — Proroga di termini in materia economica e finanziaria
 
 All'articolo 2, comma 5-octies, del decreto legge 29 dicembre 2010, n. 225, convertito, con modificazioni, dalla legge 26 febbraio 2011, n. 10, le parole: "31 dicembre 2014" sono sostituite dalle seguenti: "31 dicembre 2016".
@@ -534,7 +546,7 @@ All'articolo 2, comma 6, primo periodo, del decreto-legge 13 maggio 2011, n. 70,
 
 All'articolo 20, comma 1, del decreto-legge 6 marzo 2014, n. 16, convertito, con modificazioni, dalla legge 2 maggio 2014, n. 68, le parole: "all'esercizio finanziario 2013" sono sostituite dalle seguenti: "agli esercizi finanziari 2013 e 2014".
 
-In deroga a quanto previsto dall'articolo 1, comma 85, lettere b) e c), della legge 23 dicembre 2014, n. 190, sono prorogate le disposizioni previste dagli articoli 27, commi 1, 2 e 7, del decreto-legge 6 luglio 2011, n. 98, convertito, con modificazioni, dalla legge 15 luglio 2011, n. 111, e 1, commi da 96 a 115 e 117, della legge 24 dicembre 2007, n. 244, e successive modificazioni, per i soggetti che, avendone i requisiti, decidono di avvalersene, consentendone la relativa scelta nel corso dell'anno 2015. Agli oneri derivanti dal presente comma, pari a 9,6 milioni di euro per l'anno 2015, a 71,4 milioni di euro per l'anno 2016, a 46,7 milioni di euro per ciascuno degli anni 2017, 2018 e 2019 e a 37,1 milioni di euro per l'anno 2020, si provvede mediante corrispondente riduzione dell'autorizzazione di spesa di cui all'articolo 10, comma 5, del decreto-legge 29 novembre 2004, n. 282, convertito, con modificazioni, dalla legge 27 dicembre 2004, n. 307. Le maggiori entrate derivanti dal presente comma, pari a 24,7 milioni di euro per l'anno 2021, affluiscono al Fondo per interventi strutturali di politica economica, di cui al citato articolo 10, comma 5, del decreto-legge n. 282 del 2004, convertito, con modificazioni, dalla legge n. 307 del 2004. Il Ministro dell'economia e delle finanze e' autorizzato ad apportare, con propri decreti, le occorrenti variazioni di bilancio.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 All'articolo 1, comma 12-bis, del decreto-legge 13 agosto 2011, n. 138, convertito, con modificazioni, dalla legge 14 settembre 2011, n. 148, le parole: "per gli anni 2012, 2013 e 2014" sono sostituite dalle seguenti: "per gli anni dal 2012 al 2017".
 
@@ -544,7 +556,7 @@ All'articolo 5-quater, comma 4, del decreto-legge 28 giugno 1990, n. 167, conver
 
 In deroga all'articolo 1, comma 169, della legge 27 dicembre 2006, n. 296, per l'anno 2014 sono valide le deliberazioni regolamentari e tariffarie in materia di tassa sui rifiuti (TARI) adottate dai comuni entro il 30 novembre 2014. I comuni che non hanno deliberato i regolamenti e le tariffe della TARI entro il 30 novembre 2014 procedono alla riscossione degli importi dovuti a titolo di TARI sulla base delle tariffe applicate per l'anno 2013. Le eventuali differenze tra il gettito acquisito secondo le previgenti tariffe e il costo del servizio sono recuperate nell'anno successivo.
 
-La disapplicazione della sanzione di cui al quinto periodo della lettera a) del comma 462 dell'articolo 1 della legge 24 dicembre 2012, n. 228, e successive modificazioni, opera per le regioni che non hanno rispettato il patto di stabilita' interno anche nell'anno 2014. La predetta disapplicazione opera anche nei confronti delle regioni che non hanno rispettato nell'anno 2014 i vincoli del patto di stabilita' interno e che hanno destinato al pagamento dei debiti di cui all'articolo 2 del decreto-legge 8 aprile 2013, n. 35, convertito, con modificazioni, dalla legge 6 giugno 2013, n. 64, e successive modificazioni, una quota dell'obiettivo del patto di stabilita' superiore al 50 per cento dello stesso, limitatamente alla parte eccedente il 2 per cento delle entrate del titolo I, escluse quelle destinate al finanziamento della sanita', e del titolo III registrate nell'ultimo consuntivo disponibile. ((Entro il 31 dicembre 2016 le risorse corrispondenti alla quota di cui al periodo precedente sono utilizzate dalle regioni per interventi e servizi nel settore delle infrastrutture scolastiche, della protezione civile, del dissesto idrogeologico, nonche' del patrimonio culturale)).
+La disapplicazione della sanzione di cui al quinto periodo della lettera a) del comma 462 dell'articolo 1 della legge 24 dicembre 2012, n. 228, e successive modificazioni, opera per le regioni che non hanno rispettato il patto di stabilita' interno anche nell'anno 2014. La predetta disapplicazione opera anche nei confronti delle regioni che non hanno rispettato nell'anno 2014 i vincoli del patto di stabilita' interno e che hanno destinato al pagamento dei debiti di cui all'articolo 2 del decreto-legge 8 aprile 2013, n. 35, convertito, con modificazioni, dalla legge 6 giugno 2013, n. 64, e successive modificazioni, una quota dell'obiettivo del patto di stabilita' superiore al 50 per cento dello stesso, limitatamente alla parte eccedente il 2 per cento delle entrate del titolo I, escluse quelle destinate al finanziamento della sanita', e del titolo III registrate nell'ultimo consuntivo disponibile. Entro il 31 dicembre 2016 le risorse corrispondenti alla quota di cui al periodo precedente sono utilizzate dalle regioni per interventi e servizi nel settore delle infrastrutture scolastiche, della protezione civile, del dissesto idrogeologico, nonche' del patrimonio culturale.
 
 Le regioni di cui al comma 12-sexiesdecies, secondo periodo, del presente articolo possono dare applicazione all'articolo 40, comma 3-quinquies, secondo periodo, del decreto legislativo 30 marzo 2001, n. 165, fermo restando il rispetto degli ulteriori vincoli finanziari ivi previsti nonche' di quanto previsto dall'articolo 1, comma 557, della legge 27 dicembre 2006, n. 296, e successive modificazioni, in ogni caso compatibilmente con il rispetto, nel 2015, dei vincoli di bilancio e a condizione che abbiano, altresi', provveduto alla regolare costituzione dei fondi per la contrattazione integrativa. Le predette regioni possono procedere ad assunzioni a tempo indeterminato unicamente in attuazione dell'articolo 1, comma 424, della legge 23 dicembre 2014, n. 190, e possono applicare quanto previsto dall'articolo 4, comma 2, del decreto-legge 6 marzo 2014, n. 16, convertito, con modificazioni, dalla legge 2 maggio 2014, n. 68.
 
@@ -612,6 +624,8 @@ E' differita al 1° gennaio 2016 l'applicazione alle Federazioni sportive nazion
 Nelle more del riordino delle funzioni di cui all'articolo 1, commi 85 e seguenti, della legge 7 aprile 2014, n. 56 e al fine di assicurare la continuita' delle attivita' dei centri dell'impiego connesse con la realizzazione degli interventi cofinanziati dai fondi strutturali europei 2007-2013, in scadenza il 31 dicembre 2015, i contratti di affidamenti di servizi per l'impiego e le politiche attive, in scadenza a partire dal 1° gennaio 2015, stipulati dai centri per l'impiego, possono essere prorogati fino al 31 dicembre 2015. Gli oneri relativi a detti contratti, per la parte riguardante le spese ammissibili ai fondi strutturali, sono posti a carico dei programmi operativi FSE 2007-2013 delle Regioni interessate.
 
 ((1-bis. All'articolo 1 della legge 23 dicembre 2014, n. 190, sono apportate le seguenti modificazioni:
+
+a) al comma 418, le parole: "15 febbraio 2015" sono sostituite dalle seguenti: "31 marzo 2015";
 
 b) al comma 419, le parole: "30 aprile" sono sostituite dalle seguenti: "31 maggio"))
 

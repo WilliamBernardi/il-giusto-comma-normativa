@@ -8,9 +8,9 @@ codice_redazionale: 088G0044
 vigente: true
 source: normattiva-opendata
 collection: DPR
-vigenza_date: 2025-03-27
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO DEL PRESIDENTE DELLA REPUBBLICA
@@ -364,8 +364,20 @@ Entrata in vigore del decreto: 1-3-1988
 
 ## Art. 63.
 
-((IL D.LGS. 24 MARZO 2025, N. 33 HA CONFERMATO L'ABROGAZIONE DEL
- PRESENTE PROVVEDIMENTO))
+IL D.LGS. 24 MARZO 2025, N. 33 HA CONFERMATO L'ABROGAZIONE DEL
+ PRESENTE PROVVEDIMENTO 
+ ((20))
+                                ((22))
+
+------------
+                            AGGIORNAMENTO (20)
+                            
+ Il D.Lgs. 14 novembre 2024, n. 175 ha confermato (con l'art. 130, comma 2) l'abrogazione del comma 5 dell'art. 63. 
+ Ha inoltre disposto (con l'art. 131, comma 1) che "Le disposizioni del presente testo unico si applicano dal 1° gennaio 2026". 
+                            ------------
+                            AGGIORNAMENTO (22)
+                            
+ Il D.Lgs. 14 novembre 2024, n. 175, come modificato dal D.L. 31 dicembre 2025, n. 200, ha disposto (con l'art. 131, comma 1) che l'abrogazione del comma 5 del presente articolo decorre dal 1° gennaio 2027.
 
 ## Art. 64.
 
@@ -389,8 +401,20 @@ Entrata in vigore del decreto: 1-3-1988
 
 ## Art. 68.
 
-((IL D.LGS. 24 MARZO 2025, N. 33 HA CONFERMATO L'ABROGAZIONE DEL
- PRESENTE PROVVEDIMENTO))
+IL D.LGS. 24 MARZO 2025, N. 33 HA CONFERMATO L'ABROGAZIONE DEL
+ PRESENTE PROVVEDIMENTO 
+ ((20))
+                                ((22))
+
+------------
+                            AGGIORNAMENTO (20)
+                            
+ Il D.Lgs. 14 novembre 2024, n. 175 ha confermato (con l'art. 130, comma 2) l'abrogazione del comma 3 dell'art. 68. 
+ Ha inoltre disposto (con l'art. 131, comma 1) che "Le disposizioni del presente testo unico si applicano dal 1° gennaio 2026". 
+                            ------------
+                            AGGIORNAMENTO (22)
+                            
+ Il D.Lgs. 14 novembre 2024, n. 175, come modificato dal D.L. 31 dicembre 2025, n. 200, ha disposto (con l'art. 131, comma 1) che l'abrogazione del comma 3 del presente articolo decorre dal 1° gennaio 2027.
 
 ## Art. 69.
 

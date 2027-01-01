@@ -8,9 +8,9 @@ codice_redazionale: 010G0251
 vigente: true
 source: normattiva-opendata
 collection: DL proroghe
-vigenza_date: 2026-12-01
-zip_date: 2026-12-03
-fetched_at: 2026-12-03
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO-LEGGE
@@ -651,10 +651,10 @@ La deliberazione dell'assemblea di cui al comma 17-octies e' depositata e iscrit
 E' deliberata dall'assemblea ogni eventuale successiva modifica delle regole di organizzazione, gestione e controllo del patrimonio destinato nonche' il trasferimento allo stesso di beni o rapporti giuridici compresi nel restante patrimonio di Poste italiane Spa. Si applica il comma 17-novies.
 
 Con riferimento al patrimonio destinato, Poste italiane Spa tiene separatamente i libri e le scritture contabili prescritti dagli articoli 2214 e seguenti del codice civile. I beni e i rapporti compresi nel patrimonio destinato ai sensi del comma 17-octies sono distintamente indicati nello stato patrimoniale della societa'. Si applica l'articolo 2447-septies, commi secondo, terzo e quarto, del codice civile. Il rendiconto separato e' redatto in conformita' ai principi contabili internazionali. L'assemblea di cui all'articolo 2364, secondo comma, del codice civile e' convocata per l'approvazione del bilancio relativo all'esercizio 2010 entro centottanta giorni dalla chiusura dell'esercizio. 
- 17-undecies.1. ((Tra le attivita' di bancoposta rientrano, altresi', l'assunzione e la gestione di partecipazioni e interessenze, anche di controllo, comprese quelle apportate da Poste Italiane Spa, in imprese, italiane o estere, del settore finanziario di cui all'articolo 1, comma 1, lettera m), del decreto legislativo 30 maggio 2005, n. 142, nonche' in istituti di moneta elettronica e in imprese che esercitano, in via esclusiva o prevalente, attivita' connesse o strumentali alle attivita' di bancoposta. In deroga a quanto previsto dal primo periodo, sono escluse dalle attivita' di bancoposta l'assunzione e la gestione di partecipazioni o interessenze di controllo, diretto o indiretto, in banche o in intermediari finanziari iscritti all'albo di cui all'articolo 106 del testo unico delle leggi in materia bancaria e creditizia, di cui al decreto legislativo 1° settembre 1993, n. 385.)) 
- 17-undecies.2. ((Nel caso in cui il patrimonio destinato esclusivamente all'esercizio dell'attivita' di bancoposta costituito ai sensi del comma 17-octies (denominato Patrimonio Bancoposta) detenga partecipazioni o interessenze nel settore assicurativo e non sia stato individuato un conglomerato finanziario ai sensi dell'articolo 3 del decreto legislativo 30 maggio 2005, n. 142, al Patrimonio Bancoposta e alle societa' da esso controllate o partecipate si applicano gli istituti di cui agli articoli 7, 8, 9 e 10 del medesimo decreto legislativo.)) 
- 17-undecies.3. ((Il coordinamento della vigilanza sul Patrimonio Bancoposta prevista al comma 17-undecies.2 e' attribuito alla Banca d'Italia, che svolge i compiti previsti dall'articolo 5, comma 6, del medesimo decreto legislativo 30 maggio 2005, n. 142. Si applicano, altresi', i commi 7, 8, 9 e 9-bis del citato articolo 5. Alla Banca d'Italia e alle altre autorita' competenti di cui all'articolo 1, comma 1, lettera z), del decreto legislativo 30 maggio 2005, n. 142 sono attribuiti i poteri previsti dall'articolo 12 e dall'articolo 13, commi 1, lettera a), e 4, del medesimo decreto legislativo.)) 
- 17-undecies.4. ((Ai fini dei commi 17-undecies.1, 17-undecies.2 e 17-undecies.3, per "partecipazione" si intende quanto previsto dall'articolo 1, comma 1, lettera s), del decreto legislativo 30 maggio 2005, n. 142.))
+ 17-undecies.1. Tra le attivita' di bancoposta rientrano, altresi', l'assunzione e la gestione di partecipazioni e interessenze, anche di controllo, comprese quelle apportate da Poste Italiane Spa, in imprese, italiane o estere, del settore finanziario di cui all'articolo 1, comma 1, lettera m), del decreto legislativo 30 maggio 2005, n. 142, nonche' in istituti di moneta elettronica e in imprese che esercitano, in via esclusiva o prevalente, attivita' connesse o strumentali alle attivita' di bancoposta. In deroga a quanto previsto dal primo periodo, sono escluse dalle attivita' di bancoposta l'assunzione e la gestione di partecipazioni o interessenze di controllo, diretto o indiretto, in banche o in intermediari finanziari iscritti all'albo di cui all'articolo 106 del testo unico delle leggi in materia bancaria e creditizia, di cui al decreto legislativo 1° settembre 1993, n. 385. 
+ 17-undecies.2. Nel caso in cui il patrimonio destinato esclusivamente all'esercizio dell'attivita' di bancoposta costituito ai sensi del comma 17-octies (denominato Patrimonio Bancoposta) detenga partecipazioni o interessenze nel settore assicurativo e non sia stato individuato un conglomerato finanziario ai sensi dell'articolo 3 del decreto legislativo 30 maggio 2005, n. 142, al Patrimonio Bancoposta e alle societa' da esso controllate o partecipate si applicano gli istituti di cui agli articoli 7, 8, 9 e 10 del medesimo decreto legislativo. 
+ 17-undecies.3. Il coordinamento della vigilanza sul Patrimonio Bancoposta prevista al comma 17-undecies.2 e' attribuito alla Banca d'Italia, che svolge i compiti previsti dall'articolo 5, comma 6, del medesimo decreto legislativo 30 maggio 2005, n. 142. Si applicano, altresi', i commi 7, 8, 9 e 9-bis del citato articolo 5. Alla Banca d'Italia e alle altre autorita' competenti di cui all'articolo 1, comma 1, lettera z), del decreto legislativo 30 maggio 2005, n. 142 sono attribuiti i poteri previsti dall'articolo 12 e dall'articolo 13, commi 1, lettera a), e 4, del medesimo decreto legislativo. 
+ 17-undecies.4. Ai fini dei commi 17-undecies.1, 17-undecies.2 e 17-undecies.3, per "partecipazione" si intende quanto previsto dall'articolo 1, comma 1, lettera s), del decreto legislativo 30 maggio 2005, n. 142.
 
 Ai fini dell'attuazione dell'articolo 2, commi da 165 a 176, della legge 23 dicembre 2009, n. 191, Poste italiane Spa puo' acquistare partecipazioni, anche di controllo, nel capitale di banche. Restano ferme le autorizzazioni previste dal testo unico di cui al decreto legislativo 1° settembre 1993, n. 385, nonche' i provvedimenti previsti dalla legge 10 ottobre 1990, n. 287, ove richiesti.
 
@@ -840,35 +840,18 @@ All'onere derivante dal presente comma, pari a 400.000 euro, si provvede a valer
 All'articolo 32 della legge 4 novembre 2010, n. 183, dopo il comma 1 e' aggiunto il seguente: 
  "1-bis. In sede di prima applicazione, le disposizioni di cui all'articolo 6, primo comma, della legge 15 luglio 1966, n. 604, come modificato dal comma 1 del presente articolo, relative al termine di sessanta giorni per l'impugnazione del licenziamento, acquistano efficacia a decorrere dal 31 dicembre 2011".
 
-In funzione anche della prossima entrata in vigore del nuovo accordo di Basilea, le attivita' per imposte anticipate iscritte in bilancio, relative a svalutazioni e perdite su crediti non ancora dedotte dal reddito imponibile ai sensi del comma 3 dell'articolo 106 del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, ovvero alle rettifiche di valore nette per deterioramento dei crediti non ancora dedotte dalla base imponibile dell'imposta regionale sulle attivita' produttive ai sensi degli articoli 6, comma 1, lettera c-bis), e 7, comma 1, lettera b-bis), del decreto legislativo 15 dicembre 1997, n. 446, nonche' quelle relative al valore dell'avviamento e delle altre attivita' immateriali, i cui componenti negativi sono deducibili in piu' periodi d'imposta ai fini delle imposte sui redditi e dell'imposta regionale sulle attivita' produttive, sono trasformate in crediti d'imposta qualora nel bilancio individuale della societa' venga rilevata una perdita d'esercizio. (20) (24)
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-56.
-                    
-                        
-                            La trasformazione di cui al comma 55 decorre dalla data di approvazione del bilancio da parte dell'assemblea dei soci, o dei diversi organi competenti per legge, ed opera per un importo pari al prodotto, da effettuarsi sulla base dei dati del medesimo bilancio approvato, tra: 
- 
-                        
-                        
-                            a)
-                            
-                                la perdita d'esercizio, e 
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-                            
-                        
-                        
-                            b)
-                            
-                                il rapporto fra le attivita' per imposte anticipate indicate al comma 55 e la somma del capitale sociale e delle riserve. Con decorrenza dal periodo d'imposta in corso alla data di approvazione del bilancio, non sono deducibili i componenti negativi corrispondenti alle attivita' per imposte anticipate trasformate in credito d'imposta ai sensi del presente comma;
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)). 
+ 56-bis.1. ((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-La quota delle attivita' per imposte anticipate iscritte in bilancio relativa alle perdite di cui all'articolo 84 del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, e derivante dalla deduzione dei componenti negativi di reddito di cui al comma 55, e' trasformata per intero in crediti d'imposta. La trasformazione decorre dalla data di presentazione della dichiarazione dei redditi in cui viene rilevata la perdita di cui al presente comma. La perdita del periodo d'imposta rilevata nella dichiarazione dei redditi di cui al periodo precedente e' computata in diminuzione del reddito dei periodi d'imposta successivi per un ammontare pari alla perdita del periodo d'imposta rilevata nella dichiarazione dei redditi di cui al periodo precedente ridotta dei componenti negativi di reddito che hanno dato luogo alla quota di attivita' per imposte anticipate trasformata in crediti d'imposta ai sensi del presente comma. (24) 
- 56-bis.1. Qualora dalla dichiarazione ai fini dell'imposta regionale sulle attivita' produttive emerga un valore della produzione netta negativo, la quota delle attivita' per imposte anticipate di cui al comma 55 che si riferisce ai componenti negativi di cui al medesimo comma che hanno concorso alla formazione del valore della produzione netta negativo, e' trasformata per intero in crediti d'imposta. La trasformazione decorre dalla data di presentazione della dichiarazione ai fini dell'imposta regionale sulle attivita' produttive in cui viene rilevato il valore della produzione netta negativo di cui al presente comma. (20) (24)
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-La disciplina di cui ai commi 55, 56, 56-bis e 56-bis.1 si applica anche ai bilanci di liquidazione volontaria ovvero relativi a societa' sottoposte a procedure concorsuali o di gestione delle crisi, ivi inclusi quelli riferiti all'amministrazione straordinaria e alla liquidazione coatta amministrativa di banche e altri intermediari finanziari vigilati dalla Banca d'Italia. Qualora il bilancio finale per cessazione di attivita', dovuta a liquidazione volontaria, fallimento o liquidazione coatta amministrativa, evidenzi un patrimonio netto positivo, e' trasformato in crediti d'imposta l'intero ammontare di attivita' per imposte anticipate di cui ai commi 55 e 56. Alle operazioni di liquidazione volontaria di cui al presente comma si applicano le disposizioni previste dall'articolo 37-bis del decreto del Presidente della Repubblica 29 settembre 1973, n. 600. (20) (24)
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-Il credito d'imposta di cui ai commi 55, 56, 56-bis, 56-bis.1 e 56-ter non e' produttivo di interessi. Esso puo' essere utilizzato, senza limiti di importo, in compensazione ai sensi dell'articolo 17 del decreto legislativo 9 luglio 1997, n. 241, ovvero puo' essere ceduto al valore nominale secondo quanto previsto dall'articolo 43-ter del decreto del Presidente della Repubblica 29 settembre 1973, n. 602. Il credito va indicato nella dichiarazione dei redditi e non concorre alla formazione del reddito di impresa ne' della base imponibile dell'imposta regionale sulle attivita' produttive.
-L'eventuale credito che residua dopo aver effettuato le compensazioni di cui al secondo periodo del presente comma e' rimborsabile. PERIODO SOPPRESSO DAL D.L. 6 DICEMBRE 2011, N. 201, CONVERTITO CON MODIFICAZIONI DALLA L. 22 DICEMBRE 2011, N. 214. (20)
-
-Con decreto di natura non regolamentare del Ministro dell'economia e delle finanze, sentita la Banca d'Italia, possono essere stabilite modalita' di attuazione dei commi 55, 56, 56-bis, 56-bis.1, 56-ter e 57 del presente articolo. (20)
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 Nel comma 10 dell'articolo 15 del decreto-legge 29 novembre 2008, n. 185, convertito, con modificazioni, dalla legge 28 gennaio 2009, n. 2, al penultimo periodo, le parole: "non superiore ad un nono" sono sostituite dalle seguenti: "non superiore ad un decimo".
 In deroga all'articolo 3 della legge 27 luglio 2000, n. 212, le disposizioni del presente comma si applicano a decorrere dal periodo d'imposta in corso alla data di entrata in vigore della legge di conversione del presente decreto e rilevano ai fini del versamento in acconto delle imposte sui redditi e dell'imposta regionale sulle attivita' produttive per il medesimo periodo d'imposta.

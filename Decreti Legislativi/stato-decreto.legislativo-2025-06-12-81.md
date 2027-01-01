@@ -7,8 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2025-06-12;81
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -28,29 +29,21 @@ Sulla proposta del Ministro dell'economia e delle finanze, di concerto con il Mi
 
 ## - CAPO I Modifiche alle disposizioni in materia di adempimenti tributari
 
-## Art. 1.
+## Art. 1. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-Disposizioni in materia di coefficienti per la determinazione del reddito 
- dei contribuenti forfetari
 
-Fino alla approvazione dei nuovi coefficienti di redditivita' elaborati sulla base della classificazione delle attivita' economiche ATECO 2025, i soggetti di cui all'articolo 1, comma 54, della legge 23 dicembre 2014, n. 190, continuano a determinare il reddito imponibile applicando all'ammontare dei ricavi o dei compensi percepiti il coefficiente di redditivita' previsto nell'allegato 4 alla citata legge n. 190 del 2014, individuato sulla base del codice corrispondente all'attivita' esercitata secondo la classificazione ATECO 2007.
 
-## Art. 2.
-
-Fatturazione elettronica delle prestazioni sanitarie 
+## Art. 2. — Fatturazione elettronica delle prestazioni sanitarie 
  verso i consumatori finali
 
 All'articolo 10-bis, comma 1, primo periodo, del decreto-legge 23 ottobre 2018, n. 119, convertito, con modificazioni, dalla legge 17 dicembre 2018, n. 136, le parole: «Per i periodi d'imposta 2019, 2020, 2021, 2022, 2023, 2024 e 2025, i soggetti» sono sostituite dalle seguenti: «I soggetti».
 
-## Art. 3.
-
-Trasmissione dei corrispettivi relativi alle ricariche 
- dei veicoli elettrici
+## Art. 3. — Trasmissione dei corrispettivi relativi alle ricariche dei veicoli elettrici
 
 All'articolo 2 del decreto legislativo 5 agosto 2015, n. 127, dopo il comma 1-bis e' inserito il seguente: 
  «1-ter. In considerazione delle peculiarita' tecniche e regolamentari che caratterizzano la ricarica elettrica dei veicoli tramite stazioni di ricarica di cui al regolamento (UE) 2023/1804 del Parlamento europeo e del Consiglio del 13 settembre 2023, con provvedimento del direttore dell'Agenzia delle entrate sono definite le informazioni da trasmettere, le regole tecniche, i termini per la memorizzazione elettronica e la trasmissione telematica dei dati dei corrispettivi di cui al comma 1, nonche' le modalita' con cui garantire la sicurezza e l'inalterabilita' dei dati.».
 
-Il provvedimento di cui al comma 1 e' adottato nel termine di centottanta giorni dalla data di entrata in vigore del presente decreto.
+((COMMA ABROGATO DAL D.LGS. 19 GENNAIO 2026, N. 10)).
 
 3.
                         
@@ -61,16 +54,14 @@ Il provvedimento di cui al comma 1 e' adottato nel termine di centottanta giorni
                             
                                 a)
                                 
-                                    
-                                        all'articolo 6, comma 2-bis, primo periodo, dopo le parole: «commi 1, 1-bis» sono inserite le seguenti: «, 1-ter»;
-                                    
+                                    all'articolo 6, comma 2-bis, primo periodo, dopo le parole: «commi 1, 1-bis» sono inserite le seguenti: «, 1-ter»; 
+
                                 
                             
                             
                                 b)
                                 
-                                    
-                                        all'articolo 11, comma 2-quinquies, primo periodo, dopo le parole: «commi 1, 1-bis» sono inserite le seguenti «, 1-ter».
+                                    all'articolo 11, comma 2-quinquies, primo periodo, dopo le parole: «commi 1, 1-bis» sono inserite le seguenti «, 1-ter».
 
 4.
                         
@@ -99,42 +90,32 @@ Modifica dei termini per la trasmissione della certificazione unica per i reddit
  b) dopo il terzo periodo e' inserito il seguente: «Dal 2026 le certificazioni di cui al comma 6-ter contenenti esclusivamente redditi che derivano da prestazioni di lavoro autonomo rientranti nell'esercizio di arte o professione abituale ovvero provvigioni per le prestazioni non occasionali inerenti a rapporti di commissione, di agenzia, di mediazione, di rappresentanza di commercio e di procacciamento di affari sono trasmesse in via telematica all'Agenzia delle entrate entro il 30 aprile dell'anno successivo a quello in cui le somme e i valori sono stati corrisposti.». 
  2. All'articolo 1, comma 1-bis, del decreto legislativo 21 novembre 2014, n. 175, dopo il primo periodo e' inserito il seguente: «A decorrere dal 2026 la dichiarazione precompilata di cui al presente comma viene resa disponibile telematicamente entro il 20 maggio di ciascun anno.».
 
-## Art. 5.
-
-Termine di invio al Sistema Tessera Sanitaria dei dati relativi alle spese sanitarie
+## Art. 5. — Termine di invio al Sistema Tessera Sanitaria dei dati relativi alle spese sanitarie
 
 L'articolo 12 del decreto legislativo 8 gennaio 2024, n. 1, e' sostituito dal seguente: 
  «Art. 12 - (Termine annuale di invio al Sistema Tessera Sanitaria dei dati relativi alle spese sanitarie) - 1. I soggetti tenuti all'invio dei dati delle spese sanitarie al Sistema Tessera Sanitaria per la predisposizione da parte dell'Agenzia delle entrate della dichiarazione dei redditi precompilata, a partire dai dati relativi al 2025, provvedono alla trasmissione dei dati con cadenza annuale, entro il termine stabilito con decreto del Ministero dell'economia e delle finanze.».
 
-## Art. 6.
-
-Semplificazione dei termini di versamento IVA da parte dei soggetti forfetari che effettuano acquisti intracomunitari
+## Art. 6. — Semplificazione dei termini di versamento IVA da parte dei soggetti forfetari che effettuano acquisti intracomunitari
 
 All'articolo 1, comma 58, primo periodo, della legge 23 dicembre 2014, n. 190, sono aggiunte, in fine, le seguenti parole: «; e-bis) versano l'imposta relativa agli acquisti di beni o servizi per i quali si rende applicabile l'inversione contabile di cui all'articolo 17 del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, compresi quelli intracomunitari, entro il 16 del secondo mese successivo a ciascuno dei trimestri solari».
 
 ## - CAPO II Modifiche al concordato preventivo biennale
 
-## Art. 7.
-
-Abrogazione del concordato preventivo biennale per i soggetti 
+## Art. 7. — Abrogazione del concordato preventivo biennale per i soggetti 
  in regime forfetario
 
 Al titolo II del decreto legislativo 12 febbraio 2024, n. 13, il capo III e' abrogato a decorrere dal 1° gennaio 2025.
 
-## Art. 8.
-
-Disposizioni in materia di imposta sostitutiva opzionale per il concordato preventivo biennale
+## Art. 8. — Disposizioni in materia di imposta sostitutiva opzionale per il concordato preventivo biennale
 
 All'articolo 20-bis del decreto legislativo 12 febbraio 2024, n. 13, dopo il comma 1, e' inserito il seguente: 
  «1-bis. Le aliquote dell'imposta sostitutiva di cui al comma 1 si applicano nei limiti di un'eccedenza non superiore a 85.000 euro. Nel caso in cui l'eccedenza sia superiore a 85.000 euro, e limitatamente alla parte che supera tale importo, l'imposta sostitutiva si applica: 
  a) per i contribuenti assoggettati all'imposta sul reddito delle persone fisiche, con l'aliquota di cui all'articolo 11, comma 1, lettera c), del testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917; 
  b) per i contribuenti assoggettati all'imposta sul reddito delle societa', con l'aliquota di cui all'articolo 77 del citato testo unico di cui al decreto del Presidente della Repubblica n. 917 del 1986.».
 
-La disposizione di cui al comma 1 si applica a partire dalle adesioni al concordato preventivo biennale per il biennio 2025-2026, purche' non esercitate prima della data di entrata in vigore del presente decreto.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-## Art. 9.
-
-Introduzione di ulteriori cause di esclusione e di cessazione dal concordato preventivo biennale
+## Art. 9. — Introduzione di ulteriori cause di esclusione e di cessazione dal concordato preventivo biennale
 
 1.
                         
@@ -145,30 +126,24 @@ Introduzione di ulteriori cause di esclusione e di cessazione dal concordato pre
                             
                                 a)
                                 
-                                    
-                                        all'articolo 11, comma 1, dopo la lettera b-quater), sono aggiunte le seguenti: «b-quinquies) con riferimento al periodo d'imposta precedente a quelli cui si riferisce la proposta, hanno dichiarato individualmente redditi di lavoro autonomo di cui all'articolo 54, comma 1, del testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, e, contemporaneamente, partecipato a un'associazione di cui all'articolo 5, comma 3, lettera c), del medesimo testo unico o a una societa' tra professionisti di cui all'articolo 10 della legge 12 novembre 2011, n. 183, ovvero a una societa' tra avvocati di cui all'articolo 4-bis della legge 31 dicembre 2012, n. 247. La predetta causa di esclusione non opera se l'associazione o la societa' partecipata aderiscono al concordato preventivo biennale per i medesimi periodi d'imposta cui aderisce il socio o l'associato; 
- b-sexies) l'associazione di cui all'articolo 5, comma 3, lettera c), del citato testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica n. 917 del 1986, ovvero la societa' tra professionisti di cui all'articolo 10 della legge 12 novembre 2011, n. 183, ovvero la societa' di cui all'articolo 4-bis della legge 31 dicembre 2012, n. 247, nelle ipotesi in cui non aderiscono al concordato preventivo biennale, nei medesimi periodi d'imposta, tutti i soci o associati, che dichiarano individualmente redditi di lavoro autonomo di cui all'articolo 54, comma 1, del suddetto testo unico delle imposte sui redditi.»;
-                                    
+                                    all'articolo 11, comma 1, dopo la lettera b-quater), sono aggiunte le seguenti: «b-quinquies) con riferimento al periodo d'imposta precedente a quelli cui si riferisce la proposta, hanno dichiarato individualmente redditi di lavoro autonomo di cui all'articolo 54, comma 1, del testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, e, contemporaneamente, partecipato a un'associazione di cui all'articolo 5, comma 3, lettera c), del medesimo testo unico o a una societa' tra professionisti di cui all'articolo 10 della legge 12 novembre 2011, n. 183, ovvero a una societa' tra avvocati di cui all'articolo 4-bis della legge 31 dicembre 2012, n. 247. La predetta causa di esclusione non opera se l'associazione o la societa' partecipata aderiscono al concordato preventivo biennale per i medesimi periodi d'imposta cui aderisce il socio o l'associato; 
+ b-sexies) l'associazione di cui all'articolo 5, comma 3, lettera c), del citato testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica n. 917 del 1986, ovvero la societa' tra professionisti di cui all'articolo 10 della legge 12 novembre 2011, n. 183, ovvero la societa' di cui all'articolo 4-bis della legge 31 dicembre 2012, n. 247, nelle ipotesi in cui non aderiscono al concordato preventivo biennale, nei medesimi periodi d'imposta, tutti i soci o associati, che dichiarano individualmente redditi di lavoro autonomo di cui all'articolo 54, comma 1, del suddetto testo unico delle imposte sui redditi.»; 
+
                                 
                             
                             
                                 b)
                                 
-                                    
-                                        all'articolo 21, comma 1, dopo la lettera b-quater), sono aggiunte le seguenti: «b-quinquies) il contribuente che dichiara individualmente redditi di lavoro autonomo di cui all'articolo 54, comma 1, del testo unico delle imposte sui redditi di cui decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, e l'associazione di cui all'articolo 5, comma 3, lettera c), del citato testo unico, ovvero la societa' tra professionisti di cui all'articolo 10 della legge 12 novembre 2011, n. 183, ovvero la societa' tra avvocati di cui all'articolo 4-bis della legge 31 dicembre 2012, n. 247, cui partecipa, non determinano il reddito sulla base dell'adesione alla proposta di concordato nei medesimi periodi d'imposta cui aderisce il socio o l'associato; 
+                                    all'articolo 21, comma 1, dopo la lettera b-quater), sono aggiunte le seguenti: «b-quinquies) il contribuente che dichiara individualmente redditi di lavoro autonomo di cui all'articolo 54, comma 1, del testo unico delle imposte sui redditi di cui decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, e l'associazione di cui all'articolo 5, comma 3, lettera c), del citato testo unico, ovvero la societa' tra professionisti di cui all'articolo 10 della legge 12 novembre 2011, n. 183, ovvero la societa' tra avvocati di cui all'articolo 4-bis della legge 31 dicembre 2012, n. 247, cui partecipa, non determinano il reddito sulla base dell'adesione alla proposta di concordato nei medesimi periodi d'imposta cui aderisce il socio o l'associato; 
  b-sexies) l'associazione di cui all'articolo 5, comma 3, lettera c) del citato testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica n. 917 del 1986, ovvero la societa' tra professionisti di cui all'articolo 10 della legge 12 novembre 2011, n. 183, ovvero la societa' tra avvocati di cui all'articolo 4-bis della legge 31 dicembre 2012, n. 247 e uno dei soci o degli associati, che dichiarano individualmente redditi di lavoro autonomo di cui all'articolo 54, comma 1, del suddetto testo unico delle imposte sui redditi non determinano il reddito sulla base dell'adesione proposta di concordato nei medesimi periodi d'imposta cui aderisce l'associazione o la societa' partecipata.».
 
-Le disposizioni di cui al comma 1 si applicano a decorrere dalle opzioni esercitate per l'adesione al concordato relative al biennio 2025-2026, purche' non esercitate prima della data di entrata in vigore del presente decreto.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-## Art. 10.
+## Art. 10. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
 
-Norma di interpretazione autentica in materia di cause di cessazione ed esclusione dal concordato preventivo biennale
 
-Ai fini dell'applicazione delle cause di esclusione e di cessazione dal concordato previste dagli articoli 11, comma 1, lettera b-quater), e 21, comma 1, lettera b-ter), del decreto-legislativo 12 febbraio 2024, n. 13, per operazioni di conferimento si intendono esclusivamente quelle che hanno ad oggetto un'azienda o un ramo di azienda.
 
-## Art. 11.
-
-Modifica del termine di adesione al concordato preventivo biennale
+## Art. 11. — Modifica del termine di adesione al concordato preventivo biennale
 
 All'articolo 9, comma 3, del decreto legislativo 12 febbraio 2024, n. 13, le parole: «entro il 31 luglio» sono sostituite dalle seguenti: «entro il 30 settembre» e le parole: «del settimo mese» sono sostituite dalle seguenti: «del nono mese».
 
@@ -178,9 +153,7 @@ Semplificazione della procedura di approvazione della metodologia per l'elaboraz
 
 All'articolo 9, comma 1, del decreto legislativo 12 febbraio 2024, n.13, dopo l'ultimo periodo e' aggiunto il seguente: «Il parere del Garante per la protezione dei dati personali e' richiesto solo nei casi in cui il decreto introduca modifiche al percorso metodologico di calcolo.».
 
-## Art. 13.
-
-Deduzione del costo del lavoro incrementale
+## Art. 13. — Deduzione del costo del lavoro incrementale
 
 1.
                         
@@ -194,8 +167,8 @@ Deduzione del costo del lavoro incrementale
                                     all'articolo 15: 
  1) al comma 1, dopo la lettera b-bis) e' aggiunta la seguente: 
  «b-ter) maggiorazione del costo del lavoro spettante ai sensi dell'articolo 4 del decreto legislativo 30 dicembre 2023, n. 216.»; 
- 2) al comma 2, dopo le parole: «elementi immateriali» sono inserite le seguenti: «, la maggiorazione del costo del lavoro»;
-                                    
+ 2) al comma 2, dopo le parole: «elementi immateriali» sono inserite le seguenti: «, la maggiorazione del costo del lavoro»; 
+
                                 
                             
                             
@@ -206,7 +179,7 @@ Deduzione del costo del lavoro incrementale
  «b-bis) maggiorazione del costo del lavoro spettante ai sensi dell'articolo 4 del decreto legislativo 30 dicembre 2023, n. 216.»; 
  2) al comma 2, le parole: «e le perdite su crediti,» sono sostituite dalle seguenti: «, le perdite su crediti, la maggiorazione del costo del lavoro».
 
-In deroga all'articolo 3 della legge 27 luglio 2000, 212, le disposizioni di cui al comma 1 si applicano a decorrere dalle opzioni esercitate per l'adesione al concordato relative al biennio 2025- 2026.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 ## Art. 14.
 
@@ -220,9 +193,7 @@ All'articolo 9 del decreto legislativo 12 febbraio 2024, n. 13, dopo il comma 3,
  3-ter. Laddove la proposta, tenuto conto di quanto disposto al comma 3-bis, risulti inferiore rispetto ai valori di riferimento settoriali individuati nella metodologia di cui al comma 1, la limitazione di cui al comma 3-bis non trova applicazione. 
  3-quater. La disposizione di cui al comma 3-bis si applica anche per la determinazione della proposta di valore della produzione netta rilevante ai fini della imposta regionale sulle attivita' produttive di cui all'articolo 17.».
 
-## Art. 15.
-
-Modifiche relative alle cause di decadenza dal concordato preventivo biennale
+## Art. 15. — Modifiche relative alle cause di decadenza dal concordato preventivo biennale
 
 1.
                         
@@ -247,9 +218,7 @@ Modifiche relative alle cause di decadenza dal concordato preventivo biennale
 
 ## - CAPO III Modifiche alle disposizioni in materia di contenzioso tributario
 
-## Art. 16.
-
-Disposizioni integrative e correttive in materia contenzioso tributario
+## Art. 16. — Disposizioni integrative e correttive in materia contenzioso tributario
 
 1.
                         
@@ -400,15 +369,11 @@ L'estinzione del reato non impedisce l'applicazione della confisca, la quale e' 
                                     all'articolo 118, il comma 8 e' sostituito dal seguente: 
  «8. Salvi i casi di confisca disposti dall'Autorita' giudiziaria, e qualora non siano vietati la fabbricazione, il possesso, la detenzione o la commercializzazione dei beni oggetto dell'illecito, l'Agenzia, ricorrendone le condizioni, consente, a richiesta del trasgressore, il riscatto delle merci confiscate in via amministrativa previo pagamento del valore delle stesse, dei diritti dovuti, degli interessi, delle sanzioni e delle spese sostenute per la loro gestione.».
 
-## Art. 18.
-
-Modifiche alle disposizioni transitorie e finali di cui all'articolo 5 del decreto legislativo 14 giugno 2024, n. 87
+## Art. 18. — Modifiche alle disposizioni transitorie e finali di cui all'articolo 5 del decreto legislativo 14 giugno 2024, n. 87
 
 All'articolo 5 del decreto legislativo 14 giugno 2024, n. 87, dopo le parole: «di cui agli articoli 2, 3» sono inserite le seguenti: «a esclusione del comma 1, lettera o),».
 
-## Art. 19.
-
-Disposizioni in tema di definizione agevolata delle sanzioni tributarie e disposizioni di coordinamento
+## Art. 19. — Disposizioni in tema di definizione agevolata delle sanzioni tributarie e disposizioni di coordinamento
 
 1.
                         
@@ -493,22 +458,49 @@ Disposizioni in tema di definizione agevolata delle sanzioni tributarie e dispos
                                     all'articolo 95, dopo il comma 1 e' inserito il seguente: 
  «1-bis. I beni di cui al comma 1 acquisiti dallo Stato a seguito di provvedimento definitivo di confisca sono assegnati, a richiesta, agli organi dell'amministrazione finanziaria.».
 
-## Art. 20.
+## Art. 20. — Modifica all'articolo 69 del testo unico delle disposizioni concernenti l'imposta di registro, di cui al decreto del Presidente della Repubblica 26 aprile 1986, n. 131 e disposizioni di coordinamento
 
-Modifica all'articolo 69 del testo unico delle disposizioni concernenti l'imposta di registro, di cui al decreto del Presidente della Repubblica 26 aprile 1986, n. 131 e disposizioni di coordinamento 
+1.
+                        
+                            
+                                All'articolo 69, comma 1, del testo unico delle disposizioni concernenti l'imposta di registro, di cui al decreto del Presidente della Repubblica 26 aprile 1986, n. 131, sono apportate le seguenti modificazioni: 
  
- 1. All'articolo 69, comma 1, del testo unico delle disposizioni concernenti l'imposta di registro, di cui al decreto del Presidente della Repubblica 26 aprile 1986, n. 131, sono apportate le seguenti modificazioni: 
- a) al primo periodo, dopo le parole: «dell'imposta dovuta» sono aggiunte le seguenti: «, con un minimo di 250 euro»; 
- b) al secondo periodo, dopo le parole: «delle imposte dovute» sono aggiunte le seguenti: «, con un minimo di 150 euro». 
- 2. All'articolo 41 del testo unico delle sanzioni tributarie e amministrative, di cui al decreto legislativo 5 novembre 2024, n. 173, sono apportate le seguenti modificazioni: 
- a) al primo periodo, dopo le parole: «dell'imposta dovuta» sono aggiunte le seguenti: «, con un minimo di 250 euro»; 
- b) al secondo periodo dopo le parole: «delle imposte dovute» sono aggiunte le seguenti: «, con un minimo di 150 euro».
+                            
+                            
+                                a)
+                                
+                                    
+                                        al primo periodo, dopo le parole: «dell'imposta dovuta» sono aggiunte le seguenti: «, con un minimo di 250 euro»;
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        al secondo periodo, dopo le parole: «delle imposte dovute» sono aggiunte le seguenti: «, con un minimo di 150 euro».
+
+2.
+                        
+                            
+                                All'articolo 41 del testo unico delle sanzioni tributarie e amministrative, di cui al decreto legislativo 5 novembre 2024, n. 173, sono apportate le seguenti modificazioni: 
+ 
+                            
+                            
+                                a)
+                                
+                                    al primo periodo, dopo le parole: «dell'imposta dovuta» sono aggiunte le seguenti: «, con un minimo di 250 euro»; 
+
+                                
+                            
+                            
+                                b)
+                                
+                                    al secondo periodo dopo le parole: «delle imposte dovute» sono aggiunte le seguenti: «, con un minimo di 150 euro».
 
 ## - CAPO V Disposizioni in materia di accertamento
 
-## Art. 21.
-
-Adeguamento del procedimento di accertamento con adesione alle modifiche introdotte dall'articolo 1, comma 1, del decreto legislativo 12 febbraio 2024, n. 13
+## Art. 21. — Adeguamento del procedimento di accertamento con adesione alle modifiche introdotte dall'articolo 1, comma 1, del decreto legislativo 12 febbraio 2024, n. 13
 
 1.
                         
@@ -558,16 +550,12 @@ Adeguamento del procedimento di accertamento con adesione alle modifiche introdo
  1.2) e' aggiunto, in fine, il seguente periodo: «Laddove all'esito delle controdeduzioni di cui al citato articolo 6-bis, comma 3, della legge n. 212 del 2000 emergano i presupposti per un accertamento con adesione, le parti hanno sempre facolta' di dare corso, di comune accordo, al relativo procedimento.»; 
  2) al comma 1-ter, le parole: «al comma 1-bis, primo periodo» sono sostituite dalle seguenti: «al comma 1-bis, primo e quarto periodo».
 
-## Art. 22.
-
-Disposizioni in materia di sospensione e proroga dei termini 
+## Art. 22. — Disposizioni in materia di sospensione e proroga dei termini 
  nel procedimento di accertamento
 
 A decorrere dal 31 dicembre 2025, la sospensione dei termini di cui all'articolo 67, comma 1, del decreto-legge 17 marzo 2020, n. 18, convertito, con modificazioni, dalla legge 24 aprile 2020, n. 27, non si applica agli atti recanti una pretesa impositiva, autonomamente impugnabili dinanzi agli organi della giurisdizione tributaria, emessi dall'Agenzia delle entrate.
 
-## Art. 23.
-
-Recupero delle misure di natura fiscale che costituiscono aiuti di Stato
+## Art. 23. — Recupero delle misure di natura fiscale che costituiscono aiuti di Stato
 
 1.
                         
@@ -593,15 +581,11 @@ Recupero delle misure di natura fiscale che costituiscono aiuti di Stato
 
 ## - CAPO VI Disposizioni finali
 
-## Art. 24.
-
-Disposizioni finanziarie
+## Art. 24. — Disposizioni finanziarie
 
 Agli oneri derivanti dall'articolo 6, valutati in 1,3 milioni di euro nel 2025, si provvede mediante corrispondente riduzione del fondo di cui all'articolo 62, comma 1, del decreto legislativo 27 dicembre 2023, n. 209.
 
-## Art. 25.
-
-Entrata in vigore
+## Art. 25. — Entrata in vigore
 
 Il presente decreto entra in vigore il giorno successivo a quello della sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana.
 

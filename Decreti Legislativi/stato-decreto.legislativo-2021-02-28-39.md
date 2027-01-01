@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2021-02-28;39
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2023-09-05
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -165,11 +165,7 @@ Sono iscritti in una sezione dedicata del Registro le Societa' e le Associazioni
 
 ## Art. 6. — Iscrizione nel Registro
 
-((
-
 La domanda di iscrizione e' inviata al Dipartimento per lo sport, su richiesta delle Associazioni e Societa' sportive dilettantistiche, dalla Federazione sportiva nazionale, dalla Disciplina sportiva associata o dall'Ente di promozione sportiva affiliante, anche paralimpici, che verificano, in particolare, la conformita' dello statuto del richiedente ai principi previsti nel proprio statuto, approvato dal CONI o dal CIP, secondo le rispettive competenze, o, in mancanza di un organismo affiliante, secondo le modalita' stabilite nel provvedimento di cui all'articolo 11.
-
-))
 
 2.
                         
@@ -187,7 +183,8 @@ La domanda di iscrizione e' inviata al Dipartimento per lo sport, su richiesta d
                             
                                 a-bis)
                                 
-                                    l'atto costitutivo e lo statuto dell'Associazione o Societa' sportiva dilettantistica;
+                                    l'atto costitutivo e lo statuto dell'Associazione o Societa' sportiva dilettantistica; 
+
                                 
                             
                             
@@ -225,12 +222,12 @@ La domanda di iscrizione e' inviata al Dipartimento per lo sport, su richiesta d
 
 Ogni associazione e societa' sportiva dilettantistica trasmette, in via telematica, entro il 31 gennaio dell'anno successivo, una dichiarazione riguardante l'aggiornamento dei dati di cui al comma 2, l'aggiornamento degli amministratori in carica e ogni altra modifica intervenuta nell'anno precedente.
 
-Con decreto del Presidente del Consiglio dei ministri o dell'autorita' di Governo delegata in materia di sport possono essere rideterminati i dati richiesti ai sensi del comma 2, anche fissando requisiti ulteriori. ((Il medesimo decreto disciplina, inoltre, le modalita' di inserimento dei dati dei soggetti direttamente tesserati con le Federazioni sportive nazionali, le Discipline sportive associate e gli Enti di promozione sportiva, anche paralimpici.))
+Con decreto del Presidente del Consiglio dei ministri o dell'autorita' di Governo delegata in materia di sport possono essere rideterminati i dati richiesti ai sensi del comma 2, anche fissando requisiti ulteriori. Il medesimo decreto disciplina, inoltre, le modalita' di inserimento dei dati dei soggetti direttamente tesserati con le Federazioni sportive nazionali, le Discipline sportive associate e gli Enti di promozione sportiva, anche paralimpici.
 
 4.
                         
                             
-                                Entro quarantacinque giorni dalla presentazione della domanda, il Dipartimento per lo sport, ((verificata la sussistenza dei requisiti richiesti nonche' delle altre condizioni previste)), puo': 
+                                Entro quarantacinque giorni dalla presentazione della domanda, il Dipartimento per lo sport, verificata la sussistenza dei requisiti richiesti nonche' delle altre condizioni previste, puo': 
  
                             
                             
@@ -252,24 +249,16 @@ Con decreto del Presidente del Consiglio dei ministri o dell'autorita' di Govern
                                 
                                     richiedere di integrare la documentazione ai sensi dell'articolo 1, comma 5, del decreto del Presidente della Repubblica 10 febbraio 2000, n. 361.
 
-((
-
 Ai fini di quanto previsto al comma 4, il Dipartimento per lo sport istituisce, senza nuovi o maggiori oneri a carico della finanza pubblica, un comitato permanente composto da rappresentanti del CONI e del CIP, oltre che dello stesso Dipartimento per lo sport.
 I rappresentanti del CONI attestano la conformita' ai propri principi fondamentali degli statuti delle Associazioni e Societa' sportive affiliate a organismi riconosciuti dal CONI e i rappresentanti del CIP attestano la conformita' ai propri principi fondamentali degli statuti delle Associazioni e Societa' sportive affiliate a organismi riconosciuti dal CIP. Il comitato si riunisce a cadenza settimanale.
 Con proprio decreto, l'Autorita' politica delegata in materia di sport definisce le modalita' di funzionamento del Comitato.
 All'istituzione e al funzionamento del Comitato si provvede nei limiti delle risorse umane, strumentali e finanziarie disponibili a legislazione vigente, senza nuovi o maggiori oneri per la finanza pubblica. Ai componenti del Comitato non spettano compensi ne' rimborsi spese, ne' emolumenti comunque denominati.
 
-))
-
 Decorsi ulteriori trenta giorni dalla comunicazione dei dati integrativi richiesti, la domanda di iscrizione si intende accolta e l'iscrizione avra' validita' dalla data di presentazione della domanda.
 
-In caso di mancato o incompleto deposito degli atti e dei loro aggiornamenti nonche' di quelli relativi alle informazioni obbligatorie, nel rispetto dei termini in esso previsti, il Dipartimento per lo sport ((, anche su indicazione del CONI e del CIP, nell'ambito di rispettiva competenza,)) diffida l'ente ad adempiere all'obbligo suddetto, assegnando un termine non superiore a centottanta giorni, decorsi inutilmente i quali l'ente e' cancellato dal Registro.
+In caso di mancato o incompleto deposito degli atti e dei loro aggiornamenti nonche' di quelli relativi alle informazioni obbligatorie, nel rispetto dei termini in esso previsti, il Dipartimento per lo sport, anche su indicazione del CONI e del CIP, nell'ambito di rispettiva competenza, diffida l'ente ad adempiere all'obbligo suddetto, assegnando un termine non superiore a centottanta giorni, decorsi inutilmente i quali l'ente e' cancellato dal Registro.
 
-((
-
-Alle Associazioni e Societa' sportive dilettantistiche iscritte nel Registro nazionale delle attivita' sportive dilettantistiche non si applica l'obbligo di trasmissione di cui all'articolo 30, comma 1, del decreto-legge 29 novembre 2008, n. 185, convertito, con modificazioni, dalla legge 28 gennaio 2009, n. 2 e comunque tali enti non sono tenuti alla presentazione dell'apposito modello di cui al medesimo comma 1 dell'articolo 30.
-
-))
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 ## Art. 7.
 

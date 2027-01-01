@@ -8,9 +8,9 @@ codice_redazionale: 010G0089
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-08-08
-zip_date: 2026-11-12
-fetched_at: 2026-11-12
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -757,7 +757,9 @@ Le ulteriori specifiche attribuzioni del Capo di stato maggiore della difesa in 
                             
                                 b)
                                 
-                                    si avvale del Comando operativo di vertice interforze di cui all'articolo 29; 
+                                    
+                                        ((dispone)) del Comando operativo di vertice interforze di cui all'articolo 29; 
+b.1) ((dispone del Comando forze speciali di cui all'articolo 29-bis)); 
                                 
                             
                             
@@ -765,7 +767,7 @@ Le ulteriori specifiche attribuzioni del Capo di stato maggiore della difesa in 
                                 
                                     si avvale della Direzione della Sanita' militare di cui all'articolo 188-quater, per le attribuzioni di carattere tecnico-operativo a quest'ultima affidate.
 
-Sono unificate presso lo Stato maggiore della difesa le attribuzioni e le attivita' generali concernenti la pianificazione, la predisposizione e l'impiego delle Forze armate ((e della Sanita' militare)), nonche' le attivita' svolte nell'ambito delle strutture centrali di Forza armata suscettibili di accorpamento interforze.
+Sono unificate presso lo Stato maggiore della difesa le attribuzioni e le attivita' generali concernenti la pianificazione, la predisposizione e l'impiego delle Forze armate e della Sanita' militare, nonche' le attivita' svolte nell'ambito delle strutture centrali di Forza armata suscettibili di accorpamento interforze.
 
 Dipendono direttamente dal Capo di stato maggiore della difesa gli altri comandi ed enti interforze indicati nel regolamento.
 
@@ -786,6 +788,12 @@ Il Comando operativo di vertice interforze ((...)) svolge funzioni di pianificaz
 Il comandante del Comando operativo di vertice interforze ((dipende dal Capo di stato maggiore della difesa ed)) e' nominato con decreto del Presidente della Repubblica, previa deliberazione del Consiglio dei ministri, su proposta del Ministro della difesa sentito il Capo di stato maggiore della difesa, tra gli ufficiali con il grado di generale di corpo d'armata, ammiraglio di squadra o generale di quadra aerea in servizio permanente effettivo.
 
 Le norme disciplinanti l'ordinamento del Comando operativo di vertice interforze sono stabilite nel regolamento.
+
+## Art. 29-bis. — (( (Comando forze speciali).))
+
+1. ((Il Comando forze speciali dipende dal Capo di stato maggiore della difesa e svolge funzioni di pianificazione, di direzione e di condotta delle operazioni delle Forze speciali, in conformita' agli indirizzi del Ministro della difesa e previa autorizzazione del medesimo Ministro per lo svolgimento di ogni attivita'.)) 
+2. ((Il comandante del Comando forze speciali e' nominato con decreto del Ministro della difesa, su proposta del Capo di stato maggiore della difesa, tra gli ufficiali con il grado di generale di corpo d'armata, ammiraglio di squadra o generale di squadra aerea in servizio permanente effettivo.)) 
+3. ((Le disposizioni che disciplinano le attivita' del Comando forze speciali sono stabilite nel regolamento)).
 
 ## Art. 30. — Reparto informazioni e sicurezza dello Stato maggiore della difesa
 
@@ -2811,7 +2819,8 @@ L'Esercito italiano si compone di strutture organizzative a vari livelli ordinat
                             
                                 h)
                                 
-                                    Corpo sanitario; 
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 3 APRILE 2026, N. 74)); 
 
                                 
                             
@@ -2820,7 +2829,7 @@ L'Esercito italiano si compone di strutture organizzative a vari livelli ordinat
                                 
                                     Corpo di commissariato.
 
-Nel regolamento sono stabilite le specialita' delle ((Armi e dei Corpi)).
+Nel regolamento sono stabilite le specialita' delle Armi e dei Corpi.
 
 ## Art. 109. — Corpo degli ingegneri dell'Esercito italiano
 
@@ -3113,9 +3122,7 @@ L'Istituto idrografico della Marina militare, posto alle dipendenze del Capo di 
 
 Nel regolamento e' disciplinato l'ordinamento dell'Istituto idrografico.
 
-## Art. 118. — (( (Corpi della Marina militare).))
-
-((
+## Art. 118. — (Corpi della Marina militare)
 
 1.
                         
@@ -3140,7 +3147,8 @@ Nel regolamento e' disciplinato l'ordinamento dell'Istituto idrografico.
                             
                                 c)
                                 
-                                    Corpo sanitario militare marittimo; 
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 3 APRILE 2026, N. 74)); 
 
                                 
                             
@@ -3190,24 +3198,56 @@ Nel regolamento e' disciplinato l'ordinamento dell'Istituto idrografico.
 
 Il Corpo delle capitanerie di porto e' trattato nella sezione II del presente capo. Il Corpo degli equipaggi militari marittimi e' costituito dai sottufficiali, graduati e militari di truppa della Marina militare, esclusi gli appartenenti al Corpo delle capitanerie di porto.
 
-4. Per gli ufficiali appartenenti ai corpi di cui al comma 1, possono essere utilizzate le seguenti denominazioni:
+4.
+                        
+                            
+                                Per gli ufficiali appartenenti ai corpi di cui al comma 1, possono essere utilizzate le seguenti denominazioni: 
+ 
+                            
+                            
+                                a)
+                                
+                                    per il Corpo di stato maggiore: ufficiali di vascello 
 
-a) per il Corpo di stato maggiore: ufficiali di vascello
-
-b) per il Corpo del genio della Marina: 
+                                
+                            
+                            
+                                b)
+                                
+                                    per il Corpo del genio della Marina: 
  1) per la specialita' genio navale: ufficiali G.N.; 
  2) per la specialita' armi navali: ufficiali A.N.; 
- 3) per la specialita' infrastrutture: ufficiali INFR.;
+ 3) per la specialita' infrastrutture: ufficiali INFR.; 
 
-c) per il Corpo sanitario militare marittimo: ufficiali di Sanita';
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 3 APRILE 2026, N. 74)); 
 
-d) per il Corpo di commissariato militare marittimo: ufficiali commissari;
+                                
+                            
+                            
+                                d)
+                                
+                                    per il Corpo di commissariato militare marittimo: ufficiali commissari; 
 
-e) per il Corpo delle capitanerie di porto: ufficiali C.P.;
+                                
+                            
+                            
+                                e)
+                                
+                                    per il Corpo delle capitanerie di porto: ufficiali C.P.; 
 
-f) per il Corpo degli equipaggi militari marittimi: ufficiali C.S.))
-
-((37))
+                                
+                            
+                            
+                                f)
+                                
+                                    per il Corpo degli equipaggi militari marittimi: ufficiali C.S. 
+ (37)
 
 -----------
                             AGGIORNAMENTO (37)
@@ -3410,42 +3450,9 @@ f) eseguire le ispezioni generali e quelle sul funzionamento dei servizi di prop
 
 
 
-## Art. 122. — Corpo sanitario militare marittimo
+## Art. 122. — ((ARTICOLO ABROGATO DAL D.LGS. 3 APRILE 2026, N. 74))
 
-1.
-                        
-                            
-                                Rientra nelle competenze degli ufficiali medici del Corpo sanitario militare marittimo: 
 
-                            
-                            
-                                a)
-                                
-                                    il Servizio medico chirurgico occorrente alla Marina militare sia a terra sia a bordo; 
-                                
-                            
-                            
-                                b)
-                                
-                                    coprire le cariche previste dall'ordinamento del Ministero della difesa; 
-                                
-                            
-                            
-                                c)
-                                
-                                    l'amministrazione del materiale ospedaliero sia a terra sia a bordo; 
-                                
-                            
-                            
-                                d)
-                                
-                                    eseguire le visite mediche disciplinari e quelle medico-legali; 
-                                
-                            
-                            
-                                e)
-                                
-                                    eseguire le ispezioni di carattere tecnico-sanitario agli stabilimenti di cura alla Marina militare ed effettuare ogni altro Servizio sanitario per la Marina militare.
 
 ## Art. 123. — Corpo di commissariato militare marittimo
 
@@ -4201,10 +4208,10 @@ Le sedi, l'ordinamento e le funzioni dei comandi e degli enti di cui al comma 1,
                             
                                 d)
                                 
-                                    Corpo sanitario aeronautico.
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 3 APRILE 2026, N. 74)).
 
-((Gli articoli 148 e 149 stabiliscono, rispettivamente, la ripartizione e le attribuzioni degli elementi di cui al comma 1, lettere b) e c).))
-                                ((138))
+Gli articoli 148 e 149 stabiliscono, rispettivamente, la ripartizione e le attribuzioni degli elementi di cui al comma 1, lettere b) e c). (138)
 
 ---------------
                             AGGIORNAMENTO (138)
@@ -4296,59 +4303,9 @@ Le sedi, l'ordinamento e le funzioni dei comandi e degli enti di cui al comma 1,
                                 
                                     di magazzini e stabilimenti vari.
 
-## Art. 150. — Corpo sanitario aeronautico
+## Art. 150. — ((ARTICOLO ABROGATO DAL D.LGS. 3 APRILE 2026, N. 74))
 
-1.
-                        
-                            
-                                Il Corpo sanitario aeronautico, costituito dagli ufficiali medici ((dell'Aeronautica)), esercita funzioni direttive e tecnico-professionali intese: 
- 
-                            
-                            
-                                a)
-                                
-                                    ad accertare la idoneita' psico-fisica, attraverso servizi generali e speciali, del personale dell'Aeronautica militare, l'idoneita' al volo ((e ai servizi di navigazione aerea)) del personale militare e di altre pubbliche amministrazioni, nonche' l'idoneita' psico-fisica e la persistenza di tale idoneita' degli aspiranti al conseguimento di licenze e attestati aeronautici; 
 
-                                
-                            
-                            
-                                b)
-                                
-                                    a curare l'integrita' fisica e tutelare l'igiene del personale dell'Aeronautica militare, provvedendo, a tali fini, all'allestimento e ai rifornimenti dei servizi e dei materiali occorrenti; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    allo svolgimento delle pratiche medico-legali interessanti il personale dell'Aeronautica militare.
-
-2.
-                        
-                            
-                                Il Corpo sanitario aeronautico presiede al funzionamento tecnico e amministrativo: 
- 
-                            
-                            
-                                a)
-                                
-                                    degli istituti ((di medicina aerospaziale)) dell'Aeronautica militare; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    dei servizi sanitari ordinativamente costituiti; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    di magazzini e stabilimenti vari.
-
-Per le infermita' di carattere generale, si provvede altresi' al servizio sanitario dell'Aeronautica militare, con gli stabilimenti sanitari dell'Esercito italiano e della Marina militare, previ accordi con gli stati maggiori interessati.
 
 ## Art. 151. — Unita' e comandi di volo dell'Aeronautica militare
 
@@ -17496,7 +17453,8 @@ All'interno di ciascun ruolo i militari dell'Esercito italiano possono essere ri
                             
                                 d)
                                 
-                                    ruolo normale del Corpo sanitario; 
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 3 APRILE 2026, N. 74)); 
                                 
                             
                             
@@ -17520,7 +17478,8 @@ All'interno di ciascun ruolo i militari dell'Esercito italiano possono essere ri
                             
                                 h)
                                 
-                                    ruolo speciale del Corpo sanitario; 
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 3 APRILE 2026, N. 74)); 
                                 
                             
                             
@@ -17664,15 +17623,15 @@ Per il personale del Corpo delle capitanerie di porto la ripartizione in special
                             
                                 c)
                                 
-                                    
-                                        ((LETTERA SOPPRESSA DAL D.LGS. 26 APRILE 2016, N. 91)); 
+                                    LETTERA SOPPRESSA DAL D.LGS. 26 APRILE 2016, N. 91; 
 
                                 
                             
                             
                                 d)
                                 
-                                    ruolo normale del Corpo sanitario militare marittimo; 
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 3 APRILE 2026, N. 74)); 
 
                                 
                             
@@ -17707,15 +17666,15 @@ Per il personale del Corpo delle capitanerie di porto la ripartizione in special
                             
                                 i)
                                 
-                                    
-                                        ((LETTERA SOPPRESSA DAL D.LGS. 26 APRILE 2016, N. 91)); 
+                                    LETTERA SOPPRESSA DAL D.LGS. 26 APRILE 2016, N. 91; 
 
                                 
                             
                             
                                 l)
                                 
-                                    ruolo speciale del Corpo sanitario militare marittimo; 
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 3 APRILE 2026, N. 74)); 
 
                                 
                             
@@ -17905,6 +17864,91 @@ La dotazione organica complessiva dei sergenti del Corpo e' di 2.100 unita' sino
                             
  Il D.L. 22 aprile 2023, n. 44, convertito, con modificazioni, dalla L. 21 giugno 2023, n. 74 ha disposto (con l'art. 17, comma 1, alinea) che la presente modifica decorre dal 1° gennaio 2024.
 
+## Art. 815-bis. — (( (Contingente per il funzionamento del Reparto ambientale marino). ))
+
+
+
+1.
+                        
+                            
+                                
+                                    ((Per il funzionamento del Reparto ambientale marino del Corpo delle capitanerie di porto, istituito ai sensi dell'articolo 20 della legge 31 luglio 2002, n. 179, e' costituito un contingente di trenta unita' di personale del Corpo delle capitanerie di porto - Guardia costiera, da collocare in soprannumero rispetto alla dotazione organica dei rispettivi gradi e ruoli, cosi' determinato:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((contrammiraglio (CP): 1;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((capitano di vascello (CP): 1;))
+                                    
+                                
+                            
+                            
+                                c)
+                                
+                                    
+                                        ((capitano di fregata (CP): 3;))
+                                    
+                                
+                            
+                            
+                                d)
+                                
+                                    
+                                        ((capitano di corvetta (CP): 1;))
+                                    
+                                
+                            
+                            
+                                e)
+                                
+                                    
+                                        ((tenente di vascello (CP): 2;))
+                                    
+                                
+                            
+                            
+                                f)
+                                
+                                    
+                                        ((sottotenente di vascello (CP): 3;))
+                                    
+                                
+                            
+                            
+                                g)
+                                
+                                    
+                                        ((maresciallo nocchiere di porto: 5;))
+                                    
+                                
+                            
+                            
+                                h)
+                                
+                                    
+                                        ((sergente nocchiere di porto: 5;))
+                                    
+                                
+                            
+                            
+                                i)
+                                
+                                    
+                                        ((graduato: 9.))
+
+((Le unita' di personale del ruolo ufficiali di cui al comma 1 sono in aggiunta al contingente massimo determinato dall'articolo 801 del presente codice.))
+
+((Sono a carico del Ministero dell'ambiente e della sicurezza energetica gli oneri connessi al trattamento economico, alla motorizzazione, all'accasermamento, al casermaggio e al vestiario del personale di cui al comma 1)).
+
 ## - - CAPO V AERONAUTICA MILITARE
 
 ## Art. 816. — Militari dell'Aeronautica militare
@@ -17948,7 +17992,8 @@ All'interno di ciascun ruolo i militari dell'Aeronautica militare possono essere
                             
                                 e)
                                 
-                                    ruolo normale del Corpo sanitario aeronautico; 
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 3 APRILE 2026, N. 74)); 
                                 
                             
                             
@@ -17978,7 +18023,8 @@ All'interno di ciascun ruolo i militari dell'Aeronautica militare possono essere
                             
                                 l)
                                 
-                                    ruolo speciale del Corpo sanitario aeronautico.
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 3 APRILE 2026, N. 74));
 
 2.
                         
@@ -18091,47 +18137,47 @@ All'interno di ciascun ruolo i militari dell'Arma dei carabinieri possono essere
                             
                                 b)
                                 
-                                    ruolo ((forestale)); 
+                                    ruolo forestale; 
 
                                 
                             
                             
                                 c)
                                 
-                                    ruolo ((tecnico)). 
+                                    ruolo tecnico. 
 
                                 
                             
                             
                                 c-bis)
                                 
-                                    
-                                        ((LETTERA SOPPRESSA DAL D.LGS. 29 MAGGIO 2017, N. 95)).
+                                    LETTERA SOPPRESSA DAL D.LGS. 29 MAGGIO 2017, N. 95.
 
 2.
                         
                             
-                                Il ruolo ((tecnico)) degli ufficiali in servizio permanente e' articolato nei seguenti comparti e specialita': 
+                                Il ruolo tecnico degli ufficiali in servizio permanente e' articolato nei seguenti comparti e specialita': 
  
                             
                             
                                 a)
                                 
-                                    comparto amministrativo: specialita' amministrazione ((e)) commissariato; 
+                                    comparto amministrativo: specialita' amministrazione e commissariato; 
 
                                 
                             
                             
                                 b)
                                 
-                                    comparto tecnico-scientifico ((...)): specialita' investigazioni scientifiche, specialita' telematica, specialita' genio ((...)); 
+                                    comparto tecnico-scientifico: specialita' investigazioni scientifiche, specialita' telematica, specialita' genio; 
 
                                 
                             
                             
                                 c)
                                 
-                                    comparto sanitario ((e psicologico)): specialita' sanita' (medicina/farmacia), specialita' veterinaria ((, specialita' psicologia)).
+                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 3 APRILE 2026, N. 74)).
 
 3.
                         
@@ -22830,6 +22876,8 @@ Le autorita' competenti esprimono i giudizi sull'avanzamento sulla base degli el
 
 Nelle valutazioni degli ufficiali del Corpo delle capitanerie di porto aventi grado non inferiore a capitano di vascello le autorita' competenti esprimono i giudizi sull'avanzamento, basandosi anche sugli elementi risultanti da uno speciale rapporto informativo del Ministero delle infrastrutture e dei trasporti per quanto attiene ai servizi d'istituto di competenza di tale amministrazione.
 
+((Nelle valutazioni degli ufficiali del Corpo delle capitanerie di porto di cui all'articolo 815-bis aventi grado non inferiore a capitano di vascello le autorita' competenti esprimono i giudizi sull'avanzamento basandosi anche sugli elementi risultanti da uno speciale rapporto informativo del Ministero dell'ambiente e della sicurezza energetica per quanto attiene ai servizi d'istituto di competenza di tale amministrazione)).
+
 Le autorita' competenti hanno facolta' di interpellare qualunque superiore di grado, in servizio, che ha o che ha avuto alle dipendenze il valutando.
 
 In ogni giudizio di avanzamento si tiene conto di tutti i precedenti di carriera del militare da giudicare.
@@ -25740,38 +25788,9 @@ In sostituzione delle condizioni di cui al comma 1, gli ufficiali dei vari gradi
 
 In sostituzione delle condizioni di cui al comma 1, gli ufficiali dei vari gradi ai fini dell'avanzamento devono svolgere un anno di servizio.
 
-## Art. 1261. — Ufficiali del Corpo sanitario dell'Esercito italiano
+## Art. 1261. — ((ARTICOLO ABROGATO DAL D.LGS. 3 APRILE 2026, N. 74))
 
-1.
-                        
-                            
-                                I corsi di istruzione, gli esperimenti e i titoli richiesti ai fini dell'avanzamento degli ufficiali di complemento del corpo sanitario, in relazione al grado sono i seguenti: 
 
-                            
-                            
-                                a)
-                                
-                                    maggiore: 3 mesi di esperimento pratico presso un ente sanitario; 
-                                
-                            
-                            
-                                b)
-                                
-                                    capitano: corso di aggiornamento; 15 anni di esercizio della professione nella vita civile; 
-                                
-                            
-                            
-                                c)
-                                
-                                    tenente: 10 anni di esercizio della professione nella vita civile; 
-                                
-                            
-                            
-                                d)
-                                
-                                    sottotenente: 3 anni di esercizio della professione nella vita civile.
-
-In sostituzione delle condizioni di cui al comma 1, gli ufficiali dei vari gradi ai fini dell'avanzamento devono svolgere un anno di servizio.
 
 ## Art. 1262. — Ufficiali del Corpo di commissariato dell'Esercito italiano
 
@@ -25953,32 +25972,9 @@ In sostituzione delle condizioni di cui al comma 1, gli ufficiali dei vari gradi
 
 In sostituzione delle condizioni di cui al comma 1, gli ufficiali dei vari gradi ai fini dell'avanzamento devono svolgere un anno di servizio.
 
-## Art. 1268. — Ufficiali del Corpo sanitario aeronautico
+## Art. 1268. — ((ARTICOLO ABROGATO DAL D.LGS. 3 APRILE 2026, N. 74))
 
-1.
-                        
-                            
-                                I corsi di istruzione, gli esperimenti e i titoli richiesti ai fini dell'avanzamento degli ufficiali di complemento del Corpo sanitario aeronautico, in relazione al grado sono i seguenti: 
 
-                            
-                            
-                                a)
-                                
-                                    maggiore: frequentare il corso di aggiornamento; 3 mesi di esperimento presso un istituto ((di medicina aerospaziale dell'Aeronautica militare)); 
-                                
-                            
-                            
-                                b)
-                                
-                                    capitano: frequentare il corso di aggiornamento; 3 mesi di esperimento presso un ufficio sanitario dell'Aeronautica militare; 
-                                
-                            
-                            
-                                c)
-                                
-                                    tenente: frequentare il corso di aggiornamento; 3 mesi di esperimento presso un servizio sanitario di aeroporto.
-
-In sostituzione delle condizioni di cui al comma 1, gli ufficiali dei vari gradi ai fini dell'avanzamento devono svolgere un anno di servizio.
 
 ## Art. 1269. — Ufficiali dell'Arma dei carabinieri
 
@@ -30623,7 +30619,7 @@ Ai fini del calcolo della consistenza associativa, la forza effettiva complessiv
 
 Le amministrazioni militari del Ministero della difesa e del Ministero dell'economia e delle finanze comunicano alle APCSM riconosciute rappresentative ai sensi dell'articolo 1478 il contenuto delle circolari e delle direttive da emanare in riferimento alle materie indicate nell'articolo 1476-ter, comma 2.
 
-((Ai fini di cui al comma 1, la documentazione su cui richiedere il parere previsto dalla legge e dai regolamenti e' inviata, di norma, entro un termine non inferiore ai dieci giorni.))
+Ai fini di cui al comma 1, la documentazione su cui richiedere il parere previsto dalla legge e dai regolamenti e' inviata, di norma, ((almeno dieci giorni prima della data entro cui il parere deve essere reso)).
 
 Le procedure di informazione e consultazione delle APCSM riconosciute rappresentative ai sensi dell'articolo 1478 sono disciplinate con il regolamento di attuazione di cui all'articolo 1475, comma 2.
 

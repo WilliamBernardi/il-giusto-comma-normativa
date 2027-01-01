@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2021-02-28;36
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-08-08
-zip_date: 2026-11-12
-fetched_at: 2026-11-12
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -480,11 +480,11 @@ E' fatto divieto ((ai presidenti)) delle associazioni e societa' sportive dilett
 
 ## Art. 12. — Disposizioni tributarie
 
-Sui contributi erogati dal CONI, dalle Federazioni Sportive Nazionali e dagli Enti di Promozione Sportiva riconosciuti dal CONI, alle societa' e associazioni sportive dilettantistiche non si applica la ritenuta del 4 per cento a titolo di acconto di cui all'articolo 28, secondo comma, del Decreto del Presidente della Repubblica 29 settembre 1973, n. 600.
+
 
 Gli atti costitutivi e di trasformazione delle associazioni e societa' sportive dilettantistiche, nonche' delle Federazioni Sportive Nazionali, delle Discipline sportive associate e degli Enti di Promozione Sportiva riconosciuti dal CONI direttamente connessi allo svolgimento dell'attivita' sportiva, sono soggetti all'imposta di registro in misura fissa.
 
-Le modifiche statutarie adottate ((entro il 30 giugno 2024)), sono esenti dall'imposta di registro se hanno lo scopo di adeguare gli atti a modifiche o integrazioni necessarie a conformare gli statuti alle disposizioni del presente decreto.
+Le modifiche statutarie adottate entro il 30 giugno 2024, sono esenti dall'imposta di registro se hanno lo scopo di adeguare gli atti a modifiche o integrazioni necessarie a conformare gli statuti alle disposizioni del presente decreto.
 
 Il corrispettivo in denaro o in natura in favore di societa', associazioni sportive dilettantistiche e fondazioni costituite da istituzioni scolastiche, nonche' di associazioni e gruppi sportivi scolastici che svolgono attivita' nei settori giovanili riconosciuti dalle Federazioni Sportive Nazionali o da Enti di Promozione Sportiva costituisce, per il soggetto erogante, fino ad un importo annuo complessivamente non superiore a 200.000 euro, spesa di pubblicita', volta alla promozione dell'immagine o dei prodotti del soggetto erogante mediante una specifica attivita' del beneficiario, ai sensi dell'articolo 108, comma 1, del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917.
 

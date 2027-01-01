@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legge:2023-12-30;215
 vigente: true
 source: normattiva-opendata
 collection: DL proroghe
-vigenza_date: 2026-03-01
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO-LEGGE
@@ -345,7 +345,7 @@ Agli oneri derivanti dal comma 4, pari a 1,39 milioni di euro per ciascuno degli
 
 Agli oneri derivanti dal comma 4-bis, pari a 6 milioni di euro per l'anno 2025, si provvede mediante corrispondente riduzione del Fondo di cui all'articolo 10, comma 5, del decreto-legge 29 novembre 2004, n. 282, convertito, con modificazioni, dalla legge 27 dicembre 2004, n. 307.
 
-In deroga all'articolo 3, comma 3, della legge 27 luglio 2000, n. 212, al fine di garantire il recupero delle somme relative agli aiuti di Stato e agli aiuti de minimis non subordinati all'emanazione di provvedimenti di concessione ovvero subordinati all'emanazione di provvedimenti di concessione o di autorizzazione alla fruizione comunque denominati, il cui importo non e' determinabile nei predetti provvedimenti, ma solo a seguito della presentazione della dichiarazione resa a fini fiscali nella quale sono dichiarati, per i quali le Autorita' responsabili non hanno provveduto all'adempimento degli obblighi di registrazione dei relativi regimi di aiuti e degli aiuti ad hoc previsti dall'articolo 10, comma 6, del regolamento di cui al decreto del Ministro dello sviluppo economico 31 maggio 2017, n. 115, sono prorogati di due anni, senza applicazione delle riduzioni dei termini decadenziali per le attivita' di controllo previste dalle specifiche disposizioni di legge, i termini per la notifica degli atti di recupero di cui all'articolo 1, commi 421, 422 e 423, della legge 30 dicembre 2004, n. 311, di cui all'articolo 1, commi 31, 32, 33, 34, 35 e 36, della legge 30 dicembre 2021, n. 234, e di cui all'articolo 38-bis del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, e degli avvisi di accertamento di cui all'articolo 43 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, in scadenza tra il 31 dicembre 2023 ((e il 31 dicembre 2027)).
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 Le disposizioni di cui all'articolo 21, comma 4, primo periodo, del decreto-legge 1° giugno 2023, n. 61, convertito, con modificazioni, dalla legge 31 luglio 2023, n. 100, in materia di giochi, trovano applicazione altresi' nell'anno 2024. Le maggiori entrate derivanti dal primo periodo sono destinate al Fondo per le emergenze nazionali di cui all'articolo 44 del codice della protezione civile di cui al decreto legislativo 2 gennaio 2018, n. 1.
 
@@ -967,7 +967,61 @@ All'articolo 265, comma 2, del decreto legislativo 3 aprile 2006, n. 152, concer
 
 Proroga di termini in materie di competenza del Ministero dell'agricoltura, della sovranita' alimentare e delle foreste
 
-.
+L'articolo 78, comma 1-quater, del decreto-legge 17 marzo 2020, n. 18, convertito, con modificazioni, dalla legge 24 aprile 2020, n. 27, e' sostituito dal seguente: «1-quater. In considerazione del perdurare della crisi energetica collegata alla guerra in Ucraina, dell'aumento dei tassi di interesse bancario, nonche' degli eccezionali eventi metereologici, verificatisi nel corso del 2023, che hanno procurato danni alle coltivazioni, ed al fine di garantire liquidita' alle ((imprese agricole nonche' a quelle della pesca e dell'acquacoltura)), fino al 31 dicembre 2024, qualora per l'erogazione di aiuti, benefici e contributi finanziari a carico delle risorse pubbliche sia prevista l'erogazione a titolo di anticipo e di saldo, le amministrazioni competenti possono rinviare l'esecuzione degli adempimenti di cui al comma 1-quinquies, lettere b) e c), al momento dell'erogazione del saldo. In tale caso il pagamento in anticipo e' sottoposto a clausola risolutiva.».
+
+All'articolo 8-ter, comma 2-bis, del decreto-legge 29 marzo 2019, n. 27, convertito, con modificazioni, dalla legge 21 maggio 2019, n. 44, relativo al contenimento della diffusione del batterio Xylella fastidiosa, le parole: «l'anno 2023» sono sostituite dalle seguenti: «gli anni 2023 e 2024.».
+
+3.
+                    
+                        
+                            All'articolo 11, comma 5-ter, del decreto-legge 30 dicembre 2021, n. 228, convertito, con modificazioni, dalla legge ((...)) 25 febbraio 2022, n. 15, relativo alla revisione delle macchine agricole, sono apportate le seguenti modificazioni: 
+ ((0a) alla lettera a), le parole: "31 dicembre 2022" sono sostituite dalle seguenti: "31 dicembre 2024")); 
+ 
+                        
+                        
+                            a)
+                            
+                                alla lettera b), le parole: «31 dicembre 2023» sono sostituite dalle seguenti: «31 dicembre 2024»; 
+
+                            
+                        
+                        
+                            b)
+                            
+                                alla lettera c), le parole: «31 dicembre 2024» sono sostituite dalle seguenti: «31 dicembre 2025».
+
+((
+
+All'articolo 1, comma 44, della legge 11 dicembre 2016, n. 232, e' aggiunto, in fine, il seguente periodo: "Per gli anni 2024 e 2025 i redditi dominicali e agrari dei coltivatori diretti e degli imprenditori agricoli professionali di cui al predetto articolo 1 del decreto legislativo n. 99 del 2004 iscritti nella previdenza agricola, diversi dalle societa' che hanno esercitato l'opzione di cui all'articolo 1, comma 1093, della legge 27 dicembre 2006, n. 296, concorrono, considerati congiuntamente, alla formazione del reddito complessivo nelle seguenti percentuali: 
+ a) fino a 10.000 euro, 0 per cento; 
+ b) oltre 10.000 euro e fino a 15.000 euro, 50 per cento; 
+ c) oltre 15.000 euro, 100 per cento".
+
+Il fondo di cui all'articolo 62, comma 1, del decreto legislativo 27 dicembre 2023, n. 209, e' incrementato di 89,8 milioni di euro per l'anno 2027.
+
+3-quater.
+                    
+                        
+                            Agli oneri derivanti dal comma 3-bis, valutati in 220,1 milioni di euro per l'anno 2025 e in 130,3 milioni di euro per l'anno 2026, nonche' dal comma 3-ter, pari a 89,8 milioni di euro per l'anno 2027, si provvede: 
+ 
+                        
+                        
+                            a)
+                            
+                                quanto a 220,1 milioni di euro per l'anno 2025 e a 130,3 milioni di euro per l'anno 2026, mediante corrispondente riduzione del fondo di cui all'articolo 62, comma 1, del decreto legislativo 27 dicembre 2023, n. 209; 
+
+                            
+                        
+                        
+                            b)
+                            
+                                quanto a 89,8 milioni di euro per l'anno 2027, mediante utilizzo delle maggiori entrate derivanti dal comma 3-bis.
+
+Al fine di assicurare il raggiungimento degli obiettivi fissati dal Programma nazionale triennale della pesca e dell'acquacoltura 2022-2024, di cui al decreto del Ministero delle politiche agricole alimentari e forestali n. 677287 del 24 dicembre 2021, pubblicato per comunicato nella Gazzetta Ufficiale n. 32 dell'8 febbraio 2022, quale unico strumento programmatico nazionale del settore delle produzioni acquatiche nell'ambito della politica agroalimentare italiana, necessario al raggiungimento di quanto previsto dalla politica comune della pesca dell'Unione europea in materia di conservazione della biodiversita' e di sostenibilita' ambientale, sociale ed economica delle attivita' produttive, il termine fissato per l'attuazione delle azioni previste dai Programmi dell'anno 2023 e' prorogato al 31 dicembre 2024. Le risorse destinate all'attuazione del Programma nazionale di cui al primo periodo sono incrementate di 4 milioni di euro per l'anno 2024.
+
+Con uno o piu' provvedimenti direttoriali del Ministero dell'agricoltura, della sovranita' alimentare e delle foreste, da emanare entro il 31 marzo 2024, sono definiti i criteri e le modalita' di attuazione del comma 3-quinquies.
+
+3-septies. Agli oneri derivanti dal comma 3-quinquies, pari a 4 milioni di euro per l'anno 2024, si provvede mediante corrispondente riduzione dello stanziamento del fondo speciale di parte corrente iscritto, ai fini del bilancio triennale 2024-2026, nell'ambito del programma "Fondi di riserva e speciali" della missione "Fondi da ripartire" dello stato di previsione del Ministero dell'economia e delle finanze per l'anno 2024, allo scopo parzialmente utilizzando l'accantonamento relativo al Ministero dell'agricoltura, della sovranita' alimentare e delle foreste))
 
 ## Art. 14. — Proroga di termini in materia di sport
 
@@ -1036,7 +1090,12 @@ All'attuazione del presente articolo si provvede nell'ambito delle risorse umane
 
 Fermo restando quanto disposto dall'articolo 1, comma 7-bis, del decreto-legge 6 maggio 2021, n. 59, convertito, con modificazioni, dalla legge 1° luglio 2021, n. 101, il Commissario straordinario del Governo per la riparazione, la ricostruzione, l'assistenza alla popolazione e la ripresa economica dei territori delle regioni Abruzzo, Lazio, Marche e Umbria interessati dagli eventi sismici verificatisi a far data dal 24 agosto 2016 e la Struttura di Missione per il coordinamento dei processi di ricostruzione e di sviluppo dei territori colpiti dal sisma del 6 aprile 2009 sono autorizzati, anche in deroga ai termini previsti dal cronoprogramma procedurale degli adempimenti con scadenza al 31 dicembre 2023, quali soggetti attuatori, a dare continuita' agli interventi del Fondo complementare al Piano nazionale di ripresa e resilienza riservati alle aree colpite dai terremoti del 2009 e del 2016. Per effetto di quanto previsto dal primo periodo i soggetti responsabili degli interventi sono autorizzati ad assumere obbligazioni giuridicamente vincolanti di durata pluriennale.
 
-Per le medesime finalita' di cui al comma 1 del presente articolo e per garantire la piu' ampia partecipazione dei settori imprenditoriali delle aree colpite dai terremoti del 2009 e del 2016, in considerazione della complessita' territoriale risultante dall'accorpamento di cinque circoscrizioni territoriali preesistenti, la disposizione transitoria di cui all'articolo 4, comma 4, primo periodo, del decreto legislativo 25 novembre 2016, n. 219, in materia di determinazione del numero dei componenti dei consigli delle camere di commercio, industria, artigianato e agricoltura istituite a seguito di accorpamento ai sensi della legge 29 dicembre 1993, n. 580, si applica agli organi della camera di commercio, industria, artigianato e agricoltura delle Marche per due mandati successivi a quello in corso alla data di entrata in vigore della legge di conversione del presente decreto; per la stessa durata la giunta della medesima camera di commercio e' composta dal presidente e da un numero di membri pari a nove. Resta fermo il limite complessivo di spesa di cui all'articolo 1, comma 25-ter, del decreto-legge 30 dicembre 2021, n. 228, convertito, con modificazioni, dalla legge 25 febbraio 2022, n. 15. Nella procedura in corso per il rinnovo degli organi della camera di commercio, industria, artigianato e agricoltura delle Marche, il termine di cui all'articolo 38, comma 1, della legge 12 dicembre 2002, n. 273, e' prorogato di ulteriori novanta giorni. ((PERIODO SOPPRESSO DAL D.L. 2 MARZO 2024, N. 19, CONVERTITO CON MODIFICAZIONI DALLA L. 29 APRILE 2024, N. 56)).
+Per le medesime finalita' di cui al comma 1 del presente articolo e per garantire la piu' ampia partecipazione dei settori imprenditoriali delle aree colpite dai terremoti del 2009 e del 2016, in considerazione della complessita' territoriale risultante dall'accorpamento di cinque circoscrizioni territoriali preesistenti, la disposizione transitoria di cui all'articolo 4, comma 4, primo periodo, del decreto legislativo 25 novembre 2016, n. 219, in materia di determinazione del numero dei componenti dei consigli delle camere di commercio, industria, artigianato e agricoltura istituite a seguito di accorpamento ai sensi della legge 29 dicembre 1993, n. 580, si applica agli organi della camera di commercio, industria, artigianato e agricoltura delle Marche per due mandati successivi a quello in corso alla data di entrata in vigore della legge di conversione del presente decreto; per la stessa durata la giunta della medesima camera di commercio e' composta dal presidente e da un numero di membri pari a nove. Resta fermo il limite complessivo di spesa di cui all'articolo 1, comma 25-ter, del decreto-legge 30 dicembre 2021, n. 228, convertito, con modificazioni, dalla legge 25 febbraio 2022, n. 15. Nella procedura in corso per il rinnovo degli organi della camera di commercio, industria, artigianato e agricoltura delle Marche, il termine di cui all'articolo 38, comma 1, della legge 12 dicembre 2002, n. 273, e' prorogato di ulteriori novanta giorni. PERIODO SOPPRESSO DAL D.L. 2 MARZO 2024, N. 19, CONVERTITO CON MODIFICAZIONI DALLA L. 29 APRILE 2024, N. 56. ((14))
+
+-------------
+                        AGGIORNAMENTO (14)
+                        
+ La Corte costituzionale con sentenza 14 gennaio - 5 marzo 2026, n. 23 (in G.U. 1ª s.s. 11/03/2026, n. 10) ha dichiarato "l'illegittimita' costituzionale dell'art. 17, comma 1-bis, ultimo periodo, del decreto-legge 30 dicembre 2023, n. 215 (Disposizioni urgenti in materia di termini normativi), convertito, con modificazioni, nella legge 23 febbraio 2024, n. 18".
 
 ## Art. 17-bis. — (( (Disposizioni relative agli eventi sismici dell'area etnea). ))
 

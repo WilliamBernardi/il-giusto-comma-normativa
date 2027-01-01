@@ -8,9 +8,9 @@ codice_redazionale: 009G0206
 vigente: true
 source: normattiva-opendata
 collection: DL proroghe
-vigenza_date: 2023-01-01
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO-LEGGE
@@ -324,9 +324,9 @@ E' autorizzata la spesa di 9,9 milioni di euro per ciascuno degli anni 2010 e 20
 
 La gestione liquidatoria dell'Ente irriguo Umbro-toscano cessa entro 24 mesi dalla scadenza del termine di cui all'articolo 5, comma 1, del decreto-legge 22 ottobre 2001, n. 381, convertito, con modificazioni, dalla legge 21 dicembre 2001, n. 441, e successive modificazioni, al fine di consentire al commissario ad acta, nominato con decreto del Ministro delle politiche agricole alimentari e forestali in data 20 novembre 2009, di garantire la continuita' amministrativa del servizio pubblico, nonche' la gestione e la definizione dei rapporti giuridici pendenti sino all'effettivo trasferimento delle competenze al soggetto costituito o individuato con provvedimento delle regioni interessate, assicurando adeguata rappresentanza delle competenti amministrazioni dello Stato. Al termine della procedura liquidatoria, il Commissario e' tenuto a presentare il rendiconto della gestione accompagnato dalla relazione sull'attivita' svolta. Dal differimento del termine ultimo di durata della gestione liquidatoria di cui al periodo precedente, non dovranno derivare oneri aggiuntivi per la finanza pubblica.
 
-Al fine di assicurare le agevolazioni per la piccola proprieta' contadina, a decorrere dalla data di entrata in vigore della legge di conversione del presente decreto, gli atti di trasferimento a titolo oneroso di terreni e relative pertinenze, qualificati agricoli in base a strumenti urbanistici vigenti, posti in essere a favore di coltivatori diretti ed imprenditori agricoli professionali, iscritti nella relativa gestione previdenziale ed assistenziale, nonche' le operazioni fondiarie operate attraverso l'Istituto di servizi per il mercato agricolo alimentare (ISMEA), sono soggetti alle imposte di registro ed ipotecaria nella misura fissa ed all'imposta catastale nella misura dell'1 per cento. Le agevolazioni previste dal periodo precedente si applicano altresi' agli atti di trasferimento a titolo oneroso di terreni agricoli e relative pertinenze, posti in essere a favore di proprietari di masi chiusi di cui alla legge della provincia autonoma di Bolzano 28 novembre 2001, n. 17, da loro abitualmente coltivati. Gli onorari dei notai per gli atti suindicati sono ridotti alla meta'. I predetti soggetti decadono dalle agevolazioni se, prima che siano trascorsi cinque anni dalla stipula degli atti, alienano volontariamente i terreni ovvero cessano di coltivarli o di condurli direttamente. Sono fatte salve le disposizioni di cui all'articolo 11, commi 2 e 3, del decreto legislativo 18 maggio 2001, n. 228, nonche' all'articolo 2 del decreto legislativo 29 marzo 2004, n. 99, e successive modificazioni. All'onere derivante dall'attuazione del presente comma, pari a 40 milioni di euro per l'anno 2010, si provvede mediante utilizzo delle residue disponibilita' del fondo per lo sviluppo della meccanizzazione in agricoltura, di cui all'articolo 12 della legge 27 ottobre 1966, n. 910, che a tale fine sono versate all'entrata del bilancio dello Stato. (15)
+((COMMA ABROGATO DAL D.LGS. 1 AGOSTO 2025, N. 123, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-((4-ter. Le agevolazioni di cui al comma 4-bis si applicano anche agli atti di trasferimento a titolo oneroso di terreni e relative pertinenze, qualificati agricoli in base a strumenti urbanistici vigenti, posti in essere a favore di persone fisiche di eta' inferiore a quaranta anni che dichiarino nell'atto di trasferimento di volere conseguire, entro il termine di ventiquattro mesi, l'iscrizione nell'apposita gestione previdenziale e assistenziale prevista per i coltivatori diretti e gli imprenditori agricoli professionali))
+((COMMA ABROGATO DAL D.LGS. 1 AGOSTO 2025, N. 123, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 All'articolo 32, comma 5, della legge 18 giugno 2009, n. 69, le parole: "1° gennaio 2010" sono sostituite dalle seguenti: "1° gennaio 2011".
 
@@ -389,11 +389,6 @@ All'articolo 42-bis, comma 2, penultimo periodo, del decreto-legge 30 dicembre 2
 Per le sole violazioni commesse dal 10 marzo 2009 alla data di entrata in vigore della legge di conversione del presente decreto continuano ad applicarsi le norme di cui all'articolo 42-bis del decreto-legge 30 dicembre 2008, n. 207, convertito, con modificazioni, dalla legge 27 febbraio 2009, n. 14; per tali violazioni le scadenze fissate dal comma 2 del citato articolo 42-bis al 30 settembre e al 31 marzo 2009 sono prorogate rispettivamente al 30 settembre e al 10 marzo 2010.
 
 All'articolo 12, comma 2, della legge 12 giugno 1990, n. 146, dopo le parole: "delle amministrazioni pubbliche" sono aggiunte le seguenti: "o di altri organismi di diritto pubblico".
-
----------------
-                        AGGIORNAMENTO (15)
-                        
- La L. 28 dicembre 2015, n. 208 ha disposto (con l'art. 1, comma 907) che "Le disposizioni di cui all'articolo 2, comma 4-bis, del decreto-legge 30 dicembre 2009, n. 194, convertito, con modificazioni, dalla legge 26 febbraio 2010, n. 25, sono applicabili anche a favore del coniuge o dei parenti in linea retta, purche' gia' proprietari di terreni agricoli e conviventi, di soggetti aventi i requisiti di cui al medesimo articolo 2, comma 4-bis".
 
 ## Art. 3. — Proroga di termini in materia di amministrazione dell'interno
 

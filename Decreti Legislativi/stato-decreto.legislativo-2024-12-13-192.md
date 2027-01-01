@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2024-12-13;192
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-07-04
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -99,11 +99,9 @@ Sulla proposta del Ministro dell'economia e delle finanze;
 
 Le disposizioni del presente articolo si applicano ai redditi prodotti a partire dal periodo d'imposta in corso alla data di entrata in vigore del presente decreto.
 
-## Art. 2. — Aggiornamento delle banche dati catastali
+## Art. 2. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-In relazione ai terreni sottoposti a monitoraggio da parte dell'Agenzia per le erogazioni in agricoltura (AGEA), diversi da quelli di cui all'articolo 2, comma 33, del decreto-legge 3 ottobre 2006, n. 262, convertito, con modificazioni, dalla legge 24 novembre 2006, n. 286, i soggetti tenuti all'adempimento previsto dall'articolo 30 del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, relativo alle variazioni inerenti le qualita' e classi di coltura, sono esonerati dal medesimo, al quale provvede la stessa AGEA con le modalita' previste dal citato articolo 2, comma 33, del decreto-legge n. 262 del 2006 e con le risorse umane, finanziarie e strumentali disponibili a legislazione vigente senza nuovi o maggiori oneri a carico della finanza pubblica.
 
-Con decreto del Ministro dell'agricoltura, della sovranita' alimentare e delle foreste, da emanarsi di concerto con il Ministro dell'economia e delle finanze entro novanta giorni dalla data di entrata in vigore del presente decreto, sono definite le disposizioni attuative del comma 1.
 
 ## - Capo II Redditi di lavoro dipendente
 
@@ -253,9 +251,9 @@ Il reddito derivante dall'esercizio di arti e professioni e' costituito dalla di
 
 Le disposizioni dell'articolo 5 si applicano per la determinazione dei redditi di lavoro autonomo prodotti a partire dal periodo di imposta in corso alla data di entrata in vigore del presente decreto.
 
-Fino al 31 dicembre 2024, in via transitoria, le spese di cui all'articolo 54, comma 2, lettera b), del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, introdotto dall'articolo 5, comma 1, lettera b), sostenute dall'esercente arte o professione per l'esecuzione di un incarico e addebitate analiticamente in capo al committente, nonche' le relative somme percepite a titolo di rimborso delle medesime, continuano, rispettivamente, a essere deducibili dal reddito di lavoro autonomo e a concorrere alla formazione del medesimo secondo le disposizioni dell'articolo 54 del citato testo unico delle imposte sui redditi in vigore anteriormente alle modifiche apportate dal presente decreto; fino alla stessa data del 31 dicembre 2024 le predette somme continuano a essere assoggettate alle ritenute previste dall'articolo 25 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-La disposizione di cui all'articolo 54, comma 1, secondo periodo, del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, introdotta dall'articolo 5, comma 1, lettera b), ha effetto anche per i periodi di imposta antecedenti a quello in corso alla data di entrata in vigore del presente decreto, se le relative dichiarazioni, validamente presentate, risultano a essa conformi. Restano fermi gli accertamenti e le liquidazioni di imposta divenuti definitivi.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 La disposizione di cui all'articolo 54-sexies, comma 3, del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, introdotta dall'articolo 5, comma 1, lettera b), ha effetto a decorrere dal periodo di imposta successivo a quello in corso alla data di entrata in vigore del presente decreto.
 
@@ -333,141 +331,22 @@ In attesa della piena attuazione dei criteri direttivi degli articoli 6, comma 1
                             
  Il D.Lgs. 19 giugno 2026, n. 117 ha disposto (con l'art. 374, comma 7, alinea)) che "Le disposizioni di cui all'articolo 9 del decreto legislativo 13 dicembre 2024, n. 192, e agli articoli 276 e 277, commi 1 e 2, si applicano dal periodo di imposta successivo a quello in corso al 31 dicembre 2023".
 
-## Art. 10. — Disciplina delle divergenze tra i valori contabili e fiscali emerse in sede di cambiamento dei principi contabili
+## Art. 10. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-1.
-                        
-                            
-                                Le disposizioni del presente articolo si applicano alle seguenti fattispecie: 
- 
-                            
-                            
-                                a)
-                                
-                                    prima applicazione dei principi contabili internazionali (IAS/IFRS); 
 
-                                
-                            
-                            
-                                b)
-                                
-                                    variazioni dei principi contabili internazionali (IAS/IFRS) gia' adottati; 
 
-                                
-                            
-                            
-                                c)
-                                
-                                    passaggio dai principi contabili internazionali (IAS/IFRS) alla normativa nazionale; 
+## Art. 11. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-                                
-                            
-                            
-                                d)
-                                
-                                    variazione dei principi contabili nazionali; 
 
-                                
-                            
-                            
-                                e)
-                                
-                                    cambiamento degli obblighi informativi di bilancio conseguenti a modifiche delle dimensioni dell'impresa; 
-
-                                
-                            
-                            
-                                f)
-                                
-                                    applicazione per le micro-imprese di cui all'articolo 2435-ter del codice civile della disciplina di cui all'articolo 83, comma 1, terzo periodo, del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917; 
-
-                                
-                            
-                            
-                                g)
-                                
-                                    operazioni straordinarie fiscalmente neutrali effettuate tra soggetti che adottano principi contabili differenti e tra soggetti che hanno obblighi informativi di bilancio differenti ((, nonche' tra soggetti che adottano i medesimi principi contabili)). ((1))
-
-I componenti reddituali e patrimoniali rilevati nel bilancio dell'esercizio relativo alle fattispecie di cui al comma 1 assumono rilevanza fiscale secondo i criteri di qualificazione, imputazione temporale e classificazione previsti dai principi contabili di riferimento, in conformita' alle disposizioni dell'articolo 83 del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917. Tuttavia, continuano a essere assoggettati alla disciplina fiscale previgente gli effetti reddituali e patrimoniali sul bilancio di tale esercizio e di quelli successivi delle operazioni pregresse che risultino diversamente qualificate, classificate e imputate temporalmente ai fini fiscali rispetto alle qualificazioni, classificazioni e imputazioni temporali risultanti dal bilancio dell'esercizio precedente a quello relativo alle fattispecie di cui al comma 1, qualora il trattamento fiscale derivante dalla nuova qualificazione, classificazione e imputazione temporale risulti non coerente con le regole di deduzione o tassazione applicate precedentemente.
-
-I maggiori o minori valori derivanti dalla valutazione di attivita' e passivita' patrimoniali effettuata a seguito delle fattispecie di cui al comma 1 non assumono rilevanza fiscale al momento della loro rilevazione contabile.
-
-Agli effetti del presente articolo trovano comunque applicazione le disposizioni previste dall'articolo 4 del decreto del Ministro dell'economia e delle finanze 8 giugno 2011, pubblicato nella Gazzetta Ufficiale 13 giugno 2011, n. 135, adottato ai sensi dell'articolo 2, comma 28, del decreto-legge 29 dicembre 2010, n. 225, convertito, con modificazioni, dalla legge 26 febbraio 2011, n. 10.
-
-I contribuenti possono riallineare, ai fini dell'imposta sul reddito delle societa', dell'imposta regionale sulle attivita' produttive e di eventuali addizionali, secondo le disposizioni dei successivi articoli, le divergenze tra i valori contabili e fiscali degli elementi patrimoniali che emergono in dipendenza delle previsioni dei commi da 1 a 4.
-
-Per divergenze tra valori contabili e valori fiscali degli elementi patrimoniali si intendono le divergenze dipendenti dalle operazioni pregresse che sono diversamente qualificate, classificate o imputate temporalmente rispetto alle qualificazioni, classificazioni e imputazioni temporali previste dal precedente regime contabile e fiscale, nonche' quelle determinate dai maggiori o minori valori delle attivita' o passivita' patrimoniali, rispetto al loro valore fiscalmente riconosciuto.
-
-Le disposizioni del presente articolo non si applicano alle divergenze strutturali. Si intendono per divergenze strutturali quelle che si determinano a causa del mancato riconoscimento, ai fini fiscali, a titolo definitivo dei criteri di qualificazione, imputazione temporale e classificazione adottati in bilancio.
-
-Le disposizioni di cui ai commi da 1 a 7 si applicano, in quanto compatibili, anche ai fini della determinazione della base imponibile dell'imposta regionale sulle attivita' produttive.
-
-Le divergenze tra i valori contabili e fiscali sono assunte distintamente ai fini dell'imposta sul reddito delle societa' e dell'imposta regionale sulle attivita' produttive.
-
-------------
-                            AGGIORNAMENTO (1)
-                            
- Il D.Lgs. 18 dicembre 2025, n. 192 ha disposto (con l'art. 7, comma 1) che "Le disposizioni di cui all'articolo 3 si applicano a decorrere dal periodo d'imposta successivo a quello in corso al 31 dicembre 2024".
-
-## Art. 11. — Regimi di riallineamento
-
-Il riallineamento puo' essere attuato sulla totalita' delle divergenze positive e negative, escluse quelle di cui all'articolo 10, comma 7, esistenti all'inizio del periodo d'imposta e verificatesi nel medesimo periodo d'imposta, ovvero esistenti alla data di efficacia delle operazioni di cui al citato articolo 10, comma 1, lettera g). La somma algebrica delle differenze stesse, se positiva, e' assoggettata a tassazione con l'aliquota ordinaria, cui sommare eventuali addizionali o maggiorazioni, dell'imposta sul reddito delle societa' e dell'imposta regionale sulle attivita' produttive, separatamente dall'imponibile complessivo. Il riallineamento ha effetto a partire dal periodo d'imposta in cui sono emerse le divergenze e la relativa opzione e' esercitata nella dichiarazione dei redditi relativa al medesimo periodo d'imposta.
-L'imposta e' versata in unica soluzione entro il termine di versamento a saldo delle imposte relative al periodo d'imposta in cui sono emerse le divergenze. Se il saldo e' negativo, la relativa deduzione concorre, per quote costanti, alla formazione dell'imponibile del periodo d'imposta per il quale e' esercitata l'opzione per il riallineamento e dei successivi fino a un numero di periodi d'imposta pari alla maggiore durata residua delle fattispecie oggetto di riallineamento e, comunque, in misura non inferiore a dieci periodi d'imposta complessivi.
-
-In luogo dell'applicazione delle disposizioni di cui al comma 1, il riallineamento puo' essere attuato anche con riguardo alle singole fattispecie, intese come componenti reddituali e patrimoniali delle operazioni aventi la medesima natura ai fini delle qualificazioni di bilancio ovvero come maggiori o minori valori dei singoli elementi di attivita' o passivita' patrimoniali, verificatesi nel medesimo periodo d'imposta. Il riallineamento non puo' essere attuato con riferimento alle divergenze di cui all'articolo 10, comma 7 nonche' ai maggiori o minori valori delle attivita' o passivita' patrimoniali che derivano esclusivamente dal cambio di valutazione di elementi dell'attivo o del passivo, per i quali, al termine del periodo d'imposta, i valori contabili e fiscali coincidono per effetto delle disposizioni del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, ad essi applicabili. Ciascun saldo positivo oggetto di riallineamento e' assoggettato a imposta sostitutiva dell'imposta sul reddito delle societa' e dell'imposta regionale sulle attivita' produttive, con aliquota, rispettivamente, del 18 per cento e del 3 per cento sul relativo importo, cui sommare eventuali addizionali o maggiorazioni, nonche' la differenza tra ciascuna delle aliquote di cui all'articolo 16, comma 1-bis del decreto legislativo 15 dicembre 1997, n. 446 e quella di cui al comma 1 del medesimo articolo 16. Il saldo negativo non e' deducibile. Il riallineamento ha effetto a partire dal periodo d'imposta in cui sono emerse le divergenze e la relativa opzione e' esercitata nella dichiarazione dei redditi relativa al medesimo periodo d'imposta. L'imposta e' versata in unica soluzione entro il termine di versamento a saldo delle imposte relative al periodo d'imposta in cui sono emerse le divergenze.
-
-Nel caso in cui il contribuente non si avvalga del riallineamento del comma 1, i maggiori valori iscritti sugli elementi dell'attivo costituenti immobilizzazioni materiali e immateriali risultanti dalle operazioni di cui all'articolo 10, comma 1, lettera g), possono essere riconosciuti esclusivamente ai sensi dell'articolo 176, comma 2-ter, del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, come modificato dal presente decreto.
-
-Si applicano le norme in materia di liquidazione, accertamento, riscossione, contenzioso e sanzioni previste ai fini delle imposte sui redditi.
 
 ## Art. 12. — Riallineamenti dei maggiori valori emersi in esito a operazioni straordinarie
 
 All'articolo 176 del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, il comma 2-ter e' sostituito dal seguente: 
  «2-ter. In luogo dell'applicazione delle disposizioni dei commi 1, 2 e 2-bis, la societa' conferitaria puo' optare, nella dichiarazione dei redditi relativa al periodo d'imposta nel corso del quale e' stata posta in essere l'operazione, per l'applicazione, in tutto o in parte, sui maggiori valori attribuiti in bilancio ai singoli elementi dell'attivo costituenti immobilizzazioni materiali e immateriali relativi all'azienda ricevuta, di un'imposta sostitutiva delle imposte sui redditi e dell'imposta regionale sulle attivita' produttive con aliquota, rispettivamente, del 18 e del 3 per cento, cui sommare eventuali addizionali o maggiorazioni, nonche' la differenza tra ciascuna delle aliquote di cui all'articolo 16, comma 1-bis, del decreto legislativo 15 dicembre 1997, n. 446 e quella di cui al medesimo articolo 16, comma 1. In caso di realizzo dei beni anteriormente al terzo periodo d'imposta successivo a quello dell'opzione, il costo fiscale e' ridotto dei maggiori valori assoggettati a imposta sostitutiva e dell'eventuale maggior ammortamento dedotto e l'imposta sostitutiva versata e' corrispondentemente scomputata dalle relative imposte. I maggiori valori assoggettati a imposta sostitutiva si considerano riconosciuti a partire dal periodo d'imposta nel corso del quale e' esercitata l'opzione. L'importo dell'imposta sostitutiva deve essere versato in un'unica soluzione entro il termine di versamento a saldo delle imposte relative all'esercizio nel corso del quale e' stata posta in essere l'operazione.».
 
-## Art. 13. — Entrata in vigore, disposizioni transitorie e disposizioni abrogate
+## Art. 13. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-1.
-                        
-                            
-                                Le disposizioni di cui agli articoli 9, 10 e 11, commi 1 e 2, si applicano dal periodo di imposta successivo a quello in corso al 31 dicembre 2023; dal medesimo periodo d'imposta non trovano piu' applicazione: 
- 
-                            
-                            
-                                a)
-                                
-                                    gli articoli 7-bis, comma 3, e 13 del decreto legislativo 28 febbraio 2005, n. 38; le divergenze derivanti dall'esercizio dell'opzione di cui all'articolo 13, comma 2, primo periodo, e comma 3, del citato decreto legislativo n. 38 del 2005, determinate alla data di inizio periodo di imposta successivo a quello in corso al 31 dicembre 2023, concorrono, per quote costanti, alla formazione dell'imponibile del medesimo periodo d'imposta e dei successivi quattro periodi di imposta; 
 
-                                
-                            
-                            
-                                b)
-                                
-                                    l'articolo 15, commi da 1 a 12-bis, del decreto-legge 29 novembre 2008, n. 185, convertito, con modificazioni, dalla legge 28 gennaio 2009, n. 2; i commi da 10 a 12 del citato articolo 15 non trovano, comunque, applicazione per le operazioni effettuate a partire dal 1° gennaio 2024; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    l'articolo 13-bis, commi da 5 a 8, del decreto-legge 30 dicembre 2016, n. 244, convertito, con modificazioni, dalla legge 27 febbraio 2017, n. 19; per la valutazione degli strumenti finanziari derivati operata ai sensi dell'articolo 13-bis, comma 5, terzo periodo, del citato decreto-legge n. 244 del 2016, nel testo vigente anteriormente alle modifiche di cui al presente decreto, resta ferma la disciplina previgente fino all'estinzione degli strumenti finanziari derivati stessi; 
-
-                                
-                            
-                            
-                                d)
-                                
-                                    l'articolo 1, comma 48, della legge 24 dicembre 2007, n. 244.
-
-Per i proventi di cui all'articolo 88, comma 3, lettera b), del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 21 dicembre 1986, n. 917, incassati entro il termine del periodo di imposta in corso al 31 dicembre 2023 si applicano le disposizioni nel testo vigente anteriormente alle modifiche di cui al presente decreto.
-
-Per le opere, i prodotti, le forniture e i servizi di cui agli articoli 92, comma 6, e 93, comma 6, del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 21 dicembre 1986, n. 917, ancora in corso di lavorazione o di esecuzione al termine del periodo di imposta in corso al 31 dicembre 2023 si applicano le disposizioni nel testo vigente anteriormente alle modifiche di cui al presente decreto.
-
-La valutazione dei crediti e debiti in valuta, anche sotto forma di obbligazioni, di titoli cui si applica la disciplina delle obbligazioni ai sensi del codice civile o di altre leggi o di titoli assimilati, iscritti nel bilancio relativo all'esercizio in corso al 31 dicembre 2023, operata ai sensi dell'articolo 110, comma 3, del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 21 dicembre 1986, n. 917, nel testo vigente anteriormente alle modifiche di cui al presente decreto, concorre alla formazione dell'imponibile del periodo d'imposta successivo a quello in corso al 31 dicembre 2023.
-
-Le disposizioni degli articoli 11, comma 3, e 12 si applicano alle operazioni effettuate a partire dal 1° gennaio 2024. Per le operazioni effettuate nel periodo d'imposta in corso al 31 dicembre 2023, anteriormente alla predetta data del 1° gennaio 2024, continuano ad applicarsi le disposizioni per l'esercizio dell'opzione per l'imposta sostitutiva di cui all'articolo 176, comma 2-ter, del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, nel testo vigente anteriormente alle modifiche di cui al presente decreto.
-
-L'imposta sostitutiva versata per il riallineamento delle differenze esistenti all'inizio del periodo di imposta successivo a quello in corso al 31 dicembre 2023, in applicazione dell'articolo 1, commi 2 e 4, del decreto del Ministro dell'economia e delle finanze 30 luglio 2009, pubblicato nella Gazzetta Ufficiale 28 agosto 2009, n. 199, e' computata in diminuzione dell'imposta sostitutiva dovuta ai sensi dell'articolo 11 qualora la relativa opzione e' esercitata nella dichiarazione dei redditi relativa al successivo periodo d'imposta ovvero puo' essere richiesta a rimborso o utilizzata in compensazione ai sensi dell'articolo 17 del decreto legislativo 9 luglio 1997, n. 241.
 
 ## Art. 14. — Affrancamento straordinario delle riserve
 

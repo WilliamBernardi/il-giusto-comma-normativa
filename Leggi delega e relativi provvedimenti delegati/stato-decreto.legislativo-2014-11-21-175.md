@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2014-11-21;175
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-vigenza_date: 2025-06-13
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -19,45 +19,11 @@ DECRETO LEGISLATIVO
 
 Entrata in vigore del provvedimento: 13/12/2014
 
-Acquisiti i pareri delle Commissioni parlamentari competenti per materia e per i profili di carattere finanziario della Camera dei deputati e del Senato della Repubblica;
-
-Acquisiti i pareri della VI Commissione Finanze e Tesoro del Senato della Repubblica, e della VI Commissione Finanze della Camera dei deputati espressi nei termini di cui all'articolo 1, comma 7, della citata legge n. 23 del 2014;
-
-Sulla proposta del Ministro dell'economia e delle finanze;
-
 ## - Capo I Semplificazioni per le persone fisiche
 
-## Art. 1. — Dichiarazione dei redditi precompilata
+## Art. 1. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
 
-A decorrere dal 2015, in via sperimentale, l'Agenzia delle entrate, utilizzando le informazioni disponibili in Anagrafe tributaria, i dati trasmessi da parte di soggetti terzi e i dati contenuti nelle certificazioni di cui all'articolo 4, comma 6-ter, del decreto del Presidente della Repubblica 22 luglio 1998, n. 322, rende disponibile telematicamente, entro il 30 aprile di ciascun anno, ai titolari di redditi di lavoro dipendente e assimilati indicati agli articoli 49 e 50, comma 1, lettere a), c), c-bis), d), g), con esclusione delle indennita' percepite dai membri del Parlamento europeo, i) ed l), del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, la dichiarazione precompilata relativa ai redditi prodotti nell'anno precedente, che puo' essere accettata o modificata. (6) (9) (11) (14)
 
-A decorrere dal 2024, in via sperimentale, utilizzando le informazioni e i dati indicati al comma 1, l'Agenzia delle entrate rende disponibile telematicamente, entro il 30 aprile di ciascun anno, la dichiarazione precompilata relativa ai redditi prodotti nell'anno precedente anche alle persone fisiche titolari di redditi differenti da quelli indicati al medesimo comma 1. ((A decorrere dal 2026 la dichiarazione precompilata di cui al presente comma viene resa disponibile telematicamente entro il 20 maggio di ciascun anno.)) Con riferimento agli oneri indicati nella dichiarazione precompilata forniti dai soggetti terzi si applicano le disposizioni di cui all'articolo 5 del presente decreto.
-
-L'Agenzia delle entrate, mediante un'apposita unita' di monitoraggio, riceve e gestisce i dati dei flussi informativi utili per la predisposizione della dichiarazione precompilata verificandone la completezza, la qualita' e la tempestivita' della trasmissione, anche con l'obiettivo di realizzare progressivamente un sistema di precompilazione di tutti i dati della dichiarazione di cui al comma 1.
-
-La dichiarazione precompilata, di cui ai commi 1 e 1-bis, e' resa disponibile direttamente al contribuente, mediante i servizi telematici dell'Agenzia delle entrate o, conferendo apposita delega, tramite il proprio sostituto d'imposta che presta assistenza fiscale ovvero tramite un centro di assistenza fiscale di cui all'articolo 32, comma 1, lettere d), e) ed f), del decreto legislativo 9 luglio 1997, n. 241, o un iscritto nell'albo dei consulenti del lavoro o in quello dei dottori commercialisti e degli esperti contabili abilitati allo svolgimento dell'assistenza fiscale. A decorrere dal 2025, la dichiarazione precompilata di cui al comma 1-bis e' resa disponibile, conferendo apposita delega, anche tramite uno degli altri soggetti incaricati della trasmissione telematica delle dichiarazioni, di cui all'articolo 3, comma 3, del decreto del Presidente della Repubblica 22 luglio 1998, n. 322. Per lo svolgimento dell'attivita' di assistenza fiscale, per quanto non previsto dagli articoli da 2 a 6, si applicano le disposizioni previste dal decreto legislativo 9 luglio 1997, n. 241, e dal relativo decreto del Ministro delle finanze 31 maggio 1999, n. 164, nonche' dall'articolo 51-bis, del decreto-legge 21 giugno 2013, n. 69, convertito, con modificazioni, dalla legge 9 agosto 2013, n. 98. Con provvedimento del Direttore dell'Agenzia delle entrate, sentita l'Autorita' Garante per la protezione dei dati personali, sono individuate le modalita' tecniche per consentire al contribuente o agli altri soggetti autorizzati di accedere alla dichiarazione precompilata resa disponibile in via telematica dall'Agenzia delle entrate. Con provvedimento del Direttore dell'Agenzia delle entrate sono altresi' individuati eventuali sistemi alternativi per rendere disponibile al contribuente la propria dichiarazione precompilata.
-
-In via sperimentale, l'Agenzia delle entrate rende disponibili al contribuente, in modo analitico, le informazioni in proprio possesso, che possono essere confermate o modificate. A decorrere dal 2024 tali informazioni sono accessibili direttamente dai contribuenti titolari dei redditi di cui al comma 1 in un'apposita area riservata del sito internet della predetta Agenzia, mediante un percorso semplificato e guidato. I dati confermati o modificati vengono riportati in via automatica nella dichiarazione dei redditi, che il contribuente puo' presentare direttamente in via telematica. Progressivamente, negli anni successivi, le informazioni in possesso dell'amministrazione finanziaria sono rese disponibili anche per il tramite dei soggetti delegati di cui al comma 3, che possono confermarli o modificarli ai fini della presentazione della dichiarazione dei redditi. Con il provvedimento del direttore dell'Agenzia delle entrate di cui all'articolo 1, comma 3, del decreto legislativo 21 novembre 2014, n. 175, sentito il Garante per la protezione dei dati personali, sono individuate le modalita' tecniche per consentire al contribuente, a decorrere dal 2024, e ai soggetti di cui al comma 3, negli anni successivi, di accedere ai dati da confermare o modificare.
-
-Resta ferma la possibilita' di presentare la dichiarazione dei redditi autonomamente compilata con le modalita' ordinarie. In caso di presentazione della dichiarazione dei redditi con le modalita' di cui all'articolo 13 del decreto del Ministro delle finanze 31 maggio 1999, n. 164, ad un centro di assistenza fiscale o a un professionista di cui al comma 3, si applicano le disposizioni di cui agli articoli 5, commi 3 e 3-bis, e 6 del presente decreto.
-
----------------
-                            AGGIORNAMENTO (6)
-                            
- Il D.L. 26 ottobre 2019, n. 124, convertito con modificazioni dalla L. 19 dicembre 2019, n. 157, ha disposto (con l'art. 16-bis, comma 5) che la modifica del comma 1 del presente articolo acquista efficacia a decorrere dal 1° gennaio 2021. 
-                            ---------------
-                            AGGIORNAMENTO (9)
-                            
- Il D.L. 17 marzo 2020, n. 18, convertito con modificazioni dalla L. 24 aprile 2020, n. 27, ha disposto (con l'art. 61-bis, comma 2) che "Per l'anno 2020, il termine del 30 aprile di cui all'articolo 1, comma 1, del decreto legislativo 21 novembre 2014, n. 175, e' prorogato al 5 maggio". 
- Il D.L. 26 ottobre 2019, n. 124, convertito con modificazioni dalla L. 19 dicembre 2019, n. 157, come modificato dal D.L. 17 marzo 2020, n. 18, convertito con modificazioni dalla L. 24 aprile 2020, n. 27, ha disposto (con l'art. 16-bis, comma 5) che la modifica del comma 1 del presente articolo acquista efficacia a decorrere dal 1° gennaio 2020. 
-                            ---------------
-                            AGGIORNAMENTO (11)
-                            
- Il D.L. 22 marzo 2021, n. 41 ha disposto (con l'art. 5, comma 22) che "Per l'anno 2021, il termine del 30 aprile di cui all'articolo 1, comma 1, del decreto legislativo 21 novembre 2014, n. 175, e' prorogato al 10 maggio". 
-                            ---------------
-                            AGGIORNAMENTO (14)
-                            
- Il D.L. 27 gennaio 2022, n. 4, convertito con modificazioni dalla L. 28 marzo 2022, n. 25, ha disposto (con l'art. 10-quater, comma 2) che "Per l'anno 2022, il termine del 30 aprile di cui all'articolo 1, comma 1, del decreto legislativo 21 novembre 2014, n. 175, e' prorogato al 23 maggio".
 
 ## Art. 2. — Trasmissione all'Agenzia delle entrate 
  delle certificazioni da parte dei sostituti d'imposta
@@ -67,9 +33,7 @@ Nei casi di errata trasmissione della certificazione, la sanzione non si applica
 
 Nell'articolo 16, comma 4-bis, lettera b), del decreto del Ministro delle finanze 31 maggio 1999, n. 164, le parole: «entro il 31 marzo dell'anno di invio delle comunicazioni da parte dei CAF ed ha valore fino alla data di revoca;» sono sostituite dalle seguenti: «entro il 7 marzo dell'anno di invio delle comunicazioni da parte dei CAF unitamente alle certificazioni di cui all'articolo 4, comma 6-ter, del decreto del Presidente della Repubblica del 22 luglio 1998, n. 322. Con provvedimento del Direttore dell'Agenzia delle entrate sono individuati i termini e le modalita' per la variazione delle scelte da parte dei sostituti d'imposta;».
 
-## Art. 3.
-
-Trasmissione all'Agenzia delle entrate da parte di soggetti terzi di dati relativi a oneri e spese sostenute dai contribuenti ((e a redditi percepiti dai contribuenti))
+## Art. 3. — Trasmissione all'Agenzia delle entrate da parte di soggetti terzi di dati relativi a oneri e spese sostenute dai contribuenti e a redditi percepiti dai contribuenti
 
 1.
                         
@@ -94,32 +58,34 @@ Trasmissione all'Agenzia delle entrate da parte di soggetti terzi di dati relati
                                 
                                     nel comma 26 e' aggiunto, in fine, il seguente periodo: «Le modalita' e il contenuto della trasmissione sono definite con provvedimento del Direttore dell'Agenzia delle entrate. In caso di omessa, tardiva o errata trasmissione dei dati di cui al comma 25 si applica la sanzione di cento euro per ogni comunicazione in deroga a quanto previsto dall'articolo 12, del decreto legislativo 18 dicembre 1997, n. 472. Nei casi di errata comunicazione dei dati, la sanzione non si applica se la trasmissione dei dati corretti e' effettuata entro i cinque giorni successivi alla scadenza di cui al comma 25, ovvero, in caso di segnalazione da parte dell'Agenzia delle entrate, entro i cinque giorni successivi alla segnalazione stessa.».
 
-Ai fini della elaborazione della dichiarazione dei redditi, l'Agenzia delle entrate puo' utilizzare i dati di cui all'articolo 50, comma 7, del decreto-legge 30 settembre 2003, n. 269, convertito, con modificazioni, dalla legge 24 novembre 2003, n. 326.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-Ai fini della elaborazione della dichiarazione dei redditi, le aziende sanitarie locali, le aziende ospedaliere, gli istituti di ricovero e cura a carattere scientifico, i policlinici universitari, le farmacie, pubbliche e private, i presidi di specialistica ambulatoriale, le strutture per l'erogazione delle prestazioni di assistenza protesica e di assistenza integrativa, gli altri presidi e strutture accreditati per l'erogazione dei servizi sanitari e gli iscritti all'Albo dei medici chirurghi e degli odontoiatri, inviano al Sistema tessera sanitaria, secondo le modalita' previste dal decreto del Presidente del Consiglio dei ministri 26 marzo 2008, attuativo dell'articolo 50, comma 5-bis, del decreto-legge 30 settembre 2003, n. 269, convertito, con modificazioni, dalla legge 24 novembre 2003, n. 326, e successive modificazioni, i dati relativi alle prestazioni erogate dal 2015 ad esclusione di quelle gia' previste nel comma 2, ai fini della loro messa a disposizione dell'Agenzia delle entrate. Le specifiche tecniche e le modalita' operative relative alla trasmissione telematica dei dati, sono rese disponibili sul sito internet del Sistema tessera sanitaria. I dati relativi alle prestazioni sanitarie erogate a partire dal 1º gennaio 2016 sono inviati al Sistema tessera sanitaria, con le medesime modalita' di cui al presente comma, anche da parte delle strutture autorizzate per l'erogazione dei servizi sanitari e non accreditate.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-Tutti i cittadini, indipendentemente dalla predisposizione della dichiarazione dei redditi precompilata, possono consultare i dati relativi alle proprie spese sanitarie acquisiti dal Sistema tessera sanitaria ai sensi dei commi 2 e 3 mediante i servizi telematici messi a disposizione dal Sistema tessera sanitaria.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-Con decreto del Ministro dell'economia e delle finanze sono individuati i termini e le modalita' per la trasmissione telematica all'Agenzia delle entrate dei dati relativi alle spese che danno diritto a deduzioni dal reddito o detrazioni dall'imposta diverse da quelle indicate nei commi 1, 2 e 3 ((e dei dati relativi ai redditi percepiti dai contribuenti)). Nel caso di omessa, tardiva o errata trasmissione dei dati di cui al periodo precedente, si applica la sanzione prevista dall'articolo 78, comma 26, della legge 30 dicembre 1991, n. 413, e successive modificazioni.
+((PERIODO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)). Nel caso di omessa, tardiva o errata trasmissione dei dati di cui al periodo precedente, si applica la sanzione prevista dall'articolo 78, comma 26, della legge 30 dicembre 1991, n. 413, e successive modificazioni.
 
-Con provvedimento del direttore dell'Agenzia delle entrate, sentita l'Autorita' garante per la protezione dei dati personali, sono stabilite le modalita' tecniche di utilizzo dei dati di cui ai commi 2, 3 e 3-bis.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 In caso di omessa, tardiva o errata trasmissione dei dati di cui ai commi 3 e 4 si applica la sanzione di euro 100 per ogni comunicazione, in deroga a quanto previsto dall'articolo 12 del decreto legislativo 18 dicembre 1997, n. 472, con un massimo di euro 50.000. Nei casi di errata comunicazione dei dati la sanzione non si applica se la trasmissione dei dati corretti e' effettuata entro i cinque giorni successivi alla scadenza, ovvero, in caso di segnalazione da parte dell'Agenzia delle Entrate, entro i cinque successivi alla segnalazione stessa. Se la comunicazione e' correttamente trasmessa entro sessanta giorni dalla scadenza prevista, la sanzione e' ridotta a un terzo con un massimo di euro 20.000. (2) (3)
 
 Per le trasmissioni da effettuare nell'anno 2015, relative all'anno 2014, e comunque per quelle effettuate nel primo anno previsto per la trasmissione all'Agenzia delle entrate dei dati e delle certificazioni uniche utili per la predisposizione della dichiarazione precompilata, non si fa luogo all'applicazione delle sanzioni di cui al comma 5-bis del presente articolo, all'articolo 78, comma 26, della legge 30 dicembre 1991, n. 413, e successive modificazioni, all'articolo 4, comma 6-quinquies, del regolamento di cui al decreto del Presidente della Repubblica 22 luglio 1998, n. 322, e successive modificazioni, nei casi di lieve tardivita' o di errata trasmissione dei dati stessi, se l'errore non determina un'indebita fruizione di detrazioni o deduzioni nella dichiarazione precompilata di cui all'articolo 1.
 
-L'Agenzia delle entrate effettua controlli sulla correttezza dei dati trasmessi dai soggetti terzi con i poteri di cui al decreto del Presidente della Repubblica 29 settembre 1973, n. 600. 
- 
------------- 
-AGGIORNAMWNTO (2) 
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
+
+------------
+                            AGGIORNAMENTO (2)
+                            
  Il D.Lgs. 24 settembre 2015, n. 158, ha disposto (con l'art. 32, comma 1) che la presente modifica si applica a decorrere dal 1 gennaio 2017. 
------------- 
-AGGIORNAMWNTO (3) 
+                            ------------
+                            AGGIORNAMENTO (3)
+                            
  Il D.Lgs. 24 settembre 2015, n. 158 come modificato dalla L. 28 dicembre 2015, n. 208, ha disposto (con l'art. 32, comma 1) che la presente modifica si applica a decorrere dal 1 gennaio 2016.
 
 ## Art. 4. — Accettazione e modifica della dichiarazione precompilata
 
-La dichiarazione precompilata relativa al periodo d'imposta precedente puo' essere accettata ovvero modificata dal contribuente.
+
 
 2.
                         
@@ -152,68 +118,23 @@ La dichiarazione precompilata relativa al periodo d'imposta precedente puo' esse
  1) alla lettera b), le parole: «entro il 31 maggio di ciascun anno» sono sostituite dalle seguenti: «prima della trasmissione della dichiarazione e comunque entro il 7 luglio»; 
  2) alla lettera c) le parole: «entro il 30 giugno» sono sostituite dalle seguenti: «entro il 7 luglio».
 
-3.
-                        
-                            
-                                La dichiarazione precompilata e' presentata entro il termine di cui all'articolo 13, comma 1, lettere a) e b), del decreto del Ministro delle finanze 31 maggio 1999, n. 164: 
- 
-                            
-                            
-                                a)
-                                
-                                    all'Agenzia delle entrate direttamente in via telematica; 
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-                                
-                            
-                            
-                                b)
-                                
-                                    al sostituto d'imposta che presta assistenza fiscale; 
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-                                
-                            
-                            
-                                c)
-                                
-                                    a un CAF o a un professionista indicati nell'articolo 1, presentando anche la relativa documentazione. L'attivita' di verifica di conformita' e' effettuata, ai sensi della lettera c) del comma 3 dell'articolo 34 del decreto legislativo 9 luglio 1997, n. 241, sui dati della dichiarazione compresi quelli forniti con la dichiarazione precompilata e comporta assunzione di responsabilita' ai fini di quanto previsto dall'articolo 6, comma 1.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-Il contribuente puo' avvalersi della facolta' di inviare all'Agenzia delle entrate direttamente in via telematica la dichiarazione precompilata entro il 30 settembre di ciascun anno senza che questo determini la tardivita' della presentazione. (6) ((9))
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-La dichiarazione precompilata relativa al periodo d'imposta precedente e' presentata dai soggetti di cui all'articolo 51-bis del decreto-legge 21 giugno 2013 n. 69, convertito, con modificazioni, dalla legge 9 agosto 2013, n. 98, entro il 7 luglio, con le modalita' indicate alle lettere a) e c) del comma 3. Se dalla dichiarazione emerge un debito, il pagamento deve comunque essere effettuato con le modalita' ed entro i termini previsti per il versamento dell'imposta sul reddito delle persone fisiche.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-In presenza dei requisiti indicati nell'articolo 13, comma 4, del decreto del Ministro delle finanze 31 maggio 1999, n. 164, i coniugi possono congiungere le proprie dichiarazioni in sede di accettazione o modifica. In caso di dichiarazione precompilata messa a disposizione di uno solo dei coniugi, puo' essere presentata dichiarazione congiunta a un CAF o a un professionista ovvero al sostituto d'imposta indicati nell'articolo 1.
-
-Con provvedimento del Direttore dell'Agenzia delle entrate sono individuati sistemi alternativi di accettazione o modifica da parte del contribuente della dichiarazione precompilata.
-
-I termini di cui all'articolo 2, comma 2, nonche' quelli di cui al presente articolo, commi da 2 a 4, possono essere modificati con decreto del Ministro dell'economia e delle finanze adottato ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 I commi 103 e 104 dell'articolo 1, della legge 27 dicembre 2006, n. 296, sono abrogati con effetto per le dichiarazioni dei redditi presentate a decorrere dall'anno 2015, relative al periodo d'imposta 2014.
 
----------------
-                            AGGIORNAMENTO (6)
-                            
- Il D.L. 26 ottobre 2019, n. 124, convertito con modificazioni dalla L. 19 dicembre 2019, n. 157, ha disposto (con l'art. 16-bis, comma 5) che la modifica del comma 3-bis del presente articolo acquista efficacia a decorrere dal 1° gennaio 2021. 
-                            ---------------
-                            AGGIORNAMENTO (9)
-                            
- Il D.L. 26 ottobre 2019, n. 124, convertito con modificazioni dalla L. 19 dicembre 2019, n. 157, come modificato dal D.L. 17 marzo 2020, n. 18, convertito con modificazioni dalla L. 24 aprile 2020, n. 27, ha disposto (con l'art. 16-bis, comma 5) che la modifica del comma 3-bis del presente articolo acquista efficacia a decorrere dal 1° gennaio 2020.
+## Art. 5. — (ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)
 
-## Art. 5. — Limiti ai poteri di controllo
 
-Nel caso di presentazione della dichiarazione precompilata, direttamente ovvero tramite il sostituto d'imposta che presta l'assistenza fiscale, ovvero mediante CAF o professionista, senza modifiche, non si effettua il controllo formale sui dati relativi agli oneri indicati nella dichiarazione precompilata forniti dai soggetti terzi di cui all'articolo 3. Su tali dati resta fermo il controllo della sussistenza delle condizioni soggettive che danno diritto alle detrazioni, alle deduzioni e alle agevolazioni. (16)
-
-Nel caso di presentazione, direttamente ovvero tramite il sostituto d'imposta che presta l'assistenza fiscale, della dichiarazione precompilata con modifiche che incidono sulla determinazione del reddito o dell'imposta, non operano le esclusioni dal controllo di cui al comma 1, ad eccezione dei dati relativi agli oneri, forniti da soggetti terzi, indicati nella dichiarazione precompilata, che non risultano modificati. Con riferimento agli oneri forniti dai soggetti terzi che risultano modificati rispetto alla dichiarazione precompilata, l'Agenzia delle entrate effettua il controllo formale relativamente ai documenti che hanno determinato la modifica. (16)
-
-Nel caso di presentazione della dichiarazione precompilata, con modifiche, effettuata mediante CAF o professionista, il controllo formale e' effettuato nei confronti del CAF o del professionista, anche con riferimento ai dati relativi agli oneri, forniti da soggetti terzi, indicati nella dichiarazione precompilata, fermo restando a carico del contribuente il pagamento delle maggiori imposte e degli interessi. Il controllo della sussistenza delle condizioni soggettive che danno diritto alle detrazioni, alle deduzioni e alle agevolazioni e' effettuato nei confronti del contribuente. Nel caso di presentazione della dichiarazione precompilata, con modifiche, mediante CAF o professionista, il controllo formale non e' effettuato sui dati delle spese sanitarie che non risultano modificati rispetto alla dichiarazione precompilata e non e' richiesta la conservazione della documentazione. Ai fini del controllo il CAF o il professionista verifica, prendendo visione della documentazione esibita dal contribuente, la corrispondenza delle spese sanitarie con gli importi aggregati in base alle tipologie di spesa utilizzati per la predisposizione della dichiarazione precompilata. In caso di difformita', l'Agenzia delle entrate effettua il controllo formale relativamente ai soli documenti di spesa che non risultano indicati nella dichiarazione precompilata. (16)
-
-Nel caso di presentazione della dichiarazione direttamente ovvero tramite il sostituto d'imposta che presta l'assistenza fiscale, con modifiche rispetto alla dichiarazione precompilata che incidono sulla determinazione del reddito o dell'imposta e che presentano elementi di incoerenza rispetto ai criteri pubblicati con provvedimento del direttore dell'Agenzia delle entrate ovvero determinano un rimborso di importo superiore a 4.000 euro, l'Agenzia delle entrate puo' effettuare controlli preventivi, in via automatizzata o mediante verifica della documentazione giustificativa, entro quattro mesi dal termine previsto per la trasmissione della dichiarazione, ovvero dalla data della trasmissione, se questa e' successiva a detto termine. Il rimborso che risulta spettante al termine delle operazioni di controllo preventivo e' erogato dall'Agenzia delle entrate non oltre il sesto mese successivo al termine previsto per la trasmissione della dichiarazione, ovvero dalla data della trasmissione, se questa e' successiva a detto termine. Restano fermi i controlli previsti in materia di imposte sui redditi.
-
-((3-ter. Le disposizioni di cui al presente articolo si applicano anche con riferimento alle dichiarazioni presentate con le modalita' previste dall'articolo 1, comma 3-bis, del presente decreto.))
-
---------------
-                            AGGIORNAMENTO (16)
-                            
- Il D.L. 21 giugno 2022, n. 73, convertito con modificazioni dalla L. 4 agosto 2022, n. 122, ha disposto (con l'art. 6, comma 2) che le presenti modifiche "si applicano a partire dalle dichiarazioni relative al periodo d'imposta in corso alla data di entrata in vigore del presente decreto e alle stesse si provvede con le risorse umane, finanziarie e strumentali disponibili a legislazione vigente, senza nuovi o maggiori oneri a carico della finanza pubblica".
 
 ## Art. 6.
 
@@ -274,7 +195,7 @@ Visto di conformita'
  «3-ter. L'esito del controllo di cui al comma 3-bis, e' comunicato in via telematica al centro di assistenza fiscale e al responsabile dell'assistenza fiscale o al professionista con l'indicazione dei motivi che hanno dato luogo alla rettifica dei dati contenuti nella dichiarazione per consentire anche la segnalazione di eventuali dati ed elementi non considerati o valutati erroneamente in sede di controllo del visto di conformita' entro i sessanta giorni successivi al ricevimento della comunicazione. 
  3-quater. Le somme che risultano dovute a seguito dei controlli di cui al comma 3-bis, possono essere pagate entro sessanta giorni dal ricevimento della comunicazione prevista dal comma 3-ter, con le modalita' indicate nell'articolo 19, del decreto legislativo 9 luglio 1997, n. 241. In tal caso, l'ammontare delle somme dovute e' pari all'imposta, agli interessi dovuti fino all'ultimo giorno del mese antecedente a quello dell'elaborazione della comunicazione e alla sanzione di cui all'articolo 13, del decreto legislativo 18 dicembre 1997, n. 471, ridotta a due terzi. Per la riscossione coattiva delle somme si applicano le disposizioni previste dal decreto del Presidente della Repubblica 29 settembre 1973, n. 602, con riferimento alle somme dovute ai sensi dell'articolo 36-ter, del decreto del Presidente della Repubblica 29 settembre 1973, n. 600.».
 
-Le disposizioni di cui all'articolo 26 del decreto del Ministro delle finanze 31 maggio 1999, n. 164, come modificate dal comma 2, si applicano a decorrere dall'assistenza fiscale prestata nel 2015. Per l'attivita' di assistenza fiscale prestata fino al 31 dicembre 2014, continuano ad applicarsi le disposizioni del menzionato articolo 26 nel testo vigente anteriormente alle modifiche apportate dallo stesso comma 2.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 ## Art. 7. — Modifica compensi
 
@@ -282,10 +203,9 @@ All'articolo 38, comma 2, del decreto legislativo 9 luglio 1997, n. 241, il prim
 
 All'articolo 18 del decreto 31 maggio 1999, n. 164, il comma 1 e' abrogato.
 
-Con decreto del Ministro dell'economia e delle finanze, da adottare entro il 30 novembre 2014, sono rimodulate, senza incremento di oneri per il bilancio dello Stato e per i contribuenti che presentano la dichiarazione secondo quanto previsto dall'articolo 4, comma 3, lettere a) e b), le misure dei compensi previste dall'articolo 38, comma 1, del decreto legislativo 9 luglio 1997, n. 241, tenendo conto dei diversi adempimenti posti a carico dei CAF e dei professionisti di cui all'articolo 1. Le nuove misure dei compensi trovano applicazione a partire dall'assistenza fiscale prestata nel 2015.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-## Art. 8. — Semplificazioni in materia di addizionali comunali 
- e regionali all'Irpef
+## Art. 8. — Semplificazioni in materia di addizionali comunali e regionali all'Irpef
 
 1.
                         
@@ -307,13 +227,13 @@ Con decreto del Ministro dell'economia e delle finanze, da adottare entro il 30 
 
 All'articolo 1, comma 4, ultimo periodo, del decreto legislativo 28 settembre 1998, n. 360, le parole: «salvo che la pubblicazione della delibera sia effettuata entro il 20 dicembre precedente l'anno di riferimento» sono soppresse.
 
-Ai fini della semplificazione delle dichiarazioni e delle funzioni dei sostituti d'imposta e dei centri di assistenza fiscale nonche' degli altri intermediari, i comuni, contestualmente all'invio dei regolamenti e delle delibere relative all'addizionale comunale all'imposta sul reddito delle persone fisiche, sono tenuti ad inviare, esclusivamente per via telematica, mediante inserimento nell'apposita sezione del Portale del federalismo fiscale, ai fini della pubblicazione nel sito informatico di cui all'articolo 1, comma 3, del decreto legislativo 28 settembre 1998, n. 360, i dati contenuti nei suddetti regolamenti e delibere individuati con decreto del Ministero dell'economia e delle finanze di natura non regolamentare, sentita la Conferenza Stato-citta' ed autonomie locali. Restano ferme le disposizioni in ordine alla pubblicazione dei regolamenti e delle delibere che devono essere inseriti nella predetta sezione del Portale esclusivamente per via telematica.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-In sede di prima applicazione i decreti di cui al comma 1, lettera a), e al comma 3 sono emanati entro 30 giorni dalla data di entrata in vigore del presente decreto.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 ## Art. 9. — Disposizioni di attuazione e finali
 
-Con uno o piu' provvedimenti del Direttore dell'Agenzia delle entrate sono individuati i termini e le modalita' applicative delle disposizioni di cui agli articoli da 1 a 8.
+
 
 Alle funzioni previste dagli articoli da 1 a 8, l'Agenzia delle entrate provvede con le risorse umane, strumentali e finanziarie previste a legislazione vigente, senza nuovi o maggiori oneri per la finanza pubblica.
 
@@ -352,10 +272,9 @@ All'articolo 54, comma 5, del testo unico delle imposte sui redditi di cui al de
                                 
                                     all'articolo 33, comma 1, sono aggiunte, in fine, le seguenti parole: «, nonche' dei rimborsi fiscali di cui allo stesso articolo 28, comma 6, erogati successivamente alla presentazione della dichiarazione di successione».
 
-## Art. 12.
+## Art. 12. — (ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)
 
-Abrogazione della comunicazione all'Agenzia delle entrate per i lavori che proseguono per piu' periodi di imposta ammessi alla detrazione IRPEF delle spese sostenute per la riqualificazione energetica degli edifici 
- 1. Il comma 6 dell'articolo 29 del decreto-legge 29 novembre 2008, n. 185, convertito, con modificazioni, dalla legge 28 gennaio 2009, n. 2, e' abrogato.
+
 
 ## - Capo II Semplificazioni per i rimborsi
 
@@ -393,34 +312,9 @@ All'articolo 78, comma 33, della legge 30 dicembre 1991, n. 413, concernente l'e
 
 La disposizione di cui al comma 1 si applica ai rimborsi erogati a partire dal 1° gennaio 2015.
 
-## Art. 15. — Compensazione dei rimborsi da assistenza
+## Art. 15. — (ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)
 
-1.
-                        
-                            
-                                Al fine di favorire la trasparenza e semplificare le operazioni poste in essere dai sostituti d'imposta, a decorrere dal 1° gennaio 2015: 
- 
-                            
-                            
-                                a)
-                                
-                                    le somme rimborsate ai percipienti sulla base dei prospetti di liquidazione delle dichiarazioni dei redditi e dei risultati contabili trasmessi dai CAF e dai professionisti abilitati sono compensate dai sostituti d'imposta esclusivamente con le modalita' di cui all'articolo 17 del decreto legislativo 9 luglio 1997, n. 241, nel mese successivo a quello in cui e' stato effettuato il rimborso, nei limiti previsti dall'articolo 37, comma 4, dello stesso decreto legislativo n. 241 del 1997. Dette somme non concorrono alla determinazione del limite di cui all'articolo 34, comma 1, della legge 23 dicembre 2000, n. 388; 
 
-                                
-                            
-                            
-                                b)
-                                
-                                    in deroga a quanto previsto dall'articolo 17, comma 1, del decreto legislativo n. 241 del 1997 le eccedenze di versamento di ritenute e di imposte sostitutive sono scomputate dai successivi versamenti esclusivamente con le modalita' di cui all'articolo 17 del citato decreto legislativo n. 241 del 1997. Dette somme non concorrono alla determinazione del limite di cui all'articolo 34, comma 1, della legge n. 388 del 2000 fermo restando quanto previsto dall'articolo 1, commi da 2 a 6, del decreto del Presidente della Repubblica 10 novembre 1997, n. 445; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    nell'articolo 1, del decreto del Presidente della Repubblica 10 novembre 1997, n. 445, sono apportate le seguenti modificazioni: 
- 1) il comma 1 e' abrogato; 
- 2) nel comma 4, le parole: «che non trova capienza nelle ritenute da versare nel periodo d'imposta successivo o», sono soppresse.
 
 ## - Capo III Semplificazioni per le societa'
 
@@ -593,16 +487,15 @@ All'articolo 104, comma 4, secondo periodo, del testo unico delle imposte sui re
 All'articolo 25-bis, del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, il settimo comma e' sostituito dal seguente: 
  «Con decreto del Ministro dell'economia e delle finanze sono determinati i criteri, i termini e le modalita' per la presentazione della dichiarazione indicata nel secondo comma. Tali modalita' devono prevedere la trasmissione anche tramite posta elettronica certificata della predetta dichiarazione. La dichiarazione non potra' avere limiti di tempo e sara' valida fino a revoca ovvero fino alla perdita dei requisiti da parte del contribuente. L'omissione della comunicazione relativa alle variazioni che comportano il venir meno delle predette condizioni comporta l'applicazione delle sanzioni previste dall'articolo 11, del decreto legislativo 18 dicembre 1997, n. 471, e successive modificazioni.».
 
-## Art. 28. — Coordinamento, razionalizzazione e semplificazione 
- di disposizioni in materia di obblighi tributari
+## Art. 28. — Coordinamento, razionalizzazione e semplificazione di disposizioni in materia di obblighi tributari
 
 All'articolo 35 del decreto-legge 4 luglio 2006, n. 223, convertito, con modificazioni, dalla legge 4 agosto 2006, n. 248, i commi da 28 a 28-ter sono abrogati.
 
 All'articolo 29, comma 2, ultimo periodo, del decreto legislativo 10 settembre 2003, n. 276, dopo le parole: «Il committente che ha eseguito il pagamento» sono inserite le seguenti: «e' tenuto, ove previsto, ad assolvere gli obblighi del sostituto d'imposta ai sensi delle disposizioni del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, e».
 
-Al fine di potenziare le attivita' di controllo sul corretto adempimento degli obblighi fiscali in materia di ritenute ai sensi del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, l'Istituto nazionale della previdenza sociale rende disponibile all'Agenzia delle entrate, con cadenza mensile, i dati relativi alle aziende e alle posizioni contributive dei relativi dipendenti gestite dall'Istituto stesso.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-Ai soli fini della validita' e dell'efficacia degli atti di liquidazione, accertamento, contenzioso e riscossione dei tributi e contributi, sanzioni e interessi, l'estinzione della societa' di cui all'articolo 2495 del codice civile ha effetto trascorsi cinque anni dalla richiesta di cancellazione del Registro delle imprese.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 5.
                         
@@ -622,7 +515,7 @@ Ai soli fini della validita' e dell'efficacia degli atti di liquidazione, accert
                                 
                                     al comma terzo e' aggiunto il seguente periodo: «Il valore del denaro e dei beni sociali ricevuti in assegnazione si presume proporzionalmente equivalente alla quota di capitale detenuta dal socio od associato, salva la prova contraria.».
 
-Dall'entrata in vigore delle disposizioni di cui ai commi 4 e 5 non discendono obblighi di dichiarazione nuovi o diversi rispetto a quelli vigenti.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 All'articolo 19, comma 1, del decreto legislativo 26 febbraio 1999, n. 46, le parole: «, 36» sono soppresse.
 

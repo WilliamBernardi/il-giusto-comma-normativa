@@ -8,9 +8,9 @@ codice_redazionale: 000G0085
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-01-01
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -308,19 +308,13 @@ Nota redazionale
 
 COMMA ABROGATO DAL D.LGS. 12 APRILE 2001, N. 168.
 
-Sui redditi derivanti dalle rivalutazioni dei fondi per il trattamento di fine rapporto e' applicata l'imposta sostitutiva delle imposte sui redditi nella misura dell'((17 per cento)). ((4))
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-I soggetti indicati negli articoli 23 e 29 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, applicano l'imposta di cui al comma 3 sulle rivalutazioni maturate in ciascun anno. L'imposta e' versata entro il 16 febbraio dell'anno successivo.
-L'imposta e' imputata a riduzione del fondo. Nell'anno solare in cui maturano le rivalutazioni, compreso l'anno 2001, e' dovuto l'acconto dell'imposta sostitutiva commisurato al 90 per cento delle rivalutazioni maturate nell'anno precedente. Se il trattamento di fine rapporto e' corrisposto da soggetti diversi da quelli indicati nei predetti articoli, l'imposta sostitutiva di cui al comma 3 e' complessivamente liquidata dal soggetto percettore nella dichiarazione dei redditi del periodo d'imposta in cui viene corrisposto, anche a titolo di anticipazione, e versata nei termini previsti per il versamento a saldo delle imposte derivanti dalla medesima dichiarazione dei redditi. L'acconto puo' essere commisurato al 90 per cento delle rivalutazioni che maturano nell'anno per il quale l'acconto stesso e' dovuto. L'acconto e' versato entro il giorno 16 del mese di dicembre. Si applicano le disposizioni del Capo III del decreto legislativo 9 luglio 1997, n. 241.
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-Ai fini del versamento dell'imposta sostitutiva di cui al comma 3 e' utilizzabile anche il credito di imposta sui trattamenti di fine rapporto previsto dall'articolo 3, comma 213, della legge 23 dicembre 1996, n. 662 e successive modificazioni.
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 Dall'imposta relativa ai trattamenti di fine rapporto, determinata ai sensi dell'articolo 17, comma 1, del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, percepiti a seguito della cessazione di rapporti di lavoro intervenuta nel periodo dal 1 gennaio 2001 e fino alla data di entrata in vigore della disciplina concernente la riforma del trattamento di fine rapporto e comunque non oltre il 31 dicembre 2005, si detrae, anche in sede di applicazione delle ritenute d'acconto, un importo pari a L. 120.000 per ciascuno degli anni compresi nel suddetto periodo; per i periodi inferiori ad anno, tale importo e' rapportato a mese. Se il rapporto si svolge per un numero di ore inferiore a quello ordinario previsto dai contratti collettivi nazionali di lavoro, la somma e' proporzionalmente ridotta.
-
-------------
-                            AGGIORNAMENTO (4)
-                            
- La L. 23 dicembre 2014, n. 190, ha disposto (con l'art. 1, comma 625) che la modifica di cui al comma 3 del presente articolo si applica alle rivalutazioni decorrenti dal 1º gennaio 2015.
 
 ## Art. 12. — Decorrenza e disciplina transitoria
 
@@ -382,11 +376,7 @@ Con decreto del Ministero delle finanze, sentito l'Istituto per la vigilanza sul
 
 Ai fini dell'applicazione degli articoli 10, comma 1, lettera e-bis) e 13-bis) comma 1, lettera f), del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, per i contratti di assicurazione che prevedono la copertura di piu' rischi aventi un regime fiscale differenziato, nella polizza e' evidenziato l'importo del premio afferente a ciascun rischio.
 
-((
-
-Per le rendite vitalizie aventi funzione previdenziale in corso di costituzione, le imprese di assicurazione applicano l'imposta sostitutiva delle imposte sui redditi nella misura prevista dall'articolo 7 del decreto legislativo 21 novembre 1997, n. 461, sul risultato netto maturato in ciascun periodo d'imposta. Si applicano le disposizioni dell'articolo 14-bis, commi 2 e 2-bis, del decreto legislativo 21 aprile 1993, n. 124. Se le predette rendite derivano da contratti stipulati con imprese di assicurazione operanti nel territorio dello Stato in regime di liberta' di prestazioni di servizi, l'imposta sostitutiva e' applicata dal contribuente nel periodo d'imposta in cui matura il diritto alla prestazione secondo le disposizioni previste per la tassazione dei redditi di cui all'articolo 41, comma 4, lettera g-quater), del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, ed e' versata con le modalita' e nei termini previsti per il versamento a saldo delle imposte risultanti dalle dichiarazioni dei redditi.
-
-))
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 3.
                         
@@ -419,6 +409,7 @@ Per le rendite vitalizie aventi funzione previdenziale in corso di costituzione,
                                 c-bis)
                                 
                                     nella tariffa allegato A, l'articolo 14, e' sostituito dal seguente: "14 - Assicurazioni contro i rischi di impiego, diversi da quello di morte, connessi alla cessione del quinto dello stipendio"; 
+
                                 
                             
                             

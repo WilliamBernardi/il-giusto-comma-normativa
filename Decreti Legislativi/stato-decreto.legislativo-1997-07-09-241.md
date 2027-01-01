@@ -8,9 +8,9 @@ codice_redazionale: 097G0277
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-08-12
-zip_date: 2026-11-12
-fetched_at: 2026-11-12
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -73,16 +73,9 @@ L'articolo 6 del decreto del Presidente della Repubblica 29 settembre 1973, n. 6
 
 
 
-## Art. 7-bis. — Violazioni in materia di trasmissione telematica delle dichiarazioni).
+## Art. 7-bis. — ((ARTICOLO ABROGATO DAL D.LGS. 5 NOVEMBRE 2024, N. 173, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
 
-In caso di tardiva od omessa trasmissione delle dichiarazioni da parte dei soggetti indicati nel comma 3 dell'articolo 3 del decreto del Presidente della Repubblica 22 luglio 1998, n. 322, a carico dei medesimi si applica la sanzione amministrativa da lire un milione a lire dieci milioni. (16)
 
-((1-bis. La sanzione di cui al comma 1 si applica a carico dei soggetti indicati nell'articolo 15 del decreto del Ministero delle finanze 31 luglio 1998, pubblicato nella Gazzetta Ufficiale n. 187 del 12 agosto 1998, in caso di tardiva o omessa trasmissione telematica di dichiarazioni e di atti che essi hanno assunto l'impegno a trasmettere.))
-
----------------
-                            AGGIORNAMENTO (16)
-                            
- La L. 27 dicembre 2006, n. 296 ha disposto (con l'art. 1, comma 34) che "Per le violazioni di cui all'articolo 7-bis e ai commi 1 e 3 dell'articolo 39 del decreto legislativo 9 luglio 1997, n. 241, e successive modificazioni, ferma restando l'applicazione dell' articolo 3, comma 3, del decreto legislativo 18 dicembre 1997, n. 472, nelle ipotesi in cui la violazione sia stata gia' contestata alla data di entrata in vigore della presente legge, non si da' luogo a restituzione di quanto eventualmente pagato."
 
 ## Art. 8. — (Disposizioni in materia di dichiarazioni e
  di determinazione del reddito in base alle scritture contabili)
@@ -294,468 +287,63 @@ Le disposizioni del presente capo si applicano alle dichiarazioni presentate a d
 
 ## - CAPO III DISPOSIZIONI IN MATERIA DI RISCOSSIONE SEZIONE I VERSAMENTO UNITARIO E COMPENSAZIONE
 
-## Art. 17. — (Oggetto)
-
-I contribuenti eseguono versamenti unitari delle imposte, dei contributi dovuti all'INPS e delle altre somme a favore dello Stato, delle regioni e degli enti previdenziali, con eventuale compensazione dei crediti, dello stesso periodo, nei confronti dei medesimi soggetti, risultanti dalle dichiarazioni e dalle denunce periodiche presentate successivamente alla data di entrata in vigore del presente decreto. Tale compensazione deve essere effettuata entro la data di presentazione della dichiarazione successiva. La compensazione del credito annuale o relativo a periodi inferiori all'anno dell'imposta sul valore aggiunto, dei crediti relativi alle imposte sui redditi e alle relative addizionali, alle imposte sostitutive delle imposte sui redditi e all'imposta regionale sulle attivita' produttive, per importi superiori a 5.000 euro annui, puo' essere effettuata a partire dal decimo giorno successivo a quello di presentazione della dichiarazione o dell'istanza da cui il credito emerge. (6) (6A) (22) (27) (46)(53)
-
-1-bis.
-                        
-                            
-                                
-                                    ((La compensazione dei crediti di qualsiasi importo maturati a titolo di contributi nei confronti dell'INPS puo' essere effettuata:))
-                                
-                            
-                            
-                                a)
-                                
-                                    
-                                        ((dai datori di lavoro non agricoli a partire dal quindicesimo giorno successivo a quello di scadenza del termine mensile per la trasmissione in via telematica dei dati retributivi e delle informazioni necessarie per il calcolo dei contributi da cui il credito emerge o dal quindicesimo giorno successivo alla sua presentazione, se tardiva, ovvero dalla data di notifica delle note di rettifica passive)); 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    
-                                        ((dai datori di lavoro che versano la contribuzione agricola unificata per la manodopera agricola a decorrere dalla data di scadenza del versamento relativo alla dichiarazione di manodopera agricola da cui il credito emerge)); 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    
-                                        ((dai lavoratori autonomi iscritti alle gestioni speciali degli artigiani ed esercenti attivita' commerciali e dai liberi professionisti iscritti alla Gestione separata presso l'INPS di cui all'articolo 2, comma 26, della legge 8 agosto 1995, n. 335, a decorrere dal decimo giorno successivo a quello di presentazione della dichiarazione dei redditi da cui il credito emerge. Resta impregiudicata la verifica sulla correttezza sostanziale del credito compensato. Sono escluse dalle compensazioni le aziende committenti per i compensi assoggettati a contribuzione alla suddetta Gestione separata presso l'INPS)).
-
-((La compensazione dei crediti di qualsiasi importo per premi e accessori maturati nei confronti dell'INAIL puo' essere effettuata a condizione che il credito certo, liquido ed esigibile sia registrato negli archivi del predetto Istituto)).
-
-2.
-                        
-                            
-                                Il versamento unitario e la compensazione riguardano i crediti e i debiti relativi: 
- 
-                            
-                            
-                                a)
-                                
-                                    alle imposte sui redditi, alle relative adizionali e alle ritenute alla fonte riscosse mediante versamento diretto ai sensi dell'articolo 3 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602; per le ritenute di cui al secondo comma del citato articolo 3 resta ferma la facolta' di eseguire il versamento presso la competente sezione di tesoreria provinciale dello Stato; in tal caso non e' ammessa la compensazione; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    all'imposta sul valore aggiunto dovuta ai sensi degli articoli 27 e 33 del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e quella dovuta dai soggetti di cui all'articolo 74; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    alle imposte sostitutive delle imposte sui redditi e dell'imposta sul valore aggiunto; 
-
-                                
-                            
-                            
-                                d)
-                                
-                                    all'imposta prevista dall'articolo 3, comma 143, lettera a), della legge 23 dicembre 1996, n. 662; 
-
-                                
-                            
-                            
-                                d-bis)
-                                
-                                    all'imposta prevista dall'articolo 1, commi da 491 a 500, della legge 24 dicembre 2012, n. 228; 
-
-                                
-                            
-                            
-                                e)
-                                
-                                    ai contributi previdenziali dovuti da titolari di posizione assicurativa in una delle gestioni amministrate da enti previdenziali, comprese le quote associative; 
-
-                                
-                            
-                            
-                                f)
-                                
-                                    ai contributi previdenziali ed assistenziali dovuti dai datori di lavoro e dai committenti di prestazioni di collaborazione coordinata e continuativa di cui all'articolo 49, comma 2, lettera a), del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917; 
-
-                                
-                            
-                            
-                                g)
-                                
-                                    ai premi per l'assicurazione contro gli infortuni sul lavoro e le malattie professionali dovuti ai sensi del testo unico approvato con decreto del Presidente della Repubblica 30 giugno 1965, n. 1124; 
-
-                                
-                            
-                            
-                                h)
-                                
-                                    agli interessi previsti in caso di pagamento rateale ai sensi dell'articolo 20; 
-
-                                
-                            
-                            
-                                h-bis)
-                                
-                                    al saldo per il 1997 dell'imposta sul patrimonio netto delle imprese, istituita con decreto-legge 30 settembre 1992, n. 394, convertito, con modificazioni, dalla legge 26 novembre 1992, n. 461, e del contributo al Servizio sanitario nazionale di cui all'articolo 31 della legge 28 febbraio 1986, n. 41, come da ultimo modificato dall'articolo 4 del decreto-legge 23 febbraio 1995, n. 41, convertito, con modificazioni, dalla legge 22 marzo 1995, n. 85;(2) 
-                                
-                            
-                            
-                                h-ter)
-                                
-                                    alle altre entrate individuate con decreto del Ministro delle finanze, di concerto con il Ministro del tesoro, del bilancio e della programmazione economica, e con i Ministri competenti per settore; 
-
-                                
-                            
-                            
-                                h-quater)
-                                
-                                    al credito d'imposta spettante agli esercenti sale cinematografiche. 
-
-                                
-                            
-                            
-                                h-quinquies)
-                                
-                                    alle somme che i soggetti tenuti alla riscossione dell'incremento all'addizionale comunale debbono riversare all'INPS, ai sensi dell'articolo 6-quater del decreto-legge 31 gennaio 2005, n. 7, convertito, con modificazioni, dalla legge 31 marzo 2005, n. 43, e successive modificazioni. 
-
-                                
-                            
-                            
-                                h-sexies)
-                                
-                                    alle tasse sulle concessioni governative; (44) 
-
-                                
-                            
-                            
-                                h-septies)
-                                
-                                    alle tasse scolastiche. (44)
-
-COMMA SOPPRESSO DAL D.P.R. 14 OTTOBRE 1999, N.542.
-
-Qualora il credito di imposta utilizzato in compensazione risulti superiore all'importo previsto dalle disposizioni che fissano il limite massimo dei crediti compensabili ai sensi del presente articolo, il modello F24 e' scartato. La progressiva attuazione della disposizione di cui al periodo precedente e' fissata con provvedimenti del direttore dell'Agenzia delle entrate. Con provvedimento del direttore dell'Agenzia delle entrate sono altresi' indicate le modalita' con le quali lo scarto e' comunicato al soggetto interessato.
-
-In deroga alle previsioni di cui all'articolo 8, comma 1, della legge 27 luglio 2000, n. 212, per i contribuenti a cui sia stato notificato il provvedimento di cessazione della partita IVA, ai sensi dell'articolo 35, ((commi 15-bis e 15-bis.1)), del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e' esclusa la facolta' di avvalersi, a partire dalla data di notifica del provvedimento, della compensazione dei crediti, ai sensi del comma 1 del presente articolo; detta esclusione opera a prescindere dalla tipologia e dall'importo dei crediti, anche qualora questi ultimi non siano maturati con riferimento all'attivita' esercitata con la partita IVA oggetto del provvedimento, e rimane in vigore fino a quando la partita IVA risulti cessata.
-
-In deroga alle previsioni di cui all'articolo 8, comma 1, della legge 27 luglio 2000, n. 212, per i contribuenti a cui sia stato notificato il provvedimento di esclusione della partita IVA dalla banca dati dei soggetti passivi che effettuano operazioni intracomunitarie, ai sensi dell'articolo 35, comma 15-bis, del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e' esclusa la facolta' di avvalersi, a partire dalla data di notifica del provvedimento, della compensazione dei crediti IVA, ai sensi del comma 1 del presente articolo; detta esclusione rimane in vigore fino a quando non siano rimosse le irregolarita' che hanno generato l'emissione del provvedimento di esclusione.
-
-Nel caso di utilizzo in compensazione di crediti in violazione di quanto previsto dai commi 2-quater e 2-quinquies, il modello F24 e' scartato. Lo scarto e' comunicato tramite i servizi telematici dell'Agenzia delle entrate al soggetto che ha trasmesso il modello F24, mediante apposita ricevuta. 
- (15) (20) (23) (24)
-
----------------
-                            AGGIORNAMENTO (2)
-                            
- Il D. Lgs. 23 marzo 1998, n. 56 ha disposto (con l'art. 7, comma 1) che le modifiche al presente articolo hanno effetto a decorrere dal 1 gennaio 1998. 
-                            -------------
-                            AGGIORNAMENTO (6)
-                            
- Il D. Lgs. 19 novembre 1998, n. 422 ha disposto (con l'art. 2, comma 2) che le disposizioni di cui al comma 1, del presente articolo 17, si applicano a decorrere dal 1 gennaio 1999. 
-                            --------------
-                            AGGIORNAMENTO (6A)
-                            
- La L. 23 dicembre 2000, n. 388 ha disposto (con l'art. 2, comma 10) che "In deroga all'articolo 17, comma 1, del decreto legislativo 9 luglio 1997, n. 241, e successive modificazioni, sono legittimi gli atti compiuti dai sostituti di imposta che, nell'ipotesi in cui abbiano impiegato somme proprie per corrispondere l'acconto di cui all'articolo 1 del decreto-legge 30 settembre 2000, n. 268, convertito, con modificazioni, dalla legge 23 novembre 2000, n. 354, abbiano utilizzato il relativo credito in compensazione con i versamenti da effettuare nel mese di dicembre 2000." 
-                            -------------
-                            AGGIORNAMENTO (15)
-                            
- Il D.L. 3 ottobre 2006, n. 262, convertito con modificazioni dalla L. 24 novembre 2006, n. 286 ha disposto (con l'art. 2, comma 16) che "L'articolo 17 del decreto legislativo 9 luglio 1997, n. 241, si interpreta nel senso che le disposizioni nello stesso previste si applicano anche ai contributi stabiliti nella legge 4 giugno 1973, n. 311." 
-                            --------------
-                            AGGIORNAMENTO (20)
-                            
- Il D.P.C.M. 29 luglio 2008, (in G.U. 7/8/2008, n. 184), ha disposto (con l'art. 1, comma 1) che "Gli adempimenti fiscali e il versamento delle somme di cui agli articoli 17 e 20, comma 4, del decreto legislativo 9 luglio 1997, n. 241, che hanno scadenza nel periodo compreso tra il giorno 1 ed il giorno 20 del mese di agosto 2008, possono essere effettuati entro il medesimo giorno 20, senza alcuna maggiorazione". 
-                            -------------
-                            AGGIORNAMENTO (22)
-                            
- Il D.L. 31 maggio 2010, n. 78, convertito con modificazioni dalla L. 30 luglio 2010, n. 122, ha disposto (con l'art. 31, comma 1) che "A decorrere dal l° gennaio 2011, la compensazione dei crediti di cui all'articolo 17, comma 1, del decreto legislativo 9 luglio 1997, n. 241, relativi alle imposte erariali, e' vietata fino a concorrenza dell'importo dei debiti, di ammontare superiore a millecinquecento euro, iscritti a ruolo per imposte erariali e relativi accessori, e per i quali e' scaduto il termine di pagamento". 
-                            ---------------
-                            AGGIORNAMENTO (23)
-                            
- Il D.P.C.M. 27 luglio 2010 (in G.U. 03/08/2010, n. 179) ha disposto (con l'art.1, comma 1) che "Gli adempimenti fiscali e il versamento delle somme di cui agli articoli 17 e 20, comma 4, del decreto legislativo 9 luglio 1997, n. 241, che hanno scadenza nel periodo compreso tra il giorno 1 ed il giorno 20 del mese di agosto 2010, possono essere effettuati entro il medesimo giorno 20, senza alcuna maggiorazione". 
- Ha inoltre disposto (con l'art. 1, comma 2) che "Resta ferma la scadenza del versamento, maggiorato dell'importo nella misura dello 0,40 per cento a titolo di interesse corrispettivo, dovuto ai sensi dell'articolo 1, comma 1, lett. b), del decreto del Presidente del Consiglio dei Ministri 10 giugno 2010, concernente il differimento, per l'anno 2010, dei termini di effettuazione dei versamenti dovuti dai soggetti che esercitano attivita' economiche per le quali sono state elaborati gli studi di settore, nonche' il differimento del termine per la trasmissione in via telematica delle dichiarazioni modello 730/2010". 
-                            ---------------
-                            AGGIORNAMENTO (24)
-                            
- IL D.Lgs. 9 luglio 1997, n. 241, come modificato dal D.L. 2 marzo 2012, n. 16, convertito con modificazioni dalla L. 26 aprile 2012, n. 44, ha disposto (con l'art. 37, comma 11-bis) che "Gli adempimenti fiscali e il versamento delle somme di cui agli articoli 17 e 20, comma 4, del decreto legislativo 9 luglio 1997, n. 241, che hanno scadenza dal 1º al 20 agosto di ogni anno, possono essere effettuati entro il giorno 20 dello stesso mese, senza alcuna maggiorazione". 
-                            ---------------
-                            AGGIORNAMENTO (27)
-                            
- Il D.Lgs. 21 novembre 2014, n. 175 ha disposto (con l'art. 15, comma 1, lettera b)) che, al fine di favorire la trasparenza e semplificare le operazioni poste in essere dai sostituti d'imposta, a decorrere dal 1° gennaio 2015 "in deroga a quanto previsto dall'articolo 17, comma 1, del decreto legislativo n. 241 del 1997 le eccedenze di versamento di ritenute e di imposte sostitutive sono scomputate dai successivi versamenti esclusivamente con le modalita' di cui all'articolo 17 del citato decreto legislativo n. 241 del 1997. Dette somme non concorrono alla determinazione del limite di cui all'articolo 34, comma 1, della legge n. 388 del 2000 fermo restando quanto previsto dall'articolo 1, commi da 2 a 6, del decreto del Presidente della Repubblica 10 novembre 1997, n. 445". 
-                            ---------------
-                            AGGIORNAMENTO (44)
-                            
- Il D.L. 30 aprile 2019, n. 34, convertito con modificazioni dalla L. 28 giugno 2019, n. 58, ha disposto (con l'art. 4-quater, comma 2) che "Le disposizioni di cui alle lettere h-sexies) e h-septies) del comma 2 dell'articolo 17 del decreto legislativo 9 luglio 1997, n. 241, introdotte dal comma 1 del presente articolo, acquistano efficacia a decorrere dal primo giorno del sesto mese successivo a quello in corso alla data di entrata in vigore della legge di conversione del presente decreto e, in ogni caso, non prima del 1° gennaio 2020". 
-                            ---------------
-                            AGGIORNAMENTO (46)
-                            
- Il D.L. 26 ottobre 2019, n. 124 ha disposto (con l'art. 3, comma 3) che "Le disposizioni dei commi 1 e 2 si applicano con riferimento ai crediti maturati a decorrere dal periodo d'imposta in corso al 31 dicembre 2019". 
-                            ---------------
-                            AGGIORNAMENTO (53)
-                            
- Il D.L. 16 febbraio 2023, n. 11, convertito con modificazioni dalla L. 11 aprile 2023, n. 38, ha disposto (con l'art. 2-quater, comma 1) che "L'articolo 17, comma 1, primo periodo, del decreto legislativo 9 luglio 1997, n. 241, si interpreta nel senso che la compensazione ivi prevista puo' avvenire, nel rispetto delle disposizioni vigenti, anche tra debiti e crediti, compresi quelli di cui all'articolo 121 del decreto-legge 19 maggio 2020, n. 34, convertito, con modificazioni, dalla legge 17 luglio 2020, n. 77, nei confronti di enti impositori diversi".
-
-## Art. 17-bis. — (( (Ritenute e compensazioni in appalti e subappalti ed estensione del regime del reverse charge per il contrasto dell'illecita somministrazione di manodopera). ))
-
-((
-
-In deroga alla disposizione di cui all'articolo 17, comma 1, i soggetti di cui all'articolo 23, comma 1, del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, residenti ai fini delle imposte dirette nello Stato, ai sensi degli articoli 2, comma 2, 5, comma 3, lettera d), e 73, comma 3, del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, che affidano il compimento di una o piu' opere o di uno o piu' servizi di importo complessivo annuo superiore a euro 200.000 a un'impresa, tramite contratti di appalto, subappalto, affidamento a soggetti consorziati o rapporti negoziali comunque denominati caratterizzati da prevalente utilizzo di manodopera presso le sedi di attivita' del committente con l'utilizzo di beni strumentali di proprieta' di quest'ultimo o ad esso riconducibili in qualunque forma, sono tenuti a richiedere all'impresa appaltatrice o affidataria e alle imprese subappaltatrici, obbligate a rilasciarle, copia delle deleghe di pagamento relative al versamento delle ritenute di cui agli articoli 23 e 24 del citato decreto del Presidente della Repubblica n. 600 del 1973, 50, comma 4, del decreto legislativo 15 dicembre 1997, n. 446, e 1, comma 5, del decreto legislativo 28 settembre 1998, n. 360, trattenute dall'impresa appaltatrice o affidataria e dalle imprese subappaltatrici ai lavoratori direttamente impiegati nell'esecuzione dell'opera o del servizio. Il versamento delle ritenute di cui al periodo precedente e' effettuato dall'impresa appaltatrice o affidataria e dall'impresa subappaltatrice, con distinte deleghe per ciascun committente, senza possibilita' di compensazione.
-
-Al fine di consentire al committente il riscontro dell'ammontare complessivo degli importi versati dalle imprese, entro i cinque giorni lavorativi successivi alla scadenza del versamento di cui all'articolo 18, comma 1, l'impresa appaltatrice o affidataria e le imprese subappaltatrici trasmettono al committente e, per le imprese subappaltatrici, anche all'impresa appaltatrice le deleghe di cui al comma 1 del presente articolo e un elenco nominativo di tutti i lavoratori, identificati mediante codice fiscale, impiegati nel mese precedente direttamente nell'esecuzione di opere o servizi affidati dal committente, con il dettaglio delle ore di lavoro prestate da ciascun percipiente in esecuzione dell'opera o del servizio affidato, l'ammontare della retribuzione corrisposta al dipendente collegata a tale prestazione e il dettaglio delle ritenute fiscali eseguite nel mese precedente nei confronti di tale lavoratore, con separata indicazione di quelle relative alla prestazione affidata dal committente.
-
-Nel caso in cui alla data di cui al comma 2 sia maturato il diritto a ricevere corrispettivi dall'impresa appaltatrice o affidataria e questa o le imprese subappaltatrici non abbiano ottemperato all'obbligo di trasmettere al committente le deleghe di pagamento e le informazioni relative ai lavoratori impiegati di cui al medesimo comma 2 ovvero risulti l'omesso o insufficiente versamento delle ritenute fiscali rispetto ai dati risultanti dalla documentazione trasmessa, il committente deve sospendere, finche' perdura l'inadempimento, il pagamento dei corrispettivi maturati dall'impresa appaltatrice o affidataria sino a concorrenza del 20 per cento del valore complessivo dell'opera o del servizio ovvero per un importo pari all'ammontare delle ritenute non versate rispetto ai dati risultanti dalla documentazione trasmessa, dandone comunicazione entro novanta giorni all'ufficio dell'Agenzia delle entrate territorialmente competente nei suoi confronti. In tali casi, e' preclusa all'impresa appaltatrice o affidataria ogni azione esecutiva finalizzata al soddisfacimento del credito il cui pagamento e' stato sospeso, fino a quando non sia stato eseguito il versamento delle ritenute.
-
-In caso di inottemperanza agli obblighi previsti dai commi 1 e 3, il committente e' obbligato al pagamento di una somma pari alla sanzione irrogata all'impresa appaltatrice o affidataria o subappaltatrice per la violazione degli obblighi di corretta determinazione delle ritenute e di corretta esecuzione delle stesse, nonche' di tempestivo versamento, senza possibilita' di compensazione.
-
-5.
-                        
-                            
-                                Gli obblighi previsti dal presente articolo non trovano applicazione qualora le imprese appaltatrici o affidatarie o subappaltatrici di cui al comma 1 comunichino al committente, allegando la relativa certificazione, la sussistenza, nell'ultimo giorno del mese precedente a quello della scadenza prevista dal comma 2, dei seguenti requisiti: 
- 
-                            
-                            
-                                a)
-                                
-                                    risultino in attivita' da almeno tre anni, siano in regola con gli obblighi dichiarativi e abbiano eseguito nel corso dei periodi d'imposta cui si riferiscono le dichiarazioni dei redditi presentate nell'ultimo triennio complessivi versamenti registrati nel conto fiscale per un importo non inferiore al 10 per cento dell'ammontare dei ricavi o compensi risultanti dalle dichiarazioni medesime; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    non abbiano iscrizioni a ruolo o accertamenti esecutivi o avvisi di addebito affidati agli agenti della riscossione relativi alle imposte sui redditi, all'imposta regionale sulle attivita' produttive, alle ritenute e ai contributi previdenziali per importi superiori ad euro 50.000, per i quali i termini di pagamento siano scaduti e siano ancora dovuti pagamenti o non siano in essere provvedimenti di sospensione. Le disposizioni di cui al periodo precedente non si applicano per le somme oggetto di piani di rateazione per i quali non sia intervenuta decadenza.
-
-A decorrere dalla data di applicazione della presente disposizione, la certificazione di cui al comma 5 e' messa a disposizione delle singole imprese dall'Agenzia delle entrate e ha validita' di quattro mesi dalla data del rilascio.
-
-Con provvedimento del direttore dell'Agenzia delle entrate possono essere disciplinate ulteriori modalita' di trasmissione telematica delle informazioni previste dal comma 2 che consentano modalita' semplificate di riscontro dei dati di cui allo stesso comma.
-
-8. In deroga alla disposizione di cui all'articolo 17, comma 1, per le imprese appaltatrici o affidatarie e per le imprese subappaltatrici di cui al comma 1 del presente articolo e' esclusa la facolta' di avvalersi dell'istituto della compensazione quale modalita' di estinzione delle obbligazioni relative a contributi previdenziali e assistenziali e premi assicurativi obbligatori, maturati in relazione ai dipendenti di cui al medesimo comma 1. Detta esclusione opera con riguardo a tutti i contributi previdenziali e assistenziali e ai premi assicurativi maturati, nel corso della durata del contratto, sulle retribuzioni erogate al personale direttamente impiegato nell'esecuzione delle opere o dei servizi affidati. Le disposizioni del presente comma non si applicano ai soggetti di cui al comma 5))
-
-((46))
-
---------------
-                            AGGIORNAMENTO (46)
-                            
- Il D.L. 26 ottobre 2019, n. 124, convertito con modificazioni dalla L. 19 dicembre 2019, n. 157, ha disposto (con l'art. 4, comma 2) che "Le disposizioni di cui al comma 1 si applicano a decorrere dal 1° gennaio 2020".
-
-## Art. 18. — (Termini di versamento)
-
-Le somme di cui all'articolo 17 devono essere versate entro il giorno ((sedici)) del mese di scadenza. Se il termine scade di sabato o di giorno festivo il versamento e' tempestivo se effettuato il primo giorno lavorativo successivo. (3) ((6))
-
-I versamenti dovuti da soggetti titolari di posizione assicurativa in una delle gestioni amministrate dall'INPS, per le quote contributive comprese entro il minimale, sono effettuati nei 
-mesi di febbraio, maggio, agosto e novembre
-
-Rimangono invariati i termini di scadenza delle somme dovute a titolo di saldo e di acconto in base alle dichiarazioni annuali ((, nonche' il termine previsto dall'articolo 6, comma 2, della legge 29 dicembre 1990, n. 405, per il pagamento dell'imposta sul valore aggiunto dovuta a titolo di acconto del versamento relativo al mese di dicembre)).
-
-I versamenti a saldo e in acconto dei contributi dovuti agli enti previdenziali da titolari di posizione assicurativa in una delle gestioni amministrate da enti previdenziali sono effettuati entro gli stessi termini previsti per il versamento delle somme dovute in base alla dichiarazione dei redditi.
-
------------------
-                            AGGIORNAMENTO (3)
-                            Il D.L. 12 giugno 1998, n. 181 convertito con modificazioni dalla
-L. 3 agosto 1998, n. 271 ha disposto (con l'art. 1, comma 2) che " Per il mese di giugno 1998, il termine per il versamento unificato di cui all'articolo 18, comma 1, del decreto legislativo 9 luglio 1997, n. 241, e' fissato al 19 giugno."
-------------------
- 
-AGGIORNAMENTO (6) 
- Il D.Lgs. 19 novembre 1998, n. 422 ha disposto (con l'art. 2, comma 2) che le disposizioni di cui al comma 1 del presente articolo si applicano a decorrere dal 1 gennaio 1999.
-
-## Art. 19. — Modalita' di versamento mediante delega
-
-I versamenti delle imposte, dei contributi, dei premi previdenziali ed assistenziali e delle altre somme, al netto della compensazione, sono eseguiti mediante delega irrevocabile ad una banca convenzionata ai sensi del comma 5.
-
-La banca rilascia al contribuente un'attestazione conforme al modello approvato con decreto del Ministro delle finanze, recante l'indicazione dei dati identificativi del soggetto che effettua il versamento, la data, la causale e gli importi dell'ordine di pagamento, nonche' l'impegno ad effettuare il pagamento agli enti destinatari per conto del delegante. L'attestazione deve recare altresi' l'indicazione dei crediti per i quali il contribuente si e' avvalso della facolta' di compensazione.
-
-La delega deve essere conferita dal contribuente anche nell'ipotesi in cui le somme dovute risultano totalmente compensate ai sensi dell'articolo 17. La parte di credito che non ha trovato capienza nella compensazione e' utilizzata in occasione del primo versamento successivo. 
- 4.((COMMA ABROGATO DAL D.LGS. 24 SETTEMBRE 2015, N. 158, COME MODIFICATO DALLA LEGGE 28 DICEMBRE 2015, N. 208)). ((28)) 
- 5. Con convenzione approvata con decreto del Ministro delle finanze, di concerto con i Ministri del tesoro e del lavoro e della previdenza sociale, sono stabiliti le modalita' di conferimento della delega e di svolgimento del servizio, i dati delle operazioni da trasmettere e le relative modalita' di trasmissione e di conservazione, tenendo conto dei termini di cui all'articolo 13 del regolamento concernente l'istituzione del conto fiscale, adottato con decreto del Ministro delle finanze 28 dicembre 1993, n. 567, nonche' le penalita' per l'inadempimento degli obblighi nascenti dalla convenzione stessa e la misura del compenso per il servizio svolto dalle banche. Quest'ultima e' determinata tenendo conto del costo di svolgimento del servizio, del numero dei moduli presentati dal contribuente e di quello delle operazioni in esso incluse, della tipologia degli adempimenti da svolgere e dell'ammontare complessivo dei versamenti gestito dal sistema. La convenzione ha durata triennale e puo' essere tacitamente rinnovata. (22) 
- 6. Con decreto del Ministro delle finanze, di concerto con i Ministri del tesoro e delle poste e delle telecomunicazioni, la delega di pagamento puo' essere conferita all'ente poste italiane, secondo modalita' e termini in esso fissati. All'Ente poste italiane si applicano le disposizioni del presente decreto.
-
-------------
-                            AGGIORNAMENTO (22)
-                            
- Il D.L. 6 luglio 2011, n. 98, convertito con modificazioni dalla L. 15 luglio 2011, n. 111, ha disposto (con l'art. 22, comma 2) che "le convenzioni regolanti le modalita' di svolgimento del servizio di riscossione dei versamenti unitari, ai sensi dell'articolo 19, comma 5, del decreto legislativo 9 luglio 1997, n. 241, potranno prevedere, oltre all'applicazione dell'interesse determinato nei termini di cui all'articolo 46, comma 5, della legge 31 dicembre 2009, n. 196, ulteriori penalita' in caso di mancato rispetto degli obblighi fissati dalle presenti disposizioni". 
- 
-                            -------------
-                            AGGIORNAMENTO (28)
-                            
- Il D.Lgs. 24 settembre 2015, n. 158 aveva precedentemente disposto (con l'art. 32, comma 2, lettera c)) l'abrogazione del comma 4 del presente articolo a decorrere dal 1 gennaio 2017.
-
-## Art. 20. — (Pagamenti rateali)
-
-Le somme dovute a titolo di saldo e di acconto delle imposte e dei contributi dovuti dai soggetti titolari di posizione assicurativa in una delle gestioni amministrate dall'INPS , ad eccezione di quelle dovute nel mese di dicembre a titolo di acconto del versamento dell'imposta sul valore aggiunto, possono essere versate ((...)) in rate mensili di uguale importo, con la maggiorazione degli interessi di cui al comma 2, decorrenti dal mese di scadenza, in ogni caso, il pagamento deve essere completato entro il ((16 dicembre)) dello stesso anno di presentazione della dichiarazione o della denuncia. La disposizione non si applica per le somme dovute ai sensi del titolo III del decreto del Presidente della Repubblica 29 settembre 1973, n. 600. ((59))
-
-La misura dell'interesse e' pari al tasso previsto dall'articolo 9 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602, maggiorato di un punto percentuale.
-
-La facolta' del comma 1 puo' essere esercitata anche dai soggetti non ammessi alla compensazione di cui all'articolo 17, comma 1.
-
-((4. I versamenti rateali sono effettuati entro il giorno 16 di ciascun mese.))
-
-((59))
-
-Le disposizioni del comma 2 si applicano per il calcolo degli interessi di cui all'articolo 3, commi 8 e 9, del decreto del Presidente della Repubblica 4 settembre 1992, n. 395, riguardante gli adempimenti del sostituto d'imposta per il controllo della dichiarazione e per la liquidazione delle imposte e del contributo al Servizio sanitario nazionale.
-
---------------
-                            AGGIORNAMENTO (6)
-                            
- Il D. Lgs. 19 novembre 1998, n. 422 ha disposto (con lart. 2, comma 2) che le disposizioni di cui al comma 4, del presente articolo si applicano a decorrere dal 1 gennaio 1999. 
-                            ---------------
-                            AGGIORNAMENTO (20)
-                            
- Il D.P.C.M. 29 luglio 2008, (in G.U. 7/8/2008, n. 184), ha disposto (con l'art. 1, comma 1) che "Gli adempimenti fiscali e il versamento delle somme di cui agli articoli 17 e 20, comma 4, del decreto legislativo 9 luglio 1997, n. 241, che hanno scadenza nel periodo compreso tra il giorno 1 ed il giorno 20 del mese di agosto 2008, possono essere effettuati entro il medesimo giorno 20, senza alcuna maggiorazione". 
-                            ---------------
-                            AGGIORNAMENTO (23)
-                            
- Il D.P.C.M. 27 luglio 2010 (in G.U. 03/08/2010, n. 179) ha disposto (con l'art.1, comma 1) che "Gli adempimenti fiscali e il versamento delle somme di cui agli articoli 17 e 20, comma 4, del decreto legislativo 9 luglio 1997, n. 241, che hanno scadenza nel periodo compreso tra il giorno 1 ed il giorno 20 del mese di agosto 2010, possono essere effettuati entro il medesimo giorno 20, senza alcuna maggiorazione". 
- Ha inoltre disposto (con l'art. 1, comma 2) che "Resta ferma la scadenza del versamento, maggiorato dell'importo nella misura dello 0,40 per cento a titolo di interesse corrispettivo, dovuto ai sensi dell'articolo 1, comma 1, lett. b), del decreto del Presidente del Consiglio dei Ministri 10 giugno 2010, concernente il differimento, per l'anno 2010, dei termini di effettuazione dei versamenti dovuti dai soggetti che esercitano attivita' economiche per le quali sono state elaborati gli studi di settore, nonche' il differimento del termine per la trasmissione in via telematica delle dichiarazioni modello 730/2010". 
-                            --------------
-                            AGGIORNAMENTO (24)
-                            
- IL D.Lgs. 9 luglio 1997, n. 241, come modificato dal D.L. 2 marzo 2012, n. 16, convertito con modificazioni dalla L. 26 aprile 2012, n. 44, ha disposto (con l'art. 37, comma 11-bis) che "Gli adempimenti fiscali e il versamento delle somme di cui agli articoli 17 e 20, comma 4, del decreto legislativo 9 luglio 1997, n. 241, che hanno scadenza dal 1º al 20 agosto di ogni anno, possono essere effettuati entro il giorno 20 dello stesso mese, senza alcuna maggiorazione". 
-                            --------------
-                            AGGIORNAMENTO (59)
-                            
- Il D.Lgs. 8 gennaio 2024, n. 1 ha disposto (con l'art. 8, comma 2) che le presenti modifiche si applicano a decorrere dal versamento delle somme dovute a titolo di saldo delle imposte relative al periodo d'imposta in corso al 31 dicembre 2023.
-
-## Art. 21. — Adempimenti delle banche
-
-Entro il quinto giorno lavorativo successivo a quello di ricevimento della delega, la banca versa le somme riscosse alla tesoreria dello Stato o alla Cassa regionale siciliana di Palermo, al netto del compenso ad essa spettante. Si considerano non lavorativi i giorni di sabato e quelli festivi. (6)
-
-Entro il termine di cui al comma 1 la banca predispone ed invia telematicamente alla struttura di gestione di cui all'articolo 22 i dati riepilogativi delle somme a debito e a credito complessivamente evidenziate nelle deleghe di pagamento, distinte per ciascun ente destinatario.
-
-((
-
-2-bis.
-                        
-                            
-                                Con convenzione, fermi restando i termini fissati dai commi 1 e 2, puo' essere stabilito che: 
- 
-                            
-                            
-                                a)
-                                
-                                    entro il secondo giorno lavorativo successivo a quello di ricevimento della delega, la banca comunica alla struttura di gestione l'importo presuntivo delle somme che versera' ai sensi del comma 1; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    entro il terzo giorno lavorativo successivo a quello di ricevimento della delega, la banca versa almeno l'80 per cento delle predette somme.
-
-))
-
-Con decreto del Ministro delle finanze, di concerto con i Ministri del tesoro e del lavoro e della previdenza sociale, sono stabilite le modalita' applicative nonche' i criteri per i controlli relativi all'esecuzione del servizio da parte delle banche e le modalita' di scambio dei dati fra gli interessati. 
- 
------------------
- 
-AGGIORNAMENTO (6) 
- Il D. Lgs. 19 novembre 1998, n. 422 ha disposto (con l'art. 2, comma 2) che le disposizioni di cui al comma 1, del presente articolo si applicano a decorrere dal 1 gennaio 1999.
-
-## Art. 22. — (Suddivisione delle somme tra gli enti destinatari)
-
-Entro il primo giorno lavorativo successivo a quello di versamento delle somme da parte delle banche e di ricevimento dei relativi dati riepilogativi, un'apposita struttura di gestione attribuisce agli enti destinatari le somme a ciascuno di essi spettanti, tenendo conto dell'eventuale compensazione eseguita dai contribuenti.
-
-Gli enti destinatari delle somme dispongono con cadenza trimestrale le regolazioni contabili sulle contabilita' di pertinenza a copertura delle somme compensate dai contribuenti.
-
-La struttura di gestione di cui al comma 1 e' individuata con decreto del Ministro delle finanze, di concerto con i Ministri del tesoro e del lavoro e della previdenza sociale. Con decreto del Ministero delle finanze, di concerto con i Ministri del tesoro e del lavoro e della previdenza sociale, sono stabilite le modalita' per l'attribuzione delle somme.
-
-La compensazione di cui all'articolo 17 puo' operare soltanto dopo l'emanazione dei decreti indicati nel comma 3.
-
-## Art. 23. — (Pagamento con mezzi diversi dal contante)
-
-I contribuenti possono mettere a disposizione delle banche convenzionate ai sensi del comma 2 le somme oggetto della delega anche mediante carte di debito, di credito e prepagate, assegni bancari e circolari ovvero mediante altri sistemi di pagamento. Se gli assegni risultano scoperti o comunque non pagabili, il conferimento della delega si considera non effettuato e il versamento omesso.
-
-Le modalita' di esecuzione dei pagamenti mediante i sistemi di cui al comma 1 sono stabilite con convenzione approvata con decreto del Ministro delle finanze, di concerto con il Ministro del tesoro.
+## Art. 17. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 17-bis. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 18. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 19. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 20. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 21. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 22. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 23. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
 
 ## - SEZIONE II DISPOSIZIONI RELATIVE AL PERIODO TRANSITORIO
 
-## Art. 24. — (Modalita' di versamento)
+## Art. 24. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
 
-Fino ((al 31 dicembre 1998)), i versamenti unitari eseguiti dai titolari di partita IVA sono effettuati ai concessionari della riscossione anche mediante delega ad una banca convenzionata.
 
-Le somme relative ai contributi previdenziali sono versate dalle banche direttamente alla tesoreria dello Stato, secondo le modalita' previste dal regolamento di cui al comma 10, le somme di cui all'imposta prevista dall'articolo 3, comma 143, lettera a), della legge 23 dicembre 1996, n. 662, sono versate dalle banche direttamente alla tesoreria dello Stato.
 
-I concessionari, per le somme di cui al comma 2, ricevute direttamente dai contribuenti, eseguono i medesimi versamenti sempre con le modalita' stabilite dal regolamento previsto al comma 10.
+## Art. 25. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
 
-Le distinte di versamento con le quali sono effettuati i pagamenti di cui al comma 1 sono approvate con decreto del Ministero delle finanze da pubblicare sulla Gazzetta Ufficiale.
 
-Per la riscossione dei versamenti diretti previsti dal presente articolo, riscossi direttamente o tramite delega, spetta ai concessionari la commissione prevista dall'articolo 61, comma 3, lettera a), del decreto del Presidente della Repubblica 28 gennaio 1988, n. 43, tenendo altresi' conto di ciascun modulo di versamento presentato dal contribuente, dell'ammontare complessivo dei versamenti gestiti dal sistema, della tipologia delle operazioni e del costo del servizio, sentita l'associazione di categoria interessata.
-
-A decorrere dalla data di entrata in vigore del presente articolo, e' abrogato l'articolo 5 del decreto del Presidente della Repubblica 28 settembre 1973, n. 602.
-
-Le disposizioni contenute nell'articolo 23 si applicano anche ai concessionari della riscossione. Con uno o piu' decreti del Ministro delle finanze sono stabilite le modalita' di esecuzione dei pagamenti mediante sistemi diversi dal contante.
-
-Per le banche si applicano le disposizioni di cui all'articolo 19, comma 4. La convenzione rimane in vigore per il periodo previsto dai commi 1 e 4 del presente articolo e, in ogni caso, per non piu' di tre anni e puo' essere rinnovata tacitamente.
-
-All'attivazione della riscossione mediante conferimento all'Ente poste italiane di delega di versamento al concessionario della riscossione, si provvedera' successivamente all'emanazione del decreto previsto dall'articolo 19, comma 5.
-
-Con regolamento, da emanare ai sensi dell'articolo 17, comma 2, della legge 23 agosto 1988, n. 400, entro 120 giorni dalla data di entrata in vigore del presente: decreto, sono disciplinati, sulla base delle previsioni contenute nella sezione I del presente Capo e dell'articolo 11 del decreto ministeriale 28 dicembre 1993, n. 567, le modalita' di versamento in Tesoreria delle somme riscosse dai soggetti indicati nel presente articolo durante il periodo transitorio di cui al comma 1 e l'invio telematico dei relativi dati alla struttura di gestione di cui all'articolo 22.
-
-## Art. 25. — (Decorrenza e garanzie)
-
-1.
-                        
-                            
-                                Il regime dei versamenti unitari entra in funzione per tutti i contribuenti a partire dal mese di maggio 1998. Sono ammessi alla compensazione: 
- 
-                            
-                            
-                                a)
-                                
-                                    dall'anno 1998 le persone fisiche titolari di partita IVA; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    dall'anno 1999 le societa' di persone ed equiparate ai fini fiscali ((, nonche' i soggetti non titolari di partita IVA)); 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    dall'anno 2000 i soggetti all'imposta sul reddito delle persone giuridiche.(2)
-
-Il limite massimo dei crediti d'imposta e dei contributi che possono essere compensati, e', fino all'anno 2000, fissato in lire 500 milioni per ciascun periodo d'imposta.
-
-Con decreto del Presidente del Consiglio dei Ministri, su proposta del Ministro delle finanze, di concerto con il Ministro del tesoro, possono essere modificati i termini di cui al comma 1, lettere a), b) e c), tenendo conto delle esigenze organizzative e di bilancio.
-
-I contribuenti titolari di partita IVA non ammessi alla compensazione o, seppure ammessi, per la parte che non trova capienza nella compensazione, pur nel rispetto del limite di cui al comma 2, possono ricorrere alla procedura di rimborso prevista dal titolo II del regolamento concernente l'istituzione del conto fiscale, adottato con decreto del Ministro delle finanze 28 dicembre 1993, n. 567. La garanzia e' prestata ai sensi dell'articolo 38-bis, comma 1, del Decreto del Presidente della Repubblica 26 ottobre 1972, n. 633. ((PERIODO SOPPRESSO DAL D. LGS. 19 NOVEMBRE 1998, N. 422)). PERIODO SOPPRESSO DAL D. LGS. 23 MARZO 1998, N. 56. (2)
-
---------------
-                            AGGIORNAMENTO (2)
-                            
- Il D. Lgs. 23 marzo 1998, n. 56 ha disposto (con l'art. 7, comma 1) che le modifiche al presente articolo hanno effetto a decorrere dal 1 gennaio 1998.
 
 ## - SEZIONE III SANZIONI
 
-## Art. 26. — (Sanzioni al concessionario)
+## Art. 26. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
 
-In caso di minore versamento alla tesoreria dello Stato o alla cassa regionale siciliana di Palermo delle somme riscosse dal concessionario direttamente ovvero pagate per delega alle banche si applicano le disposizioni contenute nell'articolo 104 del decreto del Presidente della Repubblica 28 gennaio 1988, n. 43.
 
-In caso di ritardato invio dei dati di cui all'articolo 21, comma 2, si applica la sanzione amministrativa pecuniaria di lire 10.000.000 per ogni giorno di ritardo; la stessa sanzione si applica in caso di irregolarita' che non consentano l'attribuzione delle somme agli enti destinatari.
-
-I casi di reiterate e rilevanti infrazioni all'obbligo di invio dei dati delle operazioni, eseguite nell'ambito delle attivita' di riscossione, costituiscono specifica causa di decadenza dalla concessione.
 
 ## - SEZIONE IV DISPOSIZIONI VARIE
 
-## Art. 27. — (Comitato di indirizzo)
+## Art. 27. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
 
-Presso il Ministero delle finanze e' istituito un comitato di indirizzo, controllo e valutazione dell'attuazione di quanto previsto dall'articolo 3, comma 134, della legge 23 dicembre 1996, n. 662.
 
-Il comitato e' nominato dal Ministro delle finanze di concerto con i Ministri del tesoro e del lavoro e della previdenza sociale; del comitato fa parte il Ministro delle finanze con funzioni di presidente.
 
-Il comitato, sulla base delle risultanze gestionali del sistema introdotto, propone modifiche al presente decreto legislativo.
+## Art. 28. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
 
-## Art. 28. — (Versamenti in favore di enti previdenziali)
 
-I versamenti unitari e la compensazione previsti dal presente capo si applicano a decorrere dal 1999 anche all'INAIL, all'Ente nazionale per la previdenza e l'assistenza per i lavoratori dello spettacolo (ENPALS) e all'Istituo nazionale per la previdenza per i dirigenti di aziende industriali (INPDAI) agli enti e casse previdenziali individuati con decreto del Ministro delle finanze, di concerto con i Ministri del tesoro e del lavoro e della previdenza sociale.
-
-Con decreto emanato dalle stesse autorita' ministeriali, la decorrenza di cui al comma 1 puo' essere modificata, tenendo conto di esigenze organizzative.
 
 ## Art. 29. — (Copertura finanziaria)
 
@@ -765,9 +353,9 @@ Il Ministro del tesoro e' autorizzato ad apportare, con propri decreti, le occor
 
 ## - CAPO IV DISPOSIZIONI IN MATERIA DI RIMBORSI
 
-## Art. 30. — (Rimborso del credito IRPEF in caso di separazione legale o divorzio)
+## Art. 30. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
 
-In caso di separazione legale o di divorzio il rimborso del credito dell'imposta sui reddito delle persone fisiche, risultante da una precedente dichiarazione congiunta, puo' essere attribuito, per la quota di sua competenza, a ciascun coniuge personalmente. A tal fine, il coniuge che intende avvalersi di tale disposizione deve dare comunicazione scritta all'ufficio dell'Amministrazione finanziaria al quale e' stata presentata la dichiarazione congiunta, della separazione legale o del divorzio sopravvenuti.
+
 
 ## Art. 31. — (Rimborso del credito IVA)
 
@@ -782,468 +370,39 @@ All'articolo 38-bis, primo comma, del decreto del Presidente della Repubblica 26
 
 ## - ((Capo V DISPOSIZIONI IN MATERIA DI ASSISTENZA FISCALE))
 
-## Art. 32. — (( (Soggetti abilitati alla costituzione dei centri di assistenza fiscale). ))
-
-((
-
-1.
-                        
-                            
-                                I centri di assistenza fiscale, di seguito denominati ''Centri'', possono essere costituiti dai seguenti soggetti: 
- 
-                            
-                            
-                                a)
-                                
-                                    associazioni sindacali di categoria fra imprenditori, presenti nel Consiglio nazionale dell'economia e del lavoro, istituite da almeno dieci anni; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    associazioni sindacali di categoria fra imprenditori, istituite da almeno dieci anni, diverse da quelle indicate nella lettera a) se, con decreto del Ministero delle finanze, ne e' riconosciuta la rilevanza nazionale con riferimento al numero degli associati, almeno pari al 5 per cento degli appartenenti alla stessa categoria, iscritti negli appositi registri tenuti dalla camera di commercio, nonche' all'esistenza di strutture organizzate in almeno 30 province; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    organizzazioni aderenti alle associazioni di cui alle lettere a) e b), previa delega della propria associazione nazionale; 
-
-                                
-                            
-                            
-                                d)
-                                
-                                    organizzazioni sindacali dei lavoratori dipendenti e pensionati od organizzazioni territoriali da esse delegate, aventi complessivamente almeno cinquantamila aderenti; 
-
-                                
-                            
-                            
-                                e)
-                                
-                                    sostituti di cui all'articolo 23 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, e successive modificazioni, aventi complessivamente almeno cinquantamila dipendenti; 
-
-                                
-                            
-                            
-                                f)
-                                
-                                    associazioni di lavoratori promotrici di istituti di patronato riconosciuti ai sensi del decreto legislativo del Capo provvisorio dello Stato 29 luglio 1947, n. 804, aventi complessivamente almeno cinquantamila aderenti.
-
-))
-
-## Art. 33. — (( (Requisiti soggettivi). ))
-
-((
-
-I centri sono costituiti nella forma di societa' di capitali.
-L'oggetto sociale dei centri prevede lo svolgimento delle attivita' di assistenza fiscale di cui all'articolo 34.
-
-I centri designano uno o piu' responsabili dell'assistenza fiscale da individuare tra gli iscritti nell'albo dei dottori commercialisti o in quello dei ragionieri liberi professionisti, anche assunti con rapporto di lavoro subordinato.
-
-I centri svolgono attivita' di assistenza fiscale previa autorizzazione del Ministero delle finanze.
-
-))
-
-## Art. 34. — (Attivita').
-
-I centri costituiti dai soggetti di cui alle lettere a), b) e c) del comma l dell'articolo 32 prestano l'assistenza fiscale alle imprese. Sono escluse dall'assistenza fiscale le imprese soggette all'imposta sul reddito delle persone giuridiche tenute alla nomina del collegio sindacale, nonche' quelle alle quali non sono applicabili le disposizioni concernenti gli studi di settore diverse dalle societa' cooperative e loro consorzi che, unitamente ai propri soci, fanno riferimento alle associazioni nazionali riconosciute in base al decreto legislativo del Capo provvisorio dello Stato 14 dicembre 1947, n. 1577.
-
-I centri costituiti dai soggetti di cui alle lettere d), e) e f) del comma l dell'articolo 32 prestano l'assistenza fiscale nei confronti dei contribuenti non titolari di redditi di lavoro autonomo e d'impresa di cui agli articoli 49, comma 1, e 51 del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917.
-
-3.
-                        
-                            
-                                I centri prestano assistenza fiscale ai contribuenti che la richiedono e, in particolare: 
- 
-                            
-                            
-                                a)
-                                
-                                    elaborano e predispongono le dichiarazioni tributarie, nonche' curano gli ulteriori adempimenti tributari; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    redigono le scritture contabili; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    verificano la conformita' dei dati esposti nelle dichiarazioni alla relativa documentazione; 
-
-                                
-                            
-                            
-                                d)
-                                
-                                    consegnano al contribuente copia della dichiarazione elaborata e del prospetto di liquidazione delle imposte; 
-
-                                
-                            
-                            
-                                e)
-                                
-                                    comunicano ai sostituti d'imposta il risultato finale delle dichiarazioni stesse, ai fini del conguaglio a credito o a debito in sede di ritenuta d'acconto; 
-
-                                
-                            
-                            
-                                f)
-                                
-                                    inviano all'amministrazione finanziaria le dichiarazioni dei redditi e le scelte ai fini della destinazione dell'otto e del quattro per mille dell'imposta sul reddito delle persone fisiche.
-
-In relazione alla dichiarazione annuale dei redditi dei titolari dei redditi di lavoro dipendente e assimilati indicati agli articoli 46 e 47, comma 1, lettere a), d), g), con esclusione delle indennita' percepite dai membri del Parlamento europeo, e l) del testo unico delle imposte sui redditi approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, nonche' dei redditi indicati all'articolo 49, comma 2, lettera a), del medesimo testo unico, i centri costituiti dai soggetti di cui alle lettere d), e) e f) del comma 1 dell'articolo 32, svolgono le attivita' di cui alle lettere da c) a f) del comma 3 ((assicurando adeguati livelli di servizio.
-Con provvedimento del direttore dell'Agenzia delle entrate sono definiti i livelli di servizio anche in relazione agli esiti dell'assistenza fiscale e le relative modalita' di misurazione.))
-
-## Art. 35. — (( (Responsabili dei centri). ))
-
-((
-
-1.
-                        
-                            
-                                Il responsabile dell'assistenza fiscale dei centri costituiti dai soggetti di cui all'articolo 32, comma 1, lettere a), b) e c), su richiesta del contribuente: 
- 
-                            
-                            
-                                a)
-                                
-                                    rilascia un visto di conformita' dei dati delle dichiarazioni predisposte dal centro, alla relativa documentazione e alle risultanze delle scritture contabili, nonche' di queste ultime alla relativa documentazione contabile; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    assevera che gli elementi contabili ed extracontabili comunicati all'amministrazione finanziaria e rilevanti ai fini dell'applicazione degli studi di settore corrispondono a quelli risultanti dalle scritture contabili e da altra documentazione idonea.
-
-2.
-                        
-                            
-                                Il responsabile dell'assistenza fiscale dei centri costituiti dai soggetti di cui all'articolo 32, comma 1, lettere d), e) e f): 
- 
-                            
-                            
-                                a)
-                                
-                                    rilascia, su richiesta del contribuente, un visto di conformita' dei dati delle dichiarazioni unificate alla relativa documentazione; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    rilascia, a seguito della attivita' di cui alla lettera c) del comma 3 dell'articolo 34, un visto di conformita' dei dati esposti nelle dichiarazioni alla relativa documentazione.
-
-I soggetti indicati alle lettere a) e b), del comma 3 dell'articolo 3 del decreto del Presidente della Repubblica 22 luglio 1998, n. 322, abilitati alla trasmissione telematica delle dichiarazioni, rilasciano, su richiesta dei contribuenti, il visto di conformita' e l'asseverazione di cui ai commi 1 e 2, lettera a), del presente articolo relativamente alle dichiarazioni da loro predisposte.
-
-))
-
-## Art. 36. — (( (Certificazione tributaria). ))
-
-((
-
-I revisori contabili iscritti negli albi dei dottori commercialisti, dei ragionieri e periti commerciali e dei consulenti del lavoro che hanno esercitato la professione per almeno cinque anni possono effettuare, ai soli fini fiscali, la certificazione di cui al comma 2 nei riguardi dei contribuenti titolari di redditi d'impresa in regime di contabilita' ordinaria, anche per opzione, sempreche' hanno tenuto le scritture contabili dei contribuenti stessi nel corso del periodo d'imposta cui si riferisce la certificazione.
-
-La certificazione tributaria puo' essere rilasciata a condizione che nei confronti del medesimo contribuente siano stati altresi' rilasciati il visto di conformita' di cui all'articolo 35, comma 1, lettera a), e, qualora siano applicabili le disposizioni concernenti gli studi di settore, l'asseverazione di cui alla lettera b) dello stesso comma 1 dell'articolo 35 e il soggetto incaricato abbia accertato l'esatta applicazione delle norme tributarie sostanziali ed eseguito gli adempimenti, i controlli e le attivita' indicati annualmente con decreto del Ministro delle finanze.
-
-3.
-                        
-                            
-                                Per le dichiarazioni relative a periodi di imposta per i quali e' stata rilasciata una certificazione tributaria regolare: 
- 
-                            
-                            
-                                a)
-                                
-                                    non sono applicabili le disposizioni di cui agli articoli 39, secondo comma, del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, e 55 del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, in materia di accertamenti induttivi; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    gli accertamenti basati sugli studi di settore di cui all'articolo 10 della legge 8 maggio 1998, n. 146, sono notificati, a pena di decadenza, entro il 31 dicembre del terzo anno successivo a quello in cui le dichiarazioni sono state presentate; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    in caso di ricorso contro l'atto di accertamento, le imposte o le maggiori imposte, unitamente ai relativi interessi e alle sanzioni, sono iscritte a ruolo secondo i criteri di cui all'articolo 68, del decreto legislativo 31 dicembre 1992, n. 546, ed all'articolo 19 del decreto legislativo 18 dicembre 1997, n. 472, concernenti, rispettivamente il pagamento dei tributi e delle sanzioni amministrative tributarie in pendenza di giudizio, dopo la sentenza della commissione tributaria provinciale. Restano, comunque, fermi i criteri indicati nell'articolo 15 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602, se la rettifica riguarda esclusivamente redditi non oggetto della certificazione tributaria.
-
-))
-
-## Art. 37. — (Assistenza fiscale prestata dai sostituti d'imposta).
-
-I sostituti d'imposta che erogano i redditi di cui agli articoli 46 e 47, comma 1, lettere a), d), g), con esclusione delle indennita' percepite dai membri del parlamento europeo, e l), del testo unico delle imposte sui redditi, approvato con il decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, possono prestare assistenza fiscale nei confronti dei propri sostituiti.
-
-2.
-                        
-                            
-                                I sostituti di cui al comma 1 che prestano assistenza fiscale: 
- 
-                            
-                            
-                                a)
-                                
-                                    ricevono le dichiarazioni e le schede per la scelta della destinazione del quattro e dell'otto per mille dell'imposta sul reddito delle persone fisiche; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    elaborano le dichiarazioni; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    consegnano al contribuente copia della dichiarazione elaborata e del prospetto di liquidazione delle imposte; 
-
-                                
-                            
-                            
-                                d)
-                                
-                                    effettuano le operazioni di conguaglio da eseguire con le modalita' di cui al comma 7; 
-
-                                
-                            
-                            
-                                e)
-                                
-                                    inviano le dichiarazioni dei redditi e le suddette scelte.
-
-2-bis.
-                        
-                            
-                                I sostituti d'imposta che comunicano ai propri sostituiti, entro il 15 gennaio di ogni anno, di voler prestare assistenza fiscale provvedono a: 
- 
-                            
-                            
-                                a)
-                                
-                                    controllare, sulla base dei dati ed elementi direttamente desumibili dalla dichiarazione presentata dal sostituito, la regolarita' formale della stessa anche in relazione alle disposizioni che stabiliscono limiti alla deducibilita' degli oneri, alle detrazioni ed ai crediti di imposta; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    consegnare al sostituito, prima della trasmissione della dichiarazione, copia della dichiarazione elaborata ed il relativo prospetto di liquidazione; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    trasmettere in via telematica all'Agenzia delle entrate le dichiarazioni elaborate e i relativi prospetti di liquidazione((e consegnare le buste contenenti le schede relative alle scelte per la destinazione dell'otto, del cinque e del due per mille dell'imposta sul reddito delle persone fisiche, secondo le modalita' stabilite con uno o piu' provvedimenti del direttore dell'Agenzia delle entrate)), entro: 
- 1) il 15 giugno di ciascun anno, per le dichiarazioni presentate dal contribuente entro il 31 maggio; 
- 2) il 29 giugno di ciascun anno, per le dichiarazioni presentate dal contribuente dal 1° al 20 giugno; 
- 3) il 23 luglio di ciascun anno, per le dichiarazioni presentate dal contribuente dal 21 giugno al 15 luglio; 
- 4) il 15 settembre di ciascun anno, per le dichiarazioni presentate dal contribuente dal 16 luglio al 31 agosto; 
- 5) il 30 settembre di ciascun anno, per le dichiarazioni presentate dal contribuente dal 1° al 30 settembre; (51) 
-
-                                
-                            
-                            
-                                c-bis)
-                                
-                                    
-                                        ((LETTERA ABROGATA DAL D.L. 18 OTTOBRE 2023, N. 145, CONVERTITO CON MODIFICAZIONI DALLA L. 15 DICEMBRE 2023, N. 191)); 
-
-                                
-                            
-                            
-                                d)
-                                
-                                    comunicare all'Agenzia delle entrate in via telematica, entro i termini previsti alla lettera c), il risultato finale delle dichiarazioni. Si applicano, ove compatibili, le disposizioni di cui all'articolo 16, comma 4-bis, del decreto del Ministro delle finanze 31 maggio 1999, n. 164; 
-
-                                
-                            
-                            
-                                e)
-                                
-                                    conservare copia delle dichiarazioni e dei relativi prospetti di liquidazione fino al 31 dicembre del secondo anno successivo a quello di presentazione ((...)).(51)
-
-I sostituti che non prestano assistenza fiscale consentono in ogni caso ai centri l'attivita' di raccolta degli atti e documenti necessari per l'attivita' di cui alle lettere da c) a f) del comma 3 dell'articolo 34.
-
-I sostituti d'imposta tengono conto del risultato contabile delle dichiarazioni dei redditi elaborate dai centri. Il debito, per saldo e acconto, o il credito risultante dai prospetti di liquidazione delle imposte e' rispettivamente aggiunto o detratto a carico delle ritenute d'acconto relative al periodo d'imposta in corso al momento della presentazione della dichiarazione.
-
----------------
-                            AGGIORNAMENTO (51)
-                            
- Il D.L. 21 giugno 2022, n. 73, convertito con modificazioni dalla L. 4 agosto 2022, n. 122, ha disposto (con l'art. 2, comma 2) che le presenti modifiche si applicano a partire dalle dichiarazioni relative al periodo d'imposta in corso alla data di entrata in vigore del suddetto decreto.
-
-## Art. 38. — Compensi
-
-Per le attivita' di cui al comma 4 dell'articolo 34, ai centri e, a decorrere dall'anno 2006, agli iscritti nell'Albo dei dottori commercialisti e degli esperti contabili di cui all'articolo 1, comma 4, e all'articolo 78 del decreto legislativo 28 giugno 2005, n. 139, e nell'albo dei consulenti del lavoro di cui alla legge 11 gennaio 1979, n. 12, spetta un compenso, a carico del bilancio dello Stato, di euro 14 per ciascuna dichiarazione elaborata e trasmessa e di euro 26 per l'elaborazione e la trasmissione delle dichiarazioni in forma congiunta. Le modalita' di corresponsione dei compensi sono stabilite con decreto del Ministero delle finanze, di concerto con il Ministero del tesoro, del bilancio e della programmazione economica. (15) (17) (18) (19) (20) (21) (24) (25) (28) (31) (33) (34)
-
-((PERIODO SOPPRESSO DAL D.LGS. 21 NOVEMBRE 2014, N. 175)).
-Nessun compenso spetta ai sostituti per le attivita' di cui al comma 4 del predetto articolo 37. I predetti compensi non costituiscono corrispettivi agli effetti dell'imposta sul valore aggiunto. (15) (17) (18) (19) (20) (21) (24) (25) (28) (31) (33)
-
-La misura dei compensi previsti nel presente articolo e' adeguata ogni anno, con decreto del Ministero delle finanze, di concerto con il Ministero del tesoro, del bilancio e della programmazione economica, con l'applicazione di una percentuale pari alla variazione dell'indice dei prezzi al consumo per le famiglie di operai e di impiegati accertata dall'Istat, rilevata nell'anno precedente.
-
---------------
-                            AGGIORNAMENTO (15)
-                            
- Il Decreto 1 agosto 2001 (in G.U. 3/11/2001, n. 256) ha disposto (con l'art. 1, comma 1) che "Il compenso di L. 25.000 spettante, ai sensi dell'art. 38, comma 1, del decreto legislativo 9 luglio 1997, n. 241, ai centri di assistenza fiscale, per ciascuna dichiarazione modello 730/2000 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a L. 25.650". 
- Ha inoltre disposto (con l'art. 1, comma 2) che "Il compenso di L. 20.000 spettante, ai sensi dell'art. 38, comma 2, del decreto legislativo 9 luglio 1997, n. 241, ai sostituti d'imposta per ciascuna dichiarazione modello 730/2000 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a L. 20.520". 
-                            --------------
-                            AGGIORNAMENTO (17)
-                            
- IL Decreto 26 novembre 2002 (in G.U. 21/01/2003, n. 16) ha disposto (con l'art. 1, comma 1) che "Il compenso di Euro 13,25 spettante, ai sensi dell'art. 38, comma 1, del decreto legislativo 9 luglio 1997, n. 241, ai centri di assistenza fiscale, per ciascuna dichiarazione modello 730/2001 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a Euro 13,61". 
- Ha inoltre disposto (con l'art. 1, comma 2) che "Il compenso di Euro 10,60 spettante, ai sensi dell'art. 38, comma 2, del decreto legislativo 9 luglio 1997, n. 241, ai sostituti d'imposta per ciascuna dichiarazione modello 730/2001 elaborata e trasmessa e' elevato, ai sensi del comma 3 del citato art. 38 a Euro 10,89". 
-                            --------------
-                            AGGIORNAMENTO (18)
-                            
- Il Decreto 24 giugno 2003 (in G.U. 26/08/2003, n. 197) ha disposto (con l'art. 1, comma 1) che "Il compenso di Euro 13,61 spettante, ai sensi dell'art. 38, comma 1, del decreto legislativo 9 luglio 1997, n. 241, ai Centri di assistenza fiscale, per ciascuna dichiarazione modello 730/2002 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a Euro 13,98". 
- Ha inoltre disposto (con l'art.1, comma 2) che "Il compenso di Euro 10,89 spettante, ai sensi dell'art. 38, comma 2, del decreto legislativo 9 luglio 1997, n. 241, ai sostituti d'imposta per ciascuna dichiarazione modello 730/2002 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a Euro 11,18". 
-                            --------------
-                            AGGIORNAMENTO (19)
-                            
- Il Decreto 6 maggio 2004 (in G.U. 23 luglio 2004, n. 171) ha disposto (con l'art. 1, comma 1) che "Il compenso di Euro 13,98 spettante, ai sensi dell'art. 38, comma 1, del decreto legislativo 9 luglio 1997, n. 241, ai centri di assistenza fiscale, per ciascuna dichiarazione modello 730/2003 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a Euro 14,33". 
- Ha inoltre disposto (con l'art. 1, comma 2) che "Il compenso di Euro 11,18 spettante, ai sensi dell'art. 38, comma 2, del decreto legislativo 9 luglio 1997, n. 241, ai sostituti d'imposta per ciascuna dichiarazione modello 730/2003 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a Euro 11,46". 
-                            ---------------
-                            AGGIORNAMENTO (20)
-                            
- Il Decreto 24 marzo 2005 (in G.U. 17/05/2005, n. 113) ha disposto (con l'art. 1, comma 1) che "Il compenso di Euro 14,33 spettante, ai sensi dell'art. 38, comma 1, del decreto legislativo 9 luglio 1997, n. 241, ai Centri di assistenza fiscale, per ciascuna dichiarazione modello 730/2004 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a Euro 14,62". 
- Ha inoltre disposto (con l'art. 1, comma 2) che "Il compenso di Euro 11,46 spettante, ai sensi dell'art. 38, comma 2, del decreto legislativo 9 luglio 1997, n. 241, ai sostituti d'imposta per ciascuna dichiarazione modello 730/2004 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a Euro 11,69". 
-                            ---------------
-                            AGGIORNAMENTO (21)
-                            
- Il Decreto 19 aprile 2006 (in G.U. 20/06/2006, n. 141) ha disposto (con l'art. 1, comma 1) che "Il compenso di Euro 14,62 spettante, ai sensi dell'art. 38, comma 1, del decreto legislativo 9 luglio 1997, n. 241, ai Centri di assistenza fiscale, per ciascuna dichiarazione modello 730/2005 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a Euro 14,87". 
- Ha inoltre disposto (con l'art. 1, comma 2) che "Il compenso di Euro 11,69 spettante, ai sensi dell'art. 38, comma 2, del decreto legislativo 9 luglio 1997, n. 241, ai sostituti d'imposta per ciascuna dichiarazione modello 730/2005 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a Euro 11,89". 
---------------- 
- AGGIORNAMENTO (24) 
- Il Decreto 21 maggio 2007 (in G.U. 09/07/2007, n. 157) ha disposto (con l'art. 1, comma 1) che "Il compenso di Euro 14,87 spettante, ai sensi dell'art. 38, comma 1, del decreto legislativo 9 luglio 1997, n. 241, ai C.A.F. e ai professionisti abilitati, per ciascuna dichiarazione modello 730/2006 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a Euro 15,17". 
- Ha inoltre disposto (con l'art. 1, comma 2) che "Il compenso di Euro 11,89 spettante, ai sensi dell'art. 38, comma 2, del decreto legislativo 9 luglio 1997, n. 241, ai sostituti d'imposta per ciascuna dichiarazione modello 730/2006 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a Euro 12,13". 
---------------- 
- AGGIORNAMENTO (28) 
- Il Decreto 13 maggio 2009 (in G.U. 18/09/2009, n. 217) ha disposto (con l'art. 1, comma 1) che "Il compenso di cui all'art. 38, comma 1, del decreto legislativo 9 luglio 1997, n. 241 adeguato per l'anno 2007 a 15,43 con decreto ministeriale del 15 aprile 2008, spettante ai C.A.F. e ai professionisti abilitati, per ciascuna dichiarazione modello 730/2008 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a 15,92." 
- Ha inoltre disposto (con l'art. 1, comma 2) che "Il compenso di cui all'art. 38, comma 2, del decreto legislativo 9 luglio 1997, n. 241 adeguato per l'anno 2007 a 12,34 con decreto ministeriale del 15 aprile 2008, spettante ai sostituti d'imposta per ciascuna dichiarazione modello 730/2008 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a 12,73." 
-                            ---------------
-                            AGGIORNAMENTO (31)
-                            
- IL Decreto 5 agosto 2010 (in G.U. 13/09/2010, n. 214) ha disposto (con l'art. 1, comma 1) che "Il compenso di cui all'art. 38, comma 1, del decreto legislativo 9 luglio 1997, n. 241 adeguato per l'anno 2008 a €15,92 con decreto ministeriale del 13 maggio 2009, spettante ai C.A.F. e ai professionisti abilitati, per ciascuna dichiarazione modello 730/2009 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a € 16,03". 
- Ha inoltre disposto (con l'art. 1, comma 2) che "Il compenso di cui all'art. 38, comma 2, del decreto legislativo 9 luglio 1997, n. 241 adeguato per l'anno 2008 a € 12,73 con decreto ministeriale del 13 maggio 2009, spettante ai sostituti d'imposta per ciascuna dichiarazione modello 730/2009 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato art. 38, a €12,82". 
-                            ---------------
-                            AGGIORNAMENTO (33)
-                            
- IL Decreto 14 giugno 2011 (in G.U. 12/09/2011, n. 212) ha disposto (con l'art. 1, comma 1) che "Il compenso di cui all'articolo 38, comma 1, del decreto legislativo 9 luglio 1997, n. 241 adeguato per l'anno 2009 a € 16,03 con decreto ministeriale del 5 agosto 2010, spettante ai C.A.F. e ai professionisti abilitati, per ciascuna dichiarazione modello 730/2010 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato articolo 38, a € 16,29". 
- Ha inoltre disposto (con l'art. 1, comma 2) che "11 compenso di cui all'articolo 38, comma 2, del decreto legislativo 9 luglio 1997, n. 241 adeguato per l'anno 2009 a € 12,82 con decreto ministeriale del 5 agosto 2010, spettante ai sostituti d'imposta per ciascuna dichiarazione modello 730/2010 elaborata e trasmessa, e' elevato, ai sensi del comma 3 del citato articolo 38, a € 13,03". 
---------------- 
- AGGIORNAMENTO (34) 
- La L. 12 novembre 2011, n. 183, ha disposto (con l'art. 4, comma 35) che "le disposizioni di cui ai commi da 30 a 34 si applicano con riferimento alle attivita' svolte a decorrere dall'anno 2012".
-
-## Art. 39. — (Sanzioni).
-
-1.
-                        
-                            
-                                Salvo che il fatto costituisca reato e ferma restando l'irrogazione delle sanzioni per le violazioni di norme tributarie: 
- 
-                            
-                            
-                                a)
-                                
-                                    ai soggetti indicati nell'articolo 35 che rilasciano il visto di conformita', ovvero l'asseverazione, infedele si applica la sanzione amministrativa da euro 258 ad euro 2.582. Se il visto infedele e' relativo alla dichiarazione dei redditi presentata con le modalita' di cui all'articolo 13 del regolamento di cui al decreto del Ministro delle finanze 31 maggio 1999, n. 164, non si applica la sanzione di cui al periodo precedente e i soggetti di cui all'articolo 35 sono tenuti al pagamento di una somma pari al 30 per cento della maggiore imposta riscontrata, sempre che il visto infedele non sia stato indotto dalla condotta dolosa o gravemente colposa del contribuente. Costituiscono titolo per la riscossione mediante ruolo di cui al decreto del Presidente della Repubblica 29 settembre 1973, n. 602, le comunicazioni con le quali sono richieste le somme di cui al periodo precedente ((e, a tal fine, si applica il termine previsto dall'articolo 25, comma 1, lettera b), del medesimo decreto)). ((In deroga a quanto previsto dal comma 2, l'iscrizione a ruolo della somma pari al 30 per cento della maggiore imposta riscontrata e' effettuata dalla direzione provinciale dell'Agenzia delle entrate territorialmente competente in base al domicilio fiscale del contribuente.)) Eventuali controversie sono devolute alla giurisdizione tributaria. Sempreche' l'infedelta' del visto non sia gia' stata contestata con la comunicazione di cui all'articolo 26, comma 3-ter, del regolamento di cui al decreto del Ministro delle finanze 31 maggio 1999, n. 164, il Centro di assistenza fiscale o il professionista puo' trasmettere una dichiarazione rettificativa del contribuente, ovvero, se il contribuente non intende presentare la nuova dichiarazione, puo' trasmettere una comunicazione dei dati relativi alla rettifica il cui contenuto e' definito con provvedimento del direttore dell'Agenzia delle entrate. In tal caso la somma dovuta e' ridotta ai sensi dell'articolo 13 del decreto legislativo 18 dicembre 1997, n. 472. La violazione e' punibile in caso di liquidazione delle imposte, dei contributi, dei premi e dei rimborsi dovuti in base alle dichiarazioni, di cui all'articolo 36-bis del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, e in caso di controllo ai sensi degli articoli 36-ter e seguenti del medesimo decreto, nonche' in caso di liquidazione dell'imposta dovuta in base alle dichiarazioni e in caso di controllo di cui agli articoli 54 e seguenti del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633. La violazione e' punibile a condizione che non trovi applicazione l'articolo 12-bis del decreto del Presidente della Repubblica 29 settembre 1973, n. 602. In caso di ripetute violazioni, ovvero di violazioni particolarmente gravi, e' disposta a carico dei predetti soggetti la sospensione dalla facolta' di rilasciare il visto di conformita' e l'asseverazione, per un periodo da uno a tre anni. In caso di ripetute violazioni commesse successivamente al periodo di sospensione, e' disposta l'inibizione dalla facolta' di rilasciare il visto di conformita' e l'asseverazione. Si considera violazione particolarmente grave il mancato pagamento della suddetta sanzione. Le sanzioni di cui al presente comma non sono oggetto della maggiorazione prevista dall'articolo 7, comma 3, del decreto legislativo 18 dicembre 1997, n. 472; ((63))
-                                    
-                                
-                            
-                            
-                                a-bis)
-                                
-                                    LETTERA ABROGATA DAL D.L. 28 GENNAIO 2019, N.4, CONVERTITO CON MODIFICAZIONI DALLA L. 28 MARZO 2019, N. 26; 
-
-                                
-                            
-                            
-                                a-ter)
-                                
-                                    LETTERA ABROGATA DAL D.L. 28 GENNAIO 2019, N.4, CONVERTITO CON MODIFICAZIONI DALLA L. 28 MARZO 2019, N. 26. 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    al professionista che rilascia una certificazione tributaria di cui all'articolo 36 infedele, si applica la sanzione amministrativa da euro 516 ad euro 5.165. In caso di accertamento di tre distinte violazioni commesse nel corso di un biennio, e' disposta la sospensione dalla facolta' di rilasciare la certificazione tributaria per un periodo da uno a tre anni. La medesima facolta' e' inibita in caso di accertamento di ulteriori violazioni ovvero di violazioni di particolare gravita'; si considera violazione particolarmente grave il mancato pagamento della suddetta sanzione. (16)
-
-Nei casi di violazioni commesse ai sensi dei commi 1 e 3 del presente articolo e dell'articolo 7-bis, si applicano, in quanto compatibili, le disposizioni del decreto legislativo 18 dicembre 1997, n. 472. Il centro di assistenza fiscale per il quale abbia operato il trasgressore e' obbligato solidalmente con il trasgressore stesso al pagamento di un importo pari alla sanzione irrogata e alle altre somme indicate al comma 1.
-
-Le violazioni dei commi 1 e 3 del presente articolo e dell'articolo 7-bis sono contestate e le relative sanzioni sono irrogate dalla direzione regionale dell'Agenzia delle entrate competente in ragione del domicilio fiscale del trasgressore anche sulla base delle segnalazioni inviate dagli uffici locali della medesima Agenzia. L'atto di contestazione e' unico per ciascun anno solare di riferimento e, fino al compimento dei termini di decadenza, puo' essere integrato o modificato dalla medesima direzione regionale. I provvedimenti ivi previsti sono trasmessi agli ordini di appartenenza dei soggetti che hanno commesso la violazione per l'eventuale adozione di ulteriori provvedimenti.
-
-In caso di inosservanza delle disposizioni di cui all'articolo 37, commi 2 e 4, ai sostituti di imposta si applica la sanzione amministrativa da euro 258 a euro 2.582. (16)
-
-L'autorizzazione all'esercizio dell'attivita' di assistenza fiscale di cui all'articolo 33, comma 3, e' sospesa, per un periodo da tre a dodici mesi, quando sono commesse gravi e ripetute violazioni di norme tributarie o contributive e delle disposizioni di cui agli articoli 34 e 35, nonche' quando gli elementi forniti all'amministrazione finanziaria risultano falsi o incompleti rispetto alla documentazione fornita dal contribuente. In caso di ripetute violazioni, ovvero di violazioni particolarmente gravi, e' disposta la revoca dell'esercizio dell'attivita' di assistenza; nei casi di particolare gravita' e' disposta la sospensione cautelare.
-
-La definizione agevolata delle sanzioni ai sensi dell'articolo 16, comma 3, del decreto legislativo 18 dicembre 1997, n. 472, non impedisce l'applicazione della sospensione, dell'inibizione e della revoca.
-
-Il mancato rispetto di adeguati livelli di servizio comporta l'applicazione della sanzione da 516 a 5.165 euro.
-
----------------
-                            AGGIORNAMENTO (16)
-                            
- La L. 27 dicembre 2006, n. 296 ha disposto (con l'art. 1, comma 34) che "Per le violazioni di cui all'articolo 7-bis e ai commi 1 e 3 dell'articolo 39 del decreto legislativo 9 luglio 1997, n. 241, e successive modificazioni, ferma restando l'applicazione dell' articolo 3, comma 3, del decreto legislativo 18 dicembre 1997, n. 472, nelle ipotesi in cui la violazione sia stata gia' contestata alla data di entrata in vigore della presente legge, non si da' luogo a restituzione di quanto eventualmente pagato." 
-                            ---------------
-                            AGGIORNAMENTO (28)
-                            
- Il D.Lgs. 24 settembre 2015, n. 158, ha disposto (con l'art. 32, comma 1) che la presente modifica si applica a decorrere dal 1 gennaio 2017. 
-                            ---------------
-                            AGGIORNAMENTO (29)
-                            
- Il D.Lgs. 24 settembre 2015, n. 158 come modificato dalla L. 28 dicembre 2015, n. 208 ha disposto (con l'art. 32, comma 1) che la presente modifica si applica a decorrere dal 1 gennaio 2016. 
-                            ---------------
-                            AGGIORNAMENTO (29)
-                            
- Il D.Lgs. 7 agosto 2026, n. 148, ha disposto (con l'art. 18, comm 3) che "Le disposizioni del presente articolo si applicano a partire dalle attivita' di controllo effettuate sulle dichiarazioni relative al periodo d'imposta 2023".
-
-## Art. 40. — (( (Disposizioni di attuazione). ))
-
-((
-
-1.
-                        
-                            
-                                Il Ministro delle finanze, con regolamenti adottati ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, stabilisce: 
- 
-                            
-                            
-                                a)
-                                
-                                    i criteri e le condizioni per il rilascio ai centri dell'autorizzazione all'esercizio delle attivita' di cui all'articolo 34, per la loro iscrizione in apposito albo e per il trasferimento delle quote o delle azioni, che deve in ogni caso essere posto in essere tra i soggetti autorizzati alla costituzione dei centri stessi, i poteri divigilanza, anche ispettiva, dell'amministrazione finanziaria; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    le modalita' per l'esecuzione dei controlli e l'erogazione dei rimborsi per i contribuenti nei cui confronti e' stato rilasciato il visto e l'asseverazione di cui ai commi 1 e 2 dell'articolo 35, ovvero e' stata effettuata la certificazione ai sensi dell'articolo 36, tenendo conto, in particolare, del tipo di assistenza fiscale prestata ai predetti contribuenti anche in ordine alla tenuta delle scritture contabili; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    la prestazione di congrue garanzie per i danni ai contribuenti in relazione al rilascio del visto di conformita', dell'asseverazione e della certificazione tributaria secondo le disposizioni del presente capo commisurate anche al numero dei contribuenti assistiti; 
-
-                                
-                            
-                            
-                                d)
-                                
-                                    ulteriori disposizioni attuative di quanto previsto nel presente capo.
-
-))
+## Art. 32. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 33. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 34. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 35. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 36. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 37. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 38. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 39. — ((ARTICOLO ABROGATO DAL D.LGS. 5 NOVEMBRE 2024, N. 173, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 40. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
 

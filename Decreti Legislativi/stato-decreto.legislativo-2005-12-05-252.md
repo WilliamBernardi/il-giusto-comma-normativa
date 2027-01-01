@@ -8,9 +8,9 @@ codice_redazionale: 005G0278
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-06-28
-zip_date: 2026-11-12
-fetched_at: 2026-11-12
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -30,11 +30,7 @@ Sulla proposta del Ministro del lavoro e delle politiche sociali, di concerto co
 
 Il presente decreto legislativo disciplina le forme di previdenza per l'erogazione di trattamenti pensionistici complementari del sistema obbligatorio, ivi compresi quelli gestiti dagli enti di diritto privato di cui ai decreti legislativi 30 giugno 1994, n. 509, e 10 febbraio 1996, n. 103, al fine di assicurare piu' elevati livelli di copertura previdenziale.
 
-((
-
 Le forme pensionistiche complementari di cui al presente decreto limitano le proprie attivita' alla previdenza complementare e a quelle ad essa collegate.
-
-))
 
 L'adesione alle forme pensionistiche complementari disciplinate dal presente decreto e' libera e volontaria.
 
@@ -69,11 +65,11 @@ L'adesione alle forme pensionistiche complementari disciplinate dal presente dec
                             c-bis)
                             
                                 "SEVIF": il Sistema europeo di vigilanza finanziaria composto dalle seguenti parti: 
- 1) "AEAP" ((o "EIOPA")): Autorita' europea delle assicurazioni e delle pensioni aziendali e professionali, istituita con regolamento (UE) n. 1094/2010; 
- 2) "ABE" ((o "EBA")): Autorita' bancaria europea, istituita con regolamento (UE) n. 1093/2010; 
- 3) "AESFEM" ((o "ESMA")): Autorita' europea degli strumenti finanziari e dei mercati, istituita con regolamento (UE) n. 1095/2010; 
+ 1) "AEAP" o "EIOPA": Autorita' europea delle assicurazioni e delle pensioni aziendali e professionali, istituita con regolamento (UE) n. 1094/2010; 
+ 2) "ABE" o "EBA": Autorita' bancaria europea, istituita con regolamento (UE) n. 1093/2010; 
+ 3) "AESFEM" o "ESMA": Autorita' europea degli strumenti finanziari e dei mercati, istituita con regolamento (UE) n. 1095/2010; 
  4) "Comitato congiunto": il Comitato congiunto delle Autorita' europee di vigilanza, previsto dall'articolo 54 del regolamento (UE) n. 1093/2010, del regolamento (UE) n. 1094/2010, del regolamento (UE) n. 1095/2010; 
- 5) "CERS" ((o "ESRB")): Comitato europeo per il rischio sistemico, istituito dal regolamento (UE) n. 1092/2010; 
+ 5) "CERS" o "ESRB": Comitato europeo per il rischio sistemico, istituito dal regolamento (UE) n. 1092/2010; 
  6) "Autorita' di vigilanza degli Stati membri": le autorita' competenti o di vigilanza degli Stati membri specificate negli atti dell'Unione di cui all'articolo 1, paragrafo 2, del regolamento (UE) n. 1093/2010, del regolamento (UE) n. 1094/2010 e del regolamento (UE) n. 1095/2010; 
 
                             
@@ -165,7 +161,8 @@ L'adesione alle forme pensionistiche complementari disciplinate dal presente dec
                         
                             c-quinquiesdecies)
                             
-                                "supporto durevole": uno strumento che permetta ai potenziali aderenti, aderenti o beneficiari di conservare le informazioni a loro fornite in modo che possano essere accessibili per la futura consultazione e per un periodo di tempo adeguato ai fini cui sono destinate le informazioni, e che consenta la riproduzione senza modifiche delle informazioni conservate;
+                                "supporto durevole": uno strumento che permetta ai potenziali aderenti, aderenti o beneficiari di conservare le informazioni a loro fornite in modo che possano essere accessibili per la futura consultazione e per un periodo di tempo adeguato ai fini cui sono destinate le informazioni, e che consenta la riproduzione senza modifiche delle informazioni conservate; 
+
                             
                         
                         
@@ -178,7 +175,15 @@ L'adesione alle forme pensionistiche complementari disciplinate dal presente dec
                         
                             e)
                             
-                                "TUIR": il testo unico delle imposte sui redditi approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917.
+                                "TUIR": il testo unico delle imposte sui redditi approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917 ((;))
+                                
+                            
+                        
+                        
+                            e-bis)
+                            
+                                
+                                    ((«ESAP»: il punto di accesso unico europeo che fornisce un accesso elettronico centralizzato alle informazioni accessibili al pubblico pertinenti per i servizi finanziari, i mercati dei capitali e la sostenibilita', con le caratteristiche previste dal regolamento (UE) 2023/2859 del Parlamento europeo e del Consiglio, del 13 dicembre 2023.))
 
 Le forme pensionistiche complementari sono attuate mediante la costituzione, ai sensi dell'articolo 4, di appositi fondi o di patrimoni separati, la cui denominazione deve contenere l'indicazione di "fondo pensione", la quale non puo' essere utilizzata da altri soggetti.
 
@@ -1213,17 +1218,15 @@ La posizione individuale costituita presso la forma pensionistica di cui al pres
 
 ## Art. 10. — Misure compensative per le imprese
 
-((
 
-Dal reddito d'impresa e' deducibile un importo pari al 4 per cento dell'ammontare del TFR annualmente destinato a forme pensionistiche complementari e al Fondo per l'erogazione ai lavoratori dipendenti del settore privato dei trattamenti di fine rapporto di cui all'articolo 2120 del codice civile; per le imprese con meno di 50 addetti tale importo e' elevato al 6 per cento.
 
 Il datore di lavoro e' esonerato dal versamento del contributo al Fondo di garanzia previsto dall'articolo 2 della legge 29 maggio 1982, n. 297, e successive modificazioni, nella stessa percentuale di TFR maturando conferito alle forme pensionistiche complementari e al Fondo per l'erogazione ai lavoratori dipendenti del settore privato dei trattamenti di fine rapporto di cui all'articolo 2120 del codice civile.
 
-3. Un'ulteriore compensazione dei costi per le imprese, conseguenti al conferimento del TFR alle forme pensionistiche complementari e al Fondo per l'erogazione ai lavoratori dipendenti del settore privato dei trattamenti di fine rapporto di cui all'articolo 2120 del codice civile, e' assicurata anche mediante una riduzione del costo del lavoro, attraverso una riduzione degli oneri impropri, correlata al flusso di TFR maturando conferito, nei limiti e secondo quanto stabilito dall'articolo 8 del decreto-legge 30 settembre 2005, n. 203, convertito, con modificazioni, dalla legge 2 dicembre 2005, n. 248, e successive modificazioni))
+Un'ulteriore compensazione dei costi per le imprese, conseguenti al conferimento del TFR alle forme pensionistiche complementari e al Fondo per l'erogazione ai lavoratori dipendenti del settore privato dei trattamenti di fine rapporto di cui all'articolo 2120 del codice civile, e' assicurata anche mediante una riduzione del costo del lavoro, attraverso una riduzione degli oneri impropri, correlata al flusso di TFR maturando conferito, nei limiti e secondo quanto stabilito dall'articolo 8 del decreto-legge 30 settembre 2005, n. 203, convertito, con modificazioni, dalla legge 2 dicembre 2005, n. 248, e successive modificazioni.
 
-((COMMA ABROGATO DALLA L. 27 DICEMBRE 2006, N. 296)).
+COMMA ABROGATO DALLA L. 27 DICEMBRE 2006, N. 296.
 
-Le misure di cui ((al comma 1)) si applicano previa verifica della loro compatibilita' con la normativa comunitaria in materia.
+Le misure di cui al comma 1 si applicano previa verifica della loro compatibilita' con la normativa comunitaria in materia.
 
 ## Art. 11. — Prestazioni
 
@@ -1231,9 +1234,9 @@ Le forme pensionistiche complementari definiscono i requisiti e le modalita' di 
 
 Il diritto alla prestazione pensionistica si acquisisce al momento della maturazione dei requisiti di accesso alle prestazioni stabiliti nel regime obbligatorio di appartenenza, con almeno cinque anni di partecipazione alle forme pensionistiche complementari. Il predetto termine e' ridotto a tre anni per il lavoratore il cui rapporto di lavoro in corso cessa per motivi indipendenti dal fatto che lo stesso acquisisca il diritto a una pensione complementare e che si sposta tra Stati membri dell'Unione europea.
 
-Le prestazioni pensionistiche in regime di contribuzione definita e di prestazione definita possono essere erogate in capitale, secondo il valore attuale, fino ad un massimo del ((50 per cento)) del montante finale accumulato, e in rendita vitalizia. Nel computo dell'importo complessivo erogabile in capitale sono detratte le somme erogate a titolo di anticipazione per le quali non si sia provveduto al reintegro. Nel caso in cui la rendita vitalizia derivante dalla conversione di almeno il 70 per cento del montante finale sia inferiore al 50 per cento dell'assegno sociale di cui all'articolo 3, commi 6 e 7, della legge 8 agosto 1995, n. 335, la prestazione puo' essere interamente erogata in capitale. (26) ((29))
+Le prestazioni pensionistiche in regime di contribuzione definita e di prestazione definita possono essere erogate in capitale, secondo il valore attuale, fino ad un massimo del 50 per cento del montante finale accumulato, e in rendita vitalizia. Nel computo dell'importo complessivo erogabile in capitale sono detratte le somme erogate a titolo di anticipazione per le quali non si sia provveduto al reintegro. Nel caso in cui la rendita vitalizia derivante dalla conversione di almeno il 70 per cento del montante finale sia inferiore al 50 per cento dell'assegno sociale di cui all'articolo 3, commi 6 e 7, della legge 8 agosto 1995, n. 335, la prestazione puo' essere interamente erogata in capitale. (26) (29)
 
-Fermo restando il limite di cui al comma 3 per l'erogazione in forma di capitale, nelle forme a contribuzione definita le prestazioni pensionistiche possono essere anche erogate, in luogo della rendita vitalizia, nella forma della rendita a durata definita, per un numero di anni pari alla vita attesa residua, con rata annuale determinata rapportando il montante accumulato alla data di erogazione di ciascuna rata annuale al predetto numero di anni residui, ovvero nella forma di prelievi liberamente determinabili nei limiti di cui al comma 3-quater, o ancora mediante un'erogazione frazionata del montante accumulato per un periodo non inferiore a cinque anni. (26) ((29))
+Fermo restando il limite di cui al comma 3 per l'erogazione in forma di capitale, nelle forme a contribuzione definita le prestazioni pensionistiche possono essere anche erogate, in luogo della rendita vitalizia, nella forma della rendita a durata definita, per un numero di anni pari alla vita attesa residua, con rata annuale determinata rapportando il montante accumulato alla data di erogazione di ciascuna rata annuale al predetto numero di anni residui, ovvero nella forma di prelievi liberamente determinabili nei limiti di cui al comma 3-quater, o ancora mediante un'erogazione frazionata del montante accumulato per un periodo non inferiore a cinque anni. (26) (29)
 
 Ai fini del calcolo della durata della rendita di cui al comma 3-bis, la vita attesa residua corrisponde al numero di anni interi della speranza di vita in corrispondenza dell'eta' dell'aderente al momento dell'esercizio dell'opzione, come determinata dall'ISTAT con riferimento alla tavola di mortalita' della popolazione generale utilizzata per il calcolo dei vigenti coefficienti di trasformazione del montante in rendita di cui alla tabella A allegata alla legge 8 agosto 1995, n. 335. (26)
 
@@ -1245,55 +1248,23 @@ Ai lavoratori che cessino l'attivita' lavorativa e maturino l'eta' anagrafica pe
 
 La rendita anticipata di cui al comma 4 e' riconosciuta altresi' ai lavoratori che risultino inoccupati per un periodo di tempo superiore a ventiquattro mesi e che maturino l'eta' anagrafica per la pensione di vecchiaia nel regime obbligatorio di appartenenza entro i dieci anni successivi.
 
-La parte imponibile della rendita anticipata di cui al comma 4, determinata secondo le disposizioni vigenti nei periodi di maturazione della prestazione pensionistica complementare, e' assoggettata alla ritenuta a titolo d'imposta con l'aliquota del 15 per cento ridotta di una quota pari a 0,30 punti percentuali per ogni anno eccedente il quindicesimo anno di partecipazione a forme pensionistiche complementari con un limite massimo di riduzione di 6 punti percentuali. A tal fine, se la data di iscrizione alla forma di previdenza complementare e' anteriore al 1º gennaio 2007, gli anni di iscrizione prima del 2007 sono computati fino a un massimo di quindici. Il percettore della rendita anticipata ha facolta' di non avvalersi della tassazione sostitutiva di cui al presente comma facendolo constare espressamente nella dichiarazione dei redditi; in tal caso la rendita anticipata e' assoggettata a tassazione ordinaria.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-Le somme erogate a titolo di RITA sono imputate, ai fini della determinazione del relativo imponibile, prioritariamente agli importi della prestazione medesima maturati fino al 31 dicembre 2000 e, per la parte eccedente, prima a quelli maturati dal 1º gennaio 2001 al 31 dicembre 2006 e successivamente a quelli maturati dal 1º gennaio 2007.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-Le disposizioni di cui ai commi da 4 a 4-quater si applicano anche ai dipendenti pubblici che aderiscono alle forme pensionistiche complementari loro destinate.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 A migliore tutela dell'aderente, gli schemi per l'erogazione delle rendite vitalizie possono prevedere, in caso di morte del beneficiario della prestazione pensionistica, la restituzione ai soggetti dallo stesso indicati del montante residuo o, in alternativa, l'erogazione ai medesimi di una rendita vitalizia calcolata in base al montante residuale. In tale caso e' autorizzata la stipula di contratti assicurativi collaterali contro i rischi di morte o di sopravvivenza oltre la vita media. (26)
 
-Le prestazioni pensionistiche complementari erogate in forma di capitale sono imponibili per il loro ammontare complessivo al netto della parte corrispondente ai redditi gia' assoggettati ad imposta.
-Le prestazioni pensionistiche complementari erogate in forma di rendita vitalizia sono imponibili per il loro ammontare complessivo al netto della parte corrispondente ai redditi gia' assoggettati ad imposta e a quelli di cui alla lettera g-quinquies) del comma 1 dell'articolo 44 del TUIR, e successive modificazioni, se determinabili. Sulla parte imponibile delle prestazioni pensionistiche comunque erogate e' operata una ritenuta a titolo d'imposta con l'aliquota del 15 per cento ridotta di una quota pari a 0,30 punti percentuali per ogni anno eccedente il quindicesimo anno di partecipazione a forme pensionistiche complementari con un limite massimo di riduzione di 6 punti percentuali. Nel caso di prestazioni erogate in forma di capitale la ritenuta di cui al periodo precedente e' applicata dalla forma pensionistica a cui risulta iscritto il lavoratore; nel caso di prestazioni erogate in forma di rendita vitalizia tale ritenuta e' applicata dai soggetti eroganti. La forma pensionistica complementare comunica ai soggetti che erogano le rendite vitalizie i dati in suo possesso necessari per il calcolo della parte delle prestazioni corrispondente ai redditi gia' assoggettati ad imposta se determinabili. (26)
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-Alle prestazioni in forma di rendita a durata definita o di prelievi di cui al comma 3-bis nonche' a quelle del comma 3-quinquies, secondo periodo, si applica il regime fiscale previsto dal comma 6 con riferimento alle prestazioni erogate in forma di capitale, anche per quanto attiene al soggetto tenuto ad applicare la ritenuta a titolo d'imposta. (26)
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-Le prestazioni erogate in forma frazionata ai sensi del comma 3-bis sono imponibili per il loro ammontare complessivo al netto della parte corrispondente ai redditi gia' assoggettati ad imposta. Sulla parte imponibile delle prestazioni pensionistiche di cui al primo periodo e' operata una ritenuta a titolo d'imposta con l'aliquota del 20 per cento ridotta di una quota pari a 0,25 punti percentuali per ogni anno eccedente il quindicesimo anno di partecipazione a forme pensionistiche complementari con un limite massimo di riduzione di 5 punti percentuali. La ritenuta di cui al secondo periodo e' applicata dalla forma pensionistica a cui risulta iscritto il lavoratore. (26)
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-7.
-                    
-                        
-                            Gli aderenti alle forme pensionistiche complementari possono richiedere un'anticipazione della posizione individuale maturata: 
- 
-                        
-                        
-                            a)
-                            
-                                in qualsiasi momento, per un importo non superiore al 75 per cento, per spese sanitarie a seguito di gravissime situazioni relative a se', al coniuge e ai figli per terapie e interventi straordinari riconosciuti dalle competenti strutture pubbliche.
-Sull'importo erogato, al netto dei redditi gia' assoggettati ad imposta, e' applicata una ritenuta a titolo d'imposta con l'aliquota del 15 per cento ridotta di una quota pari a 0,30 punti percentuali per ogni anno eccedente il quindicesimo anno di partecipazione a forme pensionistiche complementari con un limite massimo di riduzione di 6 punti percentuali; 
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-                            
-                        
-                        
-                            b)
-                            
-                                decorsi otto anni di iscrizione, per un importo non superiore al 75 per cento, per l'acquisto della prima casa di abitazione per se' o per i figli, documentato con atto notarile, o per la realizzazione degli interventi di cui alle lettere a), b), c), e d) del comma 1 dell'articolo 3 del testo unico delle disposizioni legislative e regolamentari in materia edilizia di cui al decreto del Presidente della Repubblica 6 giugno 2001, n. 380, relativamente alla prima casa di abitazione, documentati come previsto dalla normativa stabilita ai sensi dell'articolo 1, comma 3, della legge 27 dicembre 1997, n. 449. Sull'importo erogato, al netto dei redditi gia' assoggettati ad imposta, si applica una ritenuta a titolo di imposta del 23 per cento; 
-
-                            
-                        
-                        
-                            c)
-                            
-                                decorsi otto anni di iscrizione, per un importo non superiore al 30 per cento, per ulteriori esigenze degli aderenti. Sull'importo erogato, al netto dei redditi gia' assoggettati ad imposta, si applica una ritenuta a titolo di imposta del 23 per cento; 
-
-                            
-                        
-                        
-                            d)
-                            
-                                le ritenute di cui alle lettere a), b) e c) sono applicate dalla forma pensionistica che eroga le anticipazioni.
-
-Le somme percepite a titolo di anticipazione non possono mai eccedere, complessivamente, il 75 per cento del totale dei versamenti, comprese le quote del TFR, maggiorati delle plusvalenze tempo per tempo realizzate, effettuati alle forme pensionistiche complementari a decorrere dal primo momento di iscrizione alle predette forme. Le anticipazioni possono essere reintegrate, a scelta dell'aderente, in qualsiasi momento anche mediante contribuzioni annuali eccedenti il limite di 5.300 euro. Sulle somme eccedenti il predetto limite, corrispondenti alle anticipazioni reintegrate, e' riconosciuto al contribuente un credito d'imposta pari all'imposta pagata al momento della fruizione dell'anticipazione, proporzionalmente riferibile all'importo reintegrato. (26)
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 Ai fini della determinazione dell'anzianita' necessaria per la richiesta delle anticipazioni e delle prestazioni pensionistiche sono considerati utili tutti i periodi di partecipazione alle forme pensionistiche complementari maturati dall'aderente per i quali lo stesso non abbia esercitato il riscatto totale della posizione individuale.
 
@@ -1306,7 +1277,7 @@ Ferma restando l'intangibilita' delle posizioni individuali costituite presso le
                         ---------------
                         AGGIORNAMENTO (29)
                         
- Il D.L. 30 aprile 2026, n. 62, convertito con modificazioni dalla L. 25 giugno 2026, n. 112, ha disposto (con l'art. 16-ter, comma 1) che la presente modifica si applica a decorrere dal termine del 1° luglio 2026 previsto dal primo periodo del comma 202 dell'articolo 1 della legge 30 dicembre 2025, n. 199. 
+ Il D.L. 30 aprile 2026, n. 62, convertito con modificazioni dalla L. 25 giugno 2026, n. 112, ha disposto (con l'art. 16-ter, comma 1) che la presente modifica si si applica a decorrere dal termine del 1° luglio 2026 previsto dal primo periodo del comma 202 dell'articolo 1 della legge 30 dicembre 2025, n. 199. 
  La L. 30 dicembre 2025, n. 199, come modificata dal D.L. 30 aprile 2026, n. 62, convertito con modificazioni dalla L. 25 giugno 2026, n. 112, ha disposto (con l'art. 1, comma 202) che "Le disposizioni di cui al comma 201 si applicano a decorrere dal 1° luglio 2026, fatta eccezione per la disposizione di cui alla lettera c) del medesimo comma 201 nonche' per l'erogazione frazionata del montante accumulato per un periodo non inferiore a cinque anni, di cui alla lettera b), numero 2), capoverso 3-bis, del suddetto comma 201, che si applicano a decorrere dal 31 ottobre 2026. La Commissione di vigilanza sui fondi pensione (COVIP) adegua le proprie rispettive istruzioni entro le medesime date".
 
 ## Art. 12. — Fondi pensione aperti
@@ -1685,15 +1656,15 @@ Gli statuti e i regolamenti delle forme pensionistiche complementari stabiliscon
 
 In caso di morte dell'aderente ad una forma pensionistica complementare prima della maturazione del diritto alla prestazione pensionistica l'intera posizione individuale maturata e' riscattata dagli eredi ovvero dai diversi soggetti dallo stesso designati, siano essi persone fisiche o giuridiche. In mancanza di tali soggetti, la posizione, limitatamente alle forme pensionistiche complementari individuali, viene devoluta a finalita' sociali secondo le modalita' stabilite con decreto del Ministro del lavoro e delle politiche sociali. Nelle forme pensionistiche complementari collettive, la suddetta posizione resta acquisita al fondo pensione.
 
-Sulle somme percepite a titolo di riscatto della posizione individuale relative alle fattispecie previste ai commi 2 e 3, e' operata una ritenuta a titolo di imposta con l'aliquota del 15 per cento ridotta di una quota pari a 0,30 punti percentuali per ogni anno eccedente il quindicesimo anno di partecipazione a forme pensionistiche complementari con un limite massimo di riduzione di 6 punti percentuali, sul medesimo imponibile di cui all'articolo 11, comma 6.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-In caso di cessazione dei requisiti di partecipazione per cause diverse da quelle di cui ai commi 2 e 3 del presente articolo, e' previsto il riscatto della posizione sia nelle forme collettive sia in quelle individuali e su tali somme si applica una ritenuta a titolo di imposta con l'aliquota del 23 per cento sul medesimo imponibile di cui all'articolo 11, comma 6.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 Decorsi due anni dalla data di partecipazione ad una forma pensionistica complementare l'aderente ha facolta' di trasferire l'intera posizione individuale maturata ad altra forma pensionistica.
 Gli statuti e i regolamenti delle forme pensionistiche prevedono esplicitamente la predetta facolta' e non possono contenere clausole che risultino, anche di fatto, limitative del suddetto diritto alla portabilita' dell'intera posizione individuale. Sono comunque inefficaci clausole che, all'atto dell'adesione o del trasferimento, consentano l'applicazione di voci di costo, comunque denominate, significativamente piu' elevate di quelle applicate nel corso del rapporto e che possono quindi costituire ostacolo alla portabilita'.
-In caso di esercizio della predetta facolta' di trasferimento della posizione individuale, il lavoratore ha diritto al versamento alla forma pensionistica da lui prescelta del TFR maturando e dell'eventuale contributo a carico del datore di lavoro ((...)). ((26))
+In caso di esercizio della predetta facolta' di trasferimento della posizione individuale, il lavoratore ha diritto al versamento alla forma pensionistica da lui prescelta del TFR maturando e dell'eventuale contributo a carico del datore di lavoro. (6)
 
-Le operazioni di trasferimento delle posizioni pensionistiche sono esenti da ogni onere fiscale, a condizione che avvengano a favore di forme pensionistiche disciplinate dal presente decreto legislativo. Sono altresi' esenti da ogni onere fiscale i trasferimenti delle risorse o delle riserve matematiche da un fondo pensione o da una forma pensioristica individuale ad altro fondo pensione o ad altra forma pensionistica individuale.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 Gli adempimenti a carico delle forme pensionistiche complementari conseguenti all'esercizio delle facolta' di cui al presente articolo devono essere effettuati entro il termine massimo di sei mesi dalla data di esercizio stesso.
 
@@ -2063,47 +2034,25 @@ Fermo restando l'assoggettamento a contribuzione ordinaria nel regime obbligator
 
 ## Art. 17. — Regime tributario delle forme pensionistiche complementari
 
-I fondi pensione sono soggetti ad imposta sostitutiva delle imposte sui redditi nella misura dell'20 per cento, che si applica sul risultato netto maturato in ciascun periodo d'imposta.(11)(14)(12)
 
-Per i fondi pensione in regime di contribuzione definita, per i fondi pensione il cui patrimonio, alla data del 28 aprile 1993, sia direttamente investito in immobili relativamente alla restante parte del patrimonio e per le forme pensionistiche complementari di cui all'articolo 20, comma 1, in regime di contribuzione definita o di prestazione definita, gestite in via prevalente secondo il sistema tecnico-finanziario della capitalizzazione, il risultato si determina sottraendo dal valore del patrimonio netto al termine di ciascun anno solare, al lordo dell'imposta sostitutiva, aumentato delle erogazioni effettuate per il pagamento dei riscatti, delle prestazioni previdenziali e delle somme trasferite ad altre forme pensionistiche, e diminuito dei contributi versati, delle somme ricevute da altre forme pensionistiche, nonche' dei redditi soggetti a ritenuta, dei redditi esenti o comunque non soggetti ad imposta e il valore del patrimonio stesso all'inizio dell'anno. PERIODO ABROGATO DAL D.L. 29 DICEMBRE 2010, N. 225, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 2011, N. 10. PERIODO ABROGATO DAL D.L. 29 DICEMBRE 2010, N. 225, CONVERTITO CON MODIFICAZIONI DALLA L. 26 FEBBRAIO 2011, N. 10.
-Il valore del patrimonio netto del fondo all'inizio e alla fine di ciascun anno e' desunto da un apposito prospetto di composizione del patrimonio. Nel caso di fondi avviati o cessati in corso d'anno, in luogo del patrimonio all'inizio dell'anno si' assume il patrimonio alla data di avvio del fondo, ovvero in luogo del patrimonio alla fine dell'anno si assume il patrimonio alla data di cessazione del fondo. Il risultato negativo maturato nel periodo d'imposta, risultante dalla relativa dichiarazione, e' computato in diminuzione del risultato della gestione dei periodi d'imposta successivi, per l'intero importo che trova in essi capienza o utilizzato in tutto o in parte, dal fondo in diminuzione del risultato di gestione di altre linee di investimento da esso gestite, a partire dal medesimo periodo d'imposta in cui e' maturato il risultato negativo, riconoscendo il relativo importo a favore della linea di investimento che ha maturato il risultato negativo. Nel caso in cui all'atto dello scioglimento del fondo pensione il risultato della gestione sia negativo, il fondo stesso rilascia agli iscritti che trasferiscono la loro posizione individuale ad altra forma di previdenza, complementare o individuale, un'apposita certificazione dalla quale risulti l'importo che la forma di previdenza destinataria della posizione individuale puo' portare in diminuzione del risultato netto maturato nei periodi d'imposta successivi e che consente di computare la quota di partecipazione alla forma pensionistica complementare tenendo conto anche del credito d'imposta corrispondente all'11 per cento di tale importo.
 
-Le ritenute operate sui redditi di capitale percepiti dai fondi di cui al comma 2 sono a titolo d'imposta. Non si applicano le ritenute previste dal comma 2 dell'articolo 26 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, sugli interessi e altri proventi dei conti correnti bancari e postali, le ritenute previste dagli articoli 26, comma 3-bis, e 26-quinquies del predetto decreto n. 600 del 1973 e dai commi 1, 2 e 5 dell'articolo 10-ter della legge 23 marzo 1983, n. 77. (6) (7)
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-I redditi di capitale che non concorrono a formare il risultato della gestione e sui quali non e' stata applicata la ritenuta a titolo d'imposta o l'imposta sostitutiva sono soggetti ad imposta sostitutiva delle imposte sui redditi con la stessa aliquota della ritenuta o dell'imposta sostitutiva.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-Per i fondi pensione in regime di prestazioni definite, per le forme pensionistiche individuali di cui all'articolo 13, comma 1, lettera b), e per le forme pensionistiche complementari di cui all'articolo 20, comma 1, gestite mediante convenzioni con imprese di assicurazione, il risultato netto si determina sottraendo dal valore attuale della rendita in via di costituzione, calcolato al termine di ciascun anno solare, ovvero determinato alla data di accesso alla prestazione, diminuito dei contributi versati nell'anno, il valore attuale della rendita stessa all'inizio dell'anno. Il risultato negativo e' computato in riduzione del risultato dei periodi d'imposta successivi, per l'intero importo che trova in essi capienza.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-I fondi pensione il cui patrimonio, alla data del 28 aprile 1993, sia direttamente investito in beni immobili, sono soggetti ad imposta sostitutiva delle imposte sui redditi nella misura dello 0,50 per cento del patrimonio riferibile agli immobili, determinato, in base ad apposita contabilita' separata, secondo i criteri di valutazione previsti dal decreto legislativo 24 febbraio 1998, n. 58, per i fondi comuni di investimento immobiliare chiusi, calcolato come media annua dei valori risultanti dai prospetti periodici previsti dal citato decreto. Sul patrimonio riferibile al valore degli immobili per i quali il fondo pensione abbia optato per la libera determinazione dei canoni di locazione ai sensi della legge 9 dicembre 1998, n. 431, l'imposta sostitutiva di cui al periodo precedente e' aumentata all'1,50 per cento.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-Le forme pensionistiche complementari di cui all'articolo 20, comma 1, in regime di prestazioni definite gestite in via prevalente secondo il sistema tecnico-finanziario della ripartizione, se costituite in conti individuali dei singoli dipendenti, sono soggette a imposta sostitutiva delle imposte sui redditi, nella misura dell'11 per cento, applicata sulla differenza, determinata alla data di accesso alla prestazione, tra il valore attuale della rendita e i contributi versati.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-L'imposta sostitutiva di cui ai commi 1, 4, 6 e 7 e' versata dai fondi pensione, dai soggetti istitutori di fondi pensione aperti, dalle imprese di assicurazione e dalle societa' e dagli enti nell'ambito del cui patrimonio il fondo e' costituito entro il 16 febbraio di ciascun anno. Si applicano le disposizioni del capo III del decreto legislativo 9 luglio 1997, n. 241.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-La dichiarazione relativa all'imposta sostitutiva e' presentata dai fondi pensione con le modalita' e negli ordinari termini previsti per la dichiarazione dei redditi. Nel caso di fondi costituiti nell'ambito del patrimonio di societa' ed enti la dichiarazione e' presentata contestualmente alla dichiarazione dei redditi propri della societa' o dell'ente. Nel caso di fondi pensione aperti e di forme pensionistiche individuali di cui all'articolo 13, comma 1, lettera b), la dichiarazione e' presentata rispettivamente dai soggetti istitutori di fondi pensione aperti e dalle imprese di assicurazione.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-((Le operazioni di costituzione, trasformazione, scorporo e concentrazione tra fondi pensione sono soggette alle imposte di registro, ipotecaria e catastale nella misura fissa di 200 euro per ciascuna di esse)).
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
----------------
-                        AGGIORNAMENTO (6)
-                        
- Il D.L. 29 dicembre 2010, n. 225, convertito con modificazioni dalla L. 26 febbraio 2011, n. 10, ha disposto (con l'art. 2, comma 69) che che la modifica al comma 3 del presente articolo esplica effetto a partire dal 1° luglio 2011. Ha inoltre disposto (con l'art. 2, comma 83) che la modifica del comma 3 del presente articolo si applica ai proventi percepiti a decorrere dal 1° luglio 2011. 
-                        -------------
-                        AGGIORNAMENTO (7)
-                        
- Il D.L. 13 agosto 2011, n. 138, convertito con modificazioni dalla L. 14 settembre 2011, n. 148, ha disposto (con l'art. 2, comma 24) che "Le disposizioni dei commi da 13 a 23 esplicano effetto a decorrere dal 1° gennaio 2012." 
-                        -------------
-                        AGGIORNAMENTO (11)
-                        
- Il D.L. 24 aprile 2014, n. 66, convertito con modificazioni dalla L. 23 giugno 2014, n. 89, ha disposto (con l'art. 4, comma 6-ter) che "Per l'anno 2014 l'aliquota prevista dall'articolo 17, comma 1, del decreto legislativo 5 dicembre 2005, n. 252, e' elevata all'11,50 per cento". 
-                        -----------
-                        AGGIORNAMENTO (14)
-                        
- Successivamente la Corte Costituzionale, con sentenza 24 giugno - 16 luglio 2015, n. 176 (in G.U. 1ª s.s. 22/07/2015, n. 29), ha dichiarato l'illegittimita' costituzionale dell'art. 4, comma 6-ter del D.L. 24 aprile 2014, n. 66, convertito, con modificazioni, dalla L. 23 giugno 2014, n. 89 (che ha modificato il comma 1 del presente articolo), nella parte in cui si applica alla Regione siciliana. 
-                        -------------
-                        AGGIORNAMENTO (12)
-                        
- La L. 23 dicembre 2014, n. 190, ha disposto (con l'art. 1, comma 624) che la modifica di cui al comma 1 del presente articolo si applica dal periodo d'imposta successivo a quello in corso al 31 dicembre 2014.
+((COMMA ABROGATO DAL D.LGS. 1 AGOSTO 2025, N. 123, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 ## Art. 17-bis. — (( (Bilanci e rendiconti). ))
 
@@ -2131,9 +2080,7 @@ Ferme restando le competenze di vigilanza sui soggetti gestori definite negli or
 
 L'organo di vertice della COVIP e' composto da un presidente e da due membri, scelti tra persone dotate di riconosciuta competenza e specifica professionalita' nelle materie di pertinenza della stessa e di indiscussa moralita' e indipendenza, nominati ai sensi della legge 24 gennaio 1978, n. 14, con la procedura di cui all'articolo 3 della legge 23 agosto 1988, n. 400; la deliberazione del Consiglio dei Ministri e' adottata su proposta del Ministro del lavoro e delle politiche sociali, di concerto con il Ministro dell'economia e delle finanze. Il presidente e i commissari durano in carica sette anni non rinnovabili. Ad essi si applicano le disposizioni di incompatibilita', a pena di decadenza, di cui all'articolo 1, quinto comma, del decreto-legge 8 aprile 1974, n. 95, convertito con modificazioni, dalla legge 7 giugno 1974, n. 216. Al presidente e ai commissari competono le indennita' di carica fissate con decreto del Presidente del Consiglio dei Ministri su proposta del Ministro del lavoro e delle politiche sociali, di concerto con il Ministro dell'economia e delle finanze. E' previsto un apposito ruolo del personale dipendente della COVIP. La COVIP puo' avvalersi di esperti nelle materie di competenza; essi sono collocati fuori ruolo, ove ne sia fatta richiesta. (16)
 
-Le deliberazioni dell'organo di vertice sono adottate collegialmente, salvo casi di urgenza previsti dalla legge o dal regolamento di cui al presente comma. Il presidente sovrintende all'attivita' istruttoria e cura l'esecuzione delle deliberazioni. Il presidente della COVIP tiene informato il Ministro del lavoro e delle politiche sociali sugli atti e sugli eventi di maggior rilievo e gli trasmette le notizie ed i dati di volta in volta richiesti. L'organo di vertice delibera con apposito regolamento, nei limiti delle risorse disponibili e sulla base dei principi di trasparenza e celerita' dell'attivita', del contraddittorio e dei criteri di organizzazione e di gestione delle risorse umane di cui alla legge 7 agosto 1990, n. 241, e al decreto legislativo 30 marzo 2001, n. 165, in ordine al proprio funzionamento e alla propria organizzazione, prevedendo per il coordinamento degli uffici la qualifica di direttore generale, determinandone le funzioni, al numero dei posti della pianta organica, al trattamento giuridico ed economico del personale, all'ordinamento delle carriere, nonche' circa la disciplina delle spese e la composizione dei bilanci preventivo e consuntivo che devono osservare i principi del regolamento di cui all'articolo 1, settimo comma, del decreto-legge 8 aprile 1974, n. 95, convertito, con modificazioni, dalla legge 7 giugno 1974, n. 216.
-Tali delibere sono sottoposte alla verifica di legittimita' del Ministero del lavoro e delle politiche sociali, di concerto con il Ministero dell'economia e delle finanze, e sono esecutive decorsi venti giorni dalla data di ricevimento, ove nel termine suddetto non vengano formulati rilievi sulle singole disposizioni. Il trattamento economico complessivo del personale delle carriere direttiva e operativa della COVIP e' definito, nei limiti dell'ottanta per cento del trattamento economico complessivo previsto per il livello massimo della corrispondente carriera o fascia retributiva per il personale dell'Autorita' per le garanzie nelle comunicazioni. ((L'assunzione del personale avviene mediante concorsi pubblici, per titoli ed esami, con richiesta di rigorosi requisiti di competenza ed esperienza nei settori di attivita' istituzionale della Commissione.
-I concorsi sono indetti dalla stessa Commissione e si svolgono secondo i bandi appositamente emanati. La Commissione puo' inoltre avvalersi, quando necessario, di esperti da consultare su specifici temi e problemi e da remunerare secondo le tariffe professionali nel limite di spesa di euro 1.500.000 annui)) Al personale in posizione di comando o distacco e' corrisposta una indennita' pari alla eventuale differenza tra il trattamento erogato dall'amministrazione o dall'ente di provenienza e quello spettante al corrispondente personale di ruolo. La Corte dei conti esercita il controllo generale sulla COVIP per assicurare la legalita' e l'efficacia del suo funzionamento e riferisce annualmente al Parlamento.
+Le deliberazioni dell'organo di vertice sono adottate collegialmente, salvo casi di urgenza previsti dalla legge o dal regolamento di cui al presente comma. Il presidente sovrintende all'attivita' istruttoria e cura l'esecuzione delle deliberazioni. Il presidente della COVIP tiene informato il Ministro del lavoro e delle politiche sociali sugli atti e sugli eventi di maggior rilievo e gli trasmette le notizie ed i dati di volta in volta richiesti. L'organo di vertice delibera con apposito regolamento, nei limiti delle risorse disponibili e sulla base dei principi di trasparenza e celerita' dell'attivita', del contraddittorio e dei criteri di organizzazione e di gestione delle risorse umane di cui alla legge 7 agosto 1990, n. 241, e al decreto legislativo 30 marzo 2001, n. 165, in ordine al proprio funzionamento e alla propria organizzazione, prevedendo per il coordinamento degli uffici ((le qualifiche di direttore generale e di segretario generale, entrambi nominati dalla Commissione su proposta del presidente,)), determinandone le funzioni, al numero dei posti della pianta organica, al trattamento giuridico ed economico del personale, all'ordinamento delle carriere, nonche' circa la disciplina delle spese e la composizione dei bilanci preventivo e consuntivo che devono osservare i principi del regolamento di cui all'articolo 1, settimo comma, del decreto-legge 8 aprile 1974, n. 95, convertito, con modificazioni, dalla legge 7 giugno 1974, n. 216. Tali delibere sono sottoposte alla verifica di legittimita' del Ministero del lavoro e delle politiche sociali, di concerto con il Ministero dell'economia e delle finanze, e sono esecutive decorsi venti giorni dalla data di ricevimento, ove nel termine suddetto non vengano formulati rilievi sulle singole disposizioni. Il trattamento economico complessivo del personale delle carriere direttiva e operativa della COVIP e' definito, nei limiti dell'ottanta per cento del trattamento economico complessivo previsto per il livello massimo della corrispondente carriera o fascia retributiva per il personale dell'Autorita' per le garanzie nelle comunicazioni. L'assunzione del personale avviene mediante concorsi pubblici, per titoli ed esami, con richiesta di rigorosi requisiti di competenza ed esperienza nei settori di attivita' istituzionale della Commissione. I concorsi sono indetti dalla stessa Commissione e si svolgono secondo i bandi appositamente emanati. La Commissione puo' inoltre avvalersi, quando necessario, di esperti da consultare su specifici temi e problemi e da remunerare secondo le tariffe professionali nel limite di spesa di euro 1.500.000 annui Al personale in posizione di comando o distacco e' corrisposta una indennita' pari alla eventuale differenza tra il trattamento erogato dall'amministrazione o dall'ente di provenienza e quello spettante al corrispondente personale di ruolo. La Corte dei conti esercita il controllo generale sulla COVIP per assicurare la legalita' e l'efficacia del suo funzionamento e riferisce annualmente al Parlamento.
 
 I regolamenti, le istruzioni di vigilanza e i provvedimenti di carattere generale, adottati dalla COVIP per assolvere i compiti di cui all'articolo 19, sono pubblicati nella Gazzetta Ufficiale e nel bollettino della COVIP.
 
@@ -2151,6 +2098,94 @@ Il Ministero del lavoro e delle politiche sociali, il Ministero dell'economia e 
 La COVIP, nell'esercizio delle funzioni di vigilanza, e' parte del SEVIF e partecipa alle attivita' che esso svolge, tenendo conto della convergenza degli strumenti e delle prassi di vigilanza in ambito europeo.
 
 ))
+
+## Art. 18-ter. — (( (Recepimento dell'articolo 14 della direttiva (UE) 2023/2864 del Parlamento europeo e del Consiglio, del 13 dicembre 2023, che modifica la direttiva 2016/2341/UE del Parlamento europeo e del Consiglio, del 14 dicembre 2016). ))
+
+1.
+                    
+                        
+                            
+                                ((A decorrere dal 10 gennaio 2030, quando rendono pubbliche le informazioni di cui agli articoli 5-octies, comma 3, 6, comma 5-quater, e 17-bis, i fondi pensione di cui all'articolo 4, comma 1, le societa' che gestiscono fondi pensione aperti, nonche' i fondi pensione gia' istituiti alla data di entrata in vigore della legge 23 ottobre 1992, n. 421, aventi soggettivita' giuridica e operanti secondo il principio della capitalizzazione, trasmettono tali informazioni contemporaneamente all'organismo di raccolta di cui al comma 2 al fine di renderle accessibili tramite l'ESAP. Le informazioni di cui al primo periodo sono trasmesse nel formato per dati estraibili di cui all'articolo 2, punto 3), del regolamento (UE) 2023/2859, del Parlamento europeo e del Consiglio, del 13 dicembre 2023, ovvero, ove previsto dal diritto dell'Unione europea, nel formato leggibile meccanicamente di cui all'articolo 2, punto 4), del medesimo regolamento (UE) 2023/2859 e sono corredate dei seguenti metadati, come definiti dall'articolo 2, punto 7), del citato regolamento (UE) 2023/2859:))
+                            
+                        
+                        
+                            a)
+                            
+                                
+                                    ((tutte le denominazioni del fondo pensione a cui le informazioni fanno riferimento;))
+                                
+                            
+                        
+                        
+                            b)
+                            
+                                
+                                    ((l'identificativo della persona giuridica che ha trasmesso le informazioni e della persona giuridica cui si riferiscono le informazioni, come specificato ai sensi dell'articolo 7, paragrafo 4, lettera b), del regolamento (UE) 2023/2859;))
+                                
+                            
+                        
+                        
+                            c)
+                            
+                                
+                                    ((le dimensioni, per categoria, del soggetto che ha trasmesso le informazioni e della persona giuridica cui si riferiscono le informazioni, come specificate ai sensi dell'articolo 7, paragrafo 4, lettera d), del regolamento (UE) 2023/2859;))
+                                
+                            
+                        
+                        
+                            d)
+                            
+                                
+                                    ((il tipo di informazioni come da classificazione di cui all'articolo 7, paragrafo 4, lettera c), del regolamento (UE) 2023/2859;))
+                                
+                            
+                        
+                        
+                            e)
+                            
+                                
+                                    ((un'indicazione che precisi se le informazioni contengono dati personali, come definiti dall'articolo 2, punto 8), del regolamento (UE) 2023/2859.))
+
+((Al fine di rendere le informazioni di cui al comma 1 accessibili tramite l'ESAP, la Covip e' organismo di raccolta ai sensi dell'articolo 2, punto 2), del regolamento (UE) 2023/2859.))
+
+3.
+                    
+                        
+                            
+                                ((A decorrere dal 10 gennaio 2030, le informazioni di cui all'articolo 19-quinquies, comma 4, sono rese accessibili tramite l'ESAP, trasmesse nel formato per dati estraibili di cui all'articolo 2, punto 3), del regolamento (UE) 2023/2859, e sono corredate dei seguenti metadati, come definiti dall'articolo 2, punto 7), del citato regolamento (UE) 2023/2859:))
+                            
+                        
+                        
+                            a)
+                            
+                                
+                                    ((tutte le denominazioni della persona alla quale e' stata applicata la sanzione amministrativa o altra misura a cui le informazioni fanno riferimento;))
+                                
+                            
+                        
+                        
+                            b)
+                            
+                                
+                                    ((se disponibile, l'identificativo della persona giuridica alla quale e' stata applicata la sanzione amministrativa o altra misura, come specificato ai sensi dell'articolo 7, paragrafo 4, lettera b), del regolamento (UE) 2023/2859;))
+                                
+                            
+                        
+                        
+                            c)
+                            
+                                
+                                    ((il tipo di informazioni come da classificazione di cui all'articolo 7, paragrafo 4, lettera c), del regolamento (UE) 2023/2859;))
+                                
+                            
+                        
+                        
+                            d)
+                            
+                                
+                                    ((un'indicazione che precisi se le informazioni contengono dati personali.))
+
+((Al fine di rendere accessibili tramite l'ESAP le informazioni di cui al comma 3, la Covip e' organismo di raccolta ai sensi dell'articolo 2, punto 2), del regolamento (UE) 2023/2859.))
 
 ## Art. 19. — Compiti della COVIP
 

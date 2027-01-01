@@ -8,9 +8,9 @@ codice_redazionale: 012G0088
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-vigenza_date: 2026-11-17
-zip_date: 2026-11-21
-fetched_at: 2026-11-21
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -410,11 +410,11 @@ Chiunque, senza trovarsi nelle condizioni stabilite dalle disposizioni statali e
 
 ## Art. 11. — Attivita' a tempo parziale degli studenti
 
-Le universita', le istituzioni per l'alta formazione artistica, musicale e coreutica, gli enti delle regioni e delle province autonome di Trento e di Bolzano erogatori dei servizi per il diritto allo studio, sentiti gli organi di rappresentanza degli studenti previsti dallo Statuto, disciplinano con propri regolamenti le forme di collaborazione degli studenti ad attivita' connesse ai servizi ((e al tutorato di cui all'articolo 13 della legge 19 novembre 1990, n. 341)), resi anche dai collegi non statali legalmente riconosciuti, con esclusione di quelle inerenti alle attivita' di docenza, allo svolgimento degli esami, nonche' all'assunzione di responsabilita' amministrative.
+Le universita', le istituzioni per l'alta formazione artistica, musicale e coreutica, gli enti delle regioni e delle province autonome di Trento e di Bolzano erogatori dei servizi per il diritto allo studio, sentiti gli organi di rappresentanza degli studenti previsti dallo Statuto, disciplinano con propri regolamenti le forme di collaborazione degli studenti ad attivita' connesse ai servizi e al tutorato di cui all'articolo 13 della legge 19 novembre 1990, n. 341, resi anche dai collegi non statali legalmente riconosciuti, con esclusione di quelle inerenti alle attivita' di docenza, allo svolgimento degli esami, nonche' all'assunzione di responsabilita' amministrative.
 
 L'assegnazione delle collaborazioni di cui al comma 1 avviene nei limiti delle risorse disponibili nel bilancio delle universita' e delle istituzioni di alta formazione artistica, musicale e coreutica, senza nuovi o maggiori oneri a carico della finanza pubblica, e sulla base di graduatorie formulate secondo criteri di merito e condizione economica.
 
-La prestazione richiesta allo studente per le collaborazioni di cui al comma 1 comporta un corrispettivo, esente da imposte, entro il limite di 3.500 euro annui. La collaborazione non configura in alcun modo un rapporto di lavoro subordinato e non da' luogo ad alcuna valutazione ai fini dei pubblici concorsi. Il corrispettivo orario, che puo' variare in relazione al tipo di attivita' svolta, e' determinato dalle universita' e dalle istituzioni per l'alta formazione artistica, musicale e coreutica, che provvedono alla copertura assicurativa contro gli infortuni.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 4.
                         

@@ -8,9 +8,9 @@ codice_redazionale: 088G0493
 vigente: true
 source: normattiva-opendata
 collection: DPR
-vigenza_date: 2026-06-12
-zip_date: 2026-10-30
-fetched_at: 2026-10-30
+vigenza_date: 2026-10-23
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO DEL PRESIDENTE DELLA REPUBBLICA
@@ -160,8 +160,9 @@ Accertamento sull'eta' del minorenne
 ### Art. 9.
 
 Accertamenti sulla personalita' del minorenne 
- 1. Il pubblico ministero e il giudice acquisiscono elementi circa le condizioni e le risorse personali, familiari, sociali e ambientali del minorenne al fine di accertarne l'imputabilita' e il grado di responsabilita', valutare la rilevanza sociale del fatto nonche' disporre le adeguate misure penali e adottare gli eventuali provvedimenti civili. 
- 2. Agli stessi fini il pubblico ministero e il giudice possono sempre assumere informazioni da persone che abbiano avuto rapporti con il minorenne e sentire il parere di esperti, anche senza alcuna formalita'.
+ 1. Il pubblico ministero e il giudice acquisiscono elementi circa le condizioni e le risorse personali, familiari, sociali e ambientali del minorenne al fine di accertarne ((...)) il grado di responsabilita', valutare la rilevanza sociale del fatto nonche' disporre le adeguate misure penali e adottare gli eventuali provvedimenti civili. 
+ 1-bis. ((Il pubblico ministero e il giudice possono altresi' acquisire elementi ai fini del giudizio sull'imputabilita' ai sensi dell'articolo 98, primo comma, secondo periodo, del codice penale.)). 
+ 2. ((Ai fini di cui ai commi 1 e 1-bis)) il pubblico ministero e il giudice possono sempre assumere informazioni da persone che abbiano avuto rapporti con il minorenne e sentire il parere di esperti, anche senza alcuna formalita'.
 
 ### Art. 9-bis. — Valutazione sanitaria del minore sottoposto a privazione della liberta' personale
 
@@ -247,8 +248,9 @@ Divieto di pubblicazione e di divulgazione
 
 Arresto in flagranza 
  1. Gli ufficiali e gli agenti di polizia giudiziaria possono procedere all'arresto del minorenne colto in flagranza di uno dei delitti per i quali, a norma dell'articolo 23, puo' essere disposta la misura della custodia cautelare. 
- 2. ((COMMA SOPPRESSO DAL D.LGS. 14 GENNAIO 1991, N. 12)). 
- 3. Nell'avvalersi ((della facolta' prevista dal comma 1)) gli ufficiali e gli agenti di polizia giudiziaria devono tenere conto della gravita' del fatto nonche' dell'eta' e della personalita' del minorenne.
+ 1-bis. ((Si applicano le disposizioni di cui all'articolo 382-bis del codice di procedura penale)). 
+ 2. COMMA SOPPRESSO DAL D.LGS. 14 GENNAIO 1991, N. 12. 
+ 3. Nell'avvalersi della facolta' prevista dal comma 1 gli ufficiali e gli agenti di polizia giudiziaria devono tenere conto della gravita' del fatto nonche' dell'eta' e della personalita' del minorenne.
 
 ### Art. 17. — (( (Fermo di minorenne indiziato di delitto). ))
 
@@ -275,10 +277,10 @@ Arresto in flagranza
 Misure cautelari per i minorenni 
  
  1. Nei confronti dell'imputato minorenne non possono essere applicate misure cautelari personali diverse da quelle previste nel presente capo. 
- 2. Nel disporre le misure il giudice tiene conto, oltre che dei criteri indicati nell'articolo 275 del codice di procedura penale, dell'esigenza di non interrompere i processi educativi in atto. Non si applica la disposizione dell'articolo 275, comma 3, secondo periodo, del codice di procedura penale. 
+ 2. Nel disporre le misure il giudice tiene conto, oltre che dei criteri indicati nell'articolo 275 del codice di procedura penale, dell'esigenza di non interrompere i processi educativi in atto. Non si applica la disposizione dell'articolo 275, comma 3, secondo periodo, del codice di procedura penale ((, salvo che l'imputato abbia compiuto sedici anni)). 
  3. Quando e' disposta una misura cautelare, il giudice affida l'imputato ai servizi minorili dell'amministrazione della giustizia, i quali svolgono attivita' di sostegno e controllo in collaborazione con i servizi di assistenza istituiti dagli enti locali. 
  4. Le misure diverse dalla custodia cautelare possono essere applicate solo quando si procede per delitti per i quali la legge stabilisce la pena dell'ergastolo o della reclusione non inferiore nel massimo a quattro anni. 
- 5. Nella determinazione della pena agli effetti della applicazione delle misure cautelari si tiene conto, oltre che dei criteri indicati nell'articolo 278, della diminuente della minore eta' ((...)).
+ 5. Nella determinazione della pena agli effetti della applicazione delle misure cautelari si tiene conto, oltre che dei criteri indicati nell'articolo 278, della diminuente della minore eta'.
 
 ### Art. 20.
 
@@ -313,13 +315,13 @@ Collocamento in comunita'
 ### Art. 23.
 
 Custodia cautelare 
- 1. La custodia cautelare puo' essere applicata quando si procede per delitti non colposi per i quali la legge stabilisce la pena dell'ergastolo o della reclusione non inferiore nel massimo a sei anni. Anche fuori dai casi predetti, la custodia cautelare puo' essere applicata quando si procede per uno dei delitti, consumati o tentati, di cui all'articolo 380, comma 2, lettere e), (( e-bis) e g) )), del codice di procedura penale, nonche' per uno dei ((delitti, consumati o tentati,)), di cui agli articoli 336 ((, primo comma,)) e 337 del codice penale, e di cui all'articolo 73 ((del testo unico di cui al decreto)) del Presidente della Repubblica 9 ottobre 1990, n. 309. 
+ 1. La custodia cautelare puo' essere applicata quando si procede per delitti non colposi per i quali la legge stabilisce la pena dell'ergastolo o della reclusione non inferiore nel massimo a sei anni. Anche fuori dai casi predetti, la custodia cautelare puo' essere applicata quando si procede per uno dei delitti, consumati o tentati, di cui all'articolo 380, comma 2, lettere e), e-bis) e g), del codice di procedura penale, nonche' per uno dei delitti, consumati o tentati, di cui agli articoli 336, primo comma, ((337, 420-bis e 635.1)) del codice penale, e di cui all'articolo 73 del testo unico di cui al decreto del Presidente della Repubblica 9 ottobre 1990, n. 309. 
  2. Il giudice puo' disporre la custodia cautelare: 
  a) se sussistono gravi e inderogabili esigenze attinenti alle indagini, in relazione a situazioni di concreto pericolo per l'acquisizione o la genuinita' della prova; 
- ((a-bis) se l'imputato si e' dato alla fuga o sussiste concreto e attuale pericolo che si dia alla fuga)); 
+ a-bis) se l'imputato si e' dato alla fuga o sussiste concreto e attuale pericolo che si dia alla fuga; 
  b) se l'imputato si e' dato alla fuga o sussiste concreto pericolo che egli si dia alla fuga; (8) 
  c) se, per specifiche modalita' e circostanze del fatto e per la personalita' dell'imputato, vi e' il concreto pericolo che questi commetta gravi delitti con uso di armi o di altri mezzi di violenza personale o diretti contro l'ordine costituzionale ovvero delitti di criminalita' organizzata o della stessa specie di quelli per cui si procede. 
- 3. I termini previsti dall'articolo 303 del codice di procedura penale sono ridotti di un terzo per i reati commessi da minori degli anni diciotto e della meta' per quelli commessi da minori degli anni sedici e decorrono dal momento della cattura, dell'arresto, del fermo o dell'accompagnamento. ((20))
+ 3. I termini previsti dall'articolo 303 del codice di procedura penale sono ridotti di un terzo per i reati commessi da minori degli anni diciotto e della meta' per quelli commessi da minori degli anni sedici e decorrono dal momento della cattura, dell'arresto, del fermo o dell'accompagnamento. (20)
 
 ---------------
                                 AGGIORNAMENTO (8)

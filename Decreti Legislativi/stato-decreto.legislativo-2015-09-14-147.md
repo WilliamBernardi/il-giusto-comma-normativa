@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2015-09-14;147
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-07-04
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -46,36 +46,9 @@ Al decreto del Presidente della Repubblica 29 settembre 1973, n. 600, dopo l'art
 
 Le disposizioni del presente articolo si applicano a decorrere dalla data fissata dal provvedimento del Direttore dell'Agenzia delle entrate di cui all'articolo 31-ter, comma 6, del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, da emanarsi, in sostituzione del provvedimento del 23 luglio 2004, entro novanta giorni dalla data di entrata in vigore del presente decreto legislativo.
 
-## Art. 2. — Interpello sui nuovi investimenti
+## Art. 2. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
 
-Le imprese che intendono effettuare investimenti nel territorio dello Stato ((di ammontare non inferiore a quindici milioni di euro)) e che abbiano ricadute occupazionali significative in relazione all'attivita' in cui avviene l'investimento e durature possono presentare all'Agenzia delle entrate un'istanza di interpello in merito al trattamento fiscale del loro piano di investimento e delle eventuali operazioni straordinarie che si ipotizzano per la sua realizzazione, ivi inclusa, ove necessaria, la valutazione circa l'esistenza o meno di un'azienda. Possono formare oggetto dell'istanza anche la valutazione preventiva circa l'eventuale assenza di abuso del diritto fiscale o di elusione, la sussistenza delle condizioni per la disapplicazione di disposizioni antielusive e l'accesso ad eventuali regimi o istituti previsti dall'ordinamento tributario. Con riferimento ai tributi non di competenza dell'Agenzia delle entrate, quest'ultima provvede ad inoltrare la richiesta dell'investitore agli enti di competenza che rendono autonomamente la risposta. (7) ((20))
 
-La risposta scritta e motivata dell'Agenzia delle entrate e' resa entro centoventi giorni, prorogabili, nel caso sia necessario acquisire ulteriori informazioni, di ulteriori novanta giorni decorrenti dalla data di acquisizione di dette informazioni ed e' basata sul piano di investimento e su tutti gli ulteriori elementi informativi forniti dall'investitore, anche su richiesta dell'Agenzia delle entrate, a seguito di interlocuzioni con la parte interessata.
-Ove necessario, l'Agenzia delle entrate puo' accedere, previa intesa con il contribuente, presso le sedi di svolgimento dell'attivita' dell'impresa, in tempi concordati, allo scopo di prendere diretta cognizione di elementi informativi utili ai fini istruttori. Qualora la risposta non pervenga al contribuente entro i predetti termini, si intende che l'Amministrazione finanziaria concordi con l'interpretazione o il comportamento prospettato dal richiedente.
-
-Il contenuto della risposta, anche se desunta ai sensi del terzo periodo del comma 2, vincola l'Amministrazione finanziaria e resta valido finche' restano invariate le circostanze di fatto e di diritto sulla base delle quali e' stata resa o desunta la risposta, con conseguente nullita' di ogni atto di qualsiasi genere, anche di carattere impositivo o sanzionatorio, emanato dall'Amministrazione finanziaria in difformita' a detto contenuto. Il contribuente che da' esecuzione alla risposta, a prescindere dall'ammontare del suo volume d'affari o dei suoi ricavi, puo' accedere all'istituto dell'adempimento collaborativo al ricorrere degli altri requisiti previsti.
-
-L'Agenzia delle entrate puo' verificare l'assenza di mutamenti nelle circostanze di fatto o di diritto rilevanti ai fini del rilascio della risposta e la corretta applicazione delle indicazioni date nella stessa mediante l'utilizzo degli ordinari poteri istruttori. Resta fermo l'esercizio degli ordinari poteri di controllo dell'Amministrazione finanziaria esclusivamente in relazione a questioni diverse da quelle oggetto del parere.
-
-L'Agenzia delle entrate pubblica annualmente la sintesi delle posizioni interpretative rese ai sensi del presente articolo che possano avere generale interesse.
-
-Con decreto del Ministro dell'economia e delle finanze, da emanarsi entro sessanta giorni dalla data di entrata in vigore del presente decreto, sono individuate le modalita' applicative dell'interpello previsto dal presente articolo. Con provvedimento del Direttore dell'Agenzia delle entrate, da emanarsi entro dieci giorni dalla data di entrata in vigore del predetto decreto del Ministro dell'economia e delle finanze, e' individuato l'ufficio competente al rilascio della risposta ed alla verifica della corretta applicazione della stessa.
-
-Le disposizioni del presente articolo si applicano a decorrere dalla data di emanazione del provvedimento del Direttore dell'Agenzia delle entrate di cui al comma 6. 
- (12)
-
----------------
-                        AGGIORNAMENTO (7)
-                        
- Il D.L. 23 ottobre 2018, n. 119, convertito con modificazioni dalla L. 17 dicembre 2018, n. 136, ha disposto (con l'art. 01, comma 2) che la presente modifica si applica a decorrere dal 1 gennaio 2019. 
-                        ---------------
-                        AGGIORNAMENTO (12)
-                        
- Il D.L. 17 marzo 2020, n. 18 ha disposto (con l'art. 67, comma 1) che "Sono sospesi dall'8 marzo al 31 maggio 2020 i termini relativi alle attivita' di liquidazione, di controllo, di accertamento, di riscossione e di contenzioso, da parte degli uffici degli enti impositori. Sono, altresi', sospesi, dall'8 marzo al 31 maggio 2020, i termini per fornire risposta alle istanze di interpello, ivi comprese quelle da rendere a seguito della presentazione della documentazione integrativa, di cui all'articolo 11 della legge 27 luglio 2000, n. 212, all'articolo 6 del decreto legislativo 5 agosto 2015, n. 128, e all'articolo 2 del decreto legislativo 14 settembre 2015, n. 147". 
-                        ---------------
-                        AGGIORNAMENTO (20)
-                        
- La L. 31 agosto 2022, n. 130 ha disposto (con l'art. 8, comma 7) che la presente modifica "si applica agli interpelli presentati a decorrere dal 1° gennaio 2023, anche se relativi a investimenti precedenti a tale data".
 
 ## Art. 3. — Dividendi provenienti da soggetti residenti in Stati o territori a regime fiscale privilegiato
 
@@ -191,7 +164,7 @@ Le disposizioni del presente articolo si applicano a decorrere dal periodo di im
 
 La disposizione di cui all'articolo 110, comma 7, del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, si interpreta nel senso che la disciplina ivi prevista non si applica per le operazioni tra imprese residenti o localizzate nel territorio dello Stato.
 
-Gli articoli 58, 68, 85 e 86 del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, e gli articoli 5, 5-bis, 6 e 7 del decreto legislativo 15 dicembre 1997, n. 446, si interpretano nel senso che per le cessioni di immobili e di aziende nonche' per la costituzione e il trasferimento di diritti reali sugli stessi, l'esistenza di un maggior corrispettivo non e' presumibile soltanto sulla base del valore anche se dichiarato, accertato o definito ai fini dell'imposta di registro di cui al decreto del Presidente della Repubblica 26 aprile 1986, n. 131, ovvero delle imposte ipotecaria e catastale di cui al decreto legislativo 31 ottobre 1990, n. 347.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 Le disposizioni del comma 1 si applicano a decorrere dal periodo di imposta in corso alla data di entrata in vigore del presente decreto.
 
@@ -285,7 +258,7 @@ Con provvedimento del Direttore dell'Agenzia delle entrate, da emanarsi entro tr
 
 All'articolo 12 del decreto legislativo 15 dicembre 1997, n. 446, dopo il comma 2 e' aggiunto il seguente: «2-bis. Il valore della produzione netta derivante da una stabile organizzazione e' determinato sulla base di un apposito rendiconto economico e patrimoniale, da redigersi secondo i principi contabili previsti per i soggetti residenti aventi le medesime caratteristiche, salva quella della emissione di strumenti finanziari ammessi alla negoziazione in mercati regolamentati di qualsiasi Stato membro dell'Unione europea ovvero diffusi tra il pubblico di cui all'articolo 116 testo unico delle disposizioni in materia di intermediazione finanziaria, di cui al decreto legislativo 24 febbraio 1998, n. 58. A tali fini, si applicano le disposizioni dell'articolo 152, comma 2, del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917.».
 
-Ai fini della disposizione di cui all'articolo 152, comma 2, secondo periodo, del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, cosi' come modificato dalla lettera b) del comma 1, del presente articolo, i metodi di calcolo del fondo di dotazione sono individuati con uno o piu' provvedimenti del Direttore dell'Agenzia delle entrate, il primo dei quali da emanarsi entro novanta giorni dalla data di entrata in vigore del presente decreto. Relativamente ai periodi di imposta iniziati prima dell'emanazione del provvedimento riguardante lo specifico settore di appartenenza, l'eventuale rettifica in aumento del reddito imponibile o del valore della produzione netta conseguente alla valutazione della congruita' del fondo di dotazione ai sensi del citato articolo 152 non da' luogo all'applicazione di sanzioni.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 Le disposizioni del presente articolo si applicano a decorrere dal periodo di imposta successivo a quello in corso alla data di entrata in vigore del presente decreto.
 
@@ -462,7 +435,7 @@ Nei casi di operazioni di conversione del credito in partecipazioni si applicano
 
 Le disposizioni contenute nel comma 1, lettere a), b) ed e) del presente articolo si applicano a decorrere dal periodo di imposta successivo a quello di entrata in vigore del presente decreto. Le disposizioni contenute nel comma 1, lettere c) e d) si applicano a decorrere dal periodo di imposta in corso alla data di entrata in vigore del presente decreto.
 
-L'articolo 101, comma 5, del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917 si interpreta nel senso che le svalutazioni contabili dei crediti di modesta entita' e di quelli vantati nei confronti di debitori che siano assoggettati a procedure concorsuali o a procedure estere equivalenti ovvero abbiano concluso un accordo di ristrutturazione dei debiti o un piano attestato di risanamento, deducibili a decorrere dai periodi di imposta in cui sussistono elementi certi e precisi ovvero il debitore si considera assoggettato a procedura concorsuale ed eventualmente non dedotte in tali periodi, sono deducibili nell'esercizio in cui si provvede alla cancellazione del credito dal bilancio in applicazione dei principi contabili.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 ## Art. 14. — Esenzione degli utili e delle perdite delle stabili organizzazioni di imprese residenti
 
@@ -483,7 +456,7 @@ Le disposizioni del presente articolo si applicano a decorrere dal periodo di im
 
 Con provvedimento del Direttore dell'Agenzia delle entrate, da emanarsi entro novanta giorni dalla data di entrata in vigore del presente decreto, sono disciplinate le relative modalita' applicative.
 
-Ai fini dell'applicazione delle disposizioni di cui agli articoli 165 e 168-ter del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, l'impresa residente nel territorio dello Stato puo' interpellare l'Agenzia delle entrate ai sensi dell'articolo 11 ((, comma 1, lettera a),)) della legge 27 luglio 2000, n. 212, in merito alla sussistenza di una stabile organizzazione all'estero, da valutarsi anche in base ai criteri previsti da accordi internazionali contro le doppie imposizioni, ove in vigore.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 ## Art. 15. — Credito d'imposta per i redditi prodotti all'estero
 
@@ -505,7 +478,7 @@ Ai fini dell'applicazione delle disposizioni di cui agli articoli 165 e 168-ter 
                             
                                 al comma 6, le parole da: «Nel caso di reddito d'impresa prodotto» fino a: «medesimo reddito estero» sono sostituite dalle seguenti: «L'imposta estera pagata a titolo definitivo su redditi prodotti nello stesso Stato estero eccedente la quota di imposta italiana relativa ai medesimi redditi esteri».
 
-L'articolo 165, comma 1, del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, si interpreta nel senso che sono ammesse in detrazione sia le imposte estere oggetto di una convenzione contro le doppie imposizioni in vigore tra l'Italia e lo Stato estero in cui il reddito che concorre alla formazione dell'imponibile e' prodotto sia le altre imposte o gli altri tributi esteri sul reddito. Nel caso in cui sussistano obiettive condizioni di incertezza in merito alla natura di un tributo estero non oggetto delle anzidette convenzioni, il contribuente puo' inoltrare all'amministrazione finanziaria istanza d'interpello ai sensi e per gli effetti dell'articolo 11, della legge 27 luglio 2000, n. 212.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 Le disposizioni del comma 1 del presente articolo si applicano a decorrere dal periodo di imposta in corso alla data di entrata in vigore del presente decreto.
 

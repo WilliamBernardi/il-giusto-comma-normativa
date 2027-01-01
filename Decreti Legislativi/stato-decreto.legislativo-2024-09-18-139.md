@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2024-09-18;139
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-06-04
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -74,8 +74,8 @@ In caso di aziende o rami di esse, il beneficio si applica a condizione che gli 
                             
                                 dopo l'articolo 4, e' inserito il seguente: 
  «Art. 4-bis (Trust e altri vincoli di destinazione). - 1. I trust e gli altri vincoli di destinazione rilevano, ai fini dell'applicazione dell'imposta sulle successioni e donazioni, ove determinino arricchimenti gratuiti dei beneficiari. L'imposta si applica al momento del trasferimento dei beni e diritti a favore dei beneficiari. Ai fini dell'autoliquidazione dell'imposta, il beneficiario denuncia il trasferimento ai sensi dell'articolo 19 del testo unico delle disposizioni concernenti l'imposta di registro di cui al decreto del Presidente della Repubblica 26 aprile 1986, n. 131, il cui termine decorre dal predetto atto di trasferimento. Resta ferma la disciplina prevista per i trust, i vincoli di destinazione e i fondi speciali composti di beni sottoposti a vincolo di destinazione dall'articolo 6 della legge 22 giugno 2016, n. 112. 
- 2. Nelle ipotesi di cui al comma 1, le franchigie e le aliquote previste dall'articolo 7 e dall'articolo 56 si applicano in base al rapporto tra disponente e beneficiario. 
- 3. Il disponente del trust o di altro vincolo di destinazione o, in caso di trust testamentario, il trustee puo' optare per la corresponsione dell'imposta in occasione di ciascun conferimento dei beni e dei diritti ovvero dell'apertura della successione. In tal caso, la base imponibile nonche' le franchigie e le aliquote applicabili sono determinate ai sensi delle disposizioni del presente testo unico con riferimento al valore complessivo dei beni e dei diritti e al rapporto tra disponente e beneficiario risultanti al momento del conferimento ovvero dell'apertura della successione. Nel caso in cui al momento del conferimento ovvero dell'apertura della successione non sia possibile determinare la categoria di beneficiario, l'imposta si calcola sulla base dell'aliquota piu' elevata, senza l'applicazione delle franchigie di cui agli articoli 7 e 56. Qualora il disponente ovvero, in caso di trust testamentario, il trustee opti per la corresponsione dell'imposta ai sensi del presente comma, i successivi trasferimenti a favore dei beneficiari appartenenti alla medesima categoria per cui e' stata corrisposta l'imposta in via anticipata non sono soggetti all'imposta. Non si da' luogo al rimborso dell'imposta assolta dal disponente o dal trustee. 
+ 2. ((COMMA ABROGATO DAL D.LGS. 1 AGOSTO 2025, N. 123, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)). 
+ 3. ((COMMA ABROGATO DAL D.LGS. 1 AGOSTO 2025, N. 123, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)). 
  4. Le disposizioni di cui al presente articolo si applicano anche con riferimento ai trust gia' istituiti alla data di entrata in vigore della presente disposizione. Con provvedimento del direttore dell'Agenzia delle entrate sono stabilite le modalita' attuative delle disposizioni di cui al presente articolo.»; 
 
                             
@@ -720,9 +720,9 @@ La disposizione di cui all'articolo 5, comma 2, del testo unico delle disposizio
  1) all'articolo 9, dopo la parola: «patrimoniale», sono inserite le seguenti: «ivi compresi i contratti che trasferiscono diritti edificatori comunque denominati»; 
  2) all'articolo 10, la nota e' sostituita dalla seguente: «Se il contratto preliminare prevede la dazione di somme a titolo di caparra confirmatoria o il pagamento di acconti di prezzo non soggetti all'imposta sul valore aggiunto ai sensi degli articoli 5, comma 2, e 40 del testo unico, si applica l'aliquota dello 0,5 per cento o la minore imposta applicabile per il contratto definitivo. In entrambi i casi l'imposta pagata e' imputata all'imposta principale dovuta per la registrazione del contratto definitivo».
 
-Per i contratti di arruolamento, esenti dalle imposte di bollo e di registro ai sensi dell'articolo 2-undecies, comma 2, del decreto-legge 30 settembre 1994, n. 564, convertito, con modificazioni, dalla legge 30 novembre 1994, n. 656, non vi e' l'obbligo di chiedere la registrazione.
+((COMMA ABROGATO DAL D.LGS. 1 AGOSTO 2025, N. 123, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-Con uno o piu' provvedimenti del direttore dell'Agenzia delle entrate possono essere definite gradualmente, anche mediante l'utilizzo di nuove soluzioni tecnologiche, modalita' semplificate di presentazione delle richieste di registrazione degli atti e delle denunce e di esecuzione delle relative formalita' nonche' di versamento delle imposte.
+((COMMA ABROGATO DAL D.LGS. 1 AGOSTO 2025, N. 123, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 ## Art. 3. — Modifiche di coordinamento in materia di imposte ipotecaria e catastale
 
@@ -839,27 +839,9 @@ Con uno o piu' provvedimenti del direttore dell'Agenzia delle entrate possono es
                             
                                 la tabella delle tasse ipotecarie e' sostituita dalla tabella delle tasse per i servizi ipotecari e catastali di cui all'allegato 2 al presente decreto.
 
-## Art. 6. — Modifiche ai tributi speciali
+## Art. 6. — ((ARTICOLO ABROGATO DAL D.LGS. 5 NOVEMBRE 2024, N. 174, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
 
-1.
-                    
-                        
-                            Alla Tabella A, allegata al decreto-legge 31 luglio 1954, n. 533, convertito, con modificazioni, dalla legge 26 settembre 1954, n. 869, sono apportate le seguenti modificazioni: 
- 
-                        
-                        
-                            a)
-                            
-                                i titoli I e II sono sostituiti dal titolo I di cui all'allegato 3 al presente decreto; 
 
-                            
-                        
-                        
-                            b)
-                            
-                                Il titolo III e' abrogato.
-
-Sono esenti dal pagamento del tributo speciale di cui alla tabella A titolo I, allegata al decreto-legge 31 luglio 1954, n. 533, convertito, con modificazioni, dalla legge 26 settembre 1954, n. 869, i servizi erogati con modalita' automatizzata, individuati progressivamente con uno o piu' provvedimenti del direttore dell'Agenzia delle entrate.
 
 ## Art. 7. — Accesso telematico alle banche dati ipotecaria e catastale
 
@@ -903,7 +885,7 @@ Gli aggiornamenti delle intestazioni catastali conseguenti al decesso di soggett
 
 Fermo restando l'aggiornamento di cui al comma 1, l'eventuale sussistenza di un diritto di accrescimento deve essere fatta rilevare in catasto sulla base della presentazione di una domanda di voltura, in esenzione da tributi e oneri, a cura dei soggetti in favore dei quali il diritto di usufrutto, uso e abitazione si accresce, nel termine di un anno dall'avvenuto decesso dei soggetti di cui al comma 1. A coloro che non osservano tale obbligo si applicano le disposizioni di cui all'articolo 12 del decreto del Presidente della Repubblica 26 ottobre 1972, n. 650.
 
-((Nei territori soggetti al sistema tavolare di pubblicita' immobiliare di cui al regio decreto 28 marzo 1929, n. 499, gli atti preordinati alla cancellazione di diritti di usufrutto, uso o abitazione, gia' iscritti a favore di persone decedute, sono esenti dall'imposta ipotecaria. L'esenzione si applica a tutte le domande di cancellazione dei diritti di usufrutto, uso e abitazione per causa di morte pervenute agli uffici competenti successivamente alla data di entrata in vigore della presente disposizione aventi a oggetto diritti iscritti a favore di soggetti deceduti a decorrere dal 1° gennaio 2025)).
+((COMMA ABROGATO DAL D.LGS. 1 AGOSTO 2025, N. 123, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 ## Art. 9. — Disposizioni finali e abrogazioni
 
@@ -913,12 +895,7 @@ I riferimenti alla tabella allegata al decreto-legge 31 luglio 1954, n. 533, con
 
 Le disposizioni di cui al presente decreto hanno effetto a partire dal 1° gennaio 2025 e si applicano agli atti pubblici formati, agli atti giudiziari pubblicati o emanati, alle scritture private autenticate o presentate per la registrazione a partire da tale data, nonche' alle successioni aperte e agli atti a titolo gratuito fatti a partire da tale data.
 
-Per le rendite costituite anteriormente alla data di entrata in vigore del presente decreto nonche' per le successioni aperte e le donazioni fatte anteriormente a tale data, ai fini della determinazione della base imponibile delle rendite vitalizie di cui all'articolo 46, comma 2, lettera c), del testo unico delle disposizioni concernenti l'imposta di registro di cui al decreto del Presidente della Repubblica 26 aprile 1986, n. 131 e all'articolo 17, comma 1, lettera c), del testo unico delle disposizioni concernenti l'imposta sulle successioni e donazioni di cui al decreto legislativo 31 ottobre 1990, n. 346, relativamente alle quali i relativi rapporti non sono esauriti alla data di entrata in vigore del presente decreto, laddove il tasso di interesse legale risulta uguale o inferiore allo 0,1 per cento, si assumono i coefficienti risultanti dal prospetto allegato al decreto del Ministero dell'economia e delle finanze 21 dicembre 2015, pubblicato nella Gazzetta Ufficiale n. 302 del 30 dicembre 2015. ((4))
-
-------------
-                        AGGIORNAMENTO (4)
-                        
- La Corte Costituzionale, con sentenza 23 marzo - 28 maggio 2026, n. 89 (in G.U. 1a s.s. 3/6/2026, n. 22) ha dichiarato "l'illegittimita' costituzionale dell'art. 9, comma 4, del d.lgs. n. 139 del 2024".
+((COMMA ABROGATO DAL D.LGS. 1 AGOSTO 2025, N. 123, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 ## Art. 10. — Disposizioni finanziarie
 

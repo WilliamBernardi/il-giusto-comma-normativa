@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-31",
+  "zip_date": "2027-01-01",
   "entries": {
     "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19480101_122/1948-03-15_048U0122_ORIGINALE_V0.xml": {
       "sha256": "79c87a6401dd7f43c8a81464470a9cbaae7341c57aa5d841859bc3938521381a",
@@ -167021,8 +167021,8 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1972-10-25-922.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-25;922"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_633/1972-11-11_072U0633_VIGENZA_2026-09-08_V0.xml": {
-      "sha256": "8fc830fafbcbe10780a03bcfd8442eb715d28b093c4b0c4deb27dfded20f451c",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_633/1972-11-11_072U0633_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "9272ed19c0a067b54569f9b3e30c680aaf9cac1425782db0615bea980a27a9f7",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1972-10-26-633.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;633"
     },
@@ -167036,38 +167036,38 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1972-10-26-635.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;635"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_636/1972-11-11_072U0636_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "b21358ca2f49d25683bbe2ea0f774c44bfaa30464783065d64d7e10d33b142cf",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_636/1972-11-11_072U0636_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "0f4b44cc571f3db4d3255ff962c0458650420a5fe13a3575e93287e41fe3e07b",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1972-10-26-636.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;636"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_637/1972-11-11_072U0637_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "08f6b16e24006600b5579c09ec992c6b87220eed8d98dea420ed4f01a0151c91",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_637/1972-11-11_072U0637_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "a1be7cfa21d1df732307d4fb25c4127804566b82a5f41c996b81eabcb592b1d4",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1972-10-26-637.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;637"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_638/1972-11-11_072U0638_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "4405b0f7a7fa8b0f71aca1c5213895460cab6d25d002750d01ae164bfa5e981c",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_638/1972-11-11_072U0638_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "a24473a6a8a4de2467176f88f1c38002ce3f5fb3b0ba04c305faddd16d8d0978",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1972-10-26-638.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;638"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_639/1972-11-11_072U0639_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "84078aadd485d54a72316452ca6de54ce9dded317da1f7a7eba007f3ac3ed5e1",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_639/1972-11-11_072U0639_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "1326a864c2c8e7ac33f821935c8c30f4c7cc9cf1f1b4e489cb877f84f2904c87",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1972-10-26-639.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;639"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_640/1972-11-11_072U0640_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "d651978fc97f226a3701ecfc07d7b5e7895b7c9f91bb00f40d8e981881b111e7",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_640/1972-11-11_072U0640_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "57ef944bfaf1ab67c9580c43ba836d9004a89d632c4adc65d29d69256ffc510a",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1972-10-26-640.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;640"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_641/1972-11-11_072U0641_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "15dba664be66563e4006b5199d37f86aa988a23ae166fd53058d54ec109407a2",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_641/1972-11-11_072U0641_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "5bd68cf1f058d494a5bee02d87c74611bd7dcf575dd0817631d358de8cde6e35",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1972-10-26-641.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;641"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_642/1972-11-11_072U0642_VIGENZA_2026-06-10_V0.xml": {
-      "sha256": "e005ea152ac0b1c609cd4f95e59b7de7d701c6a925ff1aa4b61b010abe400a3c",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19721026_642/1972-11-11_072U0642_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "771170e6814104dbfc904619f1d84c21368cb17cfb53c3be9f9fb7b07a707361",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1972-10-26-642.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1972-10-26;642"
     },
@@ -171056,18 +171056,18 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1973-09-29-599.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;599"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19730929_600/1973-10-16_073U0600_VIGENZA_2026-09-12_V0.xml": {
-      "sha256": "3d5eabc428194ac6ef3a8ab82a504c28c6d56aff15506edd7db575bf49f3bfca",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19730929_600/1973-10-16_073U0600_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "dccb9176f75783840f252355a286321944eb27cdc87c9a3b148dc2550f658078",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1973-09-29-600.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;600"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19730929_601/1973-10-16_073U0601_VIGENZA_2026-08-21_V0.xml": {
-      "sha256": "6ed142ea9bd48e81e3445c556263c943f7e2f6b48f801d34b4518895cd6bb060",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19730929_601/1973-10-16_073U0601_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "a204c93fb9ea141826bc33cb835a328bb2b47ff515f59f49a615ee8b2bd5ab98",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1973-09-29-601.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;601"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19730929_602/1973-10-16_073U0602_VIGENZA_2026-06-11_V0.xml": {
-      "sha256": "d5c09a25bd58e3126bc60f2be22ae352222859c7b930b3274319216f52df2edd",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19730929_602/1973-10-16_073U0602_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "1a8ae39880f218f0c425ccc9ec814a4964def9c51324af296bd5d7ab8eca2dd0",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1973-09-29-602.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;602"
     },
@@ -171081,8 +171081,8 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1973-09-29-604.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;604"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19730929_605/1973-10-16_073U0605_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "ffba639074d2d94d0ac78d1bba6011c313cc757187363f1ab616b77b6758c9fb",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19730929_605/1973-10-16_073U0605_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "36900b00197eb0eda402bb9d9a0a02695da3d60695ce158e726e7de75dee3b52",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1973-09-29-605.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1973-09-29;605"
     },
@@ -176286,8 +176286,8 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1974-12-23-688.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1974-12-23;688"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19741223_689/1974-12-28_074U0689_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "e0d1e1b274c392a8d615825785500107f74e2b36b5eeed3102690b65328bb438",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19741223_689/1974-12-28_074U0689_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "64e45693871490699cab7bdf0253a46cf2fdf78bf7583b29697c489db6b37ac9",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1974-12-23-689.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1974-12-23;689"
     },
@@ -193071,8 +193071,8 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1978-10-03-908.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1978-10-03;908"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19781006_627/1978-10-20_078U0627_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "223887b2edefd33f467579d9b0acecb551b0d9e30d37bbafe02760e1ebfaeb31",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19781006_627/1978-10-20_078U0627_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "9b872184638b6552d92a3b3bbe1665d344734de6e6c3c9896e1b213fedc81017",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1978-10-06-627.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1978-10-06;627"
     },
@@ -227256,8 +227256,8 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1986-04-26-122.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1986-04-26;122"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19860426_131/1986-04-30_086U0131_VIGENZA_2026-06-12_V0.xml": {
-      "sha256": "b92e595e53c285c00a62b9b3bd8325d28b55a7a8e00cddeeb96a9f370fdf7cf9",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19860426_131/1986-04-30_086U0131_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "961c1afafd4536ddb1c63e494eae516139af15ea4976757533b2ca6793ccf9f4",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1986-04-26-131.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1986-04-26;131"
     },
@@ -229876,8 +229876,8 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1986-12-22-1118.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;1118"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19861222_917/1986-12-31_086U0917_VIGENZA_2026-10-03_V0.xml": {
-      "sha256": "dbbb6bf28e60e993cafdfa630eb1d7b26fcec8f4adaaa3f5577c775f1199ac65",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19861222_917/1986-12-31_086U0917_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "3d04cf8c2b445922f9524e9a7908e1e42842260616e42fd2f4fcb8054fe380be",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1986-12-22-917.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917"
     },
@@ -230946,8 +230946,8 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1988-01-25-596.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1988-01-25;596"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19880128_43/1988-02-29_088G0044_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "c166430608b111e7c3c65a5a10e133d10e1676480853ea0598365b33bc2d7417",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19880128_43/1988-02-29_088G0044_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "a747ac494fa09399bc80c694db3e10689bae211e9de47ca1fab828af94bd0c59",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1988-01-28-43.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1988-01-28;43"
     },
@@ -230971,8 +230971,8 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1988-02-04-37.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1988-02-04;37"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19880204_42/1988-02-29_088G0050_VIGENZA_2025-07-30_V0.xml": {
-      "sha256": "204544d6b539070f83bd3f41fd9e8b5e8b00a291144226b286139c136e04e04b",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19880204_42/1988-02-29_088G0050_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "7744465fb61610152ad04bf7f828c7f4a104290e2c9c61cae2affc8986503dfc",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1988-02-04-42.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1988-02-04;42"
     },
@@ -231456,13 +231456,13 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1988-09-09-443.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-09;443"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19880922_447/1988-10-24_088G0492_VIGENZA_2026-12-02_V0.xml": {
-      "sha256": "7caf3aaafcd3d432448edbce7a9c507a5d0e5b748a774bd0272253539262da72",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19880922_447/1988-10-24_088G0492_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "01155bf99b50493087b4e8090bedf55550799fe873cd37de4cb84f1e736316b1",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1988-09-22-447.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;447"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19880922_448/1988-10-24_088G0493_VIGENZA_2026-10-30_V0.xml": {
-      "sha256": "342261530190a83b6a4bb997a8fd5d5ac8f1af43da5bb73d7db73320b011f979",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19880922_448/1988-10-24_088G0493_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "8a957279b7660a94a77e3cc944927aa7aea6fc0ed3d5361bbcd836ee68a2fa62",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-1988-09-22-448.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1988-09-22;448"
     },
@@ -235846,8 +235846,8 @@
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2002-05-30-114.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;114"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20020530_115/2002-06-15_002G0139_VIGENZA_2026-10-31_V0.xml": {
-      "sha256": "1bd8a09e5bd178ec654bffbba67eccd09780238eb23da4ad632ec8cc8e5d9a2b",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20020530_115/2002-06-15_002G0139_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "bdbaa26abb8d2ff11f6770624ee86771fb64b7436398de7b745a5b707a77096d",
       "out": "DPR/stato-decreto.del.presidente.della.repubblica-2002-05-30-115.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;115"
     },

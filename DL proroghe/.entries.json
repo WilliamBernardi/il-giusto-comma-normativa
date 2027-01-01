@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-31",
+  "zip_date": "2027-01-01",
   "entries": {
     "DECRETO-LEGGE_19790924_467/1979-09-25_079U0467_VIGENZA_2025-06-12_V0.xml": {
       "sha256": "5de09c781e69d2d8dd0f8e098b4f535eca50a6596d914c85444b8a27412df4e3",
@@ -266,23 +266,23 @@
       "out": "DL proroghe/stato-decreto.legge-2008-06-30-113.md",
       "urn": "urn:nir:stato:decreto.legge:2008-06-30;113"
     },
-    "DECRETO-LEGGE_20081230_207/2008-12-31_008G0232_VIGENZA_2025-06-12_V0.xml": {
-      "sha256": "e0334b8424ea8d4d2e27518fb32045890e8333172aea2a5aed5fa223b966abee",
+    "DECRETO-LEGGE_20081230_207/2008-12-31_008G0232_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "f460dbab68122844e9296ba12381eefb58068e2c13753dc2f22f8dff3d250704",
       "out": "DL proroghe/stato-decreto.legge-2008-12-30-207.md",
       "urn": "urn:nir:stato:decreto.legge:2008-12-30;207"
     },
-    "DECRETO-LEGGE_20090701_78/2009-07-01_009G0091_VIGENZA_2025-06-12_V0.xml": {
-      "sha256": "8a453331153bf28ba623a3207e54810a18042dff221769d791f511f8a268bb82",
+    "DECRETO-LEGGE_20090701_78/2009-07-01_009G0091_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "19e80a9e354988a0962afc0b3cf493f6a95718cec7e2bbec6a2fe3fcfb479a4a",
       "out": "DL proroghe/stato-decreto.legge-2009-07-01-78.md",
       "urn": "urn:nir:stato:decreto.legge:2009-07-01;78"
     },
-    "DECRETO-LEGGE_20091230_194/2009-12-30_009G0206_VIGENZA_2025-06-12_V0.xml": {
-      "sha256": "4ba8e55df3d5a976880c3b3b86c7b86f98e6dd1c0fb1ae66184ab5b3a4fd251b",
+    "DECRETO-LEGGE_20091230_194/2009-12-30_009G0206_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "091337e845195999b8b63e8ea5682a7f8e40eaa039774044f267475f2308c148",
       "out": "DL proroghe/stato-decreto.legge-2009-12-30-194.md",
       "urn": "urn:nir:stato:decreto.legge:2009-12-30;194"
     },
-    "DECRETO-LEGGE_20101229_225/2010-12-29_010G0251_VIGENZA_2026-12-03_V0.xml": {
-      "sha256": "e6b04848820f2fa6f513f4aa29fb81937f6e2fdc7fba120baee2e3cbb1d0a134",
+    "DECRETO-LEGGE_20101229_225/2010-12-29_010G0251_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "1ad4434689f4dfb2b27039062ae6906644e014d34950cf8c4518340ec91614b7",
       "out": "DL proroghe/stato-decreto.legge-2010-12-29-225.md",
       "urn": "urn:nir:stato:decreto.legge:2010-12-29;225"
     },
@@ -306,13 +306,13 @@
       "out": "DL proroghe/stato-decreto.legge-2014-11-18-168.md",
       "urn": "urn:nir:stato:decreto.legge:2014-11-18;168"
     },
-    "DECRETO-LEGGE_20141231_192/2014-12-31_14G00205_VIGENZA_2025-06-12_V0.xml": {
-      "sha256": "4c04d23c99840ae135ca8b3e8da366b62fd1151c99846322ea32df9241401f9a",
+    "DECRETO-LEGGE_20141231_192/2014-12-31_14G00205_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "659975158e55274e5d3dd03da91eb89acbbabd5d88b0c64c2bdaf19a9ec7f347",
       "out": "DL proroghe/stato-decreto.legge-2014-12-31-192.md",
       "urn": "urn:nir:stato:decreto.legge:2014-12-31;192"
     },
-    "DECRETO-LEGGE_20151230_210/2015-12-30_15G00225_VIGENZA_2025-06-12_V0.xml": {
-      "sha256": "4d45282d7c134eba51066e7266f83e3346e9b3c5bc8413db3ca62f42e47c1029",
+    "DECRETO-LEGGE_20151230_210/2015-12-30_15G00225_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "73a0c625957f4cb1e8ecc53433eac0af2630b024a6860b319a51b86bb385606a",
       "out": "DL proroghe/stato-decreto.legge-2015-12-30-210.md",
       "urn": "urn:nir:stato:decreto.legge:2015-12-30;210"
     },
@@ -356,13 +356,13 @@
       "out": "DL proroghe/stato-decreto.legge-2023-09-29-132.md",
       "urn": "urn:nir:stato:decreto.legge:2023-09-29;132"
     },
-    "DECRETO-LEGGE_20231230_215/2023-12-30_23G00227_VIGENZA_2026-03-13_V0.xml": {
-      "sha256": "640489b3786b14158ff9a8d52f2e066953522496900c77cefa56d123f08d45e9",
+    "DECRETO-LEGGE_20231230_215/2023-12-30_23G00227_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "c72d145fef0767b5e265d57024b6b53559b485ee0226521558577d6bf3935d77",
       "out": "DL proroghe/stato-decreto.legge-2023-12-30-215.md",
       "urn": "urn:nir:stato:decreto.legge:2023-12-30;215"
     },
-    "DECRETO-LEGGE_20240809_113/2024-08-09_24G00136_VIGENZA_2026-08-12_V0.xml": {
-      "sha256": "76073feb4ff412a34a1f6e3a7725cb1753fc4deece537793a0aebbde9881c612",
+    "DECRETO-LEGGE_20240809_113/2024-08-09_24G00136_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "e888501aa8f31d25ede1171ed808cbe2931b4ac4bc3059924ecb0e08c3f6f346",
       "out": "DL proroghe/stato-decreto.legge-2024-08-09-113.md",
       "urn": "urn:nir:stato:decreto.legge:2024-08-09;113"
     },

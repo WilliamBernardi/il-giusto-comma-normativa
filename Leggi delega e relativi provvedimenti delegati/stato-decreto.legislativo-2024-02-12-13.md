@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2024-02-12;13
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-vigenza_date: 2026-08-12
-zip_date: 2026-09-09
-fetched_at: 2026-09-09
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -263,80 +263,13 @@ Dall'attuazione del presente articolo, a esclusione del comma 1, lettera a), non
 
 Razionalizzazione e riordino delle disposizioni normative in materia di attivita' di analisi del rischio
 
-1.
-                        
-                            
-                                In riferimento a tutte le disposizioni di legge che richiamano l'analisi del rischio in materia tributaria, valgono le seguenti definizioni: 
- 
-                            
-                            
-                                a)
-                                
-                                    analisi del rischio: il processo, composto da una o piu' fasi, che, al fine di massimizzare l'efficacia delle attivita' di prevenzione e contrasto all'evasione fiscale, alla frode fiscale e all'abuso del diritto in materia tributaria, nonche' di quelle volte a stimolare l'adempimento spontaneo, tramite modelli e tecniche di analisi deterministica ovvero probabilistica, nel rispetto della normativa in materia di trattamento di dati personali, utilizza, anche attraverso la loro interconnessione, le informazioni presenti nelle basi dati dell'Amministrazione finanziaria, ovvero pubblicamente disponibili, per associare, coerentemente a uno o piu' criteri selettivi, ovvero a uno o piu' indicatori di rischio desunti o derivati, la probabilita' di accadimento a un determinato rischio fiscale, effettuando, ove possibile, anche una previsione sulle conseguenze che possono generarsi dal suo determinarsi; 
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-                                
-                            
-                            
-                                b)
-                                
-                                    rischio fiscale: il rischio di operare, colposamente o dolosamente, in violazione di norme di natura tributaria, ovvero in contrasto con i principi o con le finalita' dell'ordinamento tributario; 
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-                                
-                            
-                            
-                                c)
-                                
-                                    criterio selettivo: identificazione e tipizzazione di una condotta, monosoggettiva o plurisoggettiva, idonea a concretizzare un rischio fiscale; 
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-                                
-                            
-                            
-                                d)
-                                
-                                    indicatore di rischio desunto o derivato: risultato di un processo di profilazione finalizzato a ottenere ulteriori caratterizzazioni dei contribuenti oggetto di analisi; 
-
-                                
-                            
-                            
-                                e)
-                                
-                                    analisi deterministica: insieme dei modelli e delle tecniche di analisi basati sul raffronto e sull'elaborazione di dati, riferiti a uno o piu' contribuenti ovvero a uno o piu' periodi di imposta, volti a verificare, tramite criteri selettivi fondati su relazioni non probabilistiche, l'avveramento di un rischio fiscale, in tutto o in parte definibile prima dell'avvio dell'analisi; 
-
-                                
-                            
-                            
-                                f)
-                                
-                                    analisi probabilistica: insieme dei modelli e delle tecniche di analisi che, sfruttando soluzioni di intelligenza artificiale ovvero di statistica inferenziale, consentono di isolare rischi fiscali, anche non noti a priori, che, una volta individuati, possono essere utilizzati per l'elaborazione di autonomi criteri selettivi, ovvero permettono di attribuire una determinata probabilita' di accadimento a un rischio fiscale noto.
-
-I risultati dell'analisi del rischio, oltre che per le finalita' di prevenzione e contrasto all'evasione fiscale, alla frode fiscale e all'abuso del diritto in materia tributaria, nonche' di stimolo dell'adempimento spontaneo, possono essere utilizzati anche per lo svolgimento di controlli preventivi.
-
-Le informazioni presenti in tutte le basi dati di cui l'Agenzia delle entrate dispone, ivi comprese quelle presenti nell'apposita sezione dell'Anagrafe tributaria di cui all'articolo 7, sesto comma, del decreto del Presidente della Repubblica 29 settembre 1973, n. 605, e all'articolo 11, comma 2, del decreto-legge 6 dicembre 2011, n. 201, convertito, con modificazioni, dalla legge 22 dicembre 2011, n. 214, nonche' quelle memorizzate ai sensi dell'articolo 1, comma 5-bis, del decreto legislativo 5 agosto 2015, n. 127, escluse quelle soggette alla disciplina di cui al decreto legislativo 18 maggio 2018, n. 51, sono utilizzate dall'Agenzia delle entrate, anche tramite interconnessione tra loro e con quelle di archivi e registri pubblici per le attivita' di analisi del rischio fiscale, per le attivita' di controllo, per le attivita' di stimolo dell'adempimento spontaneo e per quelle di erogazione di servizi ai contribuenti.
-
-4.
-                        
-                            
-                                Limitatamente alle attivita' di analisi del rischio condotte dall'Agenzia delle entrate, d'intesa con il Dipartimento delle finanze del Ministero dell'economia e delle finanze, nel rispetto delle disposizioni di cui agli articoli 2-undecies, comma 3, del codice in materia di protezione dei dati personali di cui al decreto legislativo 30 giugno 2003, n. 196, nonche' dell'articolo 23, paragrafo 1, del regolamento (UE) 2016/679 del Parlamento europeo e del Consiglio del 27 aprile 2016, considerati i principi di necessita' e di proporzionalita', con regolamento del Ministro dell'economia e delle finanze, sentito il Garante per la protezione dei dati personali, sono definite: 
- 
-                            
-                            
-                                a)
-                                
-                                    le specifiche limitazioni e le modalita' di esercizio dei diritti di cui agli articoli 15, 17, 18, 21 e 22 del predetto regolamento (UE) 2016/679, del Parlamento europeo e del Consiglio, del 27 aprile 2016, in modo da assicurare che tale esercizio non possa arrecare un pregiudizio effettivo e concreto all'obiettivo di interesse pubblico; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    le disposizioni specifiche relative al contenuto minimo essenziale di cui all'articolo 23, paragrafo 2, del predetto regolamento (UE) 2016/679 del Parlamento europeo e del Consiglio, del 27 aprile 2016; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    le misure adeguate a tutela dei diritti e delle liberta' degli interessati.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 5.
                         
@@ -347,20 +280,18 @@ Le informazioni presenti in tutte le basi dati di cui l'Agenzia delle entrate di
                             
                                 a)
                                 
-                                    
-                                        all'articolo 31, dopo il primo comma e' aggiunto il seguente:  «Per le finalita' di cui al primo comma, l'Amministrazione finanziaria svolge le opportune attivita' di analisi del rischio.»;
-                                    
+                                    all'articolo 31, dopo il primo comma e' aggiunto il seguente:  «Per le finalita' di cui al primo comma, l'Amministrazione finanziaria svolge le opportune attivita' di analisi del rischio.»; 
+
                                 
                             
                             
                                 b)
                                 
-                                    
-                                        all'articolo 32, primo comma, dopo il numero 8-ter) e' aggiunto il seguente: «8-quater) svolgere le opportune attivita' di analisi del rischio.».
+                                    all'articolo 32, primo comma, dopo il numero 8-ter) e' aggiunto il seguente: «8-quater) svolgere le opportune attivita' di analisi del rischio.».
 
 All'articolo 51 del decreto del Presidente della Repubblica del 26 ottobre 1972, n. 633, primo comma, il secondo e terzo periodo sono sostituiti dal seguente: «Per il controllo delle dichiarazioni presentate e l'individuazione dei soggetti che ne hanno omesso la presentazione sono effettuate le opportune attivita' di analisi del rischio.».
 
-Le disposizioni di cui ai commi 3 e 4 si applicano anche alla Guardia di finanza, con riferimento alle informazioni presenti in tutte le banche dati di cui essa dispone, per le finalita' di cui all'articolo 1, comma 5-bis, del decreto legislativo 5 agosto 2015, n. 127, ferma restando l'applicazione delle disposizioni contenute nel decreto del Presidente della Repubblica 15 gennaio 2018, n. 15 e nel decreto legislativo 18 maggio 2018, n. 51.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 8.
                         
@@ -371,19 +302,16 @@ Le disposizioni di cui ai commi 3 e 4 si applicano anche alla Guardia di finanza
                             
                                 a)
                                 
-                                    
-                                        dopo le parole: «comma 682» sono aggiunte le seguenti: «e per quelle di cui all'articolo 1, comma 5-bis, del decreto legislativo 5 agosto 2015, n. 127
-                                            »;
-                                    
+                                    dopo le parole: «comma 682» sono aggiunte le seguenti: «e per quelle di cui all'articolo 1, comma 5-bis, del decreto legislativo 5 agosto 2015, n. 127»; 
+
                                 
                             
                             
                                 b)
                                 
-                                    
-                                        le parole: «e' titolare» sono sostituite dalle seguenti: «dispone, con il ricorso altresi' a nuove tecnologie e tecniche di analisi, ferma restando l'applicazione delle disposizioni contenute nel decreto del Presidente della Repubblica 15 gennaio 2018, n. 15 e nel decreto legislativo 18 maggio 2018, n. 51.».
+                                    le parole: «e' titolare» sono sostituite dalle seguenti: «dispone, con il ricorso altresi' a nuove tecnologie e tecniche di analisi, ferma restando l'applicazione delle disposizioni contenute nel decreto del Presidente della Repubblica 15 gennaio 2018, n. 15 e nel decreto legislativo 18 maggio 2018, n. 51.».
 
-L'Agenzia delle entrate e la Guardia di finanza, per le finalita' di prevenzione e contrasto all'evasione fiscale, alla frode fiscale e all'abuso del diritto in materia tributaria, possono, compatibilmente con le vigenti disposizioni in tema di trattamento di dati personali, di riservatezza o di segretezza, mediante la stipula di protocolli d'intesa, condividere tra loro, anche avvalendosi della societa' di cui all'articolo 83, comma 15, del decreto-legge 25 giugno 2008, n. 112, convertito, con modificazioni, dalla legge 6 agosto 2008, n. 133, tutte le informazioni e le risorse informatiche di cui dispongono, salvo le informazioni soggette alla disciplina di cui al decreto legislativo 18 maggio 2018, n. 51, anche tramite la costituzione, conformemente ai rispettivi ordinamenti, di unita' integrate di analisi del rischio. Al personale destinato a dette unita' restano applicabili le disposizioni normative, regolamentari e contrattuali che si applicano alle relative amministrazioni.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 Dall'attuazione delle disposizioni del presente articolo non devono derivare nuovi o maggiori oneri a carico della finanza pubblica. Le amministrazioni interessate provvedono ai relativi adempimenti nell'ambito delle risorse umane, strumentali e finanziarie disponibili a legislazione vigente.
 
@@ -435,15 +363,14 @@ Dall'attuazione del presente articolo non devono derivare nuovi o maggiori oneri
                                 a)
                                 
                                     
-                                        all'articolo 17, terzo comma, sono aggiunti, in fine, i seguenti periodi: «Il rappresentante fiscale deve essere in possesso dei requisiti soggettivi di cui all'articolo 8, comma 1, lettere a), b), c) e d), del decreto del Ministro delle finanze 31 maggio 1999, n. 164. In caso di nomina di una persona giuridica, i requisiti di cui sopra devono essere posseduti dal legale rappresentante dell'ente incaricato nominato ai sensi del presente comma. Con decreto del Ministro dell'economia e delle finanze sono individuati i criteri al ricorrere dei quali il rappresentante fiscale puo' assumere tale ruolo solo previo rilascio di idonea garanzia, graduata anche in relazione al numero di soggetti rappresentati.»;
-                                    
+                                        ((LETTERA ABROGATA DAL D.LGS. 19 GENNAIO 2026, N. 10)); 
+
                                 
                             
                             
                                 b)
                                 
-                                    
-                                        all'articolo 35, dopo il comma 7-ter e' inserito il seguente: 
+                                    all'articolo 35, dopo il comma 7-ter e' inserito il seguente: 
  «7-quater. In deroga al primo periodo del comma 7-bis, per i soggetti non residenti in uno Stato membro dell'Unione europea o in uno degli Stati aderenti allo Spazio economico europeo che adempiono gli obblighi derivanti dall'applicazione delle norme in materia di imposta sul valore aggiunto tramite un rappresentante fiscale, nominato ai sensi dell'articolo 17, terzo comma, del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, l'inclusione nella banca dati dei soggetti passivi che effettuano operazioni intracomunitarie avviene previo rilascio di un'idonea garanzia. Con decreto del Ministro dell'economia e delle finanze sono individuati i criteri e le modalita' di rilascio della garanzia di cui al primo periodo. Il rappresentante fiscale che trasmette all'Agenzia delle entrate la dichiarazione di inizio o variazione attivita', in cui risulti l'esercizio dell'opzione per l'inclusione del numero di partita IVA nella banca dati dei soggetti passivi che effettuano operazioni prevista dall'articolo 17 del regolamento (UE) n. 904/2010 del Consiglio, del 7 ottobre 2010, di cui al comma 2, lettera e-bis) del presente articolo, ha l'obbligo di verificare la completezza del corredo documentale e informativo prodotto dal contribuente e la relativa corrispondenza alle notizie in suo possesso. Con decreto del Ministro dell'economia e delle finanze sono individuati termini e modalita' di intervento per la verifica degli adempimenti previsti dal presente comma, da attuarsi anche sulla base di specifici accordi operativi stipulati tra Agenzia delle entrate e Guardia di finanza.».
 
 All'articolo 11 del decreto legislativo 18 dicembre 1997, n. 471, dopo il comma 7-quater, e' aggiunto il seguente: 
@@ -481,551 +408,85 @@ La disposizione di cui al comma 1, lettera a) si applica alle dichiarazioni pres
 
 ## - Titolo II DISCIPLINA DEL CONCORDATO PREVENTIVO BIENNALE     Capo I   Disposizioni generali
 
-## Art. 6.
+## Art. 6. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
 
-Finalita'
 
-Al fine di razionalizzare gli obblighi dichiarativi e di favorire l'adempimento spontaneo, i contribuenti di minori dimensioni, titolari di reddito di impresa e di lavoro autonomo derivante dall'esercizio di arti e professioni che svolgono attivita' nel territorio dello Stato, possono accedere a un concordato preventivo biennale alle condizioni e secondo le modalita' previste dal presente titolo.
 
-## Art. 7. — Ambito di applicazione
+## Art. 7. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
 
-Per l'applicazione del concordato preventivo biennale, l'Agenzia delle entrate formula una proposta per la definizione biennale del reddito derivante dall'esercizio d'impresa o dall'esercizio di arti e professioni e del valore della produzione netta, rilevanti, rispettivamente, ai fini delle imposte sui redditi e dell'imposta regionale sulle attivita' produttive.
 
-Nei confronti dei contribuenti esercenti attivita' d'impresa, arti o professioni che aderiscono al regime forfetario di cui all'articolo 1, commi da 54 a 89, della legge 23 dicembre 2014, n. 190, per il solo periodo di imposta 2024, l'applicazione del concordato preventivo e' limitata, in via sperimentale, a una sola annualita'.
 
 ## Art. 8. — Procedure informatiche di ausilio all'attuazione del concordato
 
-L'Agenzia delle entrate, entro il ((15 aprile)) di ciascun anno, mette a disposizione dei contribuenti o dei loro intermediari, anche mediante l'utilizzo delle reti telematiche, appositi programmi informatici per l'acquisizione dei dati necessari per l'elaborazione della proposta di cui all'articolo 9.
 
-Con provvedimento del direttore dell'Agenzia delle entrate, sono individuati le modalita' e i dati da comunicare telematicamente all'Amministrazione finanziaria.
 
-Con il decreto di cui all'articolo 9, sono individuati i periodi d'imposta per i quali la metodologia approvata consente di definire la proposta di concordato preventivo biennale.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-((
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 Per il 2024 i programmi informatici di cui al comma 1 sono resi disponibili entro il 15 giugno ovvero entro il 15 luglio per i contribuenti in regime forfetario gia' dall'anno 2023.
 
-))
+## Art. 9. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
 
-## Art. 9. — Elaborazione e adesione alla proposta di concordato
 
-La proposta di concordato e' elaborata dall'Agenzia delle entrate, in coerenza con i dati dichiarati dal contribuente e comunque nel rispetto della sua capacita' contributiva, sulla base di una metodologia che valorizza, anche attraverso processi decisionali completamente automatizzati di cui all'articolo 22 del regolamento (UE) 2016/679, del Parlamento europeo e del Consiglio, del 27 aprile 2016, le informazioni gia' nella disponibilita' dell'Amministrazione finanziaria, limitando l'introduzione di nuovi oneri dichiarativi. La predetta metodologia, predisposta per i contribuenti di cui agli articoli 10, comma 1, e 23, comma 1, con riferimento a specifiche attivita' economiche tiene conto degli andamenti economici e dei mercati, delle redditivita' individuali e settoriali desumibili dagli indici sintetici di affidabilita' fiscale di cui all'articolo 9-bis del decreto-legge 24 aprile 2017, n. 50, convertito, con modificazioni, dalla legge 21 giugno 2017, n. 96, e delle risultanze della loro applicazione, nonche' degli specifici limiti imposti dalla normativa in materia di tutela dei dati personali. La metodologia e' approvata con decreto del Ministro dell'economia e delle finanze, sentito il Garante per la protezione dei dati personali. Il parere del Garante per la protezione dei dati personali e' richiesto solo nei casi in cui il decreto introduca modifiche al percorso metodologico di calcolo.
-
-Ai fini dell'elaborazione della predetta proposta, l'Agenzia delle entrate, oltre ai dati di cui al comma 1, ne acquisisce ulteriori dalle banche dati nella disponibilita' dell'Amministrazione finanziaria e di altri soggetti pubblici, escluse quelle soggette alla disciplina di cui al decreto legislativo 18 maggio 2018, n. 51.
-Con il decreto di cui al comma 1 sono individuate le specifiche cautele e le garanzie per i diritti e le liberta' dei contribuenti di cui all'articolo 22, paragrafo 3, del regolamento (UE) 2016/679 del Parlamento europeo e del Consiglio, del 27 aprile 2016, nonche' le eventuali tipologie di dati esclusi dal trattamento. L'Agenzia delle entrate elabora e comunica la proposta attraverso i programmi informatici di cui all'articolo 8.
-
-Il contribuente puo' aderire alla proposta di concordato entro il 30 settembre, ovvero entro l'ultimo giorno del nono mese successivo a quello di chiusura del periodo d'imposta per i soggetti con periodo d'imposta non coincidente con l'anno solare. Per il primo anno di applicazione dell'istituto, il contribuente puo' aderire alla proposta di concordato entro il termine di presentazione della dichiarazione annuale dei redditi previsto dall'articolo 11 del decreto legislativo 8 gennaio 2024, n. 1. ((6))
-
-3-bis.
-                        
-                            
-                                La proposta di reddito concordato di cui al comma 1 non puo' eccedere il corrispondente reddito dichiarato nel periodo d'imposta antecedente a quelli cui si riferisce la proposta, rettificato secondo quanto disposto dagli articoli 15 e 16, della misura: 
- 
-                            
-                            
-                                a)
-                                
-                                    del 10 per cento, se nel periodo d'imposta antecedente a quelli cui si riferisce la proposta i contribuenti presentano un livello di affidabilita' fiscale pari a 10; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    del 15 per cento, se nel periodo d'imposta antecedente a quelli cui si riferisce la proposta i contribuenti presentano un livello di affidabilita' fiscale pari o superiore a 9 ma inferiore a 10; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    del 25 per cento, se nel periodo d'imposta antecedente a quelli cui si riferisce la proposta i contribuenti presentano un livello di affidabilita' fiscale pari o superiore a 8 ma inferiore a 9; 
-
-                                
-                            
-                            
-                                c-bis)
-                                
-                                    
-                                        ((del 30 per cento, se nel periodo d'imposta antecedente a quelli cui si riferisce la proposta i contribuenti presentano un livello di affidabilita' fiscale pari o superiore a 6 ma inferiore a 8;))
-                                    
-                                
-                            
-                            
-                                c-ter)
-                                
-                                    
-                                        ((del 35 per cento, se nel periodo d'imposta antecedente a quelli cui si riferisce la proposta i contribuenti presentano un livello di affidabilita' fiscale pari o superiore a 1 ma inferiore a 6)).
-
-Laddove la proposta, tenuto conto di quanto disposto al comma 3-bis, risulti inferiore rispetto ai valori di riferimento settoriali individuati nella metodologia di cui al comma 1, la limitazione di cui al comma 3-bis non trova applicazione.
-
-La disposizione di cui al comma 3-bis si applica anche per la determinazione della proposta di valore della produzione netta rilevante ai fini della imposta regionale sulle attivita' produttive di cui all'articolo 17.
-
----------------
-                            AGGIORNAMENTO (6)
-                            
- Il D.L. 27 marzo 2026, n. 38, convertito con modificazioni dalla L. 22 maggio 2026, n. 88, ha disposto (con l'art. 7-bis, comma 3) che "Per il biennio 2026-2027 il termine per aderire alla proposta di concordato, di cui all'articolo 9, comma 3, del decreto legislativo 12 febbraio 2024, n. 13, e' differito al 31 ottobre 2026 ovvero all'ultimo giorno del decimo mese successivo a quello di chiusura del periodo d'imposta per i soggetti con periodo d'imposta non coincidente con l'anno solare".
 
 ## - Capo II Contribuenti per i quali si applicano gli Indici sintetici di  affidabilita' fiscale
 
-## Art. 10.
-
-Concordato per i soggetti che applicano gli indici sintetici di affidabilita' fiscale - requisiti
-
-I contribuenti esercenti attivita' d'impresa, arti o professioni che applicano gli indici sintetici di affidabilita' di cui all'articolo 9-bis del decreto-legge 24 aprile 2017, n. 50, convertito, con modificazioni, dalla legge 21 giugno 2017, n. 96, accedono al concordato preventivo biennale secondo le modalita' indicate nel presente titolo, a eccezione di quanto previsto nel capo III.
-
-Possono accedere al concordato preventivo biennale i contribuenti di cui al comma 1 che, con riferimento al periodo d'imposta precedente a quelli cui si riferisce la proposta, non hanno debiti per tributi amministrati dall'Agenzia delle entrate o debiti contributivi. I debiti di cui al primo periodo rilevano se definitivamente accertati con sentenza irrevocabile o con atti impositivi non piu' soggetti a impugnazione. Possono comunque accedere al concordato i contribuenti che nel rispetto dei termini previsti dall'articolo 9, comma 3, hanno estinto i debiti di cui al primo periodo se l'ammontare complessivo del debito residuo, compresi interessi e sanzioni, e' inferiore alla soglia di 5.000 euro. Non concorrono al predetto limite i debiti oggetto di provvedimenti di sospensione o di rateazione sino a decadenza dei relativi benefici secondo le specifiche disposizioni applicabili.
-
-((L'adesione al concordato in assenza dei requisiti di cui ai commi 1 e 2 e' priva di effetti.))
-
-## Art. 11. — Cause di esclusione
-
-1.
-                        
-                            
-                                Non possono accedere alla proposta di concordato preventivo biennale i contribuenti per i quali sussiste anche solo una delle seguenti cause di esclusione: 
- 
-                            
-                            
-                                a)
-                                
-                                    mancata presentazione della dichiarazione dei redditi in relazione ad almeno uno dei tre periodi d'imposta precedenti a quelli di applicazione del concordato, in presenza dell'obbligo a effettuare tale adempimento; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    condanna per uno dei reati previsti dal decreto legislativo 10 marzo 2000, n. 74, dall'articolo 2621 del codice civile, nonche' dagli articoli 648-bis, 648-ter e 648-ter 1 del codice penale, commessi negli ultimi tre periodi d'imposta antecedenti a quelli di applicazione del concordato. Alla pronuncia di condanna e' equiparata la sentenza di applicazione della pena su richiesta delle parti; 
-
-                                
-                            
-                            
-                                b-bis)
-                                
-                                    con riferimento al periodo d'imposta precedente a quelli cui si riferisce la proposta, aver conseguito, nell'esercizio d'impresa o di arti e professioni, redditi o quote di redditi, comunque denominati, in tutto o in parte, esenti, esclusi o non concorrenti alla base imponibile, in misura superiore al 40 per cento del reddito derivante dall'esercizio d'impresa o di arti e professioni; 
-
-                                
-                            
-                            
-                                b-ter)
-                                
-                                    adesione, per il primo periodo d'imposta oggetto del concordato, al regime forfetario di cui all'articolo 1, commi da 54 a 89, della legge n. 190 del 2014; 
-
-                                
-                            
-                            
-                                b-quater)
-                                
-                                    nel primo anno cui si riferisce la proposta di concordato la societa' o l'ente risulta interessato da operazioni di fusione, scissione, conferimento, ovvero, la societa' o l'associazione di cui all'articolo 5 del decreto del Presidente della Repubblica 22 dicembre 1986, n. 917 e' interessata da modifiche della compagine sociale che ne aumentano il numero dei soci o degli associati, fatto salvo il subentro di due o piu' eredi in caso di decesso del socio o associato; ((in ipotesi di rinnovo dell'adesione al concordato sono fatte salve le eventuali modifiche della compagine sociale di cui alla presente lettera in caso di ingresso di soci o associati che nell'anno precedente hanno percepito redditi di lavoro dipendente e redditi assimilati a quelli di lavoro dipendente, di cui rispettivamente agli articoli 49 e 50 del testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, ovvero abbiano conseguito reddito d'impresa o di lavoro autonomo per importi complessivamente non superiori a 35.000 euro;))
-                                    
-                                
-                            
-                            
-                                b-quinquies)
-                                
-                                    con riferimento al periodo d'imposta precedente a quelli cui si riferisce la proposta, hanno dichiarato individualmente redditi di lavoro autonomo di cui all'articolo 54, comma 1, del testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, e, contemporaneamente, partecipato a un'associazione di cui all'articolo 5, comma 3, lettera c), del medesimo testo unico o a una societa' tra professionisti di cui all'articolo 10 della legge 12 novembre 2011, n. 183, ovvero a una societa' tra avvocati di cui all'articolo 4-bis della legge 31 dicembre 2012, n. 247 ((, che esercitano attivita' economiche riconducibili al medesimo indice sintetico di affidabilita' fiscale applicato individualmente dal contribuente)). La predetta causa di esclusione non opera se l'associazione o la societa' partecipata aderiscono al concordato preventivo biennale per i medesimi periodi d'imposta cui aderisce il socio o l'associato; (4) 
-
-                                
-                            
-                            
-                                b-sexies)
-                                
-                                    l'associazione di cui all'articolo 5, comma 3, lettera c), del citato testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica n. 917 del 1986, ovvero la societa' tra professionisti di cui all'articolo 10 della legge 12 novembre 2011, n. 183, ovvero la societa' di cui all'articolo 4-bis della legge 31 dicembre 2012, n. 247, nelle ipotesi in cui non aderiscono al concordato preventivo biennale, nei medesimi periodi d'imposta, tutti i soci o associati, che dichiarano individualmente redditi di lavoro autonomo di cui all'articolo 54, comma 1, del suddetto testo unico delle imposte sui redditi ((, derivanti dall'esercizio di attivita' economiche riconducibili al medesimo indice sintetico di affidabilita' fiscale applicato dalle predette societa' o associazioni)). (4)
-
-((L'adesione al concordato in presenza di una delle cause di esclusione di cui al comma 1, e' priva di effetti.))
-
----------------
-                            AGGIORNAMENTO (4)
-                            
- Il D.Lgs. 12 giugno 2025, n. 81 ha disposto (con l'art. 9, comma 2) che "Le disposizioni di cui al comma 1 si applicano a decorrere dalle opzioni esercitate per l'adesione al concordato relative al biennio 2025-2026, purche' non esercitate prima della data di entrata in vigore del presente decreto".
-
-## Art. 12. — Effetti dell'accettazione della proposta
-
-L'accettazione da parte del contribuente della proposta di cui all'articolo 9 impegna il contribuente a dichiarare gli importi concordati nelle dichiarazioni dei redditi e dell'imposta regionale sulle attivita' produttive relative ai periodi d'imposta oggetto di concordato. L'accettazione della proposta da parte dei soggetti di cui agli articoli 5, 115 e 116 del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, obbliga al rispetto della medesima i soci o gli associati.
-
-L'Agenzia delle entrate provvede al controllo automatizzato ai sensi dell'articolo 36-bis del decreto del Presidente della Repubblica n. 600 del 1973, delle somme non versate, ferma restando l'applicazione delle disposizioni di cui all'articolo 13 del decreto legislativo 18 dicembre 1997, n. 472.
-
-## Art. 13. — Adempimenti
-
-1.
-                        
-                            
-                                Nei periodi d'imposta oggetto di concordato, i contribuenti sono tenuti: 
- 
-                            
-                            
-                                a)
-                                
-                                    agli ordinari obblighi contabili e dichiarativi; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    alla comunicazione dei dati mediante la presentazione dei modelli per l'applicazione degli indici sintetici di affidabilita' fiscale di cui all'articolo 9-bis del decreto-legge 24 aprile 2017, n. 50, convertito, con modificazioni, dalla legge 21 giugno 2017, n. 96.
-
-## Art. 14. — Rinnovo del concordato
-
-Decorso il biennio oggetto di concordato, permanendo i requisiti di cui all'articolo 10 e in assenza delle cause di esclusione di cui all'articolo 11, l'Agenzia delle entrate formula, con le modalita' di cui all'articolo 9, una nuova proposta di concordato biennale relativa al biennio successivo, a cui il contribuente puo' aderire nei termini di cui all'articolo 9, comma 3.
-
-((In caso di rinnovo del concordato, ferma l'applicazione dell'articolo 19, comma 3, i benefici di cui all'articolo 9-bis, comma 11, lettere a), b) ed e), del decreto-legge 24 aprile 2017, n. 50, convertito, con modificazioni, dalla legge 21 giugno 2017, n. 96, sono cosi' riconosciuti: 
- a) l'esonero dall'apposizione del visto di conformita' per la compensazione di crediti per un importo non superiore a 100.000 euro annui relativamente all'imposta sul valore aggiunto e per un importo non superiore a 70.000 euro annui relativamente alle imposte dirette e all'imposta regionale sulle attivita' produttive; 
-b) l'esonero dall'apposizione del visto di conformita' ovvero dalla prestazione della garanzia per i rimborsi dell'imposta sul valore aggiunto per un importo non superiore a 100.000 euro annui; 
-c) l'anticipazione di due anni dei termini di decadenza per l'attivita' di accertamento previsti dall'articolo 43, comma 1, del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, con riferimento al reddito di impresa e di lavoro autonomo, e dall'articolo 57, comma 1, del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633.))
-
-((In caso di rinnovo del concordato, per il biennio 2026-2027, per i versamenti rateali delle imposte, effettuati ai sensi dell'articolo 20 del decreto legislativo 9 luglio 1997, n. 241, per le medesime annualita' d'imposta non sono dovuti gli interessi.))
-
-## Art. 15. — Reddito di lavoro autonomo oggetto di concordato
-
-1.
-                        
-                            
-                                Il reddito di lavoro autonomo derivante dall'esercizio di arti e professioni, rilevante ai fini delle imposte sui redditi, proposto al contribuente ai fini del concordato, e' individuato con riferimento all'articolo 54, comma 1, del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica n. 917 del 1986, senza considerare i valori relativi a: 
- 
-                            
-                            
-                                a)
-                                
-                                    plusvalenze e minusvalenze di cui al citato articolo 54, commi 1-bis e 1-bis.1; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    redditi o quote di redditi relativi a partecipazioni in soggetti di cui all'articolo 5 del citato testo unico delle imposte sui redditi; 
-
-                                
-                            
-                            
-                                b-bis)
-                                
-                                    corrispettivi percepiti a seguito di cessione della clientela o di elementi immateriali, riferibili all'attivita' artistica o professionale di cui al comma 1-quater del citato articolo 54; 
-
-                                
-                            
-                            
-                                b-ter)
-                                
-                                    
-                                        ((maggiorazione del costo del lavoro spettante ai sensi dell'articolo 4 del decreto legislativo 30 dicembre 2023, n. 216.))
-                                        ((4))
-
-Il saldo netto tra le plusvalenze e le minusvalenze, nonche' i corrispettivi percepiti a seguito di cessione della clientela o di elementi immateriali ((, la maggiorazione del costo del lavoro)) e i redditi derivanti dalle partecipazioni di cui al comma 1 determinano una corrispondente variazione del reddito concordato, ferma restando la dichiarazione di un reddito minimo di 2.000 euro. Nel caso di societa' semplici e di soggetti a esse equiparati ai sensi dell'articolo 5 del predetto testo unico, il limite di euro 2.000 e' ripartito tra i soci o associati secondo le rispettive quote di partecipazione. ((4))
-
----------------
-                            AGGIORNAMENTO (4)
-                            
- Il D.Lgs. 12 giugno 2025, n. 81 ha disposto (con l'art. 13, comma 2) che "In deroga all'articolo 3 della legge 27 luglio 2000, 212, le disposizioni di cui al comma 1 si applicano a decorrere dalle opzioni esercitate per l'adesione al concordato relative al biennio 2025- 2026".
-
-## Art. 16. — Reddito d'impresa oggetto di concordato
-
-1.
-                        
-                            
-                                Il reddito d'impresa, rilevante ai fini delle imposte sui redditi, proposto al contribuente ai fini del concordato, e' individuato con riferimento all'articolo 56 del testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica n. 917 del 1986 e, per quanto riguarda i contribuenti soggetti all'imposta sul reddito delle societa', alle disposizioni di cui alla sezione I del capo II del titolo II del predetto testo unico delle imposte sui redditi, ovvero, relativamente alle imprese minori, all'articolo 66 del medesimo testo unico, senza considerare i valori relativi a: 
- 
-                            
-                            
-                                a)
-                                
-                                    plusvalenze realizzate di cui agli articoli 58, 86 e 87 e sopravvenienze attive di cui all'articolo 88, nonche' minusvalenze, sopravvenienze passive e perdite su crediti di cui all'articolo 101 del predetto testo unico delle imposte sui redditi; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    utili o perdite derivanti da partecipazioni in soggetti di cui all'articolo 5 del citato testo unico, o in un Gruppo europeo di interesse economico GEIE di cui all'articolo 11, comma 4, del decreto legislativo 23 luglio 1991, n. 240, o derivanti da partecipazioni in societa' di capitali aderenti al regime di cui all'articolo 115 ovvero all'articolo 116 del citato testo unico, o utili distribuiti, in qualsiasi forma e sotto qualsiasi denominazione, da societa' ed enti di cui all'articolo 73, comma 1 del citato testo unico. Ai fini dell'individuazione di questi ultimi, vale quanto disposto agli articoli 59 e 89 del medesimo testo unico; 
-
-                                
-                            
-                            
-                                b-bis)
-                                
-                                    maggiorazione del costo del lavoro spettante ai sensi dell'articolo 4 del decreto legislativo 30 dicembre 2023, n. 216. (4) 
-
-                                
-                            
-                            
-                                b-ter)
-                                
-                                    
-                                        ((maggiorazione delle quote di ammortamento e dei canoni di locazione finanziaria spettanti ai sensi dell'articolo 1, commi da 427 a 436, della legge 30 dicembre 2025, n. 199)).
-
-Il saldo netto tra le plusvalenze, le sopravvenienze attive, le minusvalenze e le sopravvenienze passive, nonche' gli utili e le perdite derivanti dalle partecipazioni di cui al comma 1 determinano una corrispondente variazione del reddito concordato secondo i meccanismi previsti dalle singole disposizioni a esse applicabili. (1) (4) ((6))
-
-Le perdite fiscali conseguite dal contribuente nei periodi di imposta precedenti riducono il reddito determinato ai sensi del presente articolo secondo le disposizioni di cui agli articoli 8 e 84 del citato testo unico delle imposte sui redditi.
-
-In ogni caso il reddito assoggettato a imposizione non puo' essere inferiore a 2.000 euro. Nel caso di societa' in nome collettivo e societa' in accomandita semplice e di soggetti a esse equiparati ai sensi dell'articolo 5 del testo unico delle imposte sui redditi, nonche' dei soggetti di cui agli articoli 115 e 116 del medesimo testo unico il limite di 2.000 euro e' ripartito tra i soci o associati secondo le rispettive quote di partecipazione. Fermo restando quanto previsto nei periodi precedenti, il contribuente puo' computare in diminuzione le perdite fiscali, determinate ai sensi del comma 2 e conseguite nei periodi d'imposta oggetto del concordato, dai redditi relativi ai medesimi periodi d'imposta e a quelli successivi secondo le disposizioni di cui agli articoli 8 e 84 del testo unico delle imposte sui redditi.
-
----------------
-                            AGGIORNAMENTO (1)
-                            
- Il D.Lgs. 5 agosto 2024, n. 108 ha disposto (con l'art. 4, comma 1, lettera f)) che "3) al comma 2, le parole: «le minusvalenze e sopravvenienze passive» sono sostituite dalle seguenti: «le minusvalenze, le sopravvenienze passive e le perdite su crediti»". 
-                            ---------------
-                            AGGIORNAMENTO (4)
-                            
- Il D.Lgs. 12 giugno 2025, n. 81 ha disposto (con l'art. 13, comma 1, lettera b)) che "al comma 2, le parole: «e le perdite su crediti,» sono sostituite dalle seguenti: «, le perdite su crediti, la maggiorazione del costo del lavoro»". 
- Ha inoltre disposto (con l'art. 13, comma 2) che "In deroga all'articolo 3 della legge 27 luglio 2000, 212, le disposizioni di cui al comma 1 si applicano a decorrere dalle opzioni esercitate per l'adesione al concordato relative al biennio 2025- 2026". 
-                            ---------------
-                            AGGIORNAMENTO (6)
-                            
- Il D.L. 27 marzo 2026, n. 38, convertito con modificazioni dalla L. 22 maggio 2026, n. 88, ha disposto (con l'art. 7, comma 3-bis, lettera b)) che "al comma 2, dopo le parole: "la maggiorazione del costo del lavoro" sono inserite le seguenti: ", la maggiorazione delle quote di ammortamento e dei canoni di locazione finanziaria"".
-
-## Art. 17. — (( (Valore della produzione netta oggetto di concordato). ))
-
-((
-
-Il valore della produzione netta rilevante ai fini dell'imposta regionale sulle attivita' produttive, proposto al contribuente ai fini del concordato, e' individuato con riferimento agli articoli 5, 5-bis, 8 e 10 del decreto legislativo 15 dicembre 1997, n. 446, senza considerare le componenti gia' individuate dagli articoli 15 e 16 per la determinazione del reddito di lavoro autonomo e del reddito d'impresa oggetto di concordato, ove rilevanti ai fini dell'imposta regionale sulle attivita' produttive.
-
-Il saldo netto tra le componenti di cui al comma 1 determina una corrispondente variazione del valore della produzione netta concordato ferma restando la dichiarazione di un valore minimo di 2.000 euro.
-
-))
-
-## Art. 18. — Effetti del concordato ai fini dell'imposta sul valore aggiunto
-
-L'adesione al concordato non produce effetti ai fini dell'imposta sul valore aggiunto, la cui applicazione avviene secondo le regole ordinarie.
-
-## Art. 19. — Rilevanza delle basi imponibili concordate
-
-Fermo restando quanto previsto agli articoli 15, 16 e 17 e al successivo comma 2, gli eventuali maggiori o minori redditi effettivi, o maggiori o minori valori della produzione netta effettivi, nel periodo di vigenza del concordato, non rilevano ai fini della determinazione delle imposte sui redditi e dell'imposta regionale sulle attivita' produttive, nonche' dei contributi previdenziali obbligatori. Resta ferma la possibilita' per il contribuente di versare i contributi sul reddito effettivo se di importo superiore a quello concordato come integrato ai sensi degli articoli 15 e 16.
-
-In presenza di circostanze eccezionali, individuate con decreto del Ministro dell'economia e delle finanze, che determinano minori redditi effettivi o minori valori della produzione netta effettivi, eccedenti la misura del 30 per cento rispetto a quelli oggetto del concordato, quest'ultimo cessa di produrre effetti a partire dal periodo di imposta in cui tale differenza si realizza.
-
-Per i periodi d'imposta oggetto di concordato, ai contribuenti che aderiscono alla proposta formulata dall'Agenzia delle entrate sono riconosciuti i benefici, compresi quelli relativi all'imposta sul valore aggiunto, previsti dall'articolo 9-bis, comma 11, del decreto-legge 24 aprile 2017, n. 50, convertito, con modificazioni, dalla legge 21 giugno 2017, n. 96.
-
-((In caso di modifica o integrazione della dichiarazione dei redditi, ai sensi dell'articolo 2, comma 8, del decreto del Presidente della Repubblica 22 luglio 1998, n. 322, per rimuovere errori od omissioni relativi ai ricavi, compensi o altri dati indicati nella dichiarazione dei redditi o comunicati ai fini della definizione della proposta di concordato, il reddito o il valore netto della produzione concordati sono rideterminati sulla base dei dati modificati o integrati. Le sanzioni correlate alle violazioni di cui al primo periodo, compresa la sanzione disposta dall'articolo 8 del decreto legislativo 18 dicembre 1997, n. 471, possono essere definite mediante il ricorso all'istituto del ravvedimento operoso di cui all'articolo 13 del decreto legislativo 18 dicembre 1997, n. 472.))
-
-## Art. 20. — (Determinazione degli acconti)
-
-L'acconto delle imposte sui redditi e dell'imposta regionale sulle attivita' produttive relativo ai periodi d'imposta oggetto del concordato e' determinato secondo le regole ordinarie tenendo conto dei redditi e del valore della produzione netta concordati.
-
-2.
-                        
-                            
-                                Per il primo periodo d'imposta di adesione al concordato: 
- 
-                            
-                            
-                                a)
-                                
-                                    se l'acconto delle imposte sui redditi e' determinato sulla base dell'imposta relativa al periodo precedente, e' dovuta una maggiorazione di importo pari al 10 per cento della differenza, se positiva, tra il reddito concordato e quello di impresa o di lavoro autonomo dichiarato per il periodo precedente, rettificato secondo quanto previsto dagli articoli 15 e 16; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    se l'acconto dell'imposta regionale sulle attivita' produttive e' determinato sulla base dell'imposta relativa al periodo precedente, e' dovuta una maggiorazione di importo pari al 3 per cento della differenza, se positiva, tra il valore della produzione netta concordato e quello dichiarato per il periodo precedente, rettificato secondo quanto previsto dall'articolo 17; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    se l'acconto e' determinato sulla base dell'imposta relativa al periodo in corso, la seconda rata di acconto e' calcolata come differenza tra l'acconto complessivamente dovuto in base al reddito e al valore della produzione netta concordato e quanto versato con la prima rata calcolata secondo le regole ordinarie.
-
-Le maggiorazioni di cui al comma 2, lettere a) e b), sono versate entro il termine previsto per il versamento della seconda o unica rata dell'acconto.
-
-((In caso di rinnovo del concordato, le disposizioni di cui ai commi 2 e 3 non si applicano.))
-
-## Art. 20-bis. — (Regime opzionale di imposizione sostitutiva sul maggior reddito concordato per i soggetti che applicano gli indici sintetici di affidabilita' fiscale)
-
-1.
-                        
-                            
-                                Per i periodi d'imposta oggetto del concordato, i contribuenti che aderiscono alla proposta dell'Agenzia delle entrate possono assoggettare la parte di reddito d'impresa o di lavoro autonomo derivante dall'adesione al concordato, che risulta eccedente rispetto al corrispondente reddito dichiarato nel periodo d'imposta antecedente a quelli cui si riferisce la proposta, rettificato secondo quanto disposto dagli articoli 15 e 16, a una imposta sostitutiva delle imposte sul reddito, addizionali comprese, applicando un'aliquota: 
- 
-                            
-                            
-                                a)
-                                
-                                    del 10 per cento, se nel periodo d'imposta antecedente a quelli cui si riferisce la proposta presentano un livello di affidabilita' fiscale pari o superiore a 8; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    del 12 per cento, se nel periodo d'imposta antecedente a quelli cui si riferisce la proposta presentano un livello di affidabilita' fiscale pari o superiore a 6 ma inferiore a 8; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    del 15 per cento, se nel periodo d'imposta antecedente a quelli cui si riferisce la proposta presentano un livello di affidabilita' fiscale inferiore a 6.
-
-1-bis.
-                        
-                            
-                                
-                                    ((Le aliquote dell'imposta sostitutiva di cui al comma 1 si applicano nei limiti di un'eccedenza non superiore a 85.000 euro. Nel caso in cui l'eccedenza sia superiore a 85.000 euro, e limitatamente alla parte che supera tale importo, l'imposta sostitutiva si applica:))
-                                
-                            
-                            
-                                a)
-                                
-                                    
-                                        ((per i contribuenti assoggettati all'imposta sul reddito delle persone fisiche, con l'aliquota di cui all'articolo 11, comma 1, lettera c), del testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917;))
-                                    
-                                
-                            
-                            
-                                b)
-                                
-                                    
-                                        ((per i contribuenti assoggettati all'imposta sul reddito delle societa', con l'aliquota di cui all'articolo 77 del citato testo unico di cui al decreto del Presidente della Repubblica n. 917 del 1986.))
-                                        ((4))
-
-In caso di rinnovo del concordato si assume quale parametro di riferimento, per l'individuazione dell'eccedenza di reddito da assoggettare a imposta sostitutiva, il reddito effettivo dichiarato nel periodo d'imposta antecedente a quelli del biennio di rinnovo del concordato, rettificato secondo quanto disposto dagli articoli 15 e 16.
-
-L'imposta sostitutiva e' corrisposta entro il termine di versamento del saldo delle imposte sul reddito dovute per il periodo d'imposta in cui si e' prodotta l'eccedenza di cui al comma 1. Al versamento si applica l'articolo 17, comma 2, del decreto del Presidente della Repubblica 7 dicembre 2001, n. 435.
-
----------------
-                            AGGIORNAMENTO (4)
-                            
- Il D.Lgs. 12 giugno 2025, n. 81 ha disposto (con l'art. 8, comma 2) che "La disposizione di cui al comma 1 si applica a partire dalle adesioni al concordato preventivo biennale per il biennio 2025-2026, purche' non esercitate prima della data di entrata in vigore del presente decreto".
-
-## Art. 21. — Cessazione del concordato
-
-1.
-                        
-                            
-                                Il concordato cessa di avere efficacia a partire dal periodo d'imposta nel quale si verifica una delle seguenti condizioni: 
- 
-                            
-                            
-                                a)
-                                
-                                    il contribuente modifica l'attivita' svolta nel corso del biennio concordatario rispetto a quella esercitata nel periodo d'imposta precedente il biennio stesso. La cessazione non si verifica se per le nuove attivita' e' prevista l'applicazione del medesimo indice sintetico di affidabilita' fiscale di cui all'articolo 9-bis del decreto-legge 24 aprile 2017, n. 50 convertito, con modificazioni, dalla legge 21 giugno 2017, n. 96; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    il contribuente cessa l'attivita'; 
-
-                                
-                            
-                            
-                                b-bis)
-                                
-                                    il contribuente aderisce al regime forfetario di cui all'articolo 1, commi da 54 a 89, della legge 23 dicembre 1994, n. 190; 
-
-                                
-                            
-                            
-                                b-ter)
-                                
-                                    la societa' o l'ente risulta interessato da operazioni di fusione, scissione, conferimento, ovvero, la societa' o l'associazione di cui all'articolo 5 del testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917 e' interessata da modifiche della compagine sociale che ne aumentano il numero dei soci o degli associati, fatto salvo il subentro di due o piu' eredi in caso di decesso del socio o associato; ((in ipotesi di rinnovo dell'adesione al concordato sono fatte salve le eventuali modifiche della compagine sociale di cui alla presente lettera in caso di ingresso di soci o associati che nell'anno precedente hanno percepito redditi di lavoro dipendente e/o assimilati a quelli di lavoro dipendente, di cui rispettivamente agli articoli 49 e 50 del testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, ovvero abbiano conseguito reddito d'impresa o di lavoro autonomo per importi complessivamente non superiori a 35.000 euro;))
-                                    
-                                
-                            
-                            
-                                b-quater)
-                                
-                                    il contribuente dichiara ricavi di cui all'articolo 85, comma 1, esclusi quelli di cui alle lettere c), d) ed e), o compensi di cui all'articolo 54, comma 1, del citato decreto del Presidente della Repubblica n. 917 del 1986, di ammontare superiore al limite stabilito dal decreto di approvazione o revisione dei relativi indici sintetici di affidabilita' fiscale maggiorato del 50 per cento; 
-
-                                
-                            
-                            
-                                b-quinquies)
-                                
-                                    il contribuente che dichiara individualmente redditi di lavoro autonomo di cui all'articolo 54, comma 1, del testo unico delle imposte sui redditi di cui decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, e l'associazione di cui all'articolo 5, comma 3, lettera c), del citato testo unico, ovvero la societa' tra professionisti di cui all'articolo 10 della legge 12 novembre 2011, n. 183, ovvero la societa' tra avvocati di cui all'articolo 4-bis della legge 31 dicembre 2012, n. 247, cui partecipa, non determinano il reddito sulla base dell'adesione alla proposta di concordato nei medesimi periodi d'imposta cui aderisce il socio o l'associato ((. E' fatta salva l'ipotesi in cui l'associazione, la societa' tra professionisti, ovvero la societa' tra avvocati di cui al primo periodo non esercitano attivita' economiche riconducibili al medesimo indice sintetico di affidabilita' fiscale applicato individualmente dal socio o dall'associato)); (4) 
-
-                                
-                            
-                            
-                                b-sexies)
-                                
-                                    l'associazione di cui all'articolo 5, comma 3, lettera c) del citato testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica n. 917 del 1986, ovvero la societa' tra professionisti di cui all'articolo 10 della legge 12 novembre 2011, n. 183, ovvero la societa' tra avvocati di cui all'articolo 4-bis della legge 31 dicembre 2012, n. 247 e uno dei soci o degli associati, che dichiarano individualmente redditi di lavoro autonomo di cui all'articolo 54, comma 1, del suddetto testo unico delle imposte sui redditi non determinano il reddito sulla base dell'adesione ((alla)) proposta di concordato nei medesimi periodi d'imposta cui aderisce l'associazione o la societa' partecipata. ((E' fatta salva l'ipotesi in cui l'associazione, la societa' tra professionisti, ovvero la societa' tra avvocati di cui al primo periodo non esercitano attivita' economiche riconducibili al medesimo indice sintetico di affidabilita' fiscale applicato individualmente dal socio o dall'associato.)) (4)
-
----------------
-                            AGGIORNAMENTO (4)
-                            
- Il D.Lgs. 12 giugno 2025, n. 81 ha disposto (con l'art. 9, comma 2) che "Le disposizioni di cui al comma 1 si applicano a decorrere dalle opzioni esercitate per l'adesione al concordato relative al biennio 2025-2026, purche' non esercitate prima della data di entrata in vigore del presente decreto".
-
-## Art. 22. — Decadenza del concordato
-
-1.
-                        
-                            
-                                Il concordato cessa di produrre effetto per entrambi i suoi periodi di imposta nei seguenti casi in cui: 
- 
-                            
-                            
-                                a)
-                                
-                                    a seguito di accertamento, nei periodi di imposta oggetto del concordato o in quello precedente, risulta l'esistenza di attivita' non dichiarate o l'inesistenza o l'indeducibilita' di passivita' dichiarate, per un importo superiore al 30 per cento dei ricavi ((o compensi)) dichiarati ((...)); 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    
-                                        ((a seguito di accertamento, nel periodo d'imposta precedente a quelli oggetto del concordato, risulta la presenza di errori od omissioni nei dati comunicati ai fini della definizione della proposta di concordato, tali che il reddito o il valore netto della produzione calcolati sulla base dei dati corretti risultino superiori di almeno il 30 per cento rispetto al reddito o al valore netto della produzione concordati;))
-                                    
-                                
-                            
-                            
-                                c)
-                                
-                                    
-                                        ((risultano commesse altre violazioni di non lieve entita' di cui al comma 2;))
-                                    
-                                
-                            
-                            
-                                d)
-                                
-                                    
-                                        ((LETTERA SOPPRESSA DAL D.LGS. 7 AGOSTO 2026, N. 148)); 
-
-                                
-                            
-                            
-                                e)
-                                
-                                    e' omesso il versamento delle somme dovute a seguito delle attivita' di cui all'articolo 12, comma 2, qualora il pagamento di tali somme non sia avvenuto, ai sensi dell'articolo 2 del decreto legislativo 18 dicembre 1997, n. 462, entro sessanta giorni dal ricevimento della comunicazione prevista dall'articolo 36-bis, comma 3, del decreto del Presidente della Repubblica 29 settembre 1973, n. 600.
-
-2.
-                        
-                            
-                                Con riferimento (( alla lettera c) )) del comma 1, sono di non lieve entita': 
- 
-                            
-                            
-                                a)
-                                
-                                    le violazioni constatate che integrano le fattispecie di cui al decreto legislativo 10 marzo 2000, n. 74, relativamente ai periodi di imposta oggetto del concordato; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    la comunicazione inesatta o incompleta dei dati rilevanti ai fini dell'applicazione degli indici di cui all'articolo 9-bis del decreto-legge 24 aprile 2017, n. 50, convertito, con modificazioni, dalla legge 21 giugno 2017, n. 96, in misura tale da determinare un minor reddito o valore netto della produzione oggetto del concordato per un importo superiore al 30 per cento; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    le violazioni, relative agli anni oggetto del concordato, di cui: 
- 1) agli articoli 1, comma 1, 2, comma 1, e 5, comma 1, del decreto legislativo 18 dicembre 1997, n. 471; 
- 2) all'articolo 6, commi 2-bis e 3, del decreto legislativo 18 dicembre 1997, n. 471, contestate in numero pari o superiore a tre, commesse in giorni diversi; 
- 3) all'articolo 9, comma 2, del decreto legislativo 18 dicembre 1997, n. 471; 
- 4) all'articolo 11, commi 5 e 5-bis, del decreto legislativo 18 dicembre 1997, n. 471, nonche' all'articolo 2 della legge 26 gennaio 1983, n. 18.
-
-Le violazioni di cui al comma 2, lettere a) e b), non rilevano ai fini della decadenza nel caso in cui il contribuente abbia regolarizzato la propria posizione mediante ravvedimento ai sensi dell'articolo 13 del decreto legislativo 18 dicembre 1997, n. 472, sempreche' la violazione non sia stata gia' constatata e comunque non siano iniziati accessi, ispezioni, verifiche o altre attivita' amministrative di accertamento delle quali l'autore o i soggetti solidalmente obbligati abbiano avuto formale conoscenza.
-
-Nel caso di decadenza dal concordato restano dovute le imposte e i contributi determinati tenendo conto del reddito e del valore della produzione netta concordati se maggiori di quelli effettivamente conseguiti.
+## Art. 10. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 11. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 12. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 13. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 14. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 15. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 16. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 17. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 18. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 19. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 20. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 20-bis. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 21. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
+
+## Art. 22. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
+
+
 
 ## - Capo III Contribuenti che aderiscono al regime forfetario   ((CAPO ABROGATO DAL D.LGS. 12 GIUGNO 2025, n. 81))
 
@@ -1083,27 +544,23 @@ Nel caso di decadenza dal concordato restano dovute le imposte e i contributi de
 
 Attivita' di accertamento
 
-Per i periodi di imposta oggetto del concordato, gli accertamenti di cui all'articolo 39 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, non possono essere effettuati salvo che in esito all'attivita' istruttoria dell'Amministrazione finanziaria ricorrano le cause di decadenza di cui agli articoli 22 e 33.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-L'Agenzia delle entrate e il Corpo della Guardia di finanza programmano l'impiego di maggiore capacita' operativa per intensificare l'attivita' di controllo nei confronti dei soggetti che non aderiscono al concordato preventivo biennale o ne decadono.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 Dall'attuazione delle disposizioni del presente articolo non devono derivare nuovi o maggiori oneri a carico della finanza pubblica. Le amministrazioni interessate provvedono ai relativi adempimenti nell'ambito delle risorse umane, strumentali e finanziarie disponibili a legislazione vigente.
 
-## Art. 35. — Disposizioni di coordinamento
+## Art. 35. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
 
-Per l'adesione al concordato preventivo biennale non si applica la disciplina di cui all'articolo 2, comma 1, del decreto-legge 2 marzo 2012, n. 16, convertito, con modificazioni, dalla legge 26 aprile 2012, n. 44.
 
-Agli effetti del presente decreto, quando le vigenti disposizioni fanno riferimento, per il riconoscimento della spettanza o per la determinazione di deduzioni, detrazioni o benefici di qualsiasi titolo, anche di natura non tributaria, al possesso di requisiti reddituali, si tiene comunque conto del reddito effettivo e non di quello concordato. Il reddito effettivo rileva anche ai fini dell'indicatore della situazione economica equivalente (I.S.E.E.) di cui al decreto del Presidente del Consiglio dei ministri 5 dicembre 2013, n. 159.
 
-## Art. 36. — Commissione degli esperti
+## Art. 36. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
 
-La commissione di esperti di cui all'articolo 9-bis, comma 8, del decreto-legge 24 aprile 2017, n. 50, convertito, con modificazioni, dalla legge 21 giugno 2017, n. 96 e' sentita per il concordato applicabile ai contribuenti di cui al capo II, prima dell'approvazione della relativa metodologia.
 
-## Art. 37. — Differimento del termine dei versamenti del saldo e del primo acconto per il primo anno di applicazione del concordato
 
-I soggetti che esercitano attivita' economiche per le quali sono stati approvati gli indici sintetici di affidabilita' fiscale e che dichiarano ricavi o compensi di ammontare non superiore al limite stabilito, per ciascun indice, dal relativo decreto di approvazione del Ministro dell'economia e delle finanze, tenuti a effettuare entro il 30 giugno 2024 i versamenti risultanti dalle dichiarazioni dei redditi e da quelle in materia di imposta regionale sulle attivita' produttive e di imposta sul valore aggiunto, per il primo anno di applicazione dell'istituto del concordato preventivo biennale di cui al presente titolo, possono provvedervi entro il 31 luglio 2024 senza alcuna maggiorazione. ((Per il 2024 e' possibile effettuare i versamenti risultanti dalle dichiarazioni dei redditi e da quelle in materia di imposta regionale sulle attivita' produttive e di imposta sul valore aggiunto entro il trentesimo giorno successivo al 31 luglio 2024, maggiorando le somme da versare dello 0,40 per cento a titolo di interesse corrispettivo.))
+## Art. 37. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
 
-Le disposizioni di cui al comma 1 si applicano, oltre che ai soggetti che adottano gli indici sintetici di affidabilita' fiscale o che presentano cause di esclusione dagli stessi, compresi quelli che adottano il regime di cui all'articolo 27, comma 1, del decreto-legge 6 luglio 2011, n. 98, convertito, con modificazioni, dalle legge 15 luglio 2011, n. 111, nonche' quelli che applicano il regime forfetario di cui all'articolo 1, commi da 54 a 86, della legge n. 190 del 2014, anche ai soggetti che partecipano a societa', associazioni e imprese ai sensi degli articoli 5, 115 e 116, del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica n. 917 del 1986.
+
 
 ## Art. 38. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2024, N. 108))
 

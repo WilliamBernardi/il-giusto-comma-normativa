@@ -8,9 +8,9 @@ codice_redazionale: 078U0627
 vigente: true
 source: normattiva-opendata
 collection: DPR
-vigenza_date: 2013-01-01
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO DEL PRESIDENTE DELLA REPUBBLICA
@@ -101,32 +101,19 @@ Fermi restando i poteri attribuiti all'amministrazione finanziaria e alla guardi
  L'esito del controllo e' indicato in apposito processo verbale di constatazione, redatto su modello conforme a quello tipo, approvato con decreto del Ministro delle finanze da emanarsi entro il 30 novembre 1978. Copia del processo verbale deve essere consegnata al soggetto controllato.
  Ove siano constatate violazioni agli obblighi del presente decreto, copia del processo verbale di cui al precedente comma deve essere, altresi', consegnata o notificata agli altri eventuali soggetti ai quali siano imputabili le violazioni stesse; il verbale, al quale e' allegato l'esemplare del documento di trasporto destinato al vettore, deve essere trasmesso all'ufficio dell'imposta sul valore aggiunto competente a norma dell'art. 40 del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, il quale provvede, ai sensi dello stesso decreto, all'applicazione delle pene pecuniarie previste dal successivo art. 7.
 
-## Art. 7.
+## Art. 7. — ((ARTICOLO ABROGATO DAL D.LGS. 5 NOVEMBRE 2024, N. 173, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
 
-Il mittente e' responsabile della mancata o inesatta compilazione dei documenti di cui ai precedenti articoli 1, 2, 3 e 4, ultimo comma; se non compila detti documenti, o indica su di essi beni diversi da quelli trasportati o consegnati, o li indica in quantita' diversa, ovvero li compila in modo da non consentire comunque la identificazione delle parti, e' soggetto alla pena pecuniaria da L. 1.000.000 a L. 3.000.000. Alla stessa pena soggiace chiunque fa uso di tali documenti al fine di eludere le prescrizioni del presente decreto. 
- Se nei documenti indicati nel comma precedente risultano mancanti o inesatte alcune delle altre indicazioni previste dagli articoli 1, 2, 3 e 4, ultimo comma, del presente decreto, si applica al soggetto tenuto ad annotare tali indicazioni la pena pecuniaria da L. 500.000 a L. 1.500.000. Al vettore che non sottoscrive per ricevuta gli esemplari del documento di cui all'articolo 1 o li sottoscrive pur se in esso siano riportate indicazioni incomplete o inesatte, limitatamente a quanto previsto dall'ultima parte del terzo comma dell'articolo 1, si applica la pena pecuniaria da L. 150.000 a L.
-300.000. 
- Il conducente del veicolo che, durante l'esecuzione del trasporto, non e' in grado di esibire gli esemplari dei documenti che debbono accompagnare il trasporto e' soggetto alla pena pecuniaria da L. 50.000 a L. 180.000. 
- La stessa pena si applica se il documento di trasporto non risulta sottoscritto ai sensi del terzo e del nono comma del precedente articolo 1. 
- Ogni violazione diversa da quelle previste nei primi due commi del presente articolo e' punita con la pena pecuniaria da L. 500.000 a L. 
-1.500.000. 
- COMMA SOPPRESSO DALLA L. 22 DICEMBRE 1980 N. 882. 
- Per le violazioni punite con una pena pecuniaria e' consentito al trasgressore di pagare all'ufficio dell'imposta sul valore aggiunto competente una somma rispettivamente pari ad un sesto e ad un terzo del massimo, mediante versamento entro i quindici giorni ovvero dal sedicesimo al sessantesimo giorno successivi alla consegna o alla notifica del verbale di constatazione. Il pagamento estingue l'obbligazione relativa alla pena pecuniaria nascente dalla violazione. 
- ((COMMA ABROGATO DAL D. LGS. 10 MARZO 2000 N. 74)). 
- (3a)
+((12))
 
------------
-                        AGGIORNAMENTO (3a)
+------------
+                        AGGIORNAMENTO (12)
                         
- Il D.P.R. 9 agosto 1982, n. 525, ha disposto (con l'art. 1, comma 1) che "E' concessa amnistia per i reati previsti nell'articolo 50 del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, nell'articolo 7 del decreto del Presidente della Repubblica 6 ottobre 1978, n. 627, nell'articolo 8 della legge 10 maggio 1976, n. 249, come integrato dalla legge 13 marzo 1980, n. 71, negli articoli 51, ultimo comma, e 56 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, nonche' per i reati concernenti le imposte abolite per effetto della riforma tributaria, commessi fino al 30 giugno 1982".
+ Il D.Lgs. 5 novembre 2024, n. 173, ha disposto (con l'art. 101, comma 2, lettera e)) che "Restano abrogati: 
+ [...] l'articolo 7, settimo comma, del decreto del Presidente della Repubblica 6 ottobre 1978, n. 627".
 
-## Art. 8.
+## Art. 8. — ((ARTICOLO ABROGATO DAL D.LGS. 5 NOVEMBRE 2024, N. 173, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
 
-I soggetti previsti dalle lettere a) e c), dell'art. 1, che commettano, nel corso di un triennio, tre violazioni previste nel precedente articolo, sono sottoposti ad accertamento, ai sensi e con le forme di cui al titolo quarto del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni. 
- Essi sono altresi' sottoposti, secondo le prescrizioni e i criteri stabiliti nel decreto ministeriale di cui all'articolo 2 della legge 2 maggio 1976, n. 160, al controllo globale per tutti i tributi. 
- Chi effettua il trasporto, se nel corso di un triennio commette tre violazioni previste nel precedente articolo, e' soggetto al ritiro della carta di circolazione degli automezzi rispetto ai quali sono state contestate le singole trasgressioni per un periodo non inferiore ad un mese ne' superiore a cinque mesi. Il provvedimento e' adottato dal competente ufficio della motorizzazione civile e dei trasporti in concessione, su proposta dell'ufficio della imposta sul valore aggiunto. 
- Fuori dei casi previsti nel comma precedente, il conducente che nel corso di un triennio e' punito per tre violazioni previste nell'art. 7 e' soggetto alla sospensione della patente di guida per un periodo non inferiore a quindici giorni ne' superiore a tre mesi. Il provvedimento e' adottato dal prefetto, su proposta dell'ufficio della imposta sul valore aggiunto. Per la opposizione al provvedimento si applicano le disposizioni dei commi quarto, quinto, sesto, settimo e ottavo dell'art. 9 della legge 3 maggio 1967, n. 317. 
- Agli effetti dei precedenti commi si tiene conto anche delle violazioni per le quali e' intervenuto il procedimento di cui al penultimo comma dell'art. 7.
+
 
 ## Art. 9.
 

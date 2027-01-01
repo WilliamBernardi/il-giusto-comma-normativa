@@ -8,9 +8,9 @@ codice_redazionale: 073U0601
 vigente: true
 source: normattiva-opendata
 collection: DPR
-vigenza_date: 2026-08-07
-zip_date: 2026-08-21
-fetched_at: 2026-08-21
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO DEL PRESIDENTE DELLA REPUBBLICA
@@ -109,65 +109,24 @@ L'esenzione decorre dall'anno successivo alla costituzione del comprensorio e vi
 
 ## Art. 10. — Cooperative agricole e della piccola pesca
 
-Sono esenti dall'imposta sul reddito delle persone giuridiche e dall'imposta locale sui redditi i redditi conseguiti da societa' cooperative agricole e loro consorzi mediante l'allevamento di animali con mangimi ottenuti per almeno un quarto dai terreni dei soci nonche' mediante la manipolazione, ((conservazione, valorizzazione,)) trasformazione e alienazione ((...)) di prodotti agricoli e zootecnici e di animali conferiti ((prevalentemente)) dai soci ((...)). 
- ((COMMA ABROGATO DALLA L. 24 DICEMBRE 2003 N. 350)). 
- I redditi conseguiti dalle cooperative della piccola pesca e dai loro consorzi sono esenti dall'imposta sul reddito delle persone giuridiche e dall'imposta locale sui redditi. Sono considerate cooperative della piccola pesca quelle che esercitano professionalmente la pesca marittima con l'impiego esclusivo di navi assegnate alle categorie 3 e 4 di cui all'art. 8 del decreto del Presidente della Repubblica 2 ottobre 1968, n. 1639 o la pesca in acque interne.((8))
+((COMMA ABROGATO DALLA L. 24 DICEMBRE 2003 N. 350)). 
+ ((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
----------------
-                            AGGIORNAMENTO (8)
-                            
- IL D.L. 31 ottobre 1980 n.693, convertito con modificazioni dalla L. 22 dicembre 1980, n.891 ha disposto (con l'art. 6-quater comma 1) che "Le societa' cooperative e loro consorzi, che non possono usufruire delle agevolazioni previste dagli articoli 10 e 11 del decreto del Presidente della Repubblica 29 settembre 1973, n. 601, devono intendersi compresi fra le altre societa' cooperative e loro consorzi che godono del trattamento agevolativo di cui all'articolo 12 dello stesso decreto."
+## Art. 11. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-## Art. 11. — Cooperative di produzione e di lavoro
 
-I redditi conseguiti dalle societa' cooperative di produzione e lavoro e loro consorzi sono esenti dalla imposta sul reddito delle persone giuridiche e dalla imposta locale sui redditi se l'ammontare delle retribuzioni effettivamente corrisposte ai soci che prestano la loro opera con carattere di continuita', comprese le somme di cui all'ultimo comma, non e' inferiore al ((cinquanta)) per cento dell'ammontare complessivo di tutti gli altri costi tranne quelli relativi alle materie prime e sussidiarie. Se l'ammontare delle retribuzioni e' inferiore al ((cinquanta)) per cento ma non al ((venticinque)) per cento dell'ammontare complessivo degli altri costi la imposta sul reddito delle persone giuridiche e l'imposta locale sui redditi sono ridotte alla meta'. 
- Per le societa' cooperative di produzione le disposizioni del comma precedente si applicano a condizione che per i soci ricorrano tutti i requisiti previsti, per i soci delle cooperative di lavoro, dall'art. 
-23 del decreto legislativo del Capo provvisorio dello Stato 14 dicembre 1947, n. 1577, e successive modificazioni. 
- Nella determinazione del reddito delle societa' cooperative di produzione e lavoro e loro consorzi sono ammesse in deduzione le somme erogate ai soci lavoratori a titolo di integrazione delle retribuzioni fino al limite dei salari correnti aumentati del venti per cento.(8)
 
----------------
-                            AGGIORNAMENTO (8)
-                            
- IL D.L. 31 ottobre 1980 n.693, convertito con modificazioni dalla L. 22 dicembre 1980, n.891 ha disposto (con l'art. 6-ter comma 1) che "Per retribuzioni effettivamente corrisposte ai soci, di cui all'articolo 11 del decreto del Presidente della Repubblica 29 settembre 1973, n. 601, devono intendersi tutti i costi diretti o indiretti, inerenti all'apporto dell'opera personale prestata con carattere di continuita' dai soci, ivi compresi i contributi previdenziali e assistenziali.";(con l'art. 6-quater comma 1) che "Le societa' cooperative e loro consorzi, che non possono usufruire delle agevolazioni previste dagli articoli 10 e 11 del decreto del Presidente della Repubblica 29 settembre 1973, n. 601, devono intendersi compresi fra le altre societa' cooperative e loro consorzi che godono del trattamento agevolativo di cui all'articolo 12 dello stesso decreto."
+## Art. 12. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-## Art. 12. — (((Somme ammesse in deduzione dal reddito) 
- 1. Per le societa' cooperative e loro consorzi sono ammesse in deduzione dal reddito le somme ripartite tra i soci sotto forma di restituzione di una parte del prezzo dei beni e servizi acquistati o di maggiore compenso per i conferimenti effettuati. Le predette somme possono essere imputate ad incremento delle quote sociali))
 
-## Art. 13. — Finanziamenti dei soci
 
-Sono esenti dall'imposta locale sui redditi gli interessi sulle somme che, oltre alle quote di capitale sociale, i soci persone fisiche versano alle societa' cooperative e loro consorzi o che questi trattengono ai soci stessi, a condizione: 
- a) che i versamenti e le trattenute siano effettuati esclusivamente per il conseguimento dell'oggetto sociale e non superino, per ciascun socio, la somma di lire tre milioni. Tale limite e' elevato a lire otto milioni per le cooperative di conservazione, lavorazione, trasformazione ed alienazione di prodotti agricoli e per le cooperative di produzione e lavoro;(3)(8)(14)((23)) b) che gli interessi corrisposti sulle predette somme non superino la misura massima degli interessi spettanti ai detentori dei buoni postali fruttiferi. (8)
+## Art. 13. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
----------------
-                            AGGIORNAMENTO (3)
-                            
- La L. 2 dicembre del 1975, n. 576 ha disposto (con l'art. 15 comma 1) che "Gli importi di lire 3 milioni e di lire 8 milioni indicati nella lettera a) dell'articolo 13 del decreto del Presidente della Repubblica 29 settembre 1973, n. 601, sono rispettivamente elevati a lire 6 milioni e lire 10 milioni." 
-                            ---------------
-                            AGGIORNAMENTO (8)
-                            
- IL D.L. 31 ottobre 1980 n.693, convertito con modificazioni dalla L. 22 dicembre 1980, n.891 ha disposto (con l'art. 6-bis comma 1) che "Gli importi di cui alla lettera a) dell'articolo 13 del decreto del Presidente della Repubblica 29 settembre 1973, n. 601, come modificato dall'articolo 15 della legge 2 dicembre 1975, n. 576, sono ulteriormente elevati, rispettivamente, da lire 6 milioni a lire 10 milioni e da lire 10 milioni a lire 17 milioni"; (con l'art. 6-bis comma 2)che "La misura massima degli interessi indicata alla lettera b) dell'articolo 13 del decreto del Presidente della Repubblica 29 settembre 1973, n. 601, come sostituita dall'articolo 10 della legge 24 dicembre 1974, n. 713, e' aumentata di 2,5 punti"; (con l'art. 6-bis comma 3) che "Le disposizioni del presente articolo hanno 
-efficacia dal 1 ottobre 1980." 
-                            ---------------
-                            AGGIORNAMENTO (14)
-                            
- La L. 27 febbraio 1985, n.49 ha disposto (con l'art. 23 comma 1) che "Gli importi di cui alla lettera a) dell'articolo 13 del decreto del Presidente della Repubblica 29 settembre 1973, n. 601, come modificato dall'articolo 15 della legge 2 dicembre 1975, n. 576, e dall'articolo 6-bis del decreto-legge 31 ottobre 1980, n. 693, convertito in legge, con modificazioni, dalla legge 22 dicembre 1980, n. 891, sono ulteriormente elevati, rispettivamente, da lire 10 
-milioni a lire 20 milioni e da lire 17 milioni a lire 40 milioni." 
-                            ---------------
-                            AGGIORNAMENTO (23)
-                            
- La L. 31 gennaio 1992, n.59 ha disposto (con l'art. 10 comma 1) che "Gli importi di cui all'articolo 13, lettera a), del decreto del Presidente della Repubblica 29 settembre 1973, n. 601, da ultimo elevati dall'articolo 23, comma 1, della legge 27 febbraio 1985, n. 49, sono ulteriormente elevati, rispettivamente, a lire quaranta milioni e lire ottanta milioni".
 
-## Art. 14. — Condizioni di applicabilita' delle agevolazioni
 
-Le agevolazioni previste in questo titolo si applicano alle societa' cooperative, e loro consorzi, che siano disciplinate dai principi della mutualita' previsti dalle leggi dello Stato e siano iscritti nei registri prefettizi o nello schedario generale della cooperazione. 
- I requisiti della mutualita' si ritengono sussistenti quando negli statuti sono espressamente e inderogabilmente previste le condizioni indicate nell'art. 26 del decreto legislativo 14 dicembre 1947, n. 1577, e successive modificazioni, e tali condizioni sono state in fatto osservate nel periodo di imposta e nei cinque precedenti, ovvero nel minor periodo di tempo trascorso dall'approvazione degli statuti stessi. 
- I presupposti di applicabilita' delle agevolazioni sono accertati dall'amministrazione finanziaria sentiti il Ministero del lavoro o gli altri organi di vigilanza.((32))
+## Art. 14. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
----------------
-                            AGGIORNAMENTO (32)
-                            
- La L. 23 dicembre 2000 n.388 ha disposto (con l'art. 17 comma 1) che "Le disposizioni di cui all'articolo 26 del decreto legislativo del Capo provvisorio dello Stato 14 dicembre 1947, n. 1577, ratificato, con modificazioni dalla legge 2 aprile 1951, n. 302, all'articolo 14 del decreto del Presidente della Repubblica 29 settembre 1973, n. 601, e all'articolo 11, comma 5, della legge 31 gennaio 1992, n. 59, si interpretano nel senso che la soppressione da parte di societa' cooperative o loro consorzi delle clausole di cui al predetto articolo 26 comporta comunque per le stesse l'obbligo di devolvere il patrimonio effettivo in essere alla data della soppressione, dedotti il capitale versato e rivalutato ed i dividendi eventualmente maturati, ai fondi mutualistici di cui al citato articolo 11, comma 5. Allo stesso obbligo si intendono soggette le stesse societa' cooperative e loro consorzi nei casi di fusione e di trasformazione, ove non vietati dalla normativa vigente, in enti diversi dalle cooperative per le quali vigono le clausole di cui al citato articolo 26, nonche' in caso di decadenza dai benefici 
-fiscali."
+
 
 ## - TITOLO IV AGEVOLAZIONI PER IL SETTORE DEL CREDITO
 

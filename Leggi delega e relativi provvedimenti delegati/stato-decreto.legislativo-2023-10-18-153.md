@@ -7,8 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2023-10-18;153
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -65,17 +66,15 @@ L'obbligo di cui al primo periodo e' assolto anche dai prestatori che forniscono
  d) ogni riferimento che individui, senza ambiguita', il pagamento; 
  e) se il pagamento e' disposto nei locali dell'esercente, l'indicazione di tale circostanza.».
 
-## Art. 2. — Sanzioni
+## Art. 2. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GENNAIO 2026, N. 10))
 
-In caso di violazione degli obblighi di conservazione di cui all'articolo 40-ter del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, si applicano le sanzioni previste dall'articolo 9, comma 1, del decreto legislativo 18 dicembre 1997, n. 471.
 
-In caso di violazione degli obblighi di comunicazione di cui all'articolo 40-quater del decreto del Presidente della Repubblica n. 633 del 1972, si applica la sanzione di cui all'articolo 10, comma 1, del decreto legislativo n. 471 del 1997.
 
 ## Art. 3. — Clausola di invarianza finanziaria
 
 Dall'attuazione del presente decreto non devono derivare nuovi o maggiori oneri a carico della finanza pubblica. Le amministrazioni interessate provvedono all'attuazione del presente decreto con le risorse umane, strumentali e finanziarie disponibili a legislazione vigente.
 
-## Art. 4. — Entrata in vigore
+## Art. 4. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GENNAIO 2026, N. 10))
 
-Le disposizioni del presente decreto si applicano ai servizi di pagamento transfrontalieri prestati a decorrere dal 1° gennaio 2024.
+
 

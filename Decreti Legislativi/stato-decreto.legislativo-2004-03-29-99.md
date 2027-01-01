@@ -8,9 +8,9 @@ codice_redazionale: 004G0131
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-12-24
-zip_date: 2026-12-24
-fetched_at: 2026-12-24
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -189,9 +189,9 @@ Al fine di incentivare l'accorpamento aziendale attraverso la stipulazione di co
 
 Sono ridotte di due terzi le imposte dovute per la stipula dei contratti di societa' cooperativa tra imprenditori agricoli che conferiscono in godimento alla societa' i terreni di cui sono proprietari o affittuari, per la costituzione di un'unica azienda agricola a gestione comune. Sono dovute in misura fissa le predette imposte qualora un quinto dei soci della cooperativa siano imprenditori agricoli giovani che si impegnano ad esercitare la gestione comune per almeno nove anni.
 
-## Art. 12. — Valorizzazione del patrimonio abitativo rurale
+## Art. 12. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-I redditi dei fabbricati situati nelle zone rurali e non utilizzabili ad abitazione alla data di entrata in vigore del presente decreto legislativo, che vengono ristrutturati nel rispetto della vigente disciplina edilizia dall'imprenditore agricolo che ne sia proprietario ed acquisiscono i requisiti di abitabilita' previsti dalle vigenti norme, se concessi in locazione dall'imprenditore agricolo per almeno cinque anni, ai fini delle imposte sui redditi per il periodo relativo al primo contratto di locazione e, comunque, per non piu' di nove anni, sono considerati compresi nel reddito dominicale ed agrario dei terreni su cui insistono.
+
 
 ## - Capo III SEMPLIFICAZIONE AMMINISTRATIVA
 

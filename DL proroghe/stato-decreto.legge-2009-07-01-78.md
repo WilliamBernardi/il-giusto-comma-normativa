@@ -8,9 +8,9 @@ codice_redazionale: 009G0091
 vigente: true
 source: normattiva-opendata
 collection: DL proroghe
-vigenza_date: 2023-06-22
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO-LEGGE
@@ -445,15 +445,9 @@ All'onere derivante dall'attuazione del comma 3 si provvede a valere sulle maggi
 ((ARTICOLO ABROGATO DAL D.L. 24 GENNAIO 2012, N. 1, 
  CONVERTITO CON MODIFICAZIONI DALLA L. 24 MARZO 2012, N. 27))
 
-## Art. 4-sexies. — (( (Regime IVA delle prestazioni di trasporto di persone). ))
+## Art. 4-sexies. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GENNAIO 2026, N. 10))
 
-((
 
-Si intendono ricomprese nelle prestazioni di trasporto di persone di cui al numero 127-novies) della tabella A, parte III,allegata al decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, le prestazioni rese dalle aziende esercenti trasporto pubblico locale in esecuzione di contratti di servizio di cui all'articolo 19 del decreto legislativo 19 novembre 1997, n. 422, e successive modificazioni, nonche', anche se rese da soggetti giuridici distinti, le prestazioni di gestione dell'infrastruttura di cui all'articolo 11 del decreto legislativo 8 luglio 2003, n. 188, e successive modificazioni.
-
-Le disposizioni di cui al comma 1 hanno valore di interpretazione autentica, senza dare luogo a recuperi o a rimborsi di imposta.
-
-))
 
 ## Art. 4-septies. — (( (Interventi in favore della filiera agroalimentare). 
  
@@ -628,8 +622,8 @@ Le risorse trasferite dallo Stato al comune di Viareggio al fine di finanziare l
  4. fino all'emanazione del provvedimento di cui al numero 3.1, continuano ad applicarsi le disposizioni vigenti prima dell'entrata in vigore del presente decreto; 
  5. all'articolo 8, comma 3, del regolamento di cui al decreto del Presidente della Repubblica 14 ottobre 1999, n. 542, e' aggiunto, infine, il seguente periodo: "Tali compensazioni possono essere effettuate solo successivamente alla presentazione dell'istanza di cui al comma 2."; 
  6. all'articolo 37 del decreto-legge 4 luglio 2006, n. 223, convertito, con modificazioni, dalla legge 4 agosto 2006, n. 248, dopo il comma 49 e' inserito il seguente: "49-bis. I soggetti di cui al comma 49, che intendono effettuare la compensazione prevista dall'articolo 17 del decreto legislativo 9 luglio 1997, n. 241, del credito annuale o relativo a periodi inferiori all'anno dell'imposta sul valore aggiunto per importi superiori a 10.000 euro annui, sono tenuti ad utilizzare esclusivamente i servizi telematici messi a disposizione dall'Agenzia delle entrate secondo modalita' tecniche definite con provvedimento del direttore della medesima Agenzia delle entrate entro sessanta giorni dalla data di entrata in vigore del presente comma."; 
- 7. ((i contribuenti che intendono utilizzare in compensazione il credito annuale o infrannuale dell'imposta sul valore aggiunto per importi superiori a 5.000 euro annui hanno l'obbligo di richiedere l'apposizione del visto di conformita' di cui all'articolo 35, comma 1, lettera a), del decreto legislativo 9 luglio 1997, n. 241, sulla dichiarazione o sull'istanza da cui emerge il credito)). In alternativa la dichiarazione ((o l'istanza)) e' sottoscritta, oltre che dai soggetti di cui all'articolo 1, comma 4, del regolamento di cui al decreto del Presidente della Repubblica 22 luglio 1998, n. 322, dai soggetti di cui all'articolo 1, comma 5, del medesimo regolamento, relativamente ai contribuenti per i quali e' esercitato il controllo contabile di cui all'articolo 2409-bis del codice civile, attestante l'esecuzione dei controlli di cui all'articolo 2, comma 2, del regolamento di cui al decreto del Ministro delle finanze 31 maggio 1999, n. 164. L'infedele attestazione dell'esecuzione dei controlli di cui al precedente periodo comporta l'applicazione della sanzione di cui all'articolo 39, comma 1, lettera a) primo periodo del decreto legislativo 9 luglio 1997, n. 241. In caso di ripetute violazioni, ovvero di violazioni particolarmente gravi, e' effettuata apposita segnalazione agli organi competenti per l'adozione di ulteriori provvedimenti. ((Nei casi di utilizzo in compensazione, ai sensi dell'articolo 17 del decreto legislativo 9 luglio 1997, n. 241, dei crediti di cui al presente comma in violazione dell'obbligo di previa apposizione del visto di conformita' o della sottoscrizione di cui al primo periodo sulle dichiarazioni da cui emergono i crediti stessi, ovvero nei casi di utilizzo in compensazione ai sensi dello stesso articolo 17 dei crediti che emergono da dichiarazioni con visto di conformita' o sottoscrizione apposti da soggetti diversi da quelli abilitati, con l'atto di cui all'articolo 1, comma 421, della legge 30 dicembre 2004, n. 311 l'ufficio procede al recupero dell'ammontare dei crediti utilizzati in violazione delle modalita' di cui al primo periodo e dei relativi interessi, nonche' all'irrogazione delle sanzioni.)) In relazione alle disposizioni di cui alla presente lettera, le dotazioni finanziarie della missione di spesa "Politiche economico-finanziarie e di bilancio" sono ridotte di 200 milioni di euro per l'anno 2009 e di 1.000 milioni di euro a decorrere dall'anno 2010; 
- 7-bis. per le start-up innovative, di cui all'articolo 25 del decreto-legge 18 ottobre 2012, n. 179, convertito, con modificazioni, dalla legge 17 dicembre 2012, n. 221, e successive modificazioni, durante il periodo di iscrizione nella sezione speciale del registro delle imprese di cui al comma 8 del citato articolo 25, il limite di importo di cui al numero 7 della presente lettera e' aumentato da ((5.000 euro)) a 50.000 euro; 
+ 7. ((NUMERO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DALL'AVVISO DI RETTIFICA IN G.U. 16/04/2025, N. 89 E DAL D.L. 31 DICEMBRE 2025, N. 200)); 
+ 7-bis. per le start-up innovative, di cui all'articolo 25 del decreto-legge 18 ottobre 2012, n. 179, convertito, con modificazioni, dalla legge 17 dicembre 2012, n. 221, e successive modificazioni, durante il periodo di iscrizione nella sezione speciale del registro delle imprese di cui al comma 8 del citato articolo 25, il limite di importo di cui al numero 7 della presente lettera e' aumentato da 5.000 euro a 50.000 euro; 
  8. all'articolo 27, comma 18 del decreto-legge 29 novembre 2008, n. 185 convertito, con modificazioni, dalla legge 28 gennaio 2009, n. 2, dopo il secondo periodo e' aggiunto il seguente: "Per le sanzioni previste nel presente comma, in nessun caso si applica la definizione agevolata prevista dagli articoli 16, comma 3, e 17, comma 2, del decreto legislativo 18 dicembre 1997, n. 472."; 
 
                                 
@@ -677,35 +671,29 @@ All'articolo 38, comma 3, lettera b), del decreto-legge 25 giugno 2008, n. 112, 
 
 ))
 
-## Art. 11-quater. — (( (Addizionale sulla produzione e vendita di materiale pornografico o di incitamento alla violenza). ))
+## Art. 11-quater. — Addizionale sulla produzione e vendita di materiale pornografico o di incitamento alla violenza).
 
-((
 
-Per l'attuazione delle disposizioni di cui all'articolo 1, comma 466, della legge 23 dicembre 2005, n. 266, e successive modificazioni, possono essere sottoscritti accordi di collaborazione ai sensi dell'articolo 15 della legge 7 agosto 1990, n. 241, e successive modificazioni, tra l'Agenzia delle entrate, il Dipartimento per l'informazione e l'editoria della Presidenza del Consiglio dei ministri, la Direzione generale per il cinema e la Direzione generale per lo spettacolo dal vivo del Ministero per i beni e le attivita' culturali, il Dipartimento per le comunicazioni del Ministero dello sviluppo economico e l'Autorita' per le garanzie nelle comunicazioni.
 
-2. Le maggiori entrate derivanti dall'attuazione dell'articolo 1, comma 466, della legge 23 dicembre 2005, n. 266, e successive modificazioni, ulteriori rispetto a quelle gia' previste ai sensi dell'articolo 31 del decreto-legge 29 novembre 2008, n. 185, convertito, con modificazioni, dalla legge 28 gennaio 2009, n. 2, accertate con decreto del Ministero dell'economia e delle finanze, sono riassegnate al Ministero per i beni e le attivita' culturali per interventi a favore del settore dello spettacolo ))
+Le maggiori entrate derivanti dall'attuazione dell'articolo 1, comma 466, della legge 23 dicembre 2005, n. 266, e successive modificazioni, ulteriori rispetto a quelle gia' previste ai sensi dell'articolo 31 del decreto-legge 29 novembre 2008, n. 185, convertito, con modificazioni, dalla legge 28 gennaio 2009, n. 2, accertate con decreto del Ministero dell'economia e delle finanze, sono riassegnate al Ministero per i beni e le attivita' culturali per interventi a favore del settore dello spettacolo.
 
 ## - TITOLO II INTERVENTI ANTIEVASIONE E ANTIELUSIONE INTERNAZIONALE E NAZIONALE
 
 ## Art. 12. — Contrasto ai paradisi fiscali
 
-Le norme del presente articolo danno attuazione alle intese raggiunte tra gli Stati aderenti alla Organizzazione per la cooperazione e lo sviluppo economico in materia di emersione di attivita' economiche e finanziarie detenute in Paesi aventi regimi fiscali privilegiati, allo scopo di migliorare l'attuale insoddisfacente livello di trasparenza fiscale e di scambio di informazioni, nonche' di incrementare la cooperazione amministrativa tra Stati.
 
-In deroga ad ogni vigente disposizione di legge, gli investimenti e le attivita' di natura finanziaria detenute negli Stati o territori a regime fiscale privilegiato di cui al decreto del Ministro delle finanze 4 maggio 1999, pubblicato nella Gazzetta Ufficiale della Repubblica italiana del 10 maggio 1999, n. 107, e al decreto del Ministro dell'economia e delle finanze 21 novembre 2001, pubblicato nella Gazzetta Ufficiale della Repubblica italiana del 23 novembre 2001, n. 273, senza tener conto delle limitazioni ivi previste, in violazione degli obblighi di dichiarazione di cui ai commi 1, 2 e 3 dell'articolo 4 del decreto-legge 28 giugno 1990, n. 167, convertito dalla legge 4 agosto 1990, n. 227, ai soli fini fiscali si presumono costituite, salva la prova contraria, mediante redditi sottratti a tassazione. In tale caso, le sanzioni previste dall'articolo 1 del decreto legislativo 18 dicembre 1997, n. 471, sono raddoppiate.
 
-((
+((PERIODO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)). In tale caso, le sanzioni previste dall'articolo 1 del decreto legislativo 18 dicembre 1997, n. 471, sono raddoppiate.
 
-Per l'accertamento basato sulla presunzione di cui al comma 2, i termini di cui all'articolo 43, primo e secondo comma, del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, e successive modificazioni, e all'articolo 57, primo e secondo comma, del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, e successive modificazioni, sono raddoppiati.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-Per le violazioni di cui ai commi 1, 2 e 3 dell'articolo 4 del decreto-legge 28 giugno 1990, n. 167, convertito, con modificazioni, dalla legge 4 agosto 1990, n. 227, e successive modificazioni, riferite agli investimenti e alle attivita' di natura finanziaria di cui al comma 2, i termini di cui all'articolo 20 del decreto legislativo 18 dicembre 1997, n. 472, sono raddoppiati.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-))
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-Al fine di garantire la massima efficacia all'azione di controllo ai fini fiscali per la prevenzione e repressione dei fenomeni di illecito trasferimento e detenzione di attivita' economiche e finanziarie all'estero, l'Agenzia delle entrate istituisce, in coordinamento con la Guardia di finanza e nei limiti dei propri stanziamenti di bilancio, una unita' speciale per il contrasto della evasione ed elusione internazionale, per l'acquisizione di informazioni utili alla individuazione dei predetti fenomeni illeciti ed il rafforzamento della cooperazione internazionale.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-Per le attivita' connesse alle finalita' di cui al comma 3 da svolgere all'estero, l'Agenzia delle entrate si avvale del personale del Corpo della guardia di finanza di cui all'articolo 4 del decreto legislativo 19 marzo 2001, n. 68, secondo modalita' stabilite d'intesa con il Comando generale della guardia di finanza.
-
-In relazione alle concrete esigenze operative, la quota del contingente previsto dall'articolo 168 del decreto del Presidente della Repubblica 5 gennaio 1967, n. 18, e successive modificazioni, riservata al personale del Corpo della guardia di finanza di cui all'articolo 4, comma 3, del decreto legislativo 19 marzo 2001, n. 68, puo' essere aumentata con decreto del Ministro dell'economia e delle finanze, di concerto con il Ministro degli affari esteri, nei limiti degli ordinari stanziamenti di bilancio.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 ## Art. 13. — Contrasto agli arbitraggi fiscali internazionali
 
@@ -1478,42 +1466,19 @@ Per le finalita' di cui al comma 13-bis, per la necessaria compensazione sui sal
 
 ## Art. 20. — Contrasto alle frodi in materia di invalidita' civile
 
-A decorrere dal 1° gennaio 2010 ai fini degli accertamenti sanitari di invalidita' civile, cecita' civile, sordita' civile, handicap e disabilita' le Commissioni mediche delle Aziende sanitarie locali sono integrate da un medico dell'INPS quale componente effettivo. In ogni caso l'accertamento definitivo e' effettuato dall'INPS. Ai fini dell'attuazione del presente articolo l'INPS medesimo si avvale delle proprie risorse umane, finanziarie e strumentali, anche attraverso una razionalizzazione delle stesse, come integrate ai sensi del decreto del Presidente del Consiglio dei Ministri del 30 marzo 2007 , pubblicato nella Gazzetta Ufficiale n. 121 del 26 maggio 2007, concernente il trasferimento delle competenze residue dal Ministero dell'economia e delle finanze all'INPS.
 
-L'INPS accerta altresi' la permanenza dei requisiti sanitari nei confronti dei titolari di invalidita' civile, cecita' civile, sordita' civile, handicap e disabilita'. In caso di comprovata insussistenza dei prescritti requisiti sanitari, si applica l'articolo 5, comma 5 del Regolamento di cui al decreto del Presidente della Repubblica 21 settembre 1994, n. 698. ((Per il triennio 2010-2012 l'INPS effettua, con le risorse umane e finanziarie previste a legislazione vigente, in via aggiuntiva all'ordinaria attivita' di accertamento della permanenza dei requisiti sanitari e reddituali, un programma di 100.000 verifiche per l'anno 2010 e di 250.000 verifiche annue per ciascuno degli anni 2011 e 2012 nei confronti dei titolari di benefici economici di invalidita' civile.))
 
-A decorrere dal 1° gennaio 2010 le domande volte ad ottenere i benefici in materia di invalidita' civile, cecita' civile, sordita' civile, handicap e disabilita', complete della certificazione medica attestante la natura delle infermita' invalidanti, sono presentate all'INPS, secondo modalita' stabilite dall'ente medesimo. L'Istituto trasmette, in tempo reale e in via telematica, le domande alle Aziende Sanitarie Locali.
+L'INPS accerta altresi' la permanenza dei requisiti sanitari nei confronti dei titolari di invalidita' civile, cecita' civile, sordita' civile, handicap e disabilita'. ((PERIODO ABROGATO DAL D.LGS. 3 MAGGIO 2024, N. 62)). ((PERIODO ABROGATO DAL D.LGS. 3 MAGGIO 2024, N. 62)).
+
+((COMMA ABROGATO DAL D.LGS. 3 MAGGIO 2024, N. 62)).
 
 Con accordo quadro tra il Ministro del lavoro, della salute e delle politiche sociali e la Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e di Bolzano, da concludere entro e non oltre novanta giorni dalla data di entrata in vigore della legge di conversione del presente decreto, sono disciplinate le modalita' attraverso le quali sono affidate all'INPS le attivita' relative all'esercizio delle funzioni concessorie nei procedimenti di invalidita' civile, cecita' civile, sordita' civile, handicap e disabilita'. Nei sessanta giorni successivi, le regioni stipulano con l'INPS apposita convenzione che regola gli aspetti tecnico-procedurali dei flussi informativi necessari per la gestione del procedimento per l'erogazione dei trattamenti connessi allo stato di invalidita' civile.
 
-5.
-                        
-                            
-                                All'articolo 10, comma 6, del decreto-legge 30 settembre 2005, n. 203, convertito, con modificazioni, dalla legge 2 dicembre 2005, n. 248, sono apportate le seguenti modificazioni: 
- 
-                            
-                            
-                                a)
-                                
-                                    nel primo periodo e' soppressa la parola "anche"; 
+((COMMA ABROGATO DAL D.LGS. 3 MAGGIO 2024, N. 62)).
 
-                                
-                            
-                            
-                                b)
-                                
-                                    nel secondo periodo sono soppresse le parole "sia presso gli uffici dell'Avvocatura dello Stato, ai sensi dell'articolo 11 del regio decreto 30 ottobre 1933, n. 1611, sia"; 
+((COMMA ABROGATO DAL D.LGS. 3 MAGGIO 2024, N. 62)).
 
-                                
-                            
-                            
-                                c)
-                                
-                                    nel terzo periodo sono soppresse le parole "e' litisconsorte necessario ai sensi dell'articolo 102 del codice di procedura civile e".
-
-Dopo il comma 6 dell'articolo 10 del decreto-legge 30 settembre 2005, n. 203, convertito, con modificazioni, dalla legge 2 dicembre 2005, n. 248, come modificato dal comma 5 del presente articolo, e' inserito il seguente: "6-bis. Nei procedimenti giurisdizionali civili relativi a prestazioni sanitarie previdenziali ed assistenziali, nel caso in cui il giudice nomini un consulente tecnico d'ufficio, alle indagini assiste un medico legale dell'ente, su richiesta, formulata, a pena di nullita', del consulente nominato dal giudice, il quale provvede ad inviare apposita comunicazione al direttore della sede provinciale dell'INPS competente. Al predetto componente competono le facolta' indicate nel secondo comma dell'articolo 194 del codice di procedura civile. Nell'ipotesi di sentenze di condanna relative a ricorsi depositati a far data dal 1° aprile 2007 a carico del Ministero dell'Economia e delle Finanze o del medesimo in solido con l'INPS, all'onere delle spese legali, di consulenza tecnica o del beneficio assistenziale provvede comunque l'INPS.".
-
-Entro trenta giorni dall'entrata in vigore delle presenti disposizioni, e' nominata dal Ministro del lavoro, della salute e delle politiche sociali di concerto con il Ministro dell'economia e delle finanze una Commissione con il compito di aggiornare le tabelle indicative delle percentuali dell'invalidita' civile, gia' approvate con decreto del Ministro della sanita' 5 febbraio 1992, pubblicato nel supplemento ordinario alla Gazzetta Ufficiale n. 47 del 26 febbraio 1992, e successive modificazioni. Lo schema di decreto che apporta le eventuali modifiche alle tabelle in attuazione del presente comma e' trasmesso alle Camere per il parere delle Commissioni competenti per materia. Dalla attuazione del presente comma non devono derivare nuovi o maggiori oneri per la finanza pubblica.
+((COMMA ABROGATO DAL D.LGS. 3 MAGGIO 2024, N. 62)).
 
 ## Art. 21. — (Rilascio di concessioni in materia di giochi).
 

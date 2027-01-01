@@ -8,9 +8,9 @@ codice_redazionale: 011G0112
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-08-12
-zip_date: 2026-11-12
-fetched_at: 2026-11-12
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -420,15 +420,13 @@ Il gettito delle fonti di finanziamento di cui al comma 2 e' senza vincolo di de
 
 ## Art. 17. — Tributi propri connessi al trasporto su gomma
 
-A decorrere dall'anno 2012 l'imposta sulle assicurazioni contro la responsabilita' civile derivante dalla circolazione dei veicoli a motore, esclusi i ciclomotori, costituisce tributo proprio derivato delle province. Si applicano le disposizioni dell'articolo 60, commi 1, 3 e 5, del citato decreto legislativo n. 446 del 1997.
 
-L'aliquota dell'imposta di cui al comma 1 e' pari al 12,5 per cento. A decorrere dall'anno 2011 le province possono aumentare o diminuire l'aliquota in misura non superiore a 3,5 punti percentuali.
-Gli aumenti o le diminuzioni delle aliquote avranno effetto dal primo giorno del secondo mese successivo a quello di pubblicazione della delibera di variazione sul sito informatico del Ministero dell'economia e delle finanze. Con decreto dirigenziale, da adottare entro sette giorni dalla data di entrata in vigore del presente decreto, sono disciplinate le modalita' di pubblicazione delle suddette delibere di variazione.
 
-Con provvedimento del direttore dell'Agenzia delle entrate, da adottarsi entro il 2011, e' approvato il modello di denuncia dell'imposta sulle assicurazioni di cui alla legge 29 ottobre 1961, n. 1216, e sono individuati i dati da indicare nel predetto modello.
-L'imposta e' corrisposta con le modalita' del capo III del decreto legislativo 9 luglio 1997, n. 241.
+((COMMA ABROGATO DAL D.LGS. 5 NOVEMBRE 2024, N. 174, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-L'accertamento delle violazioni alle norme del presente articolo compete alle amministrazioni provinciali. A tal fine l'Agenzia delle entrate con proprio provvedimento adegua il modello di cui al comma 3 prevedendo l'obbligatorieta' della segnalazione degli importi, distinti per contratto ed ente di destinazione, annualmente versati alle province. Per la liquidazione, l'accertamento, la riscossione, i rimborsi, le sanzioni, gli interessi ed il contenzioso relativi all'imposta di cui al comma 1 si applicano le disposizioni previste per le imposte sulle assicurazioni di cui alla citata legge n. 1216 del 1961. Le province possono stipulare convenzioni non onerose con l'Agenzia delle entrate per l'espletamento, in tutto o in parte, delle attivita' di liquidazione, accertamento e riscossione dell'imposta, nonche' per le attivita' concernenti il relativo contenzioso. Sino alla stipula delle predette convenzioni, le predette funzioni sono svolte dall'Agenzia delle entrate.
+((COMMA ABROGATO DAL D.LGS. 5 NOVEMBRE 2024, N. 174, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
+
+((COMMA ABROGATO DAL D.LGS. 5 NOVEMBRE 2024, N. 174, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 COMMA ABROGATO DAL D.L. 6 DICEMBRE 2011, N. 201, CONVERTITO CON MODIFICAZIONI DALLA L. 22 DICEMBRE 2011, N. 214.
 
@@ -480,7 +478,7 @@ Con decreto del Ministro dell'economia e delle finanze, adottato ai sensi dell'a
                                 
                                     destinazione del gettito alla provincia in cui ha residenza o sede legale il soggetto passivo d'imposta.
 
-Salvo quanto previsto dal comma 6, fino al 31 dicembre 2011 continua ad essere attribuita alle province l'IPT con le modalita' previste dalla vigente normativa. La riscossione puo' essere effettuata dall'ACI senza oneri per le province, salvo quanto previsto dalle convenzioni stipulate tra le province e l'ACI stesso.  ((4))
+Salvo quanto previsto dal comma 6, fino al 31 dicembre 2011 continua ad essere attribuita alle province l'IPT con le modalita' previste dalla vigente normativa. La riscossione puo' essere effettuata dall'ACI senza oneri per le province, salvo quanto previsto dalle convenzioni stipulate tra le province e l'ACI stesso.  (4)
 
 -------------
                             AGGIORNAMENTO (1)

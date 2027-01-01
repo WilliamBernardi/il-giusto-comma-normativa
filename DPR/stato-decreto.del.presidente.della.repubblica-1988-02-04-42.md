@@ -8,9 +8,9 @@ codice_redazionale: 088G0050
 vigente: true
 source: normattiva-opendata
 collection: DPR
-vigenza_date: 2005-12-02
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO DEL PRESIDENTE DELLA REPUBBLICA
@@ -66,9 +66,9 @@ I riferimenti al testo unico, contenuti senza altre indicazioni nelle successive
 
 ## - Capo II DISPOSIZIONI DI ATTUAZIONE
 
-## Art. 3.
+## Art. 3. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-Ai fini degli articoli 3, comma 3, lettera b), e 10, comma 1, lettera h), del testo unico, gli assegni corrisposti al coniuge anche per il mantenimento dei figli si considerano destinati al mantenimento di questi ultimi per meta' del loro ammontare se dal provvedimento dell'autorita' giudiziaria non risulta una diversa ripartizione.
+
 
 ## Art. 4.
 
@@ -144,74 +144,57 @@ Sull'eccedenza computata in diminuzione dell'imposta non competono interessi. Se
 
 ## - Capo III DISPOSIZIONI TRANSITORIE
 
-## Art. 20.
+## Art. 20. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-Le disposizioni degli articoli 10, comma 1, 110, comma 1, 113, comma 2, e 114, comma 1, del testo unico, che subordinano la deducibilita' degli oneri alla condizione che la relativa documentazione sia allegata alla dichiarazione dei redditi, si applicano a partire dalla dichiarazione relativa al primo periodo d'imposta successivo al 31 dicembre 1987, intendendosi come tale, anche nei successivi articoli del presente decreto, il primo periodo d'imposta avente inizio dopo la detta data.
 
-Le imposte gia' deducibili dal reddito complessivo ai fini dell'imposta complementare, dovute per gli anni anteriori al 1974, si deducono per meta' del loro ammontare dal reddito complessivo, a norma dell'articolo 10 del testo unico, nel periodo d'imposta in cui ha avuto inizio la riscossione dei ruoli nei quali sono iscritte.
-Nella stessa misura e nello stesso periodo d'imposta si deducono, ai fini dell'imposta sul reddito per le persone giuridiche, le imposte gia' deducibili dal reddito complessivo ai fini dell'imposta sulle societa' dovute per i detti anni.
 
-## Art. 21.
+## Art. 21. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-Le disposizioni degli articoli 11, comma 3, 19, comma 2, 94, comma 1, e 107, comma 3, del testo unico, che attribuiscono al contribuente la scelta tra il riporto e il rimborso dell'eccedenza, si applicano a partire dalla dichiarazione dei redditi relativa al primo periodo d'imposta successivo al 31 dicembre 1987.
 
-Con la stessa decorrenza si applicano le disposizioni dell'art. 16, commi 2 e 3, del testo unico, concernenti le opzioni da esercitare ai fini della tassazione separata.
 
-## Art. 22.
+## Art. 22. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-La disposizione dell'art. 38, comma 5, del testo unico, secondo cui nella dichiarazione dei redditi deve essere attestata la durata anziche' la persistenza dello stato di non locazione, si applica a partire dalla prima dichiarazione da presentare dopo il 31 dicembre 1987.
 
-## Art. 23.
 
-La disposizione dell'art. 54, comma 4, del testo unico si applica per le plusvalenze realizzate a partire dal primo periodo d'imposta successivo al 31 dicembre 1987. Per le plusvalenze realizzate precedentemente continuano ad applicarsi le disposizioni vigenti al 31 dicembre 1987.
+## Art. 23. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-Nei confronti delle imprese individuali, delle societa' in nome collettivo e in accomandita semplice residenti nel territorio dello Stato e degli enti non commerciali, la disposizione dell'art. 54, comma 1, lettera c), del testo unico non si applica per le plusvalenze gia' iscritte nel bilancio dell'ultimo esercizio chiuso anteriormente alla data di inizio del primo periodo d'imposta successivo al 31 dicembre 1987.
 
-## Art. 24.
 
-Il minor valore attribuito alle rimanenze in un esercizio chiuso anteriormente alla data di inizio del primo periodo d'imposta successivo al 31 dicembre 1987, in conformita' alle disposizioni degli articoli 62, quarto comma, e 64, quinto comma, del decreto del Presidente della Repubblica 29 settembre 1973, n. 597, vale anche per gli esercizi successivi, sempreche' le rimanenze non risultino iscritte in bilancio per un valore superiore.
+## Art. 24. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-## Art. 25.
 
-La disposizione dell'art. 66, comma 3, del testo unico, secondo cui le perdite su crediti sono in ogni caso deducibili se il debitore e' assoggettato a procedura concorsuale, si applica anche quando questa e' in corso alla data di inizio del primo periodo d'imposta successivo al 31 dicembre 1987. In tal caso le perdite imputate al conto dei profitti e delle perdite in precedenti esercizi si deducono in quote costanti nel predetto periodo d'imposta e nei quattro successivi e quelle imputate, successivamente si deducono in quote costanti in cinque periodi d'imposta a partire da quello in cui ne e' avvenuta l'imputazione. La procedura concorsuale si considera in corso a partire dalla data indicata nell'art. 11.
 
-## Art. 26.
+## Art. 25. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-Per gli ammortamenti iniziati negli esercizi chiusi anteriormente alla data di inizio del primo periodo d'imposta successivo al 31 dicembre 1987 continuano ad applicarsi le disposizioni degli articoli 68, 69 e 70 del decreto del Presidente della Repubblica 29 settembre 1973, n. 597.
 
-Le disposizioni dell'art. 67, comma 8, del testo unico si applicano relativamente ai contratti di locazione finanziaria conclusi a partire dal primo periodo d'imposta successivo al 31 dicembre 1987.
 
-## Art. 27.
+## Art. 26. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-Per le imprese e le societa' il cui esercizio non coincide con l'anno solare la disposizione dell'art. 72, comma 5, del testo unico si applica con riferimento al cambio dell'ultimo mese dell'esercizio chiuso anteriormente alla data di inizio del primo periodo d'imposta successivo al 31 dicembre 1987.
 
-## Art. 28.
 
-La disposizione dell'art. 106, comma 2, del testo unico, secondo cui la maggiorazione di conguaglio non si applica alle societa' operanti nel Mezzogiorno, non vale per le societa' costituite anteriormente alla data di entrata in vigore della legge 1 marzo 1986, n. 64, per le quali resta ferma la riduzione della maggiorazione alla meta'.
+## Art. 27. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-## Art. 29.
 
-Le disposizioni dell'art. 109, commi 2 e 3, del testo unico si applicano a partire dal primo periodo d'imposta successivo al 31 dicembre 1987.
 
-## Art. 30.
+## Art. 28. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-Le disposizioni dell'art. 124 del testo unico, concernenti la liquidazione ordinaria, si applicano anche per le liquidazioni di societa' in corso alla data del 1 gennaio 1988, salvo quanto stabilito nel comma 2. Per le imprese individuali le disposizioni stesse si applicano se la liquidazione ha inizio dopo il 31 dicembre 1987.
 
-Se la societa' in corso di liquidazione e' una societa' in nome collettivo o in accomandita semplice resta ferma la disposizione dell'art. 10, terzo comma, del decreto del Presidente delle Repubblica 29 settembre 1973, n. 598, secondo cui i redditi determinati in via provvisoria si considerano definitivi se la liquidazione si protrae per piu' di cinque periodi d'imposta.
 
-## Art. 31.
+## Art. 29. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-Le disposizioni dell'art. 125 del testo unico, concernenti il fallimento e la liquidazione coatta amministrativa, si applicano anche per le procedure in corso alla data del 1 gennaio 1988, salvo quanto stabilito nei commi seguenti.
 
-Se la procedura ha avuto inizio nel corso dell'anno 1987, il curatore o il commissario liquidatore deve provvedere alla consegna o spedizione delle copie della dichiarazione iniziale, di cui all'art. 18, comma 4, del presente decreto, entro il 30 aprile 1988 e il termine per la presentazione delle dichiarazioni dei redditi dell'imprenditore fallito e dei familiari partecipanti all'impresa, ovvero dei soci, relative all'anno 1987, e' prorogato al 30 giugno 1988.
 
-Se vi e' stato esercizio provvisorio restano fermi gli effetti delle dichiarazioni gia' presentate dal curatore o dal commissario liquidatore a norma dell'art. 10, terzo comma, del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, e la differenza, di cui all'art. 125, commi 2 e 3, del testo unico, e' determinata con riferimento al patrimonio netto risultante dal bilancio allegato all'ultima di tali dichiarazioni.
+## Art. 30. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-Le somme gia' versate dal curatore o dal commissario liquidatore a titolo di imposta locale sui redditi sono detratte da quelle dovute a norma dell'art. 125, comma 4, del testo unico e, per la parte incapiente, sono computate in diminuzione del reddito di cui ai commi 2 e 3 dello stesso articolo.
 
-## Art. 32.
 
-A partire dal 1 gennaio 1988 e fino alla data di entrata in vigore del testo unico relativo all'accertamento delle imposte sui redditi, le societa' in nome collettivo e in accomandita semplice, residenti nel territorio dello Stato, che non fruiscono del regime di determinazione del reddito di cui all'art. 2, comma 9, del decreto-legge 19 dicembre 1984, n. 853, convertito, con modificazioni, dalla legge 17 febbraio 1985, n. 17, come prorogato dal decreto-legge 13 gennaio 1988, n. 4, devono tenere le scritture contabili a norma degli articoli da 13 a 16 e degli articoli 18-bis, 21, commi primo e secondo, e 22 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600.
+## Art. 31. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
+
+
+
+## Art. 32. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
+
+
 
 ## Art. 33.
 
@@ -221,42 +204,25 @@ COMMA ABROGATO DAL D.LGS. 2 SETTEMBRE 1997, N. 314.
 
 COMMA ABROGATO DAL D.LGS. 2 SETTEMBRE 1997, N. 314.
 
-4.
-                        
-                            
-                                La ritenuta prevista nell'art. 25 del decreto del Presidente 
-della Repubblica 29 settembre 1973, n. 600, deve essere anche operata: 
- 
-                            
-                            
-                                a)
-                                
-                                    con l'aliquota del 20 per cento, sui redditi indicati nell'art. 49, comma 2, lettera d), e comma 3, e nell'art. 81, comma 1, lettere g) ed m), del testo unico; per i redditi di cui alla lettera g) la ritenuta e' operata sulla parte imponibile del loro ammontare. Nelle ipotesi di cui al secondo ed al quarto coma del predetto articolo 25 l'aliquota della ritenuta si applica nella misura del 30 per cento; 
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-                                
-                            
-                            
-                                b)
-                                
-                                    con l'aliquota del 20 per cento sulle indennita' di cui all'art. 16, comma 1, lettere e) ed f), del testo unico.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-La ritenuta prevista nell'art. 26, comma secondo, del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, deve essere operata anche sulla differenza tra la somma corrisposta alla scadenza e quella ricevuta.
+COMMA ABROGATO DAL D.LGS. 21 NOVEMBRE 1997, N. 461.
 
-((COMMA ABROGATO DAL D.LGS. 21 NOVEMBRE 1997, N. 461)).
+## Art. 34. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-## Art. 34.
 
-Per i proventi delle obbligazioni e dei titoli similari sottoscritti anteriormente alla data di entrata in vigore del decreto del Presidente della Repubblica 29 settembre 1973, n. 598, continua ad applicarsi la disposizione dell'art. 30, primo comma, dello stesso decreto.
 
-## Art. 35.
+## Art. 35. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-I riferimenti a disposizioni dei decreti del Presidente della Repubblica 29 settembre 1973, n. 597, n. 598 e n. 599, contenuti in provvedimenti emanati anteriormente alla data di entrata in vigore del testo unico, si intendono come fatti alle corrispondenti disposizioni del testo unico.
 
-## Art. 36.
 
-Le disposizioni del testo unico non considerate nei precedenti articoli di questo capo hanno effetto anche per i periodi di imposta antecedenti al primo periodo di imposta successivo al 31 dicembre 1987, se le relative dichiarazioni, validamente presentate, risultano ad esse conformi. Restano fermi gli accertamenti e le liquidazioni di imposta divenuti definitivi.
+## Art. 36. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-## Art. 37.
 
-Il presente decreto entra in vigore il giorno successivo a quello della sua pubblicazione nella Gazzetta Ufficiale, con effetto dal 1° gennaio 1988.
+
+## Art. 37. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
+
+
 

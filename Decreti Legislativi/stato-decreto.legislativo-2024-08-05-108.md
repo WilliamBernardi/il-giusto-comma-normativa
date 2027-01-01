@@ -7,8 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2024-08-05;108
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -24,10 +25,7 @@ Acquisito il parere del Garante per la protezione dei dati personali espresso ne
 
 Acquisiti i pareri delle Commissioni parlamentari competenti per materia e per i profili di carattere finanziario della Camera dei deputati e del Senato della Repubblica;
 
-Su proposta del Ministro dell'economia e delle finanze;
-
-## Art. 1. — Modifiche alla disciplina 
- dell'adempimento collaborativo
+## Art. 1. — Modifiche alla disciplina dell'adempimento collaborativo
 
 1.
                     
@@ -38,9 +36,8 @@ Su proposta del Ministro dell'economia e delle finanze;
                         
                             a)
                             
-                                
-                                    all'articolo 4, comma 1-bis, dopo il primo periodo e' inserito il seguente: «In caso di certificazione infedele si applicano le disposizioni di cui all'articolo 39, comma 1, lettera b), del decreto legislativo 9 luglio 1997, n. 241. La certificazione e' infedele se resa in assenza dei requisiti di indipendenza, onorabilita' e professionalita' indicati nel regolamento di cui al comma 1-ter, nonche' in tutti i casi in cui non vi sia corrispondenza tra i dati contenuti nella certificazione e quelli esibiti dal contribuente o il certificatore attesti falsamente di aver eseguito i compiti e gli adempimenti previsti dal regolamento di cui al comma 1-ter. In caso di certificazione infedele l'Agenzia dell'entrate ne tiene conto ai fini dell'ammissione o della permanenza nel regime di adempimento collaborativo del soggetto cui la certificazione si riferisce e comunica la condotta del professionista che ha reso la certificazione infedele al Consiglio Nazionale dell'ordine professionale di appartenenza per le valutazioni di competenza.».
-                                
+                                all'articolo 4, comma 1-bis, dopo il primo periodo e' inserito il seguente: «In caso di certificazione infedele si applicano le disposizioni di cui all'articolo 39, comma 1, lettera b), del decreto legislativo 9 luglio 1997, n. 241. La certificazione e' infedele se resa in assenza dei requisiti di indipendenza, onorabilita' e professionalita' indicati nel regolamento di cui al comma 1-ter, nonche' in tutti i casi in cui non vi sia corrispondenza tra i dati contenuti nella certificazione e quelli esibiti dal contribuente o il certificatore attesti falsamente di aver eseguito i compiti e gli adempimenti previsti dal regolamento di cui al comma 1-ter. In caso di certificazione infedele l'Agenzia dell'entrate ne tiene conto ai fini dell'ammissione o della permanenza nel regime di adempimento collaborativo del soggetto cui la certificazione si riferisce e comunica la condotta del professionista che ha reso la certificazione infedele al Consiglio Nazionale dell'ordine professionale di appartenenza per le valutazioni di competenza.». 
+
                             
                         
                         
@@ -51,30 +48,28 @@ Su proposta del Ministro dell'economia e delle finanze;
  2) il comma 4, primo periodo, e' sostituito dal seguente: «Fuori dai casi di violazioni fiscali caratterizzate da condotte simulatorie o fraudolente o dipendenti dall'indicazione nelle dichiarazioni annuali di elementi passivi inesistenti, alle violazioni delle norme tributarie dipendenti da rischi di natura fiscale comunicati in modo tempestivo ed esauriente all'Agenzia delle entrate, mediante l'interpello di cui al comma 2, ovvero ai sensi dell'articolo 5, comma 2, lettera b), prima della presentazione delle dichiarazioni fiscali o prima del decorso delle relative scadenze fiscali, sempre che il comportamento tenuto dal contribuente sia esattamente corrispondente a quello rappresentato in occasione dell'interpello o della comunicazione, non si applicano le disposizioni di cui all'articolo 4 del decreto legislativo 10 marzo 2000, n. 74 e le stesse non costituiscono notizia di reato ai sensi dell'articolo 331 del codice di procedura penale.»; 
  3) al comma 6, dopo il secondo periodo, e' inserito il seguente: «Per i soggetti di cui al secondo periodo, l'esonero dalla prestazione di garanzia si applica anche ai rimborsi in corso di esecuzione alla data di entrata in vigore del decreto legislativo 30 dicembre 2023, n. 221.»; 
  4) dopo il comma 6-quater, e' inserito il seguente:
-«6-quinquies. Le riduzioni dei termini per l'accertamento di cui ai commi 6-bis e 6-ter non si cumulano con quella prevista dall'articolo 3, comma 1, del decreto legislativo 5 agosto 2015, n. 127.»;
-                                
+«6-quinquies. Le riduzioni dei termini per l'accertamento di cui ai commi 6-bis e 6-ter non si cumulano con quella prevista dall'articolo 3, comma 1, del decreto legislativo 5 agosto 2015, n. 127.»; 
+
                             
                         
                         
                             c)
                             
-                                
-                                    all'articolo 7, il comma 1-quater e' sostituito dal seguente: 
- «1-quater. Il regime e' riservato, altresi', ai contribuenti che appartengono a un gruppo di imprese, inteso quale insieme delle societa', delle imprese e degli enti sottoposti a controllo comune ai sensi dell'articolo 2359, comma 1, numeri 1) e 2), e comma 2 del codice civile, a condizione che almeno un soggetto del gruppo possieda i requisiti dimensionali indicati nel comma 1-bis e che il gruppo adotti un sistema integrato di rilevazione, misurazione, gestione e controllo del rischio fiscale, certificato ai sensi dell'articolo 4, comma 1-bis.»;
-                                
+                                all'articolo 7, il comma 1-quater e' sostituito dal seguente: 
+ «1-quater. Il regime e' riservato, altresi', ai contribuenti che appartengono a un gruppo di imprese, inteso quale insieme delle societa', delle imprese e degli enti sottoposti a controllo comune ai sensi dell'articolo 2359, comma 1, numeri 1) e 2), e comma 2 del codice civile, a condizione che almeno un soggetto del gruppo possieda i requisiti dimensionali indicati nel comma 1-bis e che il gruppo adotti un sistema integrato di rilevazione, misurazione, gestione e controllo del rischio fiscale, certificato ai sensi dell'articolo 4, comma 1-bis.»; 
+
                             
                         
                         
                             d)
                             
-                                
-                                    all'articolo 7-bis, comma 2, le lettere a) e b) sono sostituite dalle seguenti: 
+                                all'articolo 7-bis, comma 2, le lettere a) e b) sono sostituite dalle seguenti: 
  «a) fuori dai casi di violazioni fiscali caratterizzate da condotte simulatorie o fraudolente, non si applicano le sanzioni amministrative per le violazioni relative a rischi di natura fiscale comunicati preventivamente con interpello di cui all'articolo 11 della legge 27 luglio 2000, n. 212, prima della presentazione delle dichiarazioni fiscali o prima del decorso delle relative scadenze fiscali, sempre che il comportamento tenuto dal contribuente sia esattamente corrispondente a quello rappresentato in occasione dell'interpello; 
  b) fuori dai casi di violazioni fiscali caratterizzate da condotte simulatorie o fraudolente o dipendenti dall'indicazione nelle dichiarazioni annuali di elementi passivi inesistenti, alle violazioni delle norme tributarie dipendenti da rischi di natura fiscale comunicati all'Agenzia delle entrate mediante la presentazione di un'istanza di interpello di cui all'articolo 11 della legge 27 luglio 2000, n. 212, sempre che il comportamento tenuto dal contribuente sia esattamente corrispondente a quello rappresentato in occasione dell'interpello, non si applicano le disposizioni di cui all'articolo 4 del decreto legislativo 10 marzo 2000, n. 74 e le stesse non costituiscono notizia di reato ai sensi dell'articolo 331 del codice di procedura penale.».
 
 All'articolo 1, comma 3, del decreto legislativo 30 dicembre 2023, n. 221, dopo il primo periodo, e' inserito il seguente: «I soggetti di cui al primo periodo, sono comunque tenuti ad attestare, con le modalita' definite con decreto del Ministro dell'economia e delle finanze, l'efficacia operativa del sistema di rilevazione, misurazione, gestione e controllo del rischio fiscale.».
 
-Per i soggetti ammessi al regime dell'adempimento collaborativo, di cui al titolo III del decreto legislativo 5 agosto 2015, n. 128, alla data del 18 gennaio 2024, data di entrata in vigore del decreto legislativo 30 dicembre 2023, n. 221, il termine di centoventi giorni di cui all'articolo 6, comma 3-ter, del citato decreto legislativo n. 128 del 2015, decorre dalla data di entrata in vigore del presente decreto.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 ## Art. 2. — Modifiche alla disciplina 
  degli adempimenti tributari

@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-31",
+  "zip_date": "2027-01-01",
   "entries": {
     "LEGGE_18950804_470/1895-08-07_095U0470_VIGENZA_2026-02-14_V0.xml": {
       "sha256": "66354b39bd0e9aa76cfadb65c5ccac5c61e792d006f0e54ce13940f3b11bfac8",
@@ -32081,8 +32081,8 @@
       "out": "DL e leggi di conversione/stato-legge-1976-05-05-426.md",
       "urn": "urn:nir:stato:legge:1976-05-05;426"
     },
-    "LEGGE_19760510_249/1976-05-17_076U0249_VIGENZA_2026-02-14_V0.xml": {
-      "sha256": "07f7f2c03665701fd152b0d121ee9b5a0adcf8541460811b76ab16f04c15ba34",
+    "LEGGE_19760510_249/1976-05-17_076U0249_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "28538c0b776c3e1f00afe679a07f36bd022ec880e6d2678d542453d3af174585",
       "out": "DL e leggi di conversione/stato-legge-1976-05-10-249.md",
       "urn": "urn:nir:stato:legge:1976-05-10;249"
     },
@@ -33706,8 +33706,8 @@
       "out": "DL e leggi di conversione/stato-legge-1981-04-29-163.md",
       "urn": "urn:nir:stato:legge:1981-04-29;163"
     },
-    "LEGGE_19810514_219/1981-05-18_081U0219_VIGENZA_2026-02-14_V0.xml": {
-      "sha256": "ecfd3626c60d20edbb2fc8f8fc16a81f6f6c565324f1b1073d0fb566ab76725f",
+    "LEGGE_19810514_219/1981-05-18_081U0219_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "2975b74cbd1e539ab7fa6c477540e5273664c8c4a1085ab0e7a0c49ffc6fa846",
       "out": "DL e leggi di conversione/stato-legge-1981-05-14-219.md",
       "urn": "urn:nir:stato:legge:1981-05-14;219"
     },
@@ -34641,8 +34641,8 @@
       "out": "DL e leggi di conversione/stato-legge-1983-11-11-638.md",
       "urn": "urn:nir:stato:legge:1983-11-11;638"
     },
-    "LEGGE_19831125_649/1983-11-30_083U0649_VIGENZA_2026-02-14_V0.xml": {
-      "sha256": "4532c97c51760f142c4b6dcce9f4fce18fa105f4b1affdbb578c891651fac4e6",
+    "LEGGE_19831125_649/1983-11-30_083U0649_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "053fea11fa43aecfa4804bc2f49b03c6933e1d768878b2a1739f59174e51548b",
       "out": "DL e leggi di conversione/stato-legge-1983-11-25-649.md",
       "urn": "urn:nir:stato:legge:1983-11-25;649"
     },
@@ -37586,8 +37586,8 @@
       "out": "DL e leggi di conversione/stato-legge-1992-02-06-65.md",
       "urn": "urn:nir:stato:legge:1992-02-06;65"
     },
-    "LEGGE_19920206_66/1992-02-10_092G0084_ORIGINALE_V0.xml": {
-      "sha256": "fbb082ec3e78ea472653b40640b48687b6da870e19071e396d3256d0f2ea23ea",
+    "LEGGE_19920206_66/1992-02-10_092G0084_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "8eee186748881a20312b15eba4aa00cdf1e655e541612a92aba5018ccac6fd8c",
       "out": "DL e leggi di conversione/stato-legge-1992-02-06-66.md",
       "urn": "urn:nir:stato:legge:1992-02-06;66"
     },

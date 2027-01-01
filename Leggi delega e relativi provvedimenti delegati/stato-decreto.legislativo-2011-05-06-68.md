@@ -8,9 +8,9 @@ codice_redazionale: 011G0112
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-vigenza_date: 2026-08-12
-zip_date: 2026-09-03
-fetched_at: 2026-09-03
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -32,11 +32,38 @@ Le medesime disposizioni individuano le compartecipazioni delle regioni a statut
 
 Il gettito delle fonti di finanziamento di cui al comma 2 e' senza vincolo di destinazione.
 
-## Art. 2. — Rideterminazione dell'addizionale all'imposta sul reddito delle persone fisiche delle regioni a statuto ordinario.
+## Art. 2. — (( (Attribuzione alle regioni a statuto ordinario di una compartecipazione al gettito dell'imposta sul reddito delle persone fisiche (IRPEF) ). ))
 
-A decorrere dall'anno ((2027 o da un anno antecedente ove ricorrano le condizioni di cui al presente decreto legislativo)), con riferimento all'anno di imposta precedente, l'addizionale regionale all'imposta sul reddito delle persone fisiche (IRPEF) e' rideterminata con decreto del Presidente del Consiglio dei Ministri, su proposta del Ministro dell'economia e delle finanze, di concerto con il ((Ministro per gli affari regionali e le autonomie)), da adottare entro sessanta giorni dall'emanazione del decreto di cui all'articolo 7, comma 2, sentita la Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e di Bolzano, di seguito denominata «Conferenza Stato-Regioni», e previo parere delle Commissioni della Camera dei Deputati e del Senato della Repubblica competenti per i profili di carattere finanziario, in modo tale da garantire al complesso delle regioni a statuto ordinario entrate corrispondenti al gettito assicurato dall'aliquota di base vigente alla data di entrata in vigore del presente decreto legislativo, ai trasferimenti statali soppressi ai sensi dell'articolo 7. All'aliquota cosi' rideterminata si aggiungono le percentuali indicate nell'articolo 6, comma 1. Con il decreto di cui al presente comma sono ridotte, per le regioni a statuto ordinario e a decorrere dall'anno di imposta ((2027 o da un anno antecedente ove ricorrano le condizioni di cui al presente decreto legislativo)), le aliquote dell'IRPEF di competenza statale, mantenendo inalterato il prelievo fiscale complessivo a carico del contribuente.
 
-Salvo quanto previsto dal comma 1, continua ad applicarsi la disciplina relativa all'IRPEF, vigente alla data di entrata in vigore del presente decreto.
+
+((Con il decreto di cui al comma 1 e' stabilita un'aliquota di compartecipazione al gettito dell'IRPEF tale da garantire annualmente al complesso delle regioni a statuto ordinario entrate corrispondenti all'ammontare dei seguenti trasferimenti statali in favore delle medesime regioni che sono soppressi a decorrere dall'anno 2027: a) somme a titolo di quota non sanita' della compartecipazione IVA, ai sensi dell'articolo 1 del decreto legislativo 18 febbraio 2000, n. 56 per 424 milioni di euro annui;b) somma per l'erogazione gratuita di libri di testo, ai sensi dell'articolo 27 della legge 23 dicembre 1998, n. 448, per 110 milioni di euro annui;c) somme a titolo di fondo unico per il welfare dello studente e per il diritto allo studio, ai sensi dell'articolo 9 del decreto legislativo 13 aprile 2017, n. 63, per 34 milioni di euro annui;d) somme a titolo di fondo nazionale per il trasporto pubblico locale, ai sensi dell'articolo 16-bis, comma 1, del decreto-legge 6 luglio 2012, n. 95 per 5.259,6 milioni di euro annui.))
+
+3.
+                        
+                            
+                                
+                                    ((Tenuto conto del gettito derivante dall'applicazione dell'aliquota di compartecipazione di cui al comma 1, al fine di procedere alle regolazioni finanziarie tra lo Stato e le regioni a statuto ordinario correlate allo scostamento tra l'ammontare dei trasferimenti statali soppressi e le entrate derivanti dalla compartecipazione al gettito dell'IRPEF, ai sensi dei commi 1 e 2, e' istituito, nello stato di previsione del Ministero dell'economia e delle finanze, un apposito fondo in favore delle medesime regioni, con dotazione corrispondente, per ciascun anno, alla compartecipazione al gettito dell'IRPEF nel limite dei trasferimenti di cui al comma 2, incrementata, fermo quanto previsto dal secondo periodo, nella misura di 50 milioni di euro per ciascuno degli anni 2028 e successivi. Nelle more dell'aggiornamento della legge di contabilita', fermo quanto previsto dall'articolo 21, comma 1-ter, lettera g), della legge 31 dicembre 2009, n. 196, nel rispetto degli equilibri di finanza pubblica, l'entita' dell'incremento di cui al primo periodo puo' essere stabilita, ai sensi del suddetto articolo 21, nel disegno di legge di bilancio al fine di tenere conto dell'andamento delle entrate e dei risultati ottenuti dalle Regioni in termini di miglioramento di efficienza. Eventuali risorse derivanti dalla compartecipazione all'IRPEF eccedenti l'importo del fondo di cui al primo periodo, come rimodulato ai sensi del secondo periodo, restano acquisite al bilancio dello Stato. Con il decreto di cui al comma 1 sono, altresi', stabiliti, nelle more dell'entrata in vigore della fase di perequazione a regime di cui all'articolo 15, i criteri di assegnazione annuale delle quote del fondo, nonche' i necessari meccanismi che consentano di garantire, nell'ambito della dotazione complessiva del fondo medesimo, forme di perequazione:))
+                                
+                            
+                            
+                                a)
+                                
+                                    
+                                        ((prioritariamente in misura pari alla quota dei trasferimenti statali soppressi, ai sensi del comma 2 e dell'articolo 7;))
+                                    
+                                
+                            
+                            
+                                b)
+                                
+                                    
+                                        ((per la restante parte, nel rispetto dei percorsi di perequazione e dei costi standard o, nelle more, secondo modalita' individuate dalla Conferenza delle regioni e delle province autonome in sede di auto coordinamento, nel rispetto del terzo comma dell'articolo 119 della Costituzione.))
+
+((Negli ambiti interessati dalla fiscalizzazione dei trasferimenti statali soppressi ai sensi del comma 2 e dell'articolo 7, alle amministrazioni statali e' affidato il coordinamento e il monitoraggio dei livelli essenziali delle prestazioni, dei livelli adeguati di servizio, delle funzioni fondamentali e degli obiettivi di servizio da garantire sull'intero territorio nazionale e il rispetto dei principi di sussidiarieta', differenziazione e adeguatezza di cui all'articolo 118 della Costituzione, secondo le modalita' stabilite con il decreto di cui al comma 1. Nei medesimi ambiti e', comunque, assicurato dalle regioni, anche nell'ambito delle risorse di cui al comma 3, il concorso all'esercizio delle funzioni fondamentali dei comuni, delle province e delle citta' metropolitane, nel rispetto degli articoli 114, 117, comma secondo, lettera p), e 119 della Costituzione. Le finalita' di cui al presente comma, ove necessario, sono assicurate anche attraverso il ricorso all'esercizio del potere sostitutivo di cui all'articolo 120 della Costituzione.))
+
+((Con decreto del Ministro dell'economia e delle finanze, di concerto con il Ministro per gli affari regionali e le autonomie, da emanarsi entro il 31 ottobre 2028, d'intesa con la Conferenza unificata di cui all'articolo 8 del decreto legislativo 28 agosto 1997, n. 281, sulla base di una metodologia approvata dalla Commissione tecnica per i fabbisogni standard di cui all'articolo 1, comma 29, della legge 28 dicembre 2015, n. 208, entro il 31 luglio 2028, e' disciplinato il monitoraggio periodico degli effetti relativi all'applicazione delle disposizioni dei commi da 1 a 4.))
+
+((In considerazione degli esiti del predetto monitoraggio e al fine di tenere conto della dinamicita' del gettito dell'IRPEF, potra' procedersi, nel rispetto degli equilibri di finanza pubblica, alla revisione delle aliquote di compartecipazione di cui al comma 1.))
 
 ## Art. 3. — Fabbisogno sanitario
 
@@ -49,9 +76,11 @@ Resta altresi' fermo che al finanziamento della spesa sanitaria fino all'anno 20
 
 A ciascuna regione a statuto ordinario spetta una compartecipazione al gettito dell'imposta sul valore aggiunto (IVA).
 
-((Per gli anni dal 2011 al 2026)) l'aliquota di compartecipazione di cui al comma 1 e' calcolata in base alla normativa vigente, al netto di quanto devoluto alle regioni a statuto speciale e delle risorse UE. ((A decorrere dall'anno 2027 o da un anno antecedente ove ricorrano le condizioni di cui al presente decreto legislativo)) l'aliquota e' determinata con le modalita' previste dall'art. 15, commi 3 e 5, primo periodo, al netto di quanto devoluto alle regioni a statuto speciale e delle risorse UE.
+((Per gli anni dal 2011 fino al termine dell'operativita' transitoria del fondo di cui all'articolo 2, comma 3, ai sensi dell'articolo 15, comma 8-bis, l'aliquota di compartecipazione di cui al comma 1 e' calcolata in base alla normativa vigente, al netto di quanto devoluto alle regioni a statuto speciale e delle risorse UE. A decorrere dall'anno di entrata in vigore della fase di perequazione a regime, ai sensi dell'articolo 15, comma 8-bis, l'aliquota e' determinata con le modalita' previste dall'articolo 15, commi 3 e 5, primo periodo, al netto di quanto devoluto alle regioni a statuto speciale e delle risorse UE.))
 
-((A decorrere dall'anno 2027 o da un anno antecedente ove ricorrano le condizioni di cui al presente decreto legislativo)) le modalita' di attribuzione del gettito della compartecipazione I.V.A. alle regioni a statuto ordinario sono stabilite in conformita' con il principio di territorialita'. Il principio di territorialita' tiene conto del luogo di consumo, identificando il luogo di consumo con quello in cui avviene la cessione di beni; nel caso dei servizi, il luogo della prestazione puo' essere identificato con quello del domicilio del soggetto fruitore. Nel caso di cessione di immobili si fa riferimento alla loro ubicazione. I dati derivanti dalle dichiarazioni fiscali e da altre fonti informative in possesso dell'Amministrazione economico-finanziaria vengono elaborati per tenere conto delle transazioni e degli acquisti in capo a soggetti passivi con I.V.A. indetraibile e a soggetti pubblici e privati assimilabili, ai fini IVA, a consumatori finali. I criteri di attuazione del presente comma sono stabiliti con decreto di natura non regolamentare del Presidente del Consiglio dei Ministri, su proposta del Ministro dell'economia e delle finanze, di concerto con il ((Ministro per gli affari regionali e le autonomie)), sentite la Conferenza Stato-Regioni e la Commissione tecnica paritetica per l'attuazione del federalismo fiscale oppure, ove effettivamente costituita, la Conferenza permanente per il coordinamento della finanza pubblica e previo parere delle Commissioni della Camera dei Deputati e del Senato della Repubblica competenti per i profili di carattere finanziario. Allo schema di decreto del Presidente del Consiglio dei ministri e' allegata una relazione tecnica concernente le conseguenze di carattere finanziario derivanti dall'attuazione del principio di territorialita'.
+((A decorrere dall'anno di entrata in vigore della fase di perequazione a regime, ai sensi dell'articolo 15, comma 8-bis, le modalita' di attribuzione del gettito della compartecipazione I.V.A. alle regioni a statuto ordinario sono stabilite in conformita' con il principio di territorialita'. Il principio di territorialita' tiene conto del luogo di consumo, identificando il luogo di consumo con quello in cui avviene la cessione di beni; nel caso dei servizi, il luogo della prestazione puo' essere identificato con quello del domicilio del soggetto fruitore. Nel caso di cessione di immobili si fa riferimento alla loro ubicazione. I dati derivanti dalle dichiarazioni fiscali e da altre fonti informative in possesso dell'Amministrazione finanziaria vengono elaborati per tenere conto delle transazioni e degli acquisti in capo a soggetti passivi con I.V.A. indetraibile e a soggetti pubblici e privati assimilabili, ai fini IVA, a consumatori finali. Ai fini dell'applicazione del principio di territorialita' si tiene conto anche dei dati della fatturazione elettronica e della trasmissione telematica dei corrispettivi. I criteri di attuazione del presente comma sono stabiliti con decreto di natura non regolamentare del Presidente del Consiglio dei ministri, su proposta del Ministro dell'economia e delle finanze, di concerto con il Ministro per gli affari regionali e le autonomie, sentite la Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e Bolzano e la Conferenza permanente per il coordinamento della finanza pubblica, previo parere della Commissione tecnica per i fabbisogni standard di cui all'articolo 1, comma 29, della legge 28 dicembre 2015, n. 208, e delle Commissioni parlamentari competenti per i profili di carattere finanziario, che si pronunciano entro il termine di trenta giorni dalla data di trasmissione, decorso il quale il decreto puo' essere comunque adottato. Allo schema di decreto del Presidente del Consiglio dei ministri e' allegata una relazione tecnica concernente le conseguenze di carattere finanziario derivanti dall'attuazione del principio di territorialita'.))
+
+((Nelle more della definizione dell'aliquota di compartecipazione all'IVA di cui all'articolo 15, commi 3 e 5, l'aliquota di cui al comma 2, destinata al finanziamento del settore sanitario, e' stabilita in misura pari a quella individuata annualmente dal decreto del Presidente del Consiglio dei ministri di cui all'articolo 5, comma 1, del decreto legislativo 18 febbraio 2000, n. 56.))
 
 ## Art. 5. — Riduzione dell'imposta regionale sulle attivita' produttive
 
@@ -69,7 +98,7 @@ Restano fermi gli automatismi fiscali previsti dalla vigente legislazione nel se
                         
                             
                                 A decorrere dall'anno 2012 ciascuna regione a Statuto ordinario puo', con propria legge, aumentare o diminuire l'aliquota dell'addizionale regionale all'IRPEF di base ((fino ad azzerarla)).
-La predetta aliquota di base e' pari a 1,23 per cento sino alla rideterminazione effettuata ai sensi dell'articolo 2, comma 1, primo periodo. La maggiorazione non puo' essere superiore: 
+La predetta aliquota di base e' pari a 1,23 per cento ((...)). La maggiorazione non puo' essere superiore: 
  
                             
                             
@@ -120,9 +149,10 @@ L'eventuale riduzione((o azzeramento)) dell'addizionale regionale all'IRPEF ((so
 
 ## Art. 7. — Soppressione dei trasferimenti dallo Stato alle regioni a statuto ordinario
 
-) sono soppressi tutti i trasferimenti statali di parte corrente e, ove non finanziati tramite il ricorso all'indebitamento, in conto capitale, alle regioni a statuto ordinario aventi carattere di generalita' e permanenza e destinati all'esercizio delle competenze regionali, ivi compresi quelli finalizzati all'esercizio di funzioni da parte di province e comuni. Le regioni a statuto ordinario esercitano l'autonomia tributaria prevista dagli articoli 5, 6, 8 e 12, comma 2, in modo da assicurare il rispetto dei termini fissati dal presente Capo. Sono esclusi dalla soppressione i trasferimenti relativi al fondo perequativo di cui all'articolo 3, commi 2 e 3, della legge 28 dicembre 1995, n. 549.
+((A decorrere dall'anno 2028, possono essere soppressi ulteriori trasferimenti statali, rispetto a quelli indicati all'articolo 2, comma 2, di parte corrente e, ove non finanziati tramite il ricorso all'indebitamento, in conto capitale, destinati alle regioni a statuto ordinario per l'esercizio delle competenze regionali, aventi carattere di generalita' e permanenza, ivi compresi quelli finalizzati all'esercizio di funzioni da parte di province e comuni.
+Sono esclusi dalla soppressione i trasferimenti relativi al fondo perequativo di cui all'articolo 3, commi 2 e 3, della legge 28 dicembre 1995, n. 549. In tal caso, l'aliquota di compartecipazione all'IRPEF prevista dall'articolo 2, comma 1, e' rideterminata con il decreto di cui al comma 2 e si provvede all'adeguamento del fondo di cui all'articolo 2, comma 3.))
 
-Con decreto del Presidente del Consiglio dei Ministri, adottato, sulla base delle valutazioni della Commissione tecnica paritetica per l'attuazione del federalismo fiscale ovvero, ove effettivamente costituita, della Conferenza permanente per il coordinamento della finanza pubblica, ((entro il 31 dicembre 2023)), su proposta del Ministro dell'economia e delle finanze, di concerto con il ((Ministro per gli affari regionali e le autonomie)), sentita la Conferenza unificata e previo parere delle Commissioni della Camera dei Deputati e del Senato della Repubblica competenti per i profili di carattere finanziario, sono individuati i trasferimenti statali di cui al comma 1. Con ulteriore decreto adottato con le modalita' previste dal primo periodo possono essere individuati ulteriori trasferimenti suscettibili di soppressione. Allo schema di decreto del Presidente del Consiglio dei ministri e' allegata una relazione tecnica concernente le conseguenze di carattere finanziario.
+((I trasferimenti statali di cui al comma 1 sono individuati con decreto del Presidente del Consiglio dei ministri, adottato, sulla base delle valutazioni della Commissione tecnica fabbisogni standard di cui all'articolo 1, comma 29, della legge 28 dicembre 2015, n. 208 e della Conferenza permanente per il coordinamento della finanza pubblica, su proposta del Ministro dell'economia e delle finanze, di concerto con il Ministro per gli affari regionali e le autonomie, sentita la Conferenza unificata e previo parere delle Commissioni della Camera dei deputati e del Senato della Repubblica competenti per i profili di carattere finanziario. Allo schema di decreto del Presidente del Consiglio dei ministri e' allegata una relazione tecnica concernente le conseguenze di carattere finanziario.))
 
 In caso di trasferimento di funzioni amministrative dallo Stato alle regioni, in attuazione dell'articolo 118 della Costituzione, con decreto del Presidente del Consiglio dei Ministri, su proposta del Ministro dell'economia e delle finanze, sono definite le modalita' che assicurano adeguate forme di copertura finanziaria, in conformita' a quanto previsto dall'articolo 8, comma 1, lettera i), della legge 5 maggio 2009, n. 42.
 
@@ -245,80 +275,98 @@ Le spese di cui all'articolo 8, comma 1, lettera a), numero 2), della citata leg
 1.
                         
                             
-                                A decorrere dal ((2027 o da un anno antecedente ove ricorrano le condizioni di cui al presente decreto legislativo)), in conseguenza dell'avvio del percorso di graduale convergenza verso i costi standard, le fonti di finanziamento delle spese delle regioni di cui all'articolo 14, comma 1, sono le seguenti: 
- 
+                                
+                                    ((In conseguenza dell'avvio del percorso di graduale convergenza verso i costi standard, le fonti di finanziamento delle spese delle regioni di cui all'articolo 14, comma 1, sono le seguenti:))
+                                
                             
                             
                                 a)
                                 
-                                    la compartecipazione all'IVA di cui all'articolo 4; 
-
+                                    
+                                        ((la compartecipazione all'IVA di cui all'articolo 4;))
+                                    
                                 
                             
                             
                                 b)
                                 
-                                    quote dell'addizionale regionale all'IRPEF, come rideterminata secondo le modalita' dell'articolo 2, comma 1; 
-
+                                    
+                                        ((quote dell'addizionale regionale all'IRPEF;))
+                                    
                                 
                             
                             
                                 c)
                                 
-                                    l'IRAP, fino alla data della sua sostituzione con altri tributi; 
-
+                                    
+                                        ((la compartecipazione al gettito dell'IRPEF di cui all'articolo 2;))
+                                    
                                 
                             
                             
                                 d)
                                 
-                                    quote del fondo perequativo di cui al comma 5; 
-
+                                    
+                                        ((l'IRAP, fino alla data della sua sostituzione con altri tributi;))
+                                    
                                 
                             
                             
                                 e)
                                 
-                                    le entrate proprie, nella misura convenzionalmente stabilita nel riparto delle disponibilita' finanziarie per il servizio sanitario nazionale per l'anno 2010.
+                                    
+                                        ((le quote del fondo perequativo di cui al comma 5;))
+                                    
+                                
+                            
+                            
+                                f)
+                                
+                                    
+                                        ((le entrate proprie, nella misura convenzionalmente stabilita nel riparto delle disponibilita' finanziarie per il servizio sanitario nazionale per l'anno 2010.))
 
-Ai fini del comma 1, il gettito dell'IRAP e' valutato in base all'aliquota ordinariamente applicabile in assenza di variazioni disposte dalla regione ovvero delle variazioni indicate dall'articolo 5, comma 4. Ai fini del comma 1, il gettito derivante dall'applicazione dell'aliquota dell'addizionale regionale all'IRPEF di cui all'articolo 6 e' valutato in base all'aliquota calcolata ai sensi dell'articolo 2, comma 1, primo periodo. Il gettito e', inoltre, valutato su base imponibile uniforme, con le modalita' stabilite con decreto del Presidente del Consiglio dei Ministri, su proposta del Ministro dell'economia e delle finanze, di concerto con il ((Ministro per gli affari regionali e le autonomie)), sentita la Conferenza Stato-Regioni.
+Ai fini del comma 1, il gettito dell'IRAP e' valutato in base all'aliquota ordinariamente applicabile in assenza di variazioni disposte dalla regione ovvero delle variazioni indicate dall'articolo 5, comma 4. ((Ai fini del comma 1, il gettito derivante dall'applicazione dell'aliquota dell'addizionale regionale all'IRPEF e' valutato in base all'aliquota di base applicabile ai sensi dell'articolo 6.)) Il gettito e', inoltre, valutato su base imponibile uniforme, con le modalita' stabilite con decreto del Presidente del Consiglio dei Ministri, su proposta del Ministro dell'economia e delle finanze, di concerto con il Ministro per gli affari regionali e le autonomie, sentita la Conferenza Stato-Regioni.
 
 La percentuale di compartecipazione all'IVA e' stabilita con decreto del Presidente del Consiglio dei Ministri, su proposta del Ministro dell'economia e delle finanze, sentita la Conferenza Stato-Regioni, al livello minimo assoluto sufficiente ad assicurare il pieno finanziamento del fabbisogno corrispondente ai livelli essenziali delle prestazioni in una sola regione. Per il finanziamento integrale dei livelli essenziali delle prestazioni nelle regioni ove il gettito tributario e' insufficiente, concorrono le quote del fondo perequativo di cui al comma 5.
 
 4.
                         
                             
-                                Le fonti di finanziamento delle spese di cui all'articolo 14, comma 2, sono le seguenti: 
- 
+                                
+                                    ((Le fonti di finanziamento delle spese di cui all'articolo 14, comma 2, sono le seguenti:))
+                                
                             
                             
                                 a)
                                 
-                                    i tributi propri derivati di cui all'articolo 8, comma 3; 
-
+                                    
+                                        ((i tributi propri derivati di cui all'articolo 8, commi 2 e 3;))
+                                    
                                 
                             
                             
                                 b)
                                 
-                                    i tributi propri di cui all'articolo 7, comma 1, lettera b), n. 3), della citata legge n. 42 del 2009; 
-
+                                    
+                                        ((i tributi propri di cui all'articolo 7, comma 1, lettera b), numero 3), della citata legge n. 42 del 2009;))
+                                    
                                 
                             
                             
                                 c)
                                 
-                                    quote dell'addizionale regionale all'IRPEF, come rideterminata secondo le modalita' dell'articolo 2, comma 1; 
-
+                                    
+                                        ((la compartecipazione al gettito dell'imposta sul reddito delle persone fisiche di cui all'articolo 2;))
+                                    
                                 
                             
                             
                                 d)
                                 
-                                    quote del fondo perequativo di cui al comma 7.
+                                    
+                                        ((le quote del fondo perequativo di cui al comma 7.))
 
-E' istituito, dall'anno ((2027 o da un anno antecedente ove ricorrano le condizioni di cui al presente decreto legislativo)), un fondo perequativo alimentato dal gettito prodotto da una compartecipazione al gettito dell'IVA determinata in modo tale da garantire in ogni regione il finanziamento integrale delle spese di cui all'articolo 14, comma 1. Nel primo anno di funzionamento del fondo perequativo, le suddette spese sono computate in base ai valori di spesa storica e dei costi standard, ove stabiliti; nei successivi quattro anni devono gradualmente convergere verso i costi standard.
-Le modalita' della convergenza sono stabilite con decreto del Presidente del Consiglio dei Ministri, su proposta del ((Ministro per gli affari regionali e le autonomie)), di concerto con il Ministro dell'economia e delle finanze, d'intesa con la Conferenza Stato-Regioni e previo parere delle Commissioni della Camera dei Deputati e del Senato della Repubblica competenti per i profili di carattere finanziario. Allo schema di decreto del Presidente del Consiglio dei Ministri e' allegata una relazione tecnica concernente le conseguenze di carattere finanziario. Ai fini del presente comma, per il settore sanitario, la spesa coincide con il fabbisogno sanitario standard, come definito ai sensi dell'articolo 26.
+((E' istituito un fondo perequativo alimentato dal gettito prodotto da una compartecipazione al gettito dell'IVA determinata in modo tale da garantire in ogni regione il finanziamento integrale delle spese di cui all'articolo 14, comma 1. Nel primo anno di funzionamento del fondo perequativo, le suddette spese sono computate in base ai valori di spesa storica e dei costi standard, ove stabiliti; nei successivi quattro anni devono gradualmente convergere verso i costi standard. Le modalita' della convergenza sono stabilite con decreto del Presidente del Consiglio dei ministri, su proposta del Ministro per gli affari regionali e le autonomie, di concerto con il Ministro dell'economia e delle finanze, d'intesa con la Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome, previo parere della Commissione tecnica per i fabbisogni standard di cui all'articolo 1, comma 29, della legge 28 dicembre 2015, n. 208, e delle Commissioni parlamentari competenti per i profili di carattere finanziario, che si pronunciano entro il termine di trenta giorni dalla data di trasmissione, decorso il quale il decreto puo' essere comunque adottato. Allo schema di decreto del Presidente del Consiglio dei ministri e' allegata una relazione tecnica concernente le conseguenze di carattere finanziario. Ai fini del presente comma, per il settore sanitario, la spesa coincide con il fabbisogno sanitario standard, come definito ai sensi dell'articolo 26.))
 
 La differenza tra il fabbisogno finanziario necessario alla copertura delle spese di cui all'articolo 14, comma 1, e il gettito regionale dei tributi ad esse dedicati, e' determinato con l'esclusione delle variazioni di gettito prodotte dall'esercizio dell'autonomia tributaria, nonche' del gettito di cui all'articolo 9.
 E' inoltre garantita la copertura del differenziale certificato positivo tra i dati previsionali e l'effettivo gettito dei tributi, escluso il gettito di cui all'articolo 9, alla regione di cui al comma 3, primo periodo. Nel caso in cui l'effettivo gettito dei tributi sia superiore ai dati previsionali, il differenziale certificato e' acquisito al bilancio dello Stato.
@@ -332,8 +380,9 @@ E' inoltre garantita la copertura del differenziale certificato positivo tra i d
                             
                                 a)
                                 
-                                    le regioni con maggiore capacita' fiscale, ovvero quelle nelle quali il gettito per abitante dell'addizionale regionale all'IRPEF supera il gettito medio nazionale per abitante, alimentano il fondo perequativo, in relazione all'obiettivo di ridurre le differenze interregionali di gettito per abitante rispetto al gettito medio nazionale per abitante; 
-
+                                    
+                                        ((le regioni con maggiore capacita' fiscale, ovvero quelle nelle quali il gettito per abitante dell'addizionale regionale all'IRPEF supera il gettito medio nazionale per abitante, alimentano il fondo perequativo con quota delle risorse del comma 4, lettere a ), b ) e c ), in relazione all'obiettivo di ridurre le differenze interregionali di gettito per abitante rispetto al gettito medio nazionale per abitante;))
+                                    
                                 
                             
                             
@@ -355,7 +404,9 @@ E' inoltre garantita la copertura del differenziale certificato positivo tra i d
                                 
                                     la ripartizione del fondo perequativo tiene conto, per le regioni con popolazione al di sotto di un numero di abitanti determinato con le modalita' previste al comma 8, ultimo periodo, del fattore della dimensione demografica in relazione inversa alla dimensione demografica stessa.
 
-Le quote del fondo perequativo risultanti dall'applicazione del presente articolo sono distintamente indicate nelle assegnazioni annuali. L'indicazione non comporta vincoli di destinazione. Nel primo anno di funzionamento la perequazione fa riferimento alle spese di cui all'articolo 14, comma 2, computate in base ai valori di spesa storica; nei successivi quattro anni la perequazione deve gradualmente convergere verso le capacita' fiscali. Le modalita' della convergenza, nonche' le modalita' di attuazione delle lettere a), b), c) e d) del comma 7, sono stabilite con decreto di natura regolamentare del Presidente del Consiglio dei Ministri, su proposta del Ministro dell'economia e delle finanze, d'intesa con la Conferenza Stato-Regioni e previo parere delle commissioni della Camera dei Deputati e del Senato della Repubblica competenti per i profili di carattere finanziario. Allo schema di decreto del Presidente del Consiglio dei Ministri e' allegata una relazione tecnica concernente le conseguenze di carattere finanziario.
+((Le quote del fondo perequativo risultanti dall'applicazione del presente articolo sono distintamente indicate nelle assegnazioni annuali. L'indicazione non comporta vincoli di destinazione. Nel primo anno di funzionamento la perequazione fa riferimento alle spese di cui all'articolo 14, comma 2, computate in base ai valori di spesa storica; nei successivi quattro anni la perequazione deve gradualmente convergere verso le capacita' fiscali. Le modalita' della convergenza, nonche' le modalita' di attuazione del comma 7, lettere a), b), c) e d), sono stabilite con decreto di natura regolamentare del Presidente del Consiglio dei ministri, su proposta del Ministro dell'economia e delle finanze, d'intesa con la Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome, previo parere della Commissione tecnica per i fabbisogni standard di cui all'articolo 1, comma 29, della legge 28 dicembre 2015, n. 208, e delle Commissioni parlamentari competenti per i profili di carattere finanziario, che si pronunciano entro il termine di trenta giorni dalla data di trasmissione, decorso il quale il decreto puo' essere comunque adottato. Allo schema di decreto del Presidente del Consiglio dei ministri e' allegata una relazione tecnica concernente le conseguenze di carattere finanziario.))
+
+((Le disposizioni del presente articolo si applicano decorsi tre anni di operativita' transitoria del fondo di cui all'articolo 2, comma 3. A decorrere dalla data di cui al primo periodo, le risorse del fondo di cui all'articolo 2, comma 3, confluiscono nell'ambito dei fondi perequativi di cui al presente articolo.))
 
 ## - Capo II Autonomia di entrata delle province
 
@@ -369,15 +420,13 @@ Il gettito delle fonti di finanziamento di cui al comma 2 e' senza vincolo di de
 
 ## Art. 17. — Tributi propri connessi al trasporto su gomma
 
-A decorrere dall'anno 2012 l'imposta sulle assicurazioni contro la responsabilita' civile derivante dalla circolazione dei veicoli a motore, esclusi i ciclomotori, costituisce tributo proprio derivato delle province. Si applicano le disposizioni dell'articolo 60, commi 1, 3 e 5, del citato decreto legislativo n. 446 del 1997.
 
-L'aliquota dell'imposta di cui al comma 1 e' pari al 12,5 per cento. A decorrere dall'anno 2011 le province possono aumentare o diminuire l'aliquota in misura non superiore a 3,5 punti percentuali.
-Gli aumenti o le diminuzioni delle aliquote avranno effetto dal primo giorno del secondo mese successivo a quello di pubblicazione della delibera di variazione sul sito informatico del Ministero dell'economia e delle finanze. Con decreto dirigenziale, da adottare entro sette giorni dalla data di entrata in vigore del presente decreto, sono disciplinate le modalita' di pubblicazione delle suddette delibere di variazione.
 
-Con provvedimento del direttore dell'Agenzia delle entrate, da adottarsi entro il 2011, e' approvato il modello di denuncia dell'imposta sulle assicurazioni di cui alla legge 29 ottobre 1961, n. 1216, e sono individuati i dati da indicare nel predetto modello.
-L'imposta e' corrisposta con le modalita' del capo III del decreto legislativo 9 luglio 1997, n. 241.
+((COMMA ABROGATO DAL D.LGS. 5 NOVEMBRE 2024, N. 174, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-L'accertamento delle violazioni alle norme del presente articolo compete alle amministrazioni provinciali. A tal fine l'Agenzia delle entrate con proprio provvedimento adegua il modello di cui al comma 3 prevedendo l'obbligatorieta' della segnalazione degli importi, distinti per contratto ed ente di destinazione, annualmente versati alle province. Per la liquidazione, l'accertamento, la riscossione, i rimborsi, le sanzioni, gli interessi ed il contenzioso relativi all'imposta di cui al comma 1 si applicano le disposizioni previste per le imposte sulle assicurazioni di cui alla citata legge n. 1216 del 1961. Le province possono stipulare convenzioni non onerose con l'Agenzia delle entrate per l'espletamento, in tutto o in parte, delle attivita' di liquidazione, accertamento e riscossione dell'imposta, nonche' per le attivita' concernenti il relativo contenzioso. Sino alla stipula delle predette convenzioni, le predette funzioni sono svolte dall'Agenzia delle entrate.
+((COMMA ABROGATO DAL D.LGS. 5 NOVEMBRE 2024, N. 174, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
+
+((COMMA ABROGATO DAL D.LGS. 5 NOVEMBRE 2024, N. 174, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 COMMA ABROGATO DAL D.L. 6 DICEMBRE 2011, N. 201, CONVERTITO CON MODIFICAZIONI DALLA L. 22 DICEMBRE 2011, N. 214.
 
@@ -429,7 +478,7 @@ Con decreto del Ministro dell'economia e delle finanze, adottato ai sensi dell'a
                                 
                                     destinazione del gettito alla provincia in cui ha residenza o sede legale il soggetto passivo d'imposta.
 
-Salvo quanto previsto dal comma 6, fino al 31 dicembre 2011 continua ad essere attribuita alle province l'IPT con le modalita' previste dalla vigente normativa. La riscossione puo' essere effettuata dall'ACI senza oneri per le province, salvo quanto previsto dalle convenzioni stipulate tra le province e l'ACI stesso.  ((4))
+Salvo quanto previsto dal comma 6, fino al 31 dicembre 2011 continua ad essere attribuita alle province l'IPT con le modalita' previste dalla vigente normativa. La riscossione puo' essere effettuata dall'ACI senza oneri per le province, salvo quanto previsto dalle convenzioni stipulate tra le province e l'ACI stesso.  (4)
 
 -------------
                             AGGIORNAMENTO (1)
@@ -898,7 +947,7 @@ Compatibilmente con gli obiettivi di finanza pubblica concordati in sede europea
 
 Ferme restando le funzioni della Conferenza permanente per il coordinamento della finanza pubblica, con decreto del Presidente del Consiglio dei Ministri e' istituito, entro sessanta giorni dall'entrata in vigore del presente decreto, presso la conferenza Stato-Regioni, un tavolo di confronto tra il Governo e le regioni a statuto ordinario, costituito dal Ministro per i rapporti con le regioni e per la coesione territoriale, dal Ministro per le riforme per il federalismo, dal Ministro per la semplificazione normativa, dal Ministro dell'economia e delle finanze e dal Ministro per le politiche europee, nonche' dai Presidenti delle regioni medesime. Il tavolo individua linee guida, indirizzi e strumenti per assicurare l'attuazione di quanto previsto dal comma 3 e dal presente comma, ovvero, qualora i vincoli di finanza pubblica non ne consentano in tutto o in parte l'attuazione, propone modifiche o adeguamenti al fine di assicurare la congruita' delle risorse, nonche' l'adeguatezza del complesso delle risorse finanziarie rispetto alle funzioni svolte, anche con riferimento al funzionamento dei fondi di perequazione, e la relativa compatibilita' con i citati vincoli di finanza pubblica. Il governo propone, nell'ambito del disegno di legge di stabilita', ovvero individua con apposito strumento attuativo, le misure finalizzate a dare attuazione agli orientamenti emersi nell'ambito del tavolo di confronto di cui al presente comma.
 
-La rideterminazione dell'addizionale regionale all'IRPEF ai sensi dell'articolo 2, comma 1, e la soppressione dei trasferimenti statali alle regioni a statuto ordinario ai sensi dell'articolo 7, comma 1, sono effettuati conformemente a quanto disposto dai commi 3 e 4 del presente articolo, facendo riferimento alle risorse spettanti a tali enti nell'esercizio finanziario 2010.
+((COMMA ABROGATO DAL D.LGS. 7 AGOSTO 2026, N. 147)).
 
 Si applicano anche alle province le disposizioni di cui all'articolo 14, comma 6, del citato decreto legislativo n. 23 del 2011.
 

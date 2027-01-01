@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2017-05-29;95
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-08-08
-zip_date: 2026-11-12
-fetched_at: 2026-11-12
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -5711,45 +5711,7 @@ Dalla data di entrata in vigore del presente decreto, i direttori tecnici ed i d
 
 Per il personale che, alla data del 1° gennaio 2018, riveste la qualifica di commissario capo e qualifiche e gradi corrispondenti e non ha maturato una anzianita' di 13 anni dal conseguimento della nomina nelle carriere dei funzionari o ruoli corrispondenti o della nomina a ufficiale, il compenso per lavoro straordinario e' corrisposto, al compimento della predetta anzianita' e fino all'inquadramento nel livello retributivo superiore, nella misura oraria lorda prevista per il personale di cui all'articolo 1810-bis, comma 1, lettera n), del decreto legislativo 15 marzo 2010, n. 66.
 
-2.
-                        
-                            
-                                Nel limite complessivo di spesa di 53,1 milioni di euro per l'anno 2018, 47,2 milioni di euro per gli anni dal 2019 al 2021, 35,4 milioni di euro per l'anno 2022, 34,4 per l'anno 2023, 29,5 per l'anno 2024, 23,6 per l'anno 2025 e 19 milioni di euro a decorrere dal 2026, al personale delle Forze di polizia e delle Forze armate, in ragione della specificita' dei compiti e delle condizioni di stato e di impiego, titolare di reddito complessivo di lavoro dipendente non superiore, in ciascun anno precedente, a 28.000 euro, e' riconosciuta sul trattamento economico accessorio, comprensivo, ai sensi del presente comma, delle indennita' di natura fissa e continuativa, una riduzione dell'imposta sul reddito delle persone fisiche e delle addizionali regionali e comunali. La misura della riduzione e le modalita' applicative della stessa sono individuate annualmente con decreto del Presidente del Consiglio dei Ministri, su proposta dei Ministri interessati, di concerto con i Ministri per la semplificazione e la pubblica amministrazione e dell'economia e delle finanze, in ragione del numero dei destinatari. La riduzione di cui al presente comma e' cumulabile con la detrazione prevista dall'articolo 1, comma 12, della legge 23 dicembre 2014, n. 190. Il limite del reddito complessivo da lavoro dipendente di 28.000 euro e' innalzato, con il medesimo decreto del Presidente del Consiglio dei ministri, in ragione dell'eventuale incremento del trattamento economico per effetto di disposizioni normative a carattere generale.
-A decorrere dall'anno 2019, i limiti complessivi di spesa di cui al primo periodo sono incrementati delle seguenti misure: 
- 
-                            
-                            
-                                a)
-                                
-                                    48.050 euro per l'anno 2019; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    7.008.680 euro per l'anno 2020; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    10.215.998 euro per l'anno 2021; 
-
-                                
-                            
-                            
-                                d)
-                                
-                                    5.476.172 euro per l'anno 2022; 
-
-                                
-                            
-                            
-                                e)
-                                
-                                    17.250.000 euro a decorrere dall'anno 2023.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 Al personale in servizio al 31 dicembre 2016 che, secondo la legislazione vigente alla medesima data, consegue, entro il 1° gennaio 2017, la qualifica di assistente capo, sovrintendente capo, ispettore superiore sostituto ufficiale di pubblica sicurezza-sostituto commissario e qualifiche e gradi corrispondenti, e' corrisposto, entro il 31 dicembre 2017, in relazione alla diversa anzianita' nella qualifica e grado, un assegno lordo una tantum di cui alla tabella F, allegata al presente decreto. Il medesimo emolumento e' altresi' corrisposto, entro il 30 giugno 2020, al personale che ha maturato i requisiti di cui al presente comma nel periodo compreso tra il 2 gennaio 2017 e il 30 settembre 2017.
 
@@ -5913,7 +5875,7 @@ In fase di prima applicazione, il personale a partire dalla qualifica di vice qu
                             
                                 j)
                                 
-                                    Maggiore/Vice Questore Aggiunto: € 830,60.».(2) (13) ((25))
+                                    Maggiore/Vice Questore Aggiunto: € 830,60.».(2) (13) (25)
 
 La successione gerarchica e la corrispondenza delle qualifiche e dei gradi del personale delle Forze di polizia, in relazione ai ruoli previsti dai rispettivi ordinamenti, e' riportata nella tabella G allegata al presente decreto.
 
@@ -6686,7 +6648,7 @@ Per i dirigenti delle Forze di polizia a ordinamento militare e per i dirigenti 
                             
                                 a)
                                 
-                                    il trattamento ((economico)) accessorio: 
+                                    il trattamento economico accessorio: 
 
                                 
                             
@@ -6728,16 +6690,15 @@ Per i dirigenti delle Forze di polizia a ordinamento militare e per i dirigenti 
                             
                                 g)
                                 
-                                    il trattamento ((economico)) di missione e di trasferimento; 
+                                    il trattamento economico di missione e di trasferimento; 
 
                                 
                             
                             
                                 g-bis)
                                 
-                                    
-                                        ((l'istituzione dei fondi integrativi del Servizio sanitario nazionale, ai sensi dell'articolo 9, del decreto legislativo 19 giugno 1999, n. 229;))
-                                    
+                                    l'istituzione dei fondi integrativi del Servizio sanitario nazionale, ai sensi dell'((articolo 9 del)) decreto legislativo 19 giugno 1999, n. 229; 
+
                                 
                             
                             

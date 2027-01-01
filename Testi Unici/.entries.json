@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-31",
+  "zip_date": "2027-01-01",
   "entries": {
     "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19480205_26/1948-02-06_048U0026_VIGENZA_2025-06-17_V0.xml": {
       "sha256": "f53805fbf1f3445d31fe8f50ae7f58f93a0c93e7dde49d22fd7935639540a710",
@@ -161,13 +161,13 @@
       "out": "Testi Unici/stato-decreto.del.presidente.della.repubblica-1985-12-28-1092.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1985-12-28;1092"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19860426_131/1986-04-30_086U0131_VIGENZA_2026-06-12_V0.xml": {
-      "sha256": "b92e595e53c285c00a62b9b3bd8325d28b55a7a8e00cddeeb96a9f370fdf7cf9",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19860426_131/1986-04-30_086U0131_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "961c1afafd4536ddb1c63e494eae516139af15ea4976757533b2ca6793ccf9f4",
       "out": "Testi Unici/stato-decreto.del.presidente.della.repubblica-1986-04-26-131.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1986-04-26;131"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19861222_917/1986-12-31_086U0917_VIGENZA_2026-10-30_V0.xml": {
-      "sha256": "ffec1153aa8793505dd040a0e3ed38a091d5726895729d7829ad8deb7d04ed8f",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_19861222_917/1986-12-31_086U0917_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "3d04cf8c2b445922f9524e9a7908e1e42842260616e42fd2f4fcb8054fe380be",
       "out": "Testi Unici/stato-decreto.del.presidente.della.repubblica-1986-12-22-917.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:1986-12-22;917"
     },
@@ -216,8 +216,8 @@
       "out": "Testi Unici/stato-decreto.del.presidente.della.repubblica-2002-05-30-114.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;114"
     },
-    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20020530_115/2002-06-15_002G0139_VIGENZA_2026-11-12_V0.xml": {
-      "sha256": "8f3315d9ee4b6d3fcde2a99c5414cb4316526a5ed8c6f0c4a8244ecaff39c8ac",
+    "DECRETO DEL PRESIDENTE DELLA REPUBBLICA_20020530_115/2002-06-15_002G0139_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "bdbaa26abb8d2ff11f6770624ee86771fb64b7436398de7b745a5b707a77096d",
       "out": "Testi Unici/stato-decreto.del.presidente.della.repubblica-2002-05-30-115.md",
       "urn": "urn:nir:stato:decreto.del.presidente.della.repubblica:2002-05-30;115"
     },
@@ -251,18 +251,18 @@
       "out": "Testi Unici/stato-decreto.legislativo.luogotenenziale-1945-06-09-305.md",
       "urn": "urn:nir:stato:decreto.legislativo.luogotenenziale:1945-06-09;305"
     },
-    "DECRETO LEGISLATIVO_19900330_76/1990-04-12_090G0112_VIGENZA_2025-06-17_V0.xml": {
-      "sha256": "888b9bdd2a56800021291505d4b5a73ed9d606da79b386adfd2235766fac6a9e",
+    "DECRETO LEGISLATIVO_19900330_76/1990-04-12_090G0112_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "db679a147f04f83d5e88f7418d2ec6eddf1b39e222f4d0016f435b519662ffa4",
       "out": "Testi Unici/stato-decreto.legislativo-1990-03-30-76.md",
       "urn": "urn:nir:stato:decreto.legislativo:1990-03-30;76"
     },
-    "DECRETO LEGISLATIVO_19901031_346/1990-11-27_090G0384_VIGENZA_2026-09-08_V0.xml": {
-      "sha256": "8f3105473e87ccef7787750fd4a63f463ffb786a33c368117835ee07d9560d2f",
+    "DECRETO LEGISLATIVO_19901031_346/1990-11-27_090G0384_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "f3c9f69b7e799c9ccb246c12d80fb125445c73e8f492791acc6e246d87b1f7b4",
       "out": "Testi Unici/stato-decreto.legislativo-1990-10-31-346.md",
       "urn": "urn:nir:stato:decreto.legislativo:1990-10-31;346"
     },
-    "DECRETO LEGISLATIVO_19901031_347/1990-11-27_090G0385_VIGENZA_2026-09-10_V0.xml": {
-      "sha256": "592ca18ba7b3b1e16f0b045a2fbf2aa04ae3e07af4ccac8d4901a513d564ee7d",
+    "DECRETO LEGISLATIVO_19901031_347/1990-11-27_090G0385_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "8e56b0a3f69f1b550f048746748e0708429ce9629de18628e2fb137d7e8cdf7b",
       "out": "Testi Unici/stato-decreto.legislativo-1990-10-31-347.md",
       "urn": "urn:nir:stato:decreto.legislativo:1990-10-31;347"
     },
@@ -1096,8 +1096,8 @@
       "out": "Testi Unici/stato-regio.decreto-1931-06-18-914.md",
       "urn": "urn:nir:stato:regio.decreto:1931-06-18;914"
     },
-    "REGIO DECRETO_19310914_1175/1931-09-16_031U1175_VIGENZA_2026-02-28_V0.xml": {
-      "sha256": "eb044c59b473ee790b499196f96a07382ac46badd8262cf6e618ae7454e31817",
+    "REGIO DECRETO_19310914_1175/1931-09-16_031U1175_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "fc6f60c31f30709cab206a6ec469ae8af8dfc4c46469f2d3de3042953b27b675",
       "out": "Testi Unici/stato-regio.decreto-1931-09-14-1175.md",
       "urn": "urn:nir:stato:regio.decreto:1931-09-14;1175"
     },

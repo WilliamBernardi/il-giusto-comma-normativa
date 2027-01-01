@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2024-07-29;110
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-03-28
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -25,384 +25,41 @@ Acquisiti i pareri delle competenti Commissioni della Camera dei deputati e del 
 
 ## - Capo I Disposizioni in materia di riscossione
 
-## Art. 1.
-
-Pianificazione annuale dell'attivita' di riscossione
-
-L'Agenzia delle entrate-Riscossione svolge le attivita' di riscossione, che le sono affidate dagli enti titolari del credito, secondo procedure, effettuabili anche con logiche di raggruppamento dei crediti per codice fiscale, pianificate annualmente con la convenzione stipulata tra il Ministro dell'economia e delle finanze e l'Agenzia delle entrate ai sensi dell'articolo 59 del decreto legislativo 30 luglio 1999, n. 300. Dalla data di entrata in vigore delle norme di revisione, anche organizzativa, del sistema di riscossione delle entrate delle regioni, delle province autonome di Trento e Bolzano e degli enti locali, in attuazione degli articoli 13, comma 1, lettera b) e 14, comma 1, lettera f), numero 2), della legge 9 agosto 2023, n. 111, la predetta pianificazione e' adottata sentita la Conferenza unificata.
-
-Dall'attuazione del presente articolo non devono derivare nuovi o maggiori oneri per la finanza pubblica.
-
-## Art. 2. — Adempimenti dell'Agente della riscossione
-
-1.
-                        
-                            
-                                A decorrere dal 1° gennaio 2025, l'Agenzia delle entrate-Riscossione svolge le attivita' di cui all'articolo 1, relativamente alle quote affidatele, assicurando: 
- 
-                            
-                            
-                                a)
-                                
-                                    la salvaguardia del credito con un tempestivo tentativo di notificazione della cartella di pagamento, secondo quanto previsto dall'articolo 26 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602, ovvero dall'articolo 26 del decreto-legge 16 luglio 2020, n. 76, convertito, con modificazioni, dalla legge 11 settembre 2020, n. 120, non oltre il nono mese successivo a quello di affidamento del carico oppure nel piu' ampio termine che consegue dalle norme di legge che disciplinano gli effetti di eventi eccezionali; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    il tentativo di notificazione di atti interruttivi della prescrizione del credito, effettuato con le modalita' di cui alla lettera a); 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    la gestione delle attivita' di recupero coattivo conformemente a quanto pianificato annualmente ai sensi dell'articolo 1; 
-
-                                
-                            
-                            
-                                d)
-                                
-                                    la trasmissione telematica all'ente creditore, entro la fine di ogni mese e secondo altresi' le ulteriori modalita' stabilite con decreto del Ministero dell'economia e delle finanze, dei flussi informativi concernenti lo stato delle procedure relative alle singole quote, nonche' le riscossioni effettuate nel mese precedente.
-
-Dall'attuazione del presente articolo non devono derivare nuovi o maggiori oneri per la finanza pubblica.
-
-## Art. 3. — Discarico automatico o anticipato
-
-Le quote affidate all'Agenzia delle entrate-Riscossione a decorrere dal 1° gennaio 2025 e non riscosse entro il 31 dicembre del quinto anno successivo a quello di affidamento sono automaticamente discaricate secondo quanto stabilito con decreto del Ministero dell'economia e delle finanze.
-
-2.
-                        
-                            
-                                In ogni caso, l'Agenzia delle entrate-Riscossione puo' trasmettere in qualsiasi momento all'ente titolare del credito, telematicamente e con le modalita' stabilite dal decreto di cui al comma 1, la comunicazione di discarico anticipato delle quote che le sono state affidate dal 1° gennaio 2025 e per le quali la stessa ha rilevato: 
- 
-                            
-                            
-                                a)
-                                
-                                    la chiusura del fallimento o della liquidazione giudiziale; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    mediante accesso effettuato, prima del discarico, ai sensi dell'articolo 18, comma 2, del decreto legislativo 13 aprile 1999, n. 112, l'assenza di beni del debitore suscettibili di poter essere aggrediti; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    la mancanza di nuovi beni rispetto a quelli con riferimento ai quali, nel biennio precedente, le attivita' di recupero sono state esaurite con esito parzialmente o totalmente infruttuoso.
-
-3.
-                        
-                            
-                                Gli enti creditori possono chiedere all'agente della riscossione la riconsegna anticipata dei carichi ad esso affidati e non ancora riscossi, ad eccezione di quelli per i quali sono in corso procedure esecutive o di quelli che rientrano nelle fattispecie di cui all'articolo 4, comma 1. Modalita' e termini della richiesta sono stabiliti con decreto del Ministero dell'economia e delle finanze, adottato previa intesa in sede di Conferenza unificata di cui all'articolo 8 del decreto legislativo 28 agosto 1997, n. 281. La facolta' di cui al primo periodo e' esercitata: 
- 
-                            
-                            
-                                a)
-                                
-                                    dopo il ventiquattresimo mese successivo a quello della presa in carico, quanto ai carichi gia' affidati alla data di entrata in vigore del presente decreto; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    tra il ventiquattresimo e il trentesimo mese successivo a quello della presa in carico, quanto ai carichi affidati successivamente alla data di entrata in vigore del presente decreto.
-
-((Per i soli carichi di cui al comma 3, lettera b), relativamente ai quali e' decorso il termine di ventiquattro mesi dalla presa in carico, la richiesta di riconsegna anticipata e' effettuata entro sei mesi dalla data di pubblicazione del decreto di cui al richiamato comma 3.))
-
-A seguito del discarico o dell'esercizio della facolta' prevista dal comma 3, gli enti creditori possono chiedere all'agente della riscossione la documentazione disponibile, relativa all'attivita' di riscossione svolta, se necessaria per l'esercizio del diritto di credito. Con uno o piu' decreti del Ministero dell'economia e delle finanze, adottati previa intesa in sede di Conferenza unificata di cui all'articolo 8 del decreto legislativo n. 281 del 1997, sono definiti i termini di presentazione ed evasione, in via telematica, di tali richieste, anche in relazione al numero di carichi interessati, nonche' le specifiche tipologie di atti e documenti da fornire; relativamente ai carichi di cui al comma 3, lettera a), tali decreti sono adottati tenendo anche conto dell'analisi effettuata dalla commissione costituita ai sensi dell'articolo 7, comma 1.
-
-## Art. 4. — Differimento del discarico automatico e produzione dei relativi effetti
-
-1.
-                        
-                            
-                                In deroga a quanto previsto dall'articolo 3, sono temporaneamente escluse dal discarico automatico e sono separatamente evidenziate nei flussi informativi trasmessi ai sensi dell'articolo 2, comma 1, lettera d), le quote affidate all'Agenzia delle entrate-Riscossione a decorrere dal 1° gennaio 2025 per le quali: 
- 
-                            
-                            
-                                a)
-                                
-                                    al 31 dicembre del quinto anno successivo a quello di affidamento risulta sospesa la riscossione ovvero pendono ancora procedure esecutive o concorsuali; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    tra la data di affidamento e il 31 dicembre del quinto anno a esso successivo sono conclusi accordi ai sensi del codice della crisi di impresa e dell'insolvenza, di cui al decreto legislativo 12 gennaio 2019, n. 14, ovvero sono intervenute dilazioni ai sensi dell'articolo 19 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602, o conseguenti all'applicazione di istituti agevolativi previsti per legge, ancora in essere al predetto 31 dicembre ovvero per i quali, entro la medesima data, si sono verificati l'inadempimento, la revoca o la decadenza dal beneficio ovvero, nel medesimo periodo di tempo, e' stata disposta la sospensione della riscossione per almeno diciotto mesi anche non continuativi.
-
-2.
-                        
-                            
-                                Relativamente alle quote di cui al comma 1 il discarico automatico si determina il 31 dicembre del quinto anno successivo: 
- 
-                            
-                            
-                                a)
-                                
-                                    a quello di cessazione della sospensione ovvero di conclusione della procedura, per le quote di cui alla lettera a); 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    a quello di inadempimento, revoca o decadenza dal beneficio ovvero di revoca della sospensione, per le quote di cui alla lettera b).
-
-## Art. 5. — Riaffidamento dei carichi
-
-1.
-                        
-                            
-                                Fino alla prescrizione del diritto di credito, il cui termine di decorrenza e' computato dall'ultimo atto notificato anteriormente al discarico automatico, la riscossione coattiva delle somme discaricate puo' essere: 
- 
-                            
-                            
-                                a)
-                                
-                                    gestita direttamente dall'ente creditore; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    affidata dall'ente creditore a uno dei soggetti di cui all'articolo 52, comma 5, lettera b), del decreto legislativo 15 dicembre 1997, n. 446, sulla base delle procedure di affidamento previste dalla legge o appositamente selezionato, mediante procedura di evidenza pubblica, sulla base delle modalita' previste per la gestione della riscossione delle entrate proprie, che effettuano l'attivita' di riscossione in conformita' alle disposizioni di cui al titolo II del decreto del Presidente della Repubblica 29 settembre 1973, n. 602; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    riaffidata per due anni dall'ente creditore all'Agenzia delle entrate-Riscossione mediante adesione del predetto ente alle condizioni di servizio rese disponibili dall'Agenzia mediante loro pubblicazione sul suo sito istituzionale.
-
-Il riaffidamento di cui al comma 1, lettera c), e' volto all'esercizio da parte dell'Agenzia delle entrate-Riscossione di azioni di recupero del credito in presenza di nuovi e significativi elementi reddituali o patrimoniali del debitore, individuati a seguito delle segnalazioni di cui agli articoli 28-ter e 48-bis del decreto del Presidente della Repubblica n. 602 del 1973, ovvero dell'affidamento di nuovi carichi relativi allo stesso debitore.
-
-3.
-                        
-                            
-                                Nei casi di cui al comma 2: 
- 
-                            
-                            
-                                a)
-                                
-                                    l'azione di recupero e' preceduta, ove previsto, dalla notificazione dell'avviso di intimazione di cui all'articolo 50 del citato decreto del Presidente della Repubblica n. 602 del 1973; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    se, al termine del biennio, pendono procedure esecutive o concorsuali ovvero sono in corso pagamenti derivanti dalla conclusione degli accordi previsti dal codice della crisi di impresa e dell'insolvenza, di cui al predetto decreto legislativo 12 gennaio 2019, n. 14, oppure dalle dilazioni di cui all'articolo 19 del decreto del Presidente della Repubblica n. 602 del 1973 o dall'adesione agli istituti agevolativi previsti dalla legge, l'Agenzia delle entrate-Riscossione e' legittimata a continuare a svolgere gli adempimenti di competenza fino all'estinzione delle predette procedure e all'incasso delle somme pagate, anche in forma dilazionata, dal debitore; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    le somme riaffidate e non riscosse nel biennio sono eliminate dalle scritture patrimoniali dell'ente creditore secondo le specifiche disposizioni contenute nelle norme contabili del comparto di riferimento.
-
-Le condizioni di cui al comma 1, lettera c), sono pubblicate sul sito istituzionale dell'Agenzia delle entrate-Riscossione entro dodici mesi dalla data di entrata in vigore del presente decreto.
-L'adesione a tali condizioni e' comunicata dall'ente creditore all'Agenzia entro i successivi dodici mesi.
-
-In caso di discarico anticipato e comunque fino al 31 dicembre del quinto anno successivo a quello dell'affidamento, l'ente creditore, se ha conoscenza di nuovi, circostanziati e significativi elementi reddituali o patrimoniali del debitore, puo', entro il predetto termine, e sempre che il diritto di credito non si sia prescritto, riaffidare le somme discaricate all'Agenzia delle entrate-Riscossione, comunicandole i beni del debitore da aggredire.
-In tal caso, se l'azione di riscossione si rivela infruttuosa, il discarico automatico delle somme non riscosse si produce il 31 dicembre del quinto anno successivo a quello del riaffidamento, ferma l'osservanza delle disposizioni di cui al comma 3, lettera a), e all'articolo 4. Il riaffidamento opera mediante adesione dell'ente creditore alle condizioni di servizio rese disponibili con la relativa pubblicazione sul sito istituzionale dall'Agenzia delle entrate-Riscossione.
-
-## Art. 6.
-
-Verifiche, controlli e responsabilita' dell'agente della riscossione
-
-Il Ministero dell'economia e delle finanze, anche avvalendosi della Agenzia delle entrate, verifica la conformita' dell'azione di recupero dei crediti affidati all'Agenzia delle entrate-Riscossione a quanto previsto nella pianificazione annuale di cui all'articolo 1, nell'ambito della verifica dei risultati di gestione prevista dalla convenzione di cui all'articolo 59 del decreto legislativo 30 luglio 1999, n. 300.
-
-2.
-                        
-                            
-                                L'ente creditore effettua il controllo di conformita' dell'azione di recupero dei crediti di cui al comma 1: 
- 
-                            
-                            
-                                a)
-                                
-                                    rispetto agli adempimenti di cui all'articolo 2, comma 1, lettere a),
-                                
-                            
-                            
-                                b)
-                                
-                                    e d), per le quote affidate a decorrere dal 1° gennaio 2025; 
- b) rispetto agli adempimenti di cui all'articolo 2, comma 1, lettere b) e d), posti in essere a decorrere dalla data di entrata in vigore del presente decreto, per le quote affidate fino al 31 dicembre 2024. Relativamente alle stesse quote e alle responsabilita' derivanti dai tentativi di riscossione effettuati fino a tale ultima data trovano applicazione le disposizioni di cui all'articolo 1, comma 529, della legge 24 dicembre 2012, n. 228.
-
-3.
-                        
-                            
-                                Per le finalita' di cui al comma 2, con decreto del Ministero dell'economia e delle finanze, di concerto con il Ministero del lavoro e delle politiche sociali, previa intesa in sede di Conferenza unificata di cui all'articolo 8 del decreto legislativo 28 agosto 1997, n. 281, sono definiti i criteri di individuazione delle quote automaticamente discaricate da sottoporre a controllo, nonche' le modalita', anche solo telematiche, di effettuazione del controllo, fermo restando che: 
- 
-                            
-                            
-                                a)
-                                
-                                    per i crediti tributari erariali, le quote sottoposte a controllo sono comprese in una percentuale tra il 2 e il 6 per cento di quelle oggetto di discarico nell'anno di riferimento del controllo; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    per i restanti crediti, la percentuale di cui alla lettera a) e' contenuta nella misura massima del 5 per cento di quelle oggetto di discarico nell'anno di riferimento del controllo.
-
-L'attivita' di controllo inizia con la notificazione da parte dell'ente creditore all'Agenzia delle entrate-Riscossione della comunicazione di avvio del procedimento. Nell'occasione, l'ente creditore puo' altresi' chiedere la trasmissione, entro centoventi giorni, della documentazione, analogica o digitale, relativa alle quote da sottoporre al controllo.
-
-In caso di mancato rispetto dell'articolo 2, comma 1, lettera d), l'ente assegna all'agente della riscossione un termine non inferiore a tre mesi per la trasmissione dei flussi informativi omessi.
-
-6.
-                        
-                            
-                                Nei casi in cui, per le quote affidate a decorrere dal 1° gennaio 2025, dal mancato rispetto delle previsioni dell'articolo 2, comma 1, lettere a) e b), sia derivata la decadenza o la prescrizione del diritto di credito, oppure, per le quote affidate fino al 31 dicembre 2024, dal mancato rispetto delle previsioni dell'articolo 2, comma 1, lettera b), relativamente agli adempimenti posti in essere a decorrere dalla data di entrata in vigore del presente decreto, sia derivata la prescrizione dello stesso diritto, l'ente notifica, a pena di decadenza, apposito atto di contestazione all'agente della riscossione entro centottanta giorni decorrenti: 
- 
-                            
-                            
-                                a)
-                                
-                                    dalla comunicazione di avvio del procedimento; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    ovvero, qualora sia richiesta la documentazione, dalla trasmissione della stessa o dall'inutile decorso del termine di centoventi giorni dalla richiesta.
-
-L'atto di contestazione deve contenere, a pena di nullita', l'esposizione analitica delle circostanze previste dal comma 6.
-L'agente della riscossione puo' produrre osservazioni entro novanta giorni dalla notificazione dell'atto di contestazione.
-
-L'ente, a pena di decadenza, entro sessanta giorni, notifica all'agente della riscossione un provvedimento a carattere definitivo di accoglimento, ovvero di rigetto delle predette osservazioni.
-
-Nel termine di novanta giorni dalla notificazione del provvedimento definitivo di rigetto di cui al comma 8, l'agente della riscossione puo' definire la controversia mediante pagamento, con le modalita' stabilite con decreto del Ministero dell'economia e delle finanze, di una somma pari a un ottavo dell'importo del carico affidato, con aggiunta degli interessi legali decorrenti dal termine ultimo per la notificazione della cartella o degli altri atti di recupero coattivo, ovvero, se non procede alla definizione agevolata, puo' ricorrere alla Corte dei conti. Decorso tale termine, in mancanza di definizione agevolata o di ricorso, la somma dovuta dall'agente della riscossione e' pari a un terzo dell'importo del carico affidato, con aggiunta dei predetti interessi legali.
-
-10.
-                        
-                            
-                                Le omissioni, le irregolarita' e i vizi verificatisi nello svolgimento dell'attivita' di riscossione non comportano l'avvio di giudizi di responsabilita' previsti dal codice della giustizia contabile, di cui all'allegato 1 al decreto legislativo 26 agosto 2016, n. 174, salvo che in presenza di dolo e con l'eccezione, altresi', dei casi in cui dal mancato rispetto, per colpa grave, delle previsioni: 
- 
-                            
-                            
-                                a)
-                                
-                                    dell'articolo 2, comma 1, lettere a) e b), sia derivata la decadenza o la prescrizione del diritto di credito, per le quote affidate a decorrere dal 1° gennaio 2025; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    dell'articolo 2, comma 1, lettera b), sia derivata, relativamente agli adempimenti posti in essere a decorrere dalla data di entrata in vigore del presente decreto, la prescrizione del diritto di credito, per le quote affidate fino al 31 dicembre 2024.
-
-Le disposizioni del comma 10 si applicano anche nei casi di riaffidamento ai sensi dell'articolo 5, commi 1, lettera c), e 5.
-
-Le disposizioni sulla definizione agevolata di cui al comma 9 non si applicano alle quote riguardanti le risorse proprie tradizionali di cui all'articolo 2, paragrafo 1, lettera a), della decisione (UE, Euratom) 2020/2053 del Consiglio, del 14 dicembre 2020, e alle somme dovute a titolo di recupero di aiuti di Stato ai sensi dell'articolo 16 del regolamento (UE) 2015/1589 del Consiglio, del 13 luglio 2015. In caso di mancato ricorso alla Corte dei conti, la somma dovuta dall'agente della riscossione e' pari all'importo del carico affidato, con aggiunta degli interessi di cui al predetto comma 9.
-
-## Art. 7. — Disposizioni relative al magazzino in carico all'Agenzia delle entrate-riscossione
-
-Con decreto del Ministro dell'economia e delle finanze e' costituita una commissione composta da un presidente di sezione della Corte dei conti, anche a riposo, che la presiede, e da un rappresentante, rispettivamente, del Dipartimento delle finanze e del Dipartimento della ragioneria generale dello Stato del predetto Ministero, nonche' da un rappresentante delle regioni e province autonome di Trento e Bolzano e da un rappresentante degli enti locali designati dalla Conferenza unificata di cui all'articolo 8 del decreto legislativo 28 agosto 1997, n. 281.
-
-2.
-                        
-                            
-                                La commissione, con il supporto istruttorio dell'Agenzia delle entrate, procede all'analisi del magazzino in carico all'Agenzia delle entrate-Riscossione e, sentiti altresi' gli enti previdenziali che hanno affidato carichi agli agenti della riscossione e acquisita l'intesa con la Conferenza unificata di cui all'articolo 8 del decreto legislativo n. 281 del 1997, relaziona conseguentemente al Ministro dell'economia e delle finanze, proponendogli le possibili soluzioni, da attuare con successivi provvedimenti legislativi, per conseguire il discarico di tutto o parte del predetto magazzino, in coerenza con le regole per il discarico valevoli per il futuro, entro: 
- 
-                            
-                            
-                                a)
-                                
-                                    il 31 dicembre 2025, per i carichi affidati dal 2000 al 2010; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    il 31 dicembre 2027, per i carichi affidati dal 2011 al 2017; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    il 31 dicembre 2031, per i carichi affidati dal 2018 al 2024.
-
-Ai componenti della commissione prevista dal presente articolo non spettano compensi, gettoni di presenza ovvero altri emolumenti, comunque denominati, neppure nella forma del rimborso spese.
-
-## Art. 8. — Trattamento delle quote non riscosse riguardanti le risorse proprie tradizionali di cui all'articolo 2, paragrafo 1, lettera a), della decisione (UE, Euratom) 2020/2053 del Consiglio e delle somme dovute a titolo di recupero di aiuti di Stato ai sensi dell'articolo 16 del regolamento UE 2015/1589 affidate dal 1° gennaio 2025
-
-Le disposizioni del presente capo, ad eccezione di quelle previste dagli articoli 3, comma 1, 4 e 7, si applicano anche alle quote non riscosse riguardanti le risorse proprie tradizionali di cui all'articolo 2, paragrafo 1, lettera a), della decisione (UE, Euratom) 2020/2053 del Consiglio, del 14 dicembre 2020, e alle somme dovute a titolo di recupero di aiuti di Stato ai sensi dell'articolo 16 del regolamento UE 2015/1589 del Consiglio, del 13 luglio 2015, affidate all'agente della riscossione a decorrere dal 1° gennaio 2025.
-
-A partire dal 31 dicembre del quinto anno successivo a quello dell'affidamento, le quote di cui al comma 1 sono sottoposte alla verifica, da parte dell'ente, della conformita' dell'attivita' di recupero alle disposizioni previste dall'articolo 2, comma 1, lettere a), b) e d). Nei soli casi di cui all'articolo 3, comma 2, le quote oggetto della comunicazione di discarico anticipato possono essere sottoposte immediatamente alla predetta verifica.
-
-Le quote di cui al comma 1 non sottoposte alla verifica entro il 31 dicembre del settimo anno successivo a quello dell'affidamento sono discaricate a tale ultima data.
-
-4.
-                        
-                            
-                                Restano temporaneamente escluse dalla verifica di cui al comma 2 e sono separatamente evidenziate dall'agente della riscossione nei flussi informativi trasmessi ai sensi dell'articolo 2, comma 1, lettera d), le quote di cui al comma 1 per le quali: 
- 
-                            
-                            
-                                a)
-                                
-                                    alla data del 31 dicembre del quinto anno successivo a quello di affidamento, e' sospesa la riscossione, ovvero sono ancora pendenti procedure esecutive o concorsuali; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    nel periodo tra la data di affidamento del carico e il 31 dicembre del quinto anno successivo, sono conclusi accordi ai sensi del codice della crisi di impresa e dell'insolvenza, di cui al decreto legislativo 12 gennaio 2019, n. 14, ovvero sono intervenute dilazioni ai sensi dell'articolo 19 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602, o derivanti da istituti agevolativi previsti dalla legge, ancora in essere alla predetta data del 31 dicembre, o per i quali, entro tale ultima data, si sono verificati l'inadempimento, la revoca o la decadenza dal beneficio, ovvero, nel predetto periodo, e' stata disposta la sospensione della riscossione per almeno diciotto mesi anche non continuativi.
-
-Per le quote di cui al comma 4, lettera a), la verifica e' effettuata dall'ente nel periodo compreso tra il 31 dicembre del quinto anno e il 31 dicembre del settimo anno successivi a quello di cessazione della sospensione, ovvero di conclusione della procedura.
-Per le quote di cui al comma 4, lettera b), la verifica e' effettuata dall'ente nel periodo compreso tra il 31 dicembre del quinto anno e il 31 dicembre del settimo anno successivi a quello di inadempimento, revoca o decadenza dal beneficio, ovvero di revoca della sospensione.
-In assenza di verifica le quote di cui al presente comma sono discaricate.
-
-Successivamente al discarico di cui ai commi 3 e 5 del presente articolo, alle quote non riscosse, affidate all'agente della riscossione a decorrere dal 1° gennaio 2025, riguardanti le somme dovute a titolo di recupero di aiuti di Stato ai sensi dell'articolo 16 del regolamento UE 2015/1589 del Consiglio, del 13 luglio 2015, e le risorse proprie tradizionali di cui all'articolo 2, paragrafo 1, lettera a), della decisione (UE, Euratom) 2020/2053 del Consiglio, del 14 dicembre 2020, si applicano le disposizioni dell'articolo 5.
-
-## Art. 9. — Trattamento delle quote non riscosse riguardanti le risorse proprie tradizionali di cui all'articolo 2, paragrafo 1, lettera a), della decisione (UE, Euratom) 2020/2053 del Consiglio e le somme dovute a titolo di recupero di aiuti di Stato ai sensi dell'articolo 16 del regolamento UE 2015/1589 affidate dal 1° gennaio 2000 al 31 dicembre 2024
-
-Le disposizioni del presente capo, a eccezione di quelle previste dagli articoli 3, comma 1, 4 e 7, si applicano anche alle quote non riscosse riguardanti le risorse proprie tradizionali di cui all'articolo 2, paragrafo 1, lettera a), della decisione (UE, Euratom) 2020/2053 del Consiglio del 14 dicembre 2020 e le somme dovute a titolo di recupero di aiuti di Stato ai sensi dell'articolo 16 del regolamento UE 2015/1589 del Consiglio del 13 luglio 2015, affidate agli agenti dal 1° gennaio 2000 al 31 dicembre 2024.
-
-In caso di mancata riscossione delle quote del presente articolo entro il 31 dicembre 2031, l'ente sottopone tali quote alla verifica della conformita' dell'attivita' di recupero alle disposizioni previste dall'articolo 2, comma 1, lettere b) e d). Nei soli casi di cui all'articolo 3, comma 2, le quote oggetto della comunicazione ivi prevista possono essere sottoposte immediatamente alla predetta verifica.
-
-Le quote di cui al presente articolo non verificate entro il 31 dicembre 2033 sono discaricate a tale ultima data.
-
-4.
-                        
-                            
-                                Restano temporaneamente escluse dalla verifica e sono separatamente evidenziate dall'agente della riscossione nei flussi informativi trasmessi ai sensi dell'articolo 2, comma 1, lettera d), le quote del presente articolo per le quali: 
- 
-                            
-                            
-                                a)
-                                
-                                    alla data del 31 dicembre 2031, e' sospesa la riscossione, ovvero sono ancora pendenti procedure esecutive o concorsuali; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    nel periodo tra la data di affidamento del carico e il 31 dicembre 2031 sono conclusi accordi ai sensi del codice della crisi di impresa e dell'insolvenza, di cui al decreto legislativo 12 gennaio 2019, n. 14, ovvero sono intervenute dilazioni ai sensi dell'articolo 19 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602, o derivanti da istituti agevolativi previsti dalla legge, ancora in essere alla stessa data del 31 dicembre 2031, o per i quali, entro tale ultima data, si sono verificati l'inadempimento, la revoca o la decadenza dal beneficio.
-
-Per le quote di cui al comma 4, lettera a), la verifica e' effettuata dall'ente nel periodo compreso tra il 31 dicembre del quinto anno e il 31 dicembre del settimo anno successivi a quello di cessazione della sospensione, ovvero di conclusione della procedura; in assenza di verifica nello stesso periodo, le medesime quote sono discaricate a tale ultima data. Per le quote di cui al comma 4, lettera b), la verifica e' effettuata dall'ente nel periodo compreso tra il 31 dicembre del quinto anno e il 31 dicembre del settimo anno successivi a quello di inadempimento, revoca o decadenza dal beneficio, ovvero di revoca della sospensione; in assenza di verifica nello stesso periodo, le medesime quote sono discaricate a tale ultima data.
-
-Successivamente al discarico di cui ai commi 3 e 5 del presente articolo, alle quote non riscosse, affidate agli agenti della riscossione dal 1° gennaio 2000 al 31 dicembre 2024, riguardanti le somme dovute a titolo di recupero di aiuti di Stato ai sensi dell'articolo 16 del regolamento UE 2015/1589 del Consiglio, del 13 luglio 2015 e le risorse proprie tradizionali di cui all'articolo 2, paragrafo 1, lettera a), della decisione (UE, Euratom) 2020/2053 del Consiglio del 14 dicembre 2020, si applicano le disposizioni dell'articolo 5.
+## Art. 1. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 2. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 3. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 4. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 5. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 6. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 7. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 8. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
+
+## Art. 9. — ((ARTICOLO ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
+
+
 
 ## Art. 10. — Norme di coordinamento e abrogazione
 
@@ -497,20 +154,18 @@ All'articolo 12 del decreto del Presidente della Repubblica 29 settembre 1973, n
                             
                                 a)
                                 
-                                    
-                                        il comma 1 e' sostituito dal seguente: 
+                                    il comma 1 e' sostituito dal seguente: 
  «1. Su semplice richiesta del contribuente che dichiara di versare in temporanea situazione di obiettiva difficolta' economico-finanziaria, l'Agenzia delle entrate-Riscossione concede la ripartizione del pagamento delle somme iscritte a ruolo, di importo inferiore o pari a 120.000 euro, comprese in ciascuna richiesta di dilazione, fino a un massimo di: 
  a) ottantaquattro rate mensili, per le richieste presentate negli anni 2025 e 2026; 
  b) novantasei rate mensili, per le richieste presentate negli anni 2027 e 2028; 
- c) centootto rate mensili, per le richieste presentate a decorrere dal 1° gennaio 2029.».
-                                    
+ c) centootto rate mensili, per le richieste presentate a decorrere dal 1° gennaio 2029.». 
+
                                 
                             
                             
                                 b)
                                 
-                                    
-                                        dopo il comma 1, sono inseriti i seguenti: 
+                                    dopo il comma 1, sono inseriti i seguenti: 
  «1.1. Su richiesta del contribuente che documenta la temporanea situazione di obiettiva difficolta' economico-finanziaria, l'Agenzia delle entrate-Riscossione concede la ripartizione del pagamento delle somme iscritte a ruolo, comprese in ciascuna richiesta di dilazione: 
  a) per le somme di importo superiore a 120.000 euro, fino ad un massimo di centoventi rate mensili, indipendentemente dalla data di presentazione della richiesta; 
  b) per le somme di importo fino a 120.000 euro: 
@@ -522,61 +177,55 @@ All'articolo 12 del decreto del Presidente della Repubblica 29 settembre 1973, n
  b) per i soggetti diversi da quelli di cui alla lettera a), all'indice di liquidita' e al rapporto tra il debito da rateizzare e quello residuo eventualmente gia' in rateazione e il valore della produzione. 
  1.3. Con decreto del Ministro dell'economia e delle finanze sono stabilite le modalita' di applicazione e documentazione dei parametri di cui al comma 1.2 e sono altresi' individuati: 
  a) particolari eventi al ricorrere dei quali la temporanea situazione di obiettiva difficolta' e' considerata in ogni caso sussistente; 
- b) specifiche modalita' di valutazione della sussistenza della temporanea situazione di obiettiva difficolta' per i soggetti di cui al comma 1.2, lettera b), ai quali non e' possibile applicare i parametri di cui alla stessa lettera b).»;
-                                    
+ b) specifiche modalita' di valutazione della sussistenza della temporanea situazione di obiettiva difficolta' per i soggetti di cui al comma 1.2, lettera b), ai quali non e' possibile applicare i parametri di cui alla stessa lettera b).»; 
+
                                 
                             
                             
                                 c)
                                 
-                                    
-                                        al comma 1-bis, le parole: «al comma 1» sono sostituite dalle seguenti: «ai commi 1 e 1.1» e le parole: «per un ulteriore periodo e fino a settantadue mesi» sono sostituite dalle seguenti: «per il numero massimo di rate ivi previsto»;
-                                    
+                                    al comma 1-bis, le parole: «al comma 1» sono sostituite dalle seguenti: «ai commi 1 e 1.1» e le parole: «per un ulteriore periodo e fino a settantadue mesi» sono sostituite dalle seguenti: «per il numero massimo di rate ivi previsto»; 
+
                                 
                             
                             
                                 d)
                                 
-                                    
-                                        al comma 1-ter, dopo le parole: «commi 1», sono inserite le seguenti: «, 1.1»;
-                                    
+                                    al comma 1-ter, dopo le parole: «commi 1», sono inserite le seguenti: «, 1.1»; 
+
                                 
                             
                             
                                 e)
                                 
-                                    
-                                        al comma 1-quater, le parole: «al comma 1» sono sostituite dalle seguenti: «ai commi 1 e 1.1»;
-                                    
+                                    al comma 1-quater, le parole: «al comma 1» sono sostituite dalle seguenti: «ai commi 1 e 1.1»; 
+
                                 
                             
                             
                                 f)
                                 
-                                    
-                                        al comma 1-quater.1, le parole: «al comma 1» sono sostituite dalle seguenti: «ai commi 1 e 1.1»;
-                                    
+                                    al comma 1-quater.1, le parole: «al comma 1» sono sostituite dalle seguenti: «ai commi 1 e 1.1»; 
+
                                 
                             
                             
                                 g)
                                 
-                                    
-                                        il comma 1-quinquies e' abrogato;
-                                    
+                                    il comma 1-quinquies e' abrogato; 
+
                                 
                             
                             
                                 h)
                                 
-                                    
-                                        al comma 3-bis, le parole: «a un massimo di settantadue» sono sostituite dalle seguenti: «al massimo previsto dai commi 1 e 1.1, per ciascuna delle condizioni ivi previste».
+                                    al comma 3-bis, le parole: «a un massimo di settantadue» sono sostituite dalle seguenti: «al massimo previsto dai commi 1 e 1.1, per ciascuna delle condizioni ivi previste».
 
-Le disposizioni del presente articolo non si applicano alle risorse proprie tradizionali di cui all'articolo 2, paragrafo 1, lettera a), della decisione (UE, Euratom) 2020/2053 del Consiglio, del 14 dicembre 2020, salvo che nelle parti compatibili con quelle di cui al regolamento CEE 2913/1992 del Consiglio, del 12 ottobre 1992, che istituisce un codice doganale comunitario e di cui al regolamento (UE) n. 952/2013 del Parlamento europeo e del Consiglio, del 9 ottobre 2013, che istituisce il codice doganale dell'Unione.
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-Alle richieste di rateazione presentate fino al 31 dicembre 2024 continuano ad applicarsi le disposizioni dell'articolo 19 del decreto del Presidente della Repubblica n. 602 del 1973, nella versione vigente alla data di entrata in vigore del presente decreto.
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-Il Ministero dell'economia e delle finanze, anche avvalendosi dell'Agenzia delle entrate, effettua il monitoraggio degli effetti derivanti dalle disposizioni del presente articolo. In base alle risultanze di tale monitoraggio, il numero massimo di rate previsto dall'articolo 19, comma 1, lettera c), del decreto del Presidente della Repubblica n. 602 del 1973, potra' essere aumentato fino a centoventi, con apposita disposizione di legge, per le richieste di dilazione presentate a decorrere dal 1° gennaio 2031.
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 ## Art. 14. — Adeguamento delle disposizioni in materia di concentrazione della riscossione nell'accertamento
 
@@ -650,24 +299,21 @@ In caso di responsabilita' sussidiaria, quando il debitore principale ottiene la
                             
                                 b)
                                 
-                                    
-                                        al comma 4, dopo il primo periodo, e' aggiunto, in fine, il seguente: «In tal caso, le somme di cui al comma 1 restano a disposizione dell'agente della riscossione, fino al 31 dicembre dell'anno successivo a quello di messa a disposizione, per l'avvio dell'azione esecutiva.»;
-                                    
+                                    al comma 4, dopo il primo periodo, e' aggiunto, in fine, il seguente: «In tal caso, le somme di cui al comma 1 restano a disposizione dell'agente della riscossione, fino al 31 dicembre dell'anno successivo a quello di messa a disposizione, per l'avvio dell'azione esecutiva.»; 
+
                                 
                             
                             
                                 c)
                                 
-                                    
-                                        il comma 5 e' abrogato;
-                                    
+                                    il comma 5 e' abrogato; 
+
                                 
                             
                             
                                 d)
                                 
-                                    
-                                        il comma 6 e' sostituito dal seguente: 
+                                    il comma 6 e' sostituito dal seguente: 
  «6. Con regolamento del Ministro dell'economia e delle finanze, da adottare ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, sono stabilite le modalita' di attuazione, i limiti e le condizioni per l'applicazione del presente articolo.».
 
 2.
@@ -679,30 +325,27 @@ In caso di responsabilita' sussidiaria, quando il debitore principale ottiene la
                             
                                 a)
                                 
-                                    
-                                        al comma 1, primo periodo, dopo le parole: «Agenzia delle entrate» sono inserite le seguenti: «nonche' dagli altri enti titolari del credito che si avvalgono dell'Agenzia delle entrate-riscossione.»;
-                                    
+                                    al comma 1, primo periodo, dopo le parole: «Agenzia delle entrate» sono inserite le seguenti: «nonche' dagli altri enti titolari del credito che si avvalgono dell'Agenzia delle entrate-riscossione.»; 
+
                                 
                             
                             
                                 b)
                                 
-                                    
-                                        il comma 1, secondo periodo, e' soppresso;
-                                    
+                                    il comma 1, secondo periodo, e' soppresso; 
+
                                 
                             
                             
                                 c)
                                 
-                                    
-                                        il comma 2 e' abrogato.
+                                    il comma 2 e' abrogato.
 
 L'articolo 24, comma 1, del regolamento approvato con decreto del Ministro delle finanze 28 dicembre 1993, n. 567, e' abrogato.
 
-Le disposizioni dell'articolo 28-ter del decreto del Presidente della Repubblica 29 settembre 1973, n. 602, si applicano anche ai rimborsi delle imposte indirette erogati dall'Agenzia delle entrate.
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-Le disposizioni del presente articolo si applicano a decorrere dal sessantesimo giorno successivo alla data di entrata in vigore del regolamento del Ministro dell'economia e delle finanze di cui all'articolo 28-ter, comma 6, del decreto del Presidente del Repubblica 1973, n. 602, come sostituito dal comma 1, lettera d), del presente articolo.
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 ## Art. 17. — Disposizioni in materia di resa del conto
 

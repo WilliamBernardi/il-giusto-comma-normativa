@@ -8,9 +8,9 @@ codice_redazionale: 008G0232
 vigente: true
 source: normattiva-opendata
 collection: DL proroghe
-vigenza_date: 2025-01-01
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO-LEGGE
@@ -986,60 +986,69 @@ Il termine di cui all'articolo 2, comma 110, della legge 24 dicembre 2007, n. 24
                         
                             
                                 Al regolamento di cui al decreto del Presidente della Repubblica 22 luglio 1998, n. 322, sono apportate le seguenti modificazioni: 
-
+ 
                             
                             
                                 a)
                                 
                                     all'articolo 2, comma 1, le parole: "31 luglio" sono sostituite dalle seguenti: "30 settembre"; 
+
                                 
                             
                             
                                 b)
                                 
                                     all'articolo 2, comma 2, la parola: "settimo" e' sostituita dalla seguente: "nono"; 
+
                                 
                             
                             
                                 c)
                                 
                                     all'articolo 3, comma 1, le parole: ", dell'imposta regionale sulle attivita' produttive" sono soppresse; 
+
                                 
                             
                             
                                 d)
                                 
                                     all'articolo 3, comma 2, dopo le parole: "22 dicembre 1986, n. 917," sono inserite le seguenti: "dai soggetti tenuti alla presentazione della dichiarazione ai fini dell'imposta regionale sulle attivita' produttive," e le parole: "anche in forma unificata," sono soppresse; 
+
                                 
                             
                             
                                 e)
                                 
                                     all'articolo 4, comma 3-bis, la parola: "marzo" e' sostituita dalla seguente: "luglio"; 
+
                                 
                             
                             
                                 f)
                                 
                                     all'articolo 5, comma 1, la parola: "settimo" e' sostituita dalla seguente: "nono" e la parola: "sette" e' sostituita dalla seguente: "nove"; 
+
                                 
                             
                             
                                 g)
                                 
                                     all'articolo 5, comma 4, la parola: "settimo" e' sostituita dalla seguente: "nono"; 
+
                                 
                             
                             
                                 h)
                                 
                                     all'articolo 5-bis, comma 1, la parola: "settimo" e' sostituita dalla seguente: "nono"; 
+
                                 
                             
                             
                                 i)
                                 
                                     all'articolo 5-bis, comma 2, la parola: "settimo" e' sostituita dalla seguente: "nono"; 
+
                                 
                             
                             
@@ -1053,18 +1062,20 @@ Resta in ogni caso fermo il potere regolamentare di cui al comma 136 dell'artico
                         
                             
                                 Al regolamento di cui al decreto del Ministro delle finanze 31 maggio 1999, n. 164, sono apportate le seguenti modificazioni: 
-
+ 
                             
                             
                                 a)
                                 
                                     agli articoli 16 e 17 la parola: "25", ovunque ricorra, e' sostituita dalla seguente: "30"; 
+
                                 
                             
                             
                                 b)
                                 
                                     all'articolo 19, comma 1, le parole: "corrisposta nel" e le parole: "o la rata di pensione corrisposta nel" sono sostituite dalle seguenti: "di competenza del" e le parole: "allo stesso mese" sono sostituite dalle seguenti: "alle stesse retribuzioni"; 
+
                                 
                             
                             
@@ -1080,18 +1091,20 @@ All'articolo 32, comma 7-bis, del decreto-legge 29 novembre 2008, n. 185, conver
                         
                             
                                 All'articolo 2 del decreto-legge 16 settembre 2008, n. 143, convertito, con modificazioni, dalla legge 13 novembre 2008, n. 181, come modificato dal comma 21-ter dell'articolo 27 del decreto-legge 29 novembre 2008, n. 185, convertito, con modificazioni, dalla legge 28 gennaio 2009, n. 2, sono apportate le seguenti modificazioni: 
-
+ 
                             
                             
                                 a)
                                 
                                     al comma 3-bis, sono premesse le seguenti parole: "Entro trenta giorni dalla data di entrata in vigore della presente disposizione,"; 
+
                                 
                             
                             
                                 b)
                                 
                                     al comma 7, alinea, la parola: "annualmente" e' soppressa e le parole da: "fino a una percentuale" fino a: "da destinare" sono sostituite dalle seguenti: "le quote delle risorse intestate "Fondo unico giustizia", anche frutto di utili della loro gestione finanziaria, fino ad una percentuale non superiore al 30 per cento relativamente alle sole risorse oggetto di sequestro penale o amministrativo, disponibili per massa, in base a criteri statistici e con modalita' rotativa, da destinare mediante riassegnazione"; 
+
                                 
                             
                             
@@ -1099,7 +1112,7 @@ All'articolo 32, comma 7-bis, del decreto-legge 29 novembre 2008, n. 185, conver
                                 
                                     il comma 7-quater e' sostituito dal seguente: "7-quater. Con decreto del Ministro dell'economia e delle finanze, di concerto con i Ministri dell'interno e della giustizia, la percentuale di cui all'alinea del comma 7 puo' essere elevata fino al 50 per cento in funzione del progressivo consolidamento dei dati statistici".
 
-((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33)).
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 Le disposizioni di cui al comma 7-novies si applicano anche ai titoli, ai valori, ai crediti, ai conti, ai libretti ed alle altre attivita' intestati "Fondo unico giustizia" ai sensi degli articoli 3 e 4 del decreto-legge 16 settembre 2008, n. 143, convertito, con modificazioni, dalla legge 13 novembre 2008, n. 181.
 

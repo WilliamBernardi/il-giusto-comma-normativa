@@ -8,9 +8,9 @@ codice_redazionale: 097G0478
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-08-12
-zip_date: 2026-11-12
-fetched_at: 2026-11-12
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -49,25 +49,23 @@ Presupposto dell'imposta e' l'esercizio abituale di una attivita' autonomamente 
 
 ## Art. 3. — Soggetti passivi
 
-Soggetti passivi dell'imposta coloro che esercitano una o piu' delle attivita' di cui all'articolo
-
-2.
+1.
                         
                             
-                                Pertanto sono soggetti all'imposta sono: 
-
+                                Soggetti passivi dell'imposta coloro che esercitano una o piu' delle attivita' di cui all'articolo 2 . Pertanto sono soggetti all'imposta sono: 
+ 
                             
                             
                                 a)
                                 
                                     le societa' e gli enti di cui all'articolo 87, comma 1, lettere a) e b), del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917; 
+
                                 
                             
                             
                                 b)
                                 
-                                    le societa' in nome collettivo e in accomandita semplice e 
-quelle ad esse equiparate a norma dell'articolo 5, comma 3, del predetto testo unico, nonche' le persone fisiche esercenti attivita' commerciali di cui all'articolo 51 del medesimo testo unico; ((70))
+                                    le societa' in nome collettivo e in accomandita semplice e quelle ad esse equiparate a norma dell'articolo 5, comma 3, del predetto testo unico, nonche' le persone fisiche esercenti attivita' commerciali di cui all'articolo 51 del medesimo testo unico; ((70))
                                     
                                 
                             
@@ -95,11 +93,38 @@ quelle ad esse equiparate a norma dell'articolo 5, comma 3, del predetto testo u
                             
                                 e-bis)
                                 
-                                    le Amministrazioni pubbliche di cui all'articolo 1, comma 2, del decreto legislativo 3 febbraio del 1993, n. 29, nonche' le amministrazioni della Camera dei Deputati, del Senato, della Corte costituzionale, della Presidenza della Repubblica e gli organi legislativi delle regioni a statuto speciale; (8) 
- 2. Non sono soggetti passivi dell'imposta: 
- a) gli organismi di investimento collettivo del risparmio ad esclusione delle societa' di investimento a capitale variabile; (34)  b) i fondi pensione di cui al decreto legislativo 21 aprile 1993, n. 124; 
- c) i gruppi economici di interesse europeo (GEIE) di cui al decreto legislativo 23 luglio 1991, n. 240, salvo quanto disposto nell'articolo 13; 
- c-bis) i soggetti che esercitano una attivita' agricola ai sensi dell'articolo 32 del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, i soggetti di cui all'articolo 8 del decreto legislativo 18 maggio 2001, n. 227, nonche' le cooperative e loro consorzi di cui all'articolo 10 del decreto del Presidente della Repubblica 29 settembre 1973, n. 601. (52)
+                                    le Amministrazioni pubbliche di cui all'articolo 1, comma 2, del decreto legislativo 3 febbraio del 1993, n. 29, nonche' le amministrazioni della Camera dei Deputati, del Senato, della Corte costituzionale, della Presidenza della Repubblica e gli organi legislativi delle regioni a statuto speciale; (8)
+
+2.
+                        
+                            
+                                Non sono soggetti passivi dell'imposta: 
+ 
+                            
+                            
+                                a)
+                                
+                                    gli organismi di investimento collettivo del risparmio ad esclusione delle societa' di investimento a capitale variabile; (34) 
+                                
+                            
+                            
+                                b)
+                                
+                                    i fondi pensione di cui al decreto legislativo 21 aprile 1993, n. 124; 
+
+                                
+                            
+                            
+                                c)
+                                
+                                    i gruppi economici di interesse europeo (GEIE) di cui al decreto legislativo 23 luglio 1991, n. 240, salvo quanto disposto nell'articolo 13; 
+
+                                
+                            
+                            
+                                c-bis)
+                                
+                                    i soggetti che esercitano una attivita' agricola ai sensi dell'articolo 32 del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, i soggetti di cui all'articolo 8 del decreto legislativo 18 maggio 2001, n. 227, nonche' le cooperative e loro consorzi di cui all'articolo 10 del decreto del Presidente della Repubblica 29 settembre 1973, n. 601. (52)
 
 ---------------
                             AGGIORNAMENTO (8)
@@ -975,11 +1000,9 @@ Per il primo periodo di imposta nel quale, a norma degli articoli 36 e 37, l'imp
                             
  Il D.Lgs. 24 settembre 2015, n. 158 aveva precedentemente disposto (con l'art. 32, comma 2, lettera a)) l'abrogazione del presente articolo a decorrere dal 1 gennaio 2017.
 
-## Art. 34. — Ritardato o omesso versamento dell'imposta
+## Art. 34. — ((ARTICOLO ABROGATO DAL D.LGS. 5 NOVEMBRE 2024, N. 173, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200))
 
-In caso di ritardato o omesso versamento dell'imposta, in acconto o a saldo, o di versamento in misura inferiore a quella dovuta, si applica la sanzione amministrativa pari al trenta per cento dell'imposta non versata. Identica sanzione si applica nei casi di liquidazione della maggiore imposta ai sensi degli articoli 36-bis e 36-ter del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, come sostituiti dall'articolo 13, comma 1, del decreto legislativo 9 luglio 1997, n. 241.
 
-Sugli importi non versati o versati in ritardo sono dovuti gli interessi a norma dell'articolo 9 del decreto del Presidente della Repubblica 29 settembre 1973, n. 602.
 
 ## Art. 35. — Violazioni degli obblighi relativi alla contabilita'
 

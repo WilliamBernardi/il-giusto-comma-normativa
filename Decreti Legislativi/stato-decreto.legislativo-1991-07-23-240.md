@@ -8,9 +8,9 @@ codice_redazionale: 091G0272
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 1993-06-19
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -99,34 +99,19 @@ Si applicano al GEIE le disposizioni in materia di concessioni ed appalti per op
 
 Si applicano altresi' al GEIE le disposizioni delle leggi 31 maggio 1965, n. 575, 13 settembre 1982, n. 646, e 19 marzo 1990, n. 55, e successive modifiche ed integrazioni.
 
-## Art. 11. — Imposte dirette
+## Art. 11. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-Il GEIE non e' soggetto all'imposta sul reddito delle persone fisiche, all'imposta sul reddito delle persone giuridiche e all'imposta locale sui redditi.
 
-Il GEIE residente nel territorio dello Stato e quello non residente avente nello Stato una stabile organizzazione debbono presentare la dichiarazione dei redditi agli effetti dell'imposta sul reddito delle persone fisiche, dell'imposta sul reddito delle persone giuridiche e dell'imposta locale sui redditi dovute dai membri del Gruppo, secondo le disposizioni contenute nel titolo I del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, e tenere le scritture contabili prescritte nel titolo II del decreto stesso.
-
-Il GEIE e' obbligato altresi' ad effettuare le ritenute previste nel titolo III del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, ed a presentare la dichiarazione di cui all'art. 7 del decreto stesso.
-
-I redditi e le perdite del GEIE, determinati secondo le disposizioni del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, sono imputati a ciascun membro, agli effetti delle imposte ivi indi- cate, indipendentemente dall'effettiva percezione, nella proporzione prevista nel rispettivo contratto di gruppo o, in mancanza, in parti uguali. Ai fini dell'applicazione delle imposte nei confronti dei soggetti non residenti nel territorio dello Stato si considerano prodotti nel territorio stesso i redditi e le perdite imputati ai membri non residenti.
-
-Le ritenute subite dal GEIE sono comunque a titolo di acconto e si scomputano dall'imposta personale dovuta da ciascun membro.
-
-La quota di reddito o di perdita derivante ai soggetti residenti dalla partecipazione in un GEIE non residente nel territorio dello Stato concorre alla formazione del reddito complessivo ai fini dell'imposta sul reddito delle persone fisiche o del reddito delle persone giuridiche. Si applicano le disposizioni degli articoli 15 e 92 del testo unico delle imposte sui redditi, approvato con decreto del Presidente della Repubblica 22 dicembre 1986, n. 917. ((1))
-
---------------
-                        AGGIORNAMENTO (1)
-                        
- Il D.L. 14 maggio 1993, n. 140, convertito con modificazioni dalla L. 18 giugno 1993, n. 192, (in G.U. 18/6/1993 n. 141), ha disposto (con l'art. 1, comma 1) che il termine per la presentazione della dichiarazione dei redditi delle persone fisiche e delle societa' e associazioni di cui dei Gruppi europei di interesse economico (GEIE) di cui al decreto legislativo 23 luglio 1991, n. 240, relativa al periodo di imposta 1992 e' prorogato al 15 luglio 1993. Il termine per i versamenti delle imposte, delle rate di imposte e delle altre somme dovute con riferimento a tali dichiarazioni e' prorogato al 18 giugno 1993.
 
 ## Art. 12. — Imposte indirette
 
-All'art. 4 della tariffa, parte prima, del testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131, dopo la lettera f), e' aggiunta la seguente:
+All'art. 4 della tariffa, parte prima, del testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131, dopo la lettera f), e' aggiunta la seguente: 
  " g) atti propri dei gruppi europei di interesse economico... 1%".
 
-Allo stesso articolo, dopo la nota VI), e' aggiunta la seguente:
+Allo stesso articolo, dopo la nota VI), e' aggiunta la seguente: 
  "VII) Per gli atti propri dei gruppi europei di interesse economico, contemplati alle lettere a), n. 4, c) e d), n. 1, si applicano le imposte ivi rispettivamente previste.".
 
-Gli atti di trasferimento di proprieta' di beni immobili o costituzione o trasferimento di diritti reali immobiliari sugli stessi, di cui alla lettera g) dell'art. 4 della tariffa, parte prima, del testo unico delle disposizioni concernenti l'imposta di registro, approvato con decreto del Presidente della Repubblica 26 aprile 1986, n. 131, scontano l'imposta ipotecaria di trascrizione e l'imposta catastale in misura fissa.
+((COMMA ABROGATO DAL D.LGS. 1 AGSOTO 2025, N. 123, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 ## Art. 13. — Sanzioni
 

@@ -8,9 +8,9 @@ codice_redazionale: 092G0549
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-vigenza_date: 2026-05-10
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -634,12 +634,12 @@ Le unita' sanitarie locali e le aziende ospedaliere hanno disponibilita' del pat
 
 Le leggi ed i provvedimenti di cui al comma 1 costituiscono titolo per la trascrizione, la quale e' esente da ogni onere relativo a imposte e tasse.
 
-Gli atti di donazione a favore delle unita' sanitarie locali e delle aziende ospedaliere che abbiano ad oggetto beni immobili con specifica destinazione a finalita' rientranti nell'ambito del servizio sanitario nazionale, sono esenti dal pagamento delle imposte di donazione, ipotecarie e catastali.
+((COMMA ABROGATO DAL D.LGS. 1 AGOSTO 2025, N. 123, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 5.
                         
                             
-                                Qualora non vi abbiano gia' provveduto, entro novanta giorni dalla data di entrata in vigore ((del decreto legislativo 19 giugno 1999, n. 229,)) le regioni emanano norme per la gestione economico finanziaria e patrimoniale delle unita' sanitarie locali e delle aziende ospedaliere, informate ai principi di cui al codice civile, cosi come integrato e modificato con decreto legislativo 9 aprile 1991, n. 127, e prevedendo: 
+                                Qualora non vi abbiano gia' provveduto, entro novanta giorni dalla data di entrata in vigore del decreto legislativo 19 giugno 1999, n. 229, le regioni emanano norme per la gestione economico finanziaria e patrimoniale delle unita' sanitarie locali e delle aziende ospedaliere, informate ai principi di cui al codice civile, cosi come integrato e modificato con decreto legislativo 9 aprile 1991, n. 127, e prevedendo: 
  
                             
                             

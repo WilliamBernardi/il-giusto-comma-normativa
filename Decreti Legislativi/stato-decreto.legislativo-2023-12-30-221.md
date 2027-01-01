@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2023-12-30;221
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2024-08-06
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -98,9 +98,9 @@ L'Agenzia delle entrate, verificata la sussistenza dei requisiti di cui al comma
  b) la rappresentazione preventiva e circostanziata all'Agenzia delle entrate del caso concreto in relazione al quale l'interpellante ravvisa rischi fiscali, mediante la presentazione di un'istanza di interpello di cui all'articolo 11 della legge 27 luglio 2000, n. 212, configura una causa di non punibilita' per il reato di cui all'articolo 4 del decreto legislativo 10 marzo 2000, n. 74, per le violazioni di norme tributarie dipendenti da rischi di natura fiscale relativi a elementi attivi. 
  3. Con decreto del Ministro dell'economia e delle finanze sono disciplinate le modalita' di applicazione delle disposizioni contenute nel presente articolo.».
 
-Il regolamento di cui all'articolo 4, comma 1-ter, del decreto legislativo 5 agosto 2015, n. 128, introdotto dal comma 1, lettera a), numero 2), il decreto di cui all'articolo 5, comma 2-bis, del citato decreto legislativo n. 128 del 2015, introdotto dal comma 1, lettera b), numero 2), il regolamento di cui all'articolo 6, comma 2, introdotto dal comma 1, lettera c), numero 1), e il decreto di cui all'articolo 6, comma 2-bis, del citato decreto legislativo n. 128 del 2015, introdotto dal comma 1, lettera c), numero 2), sono adottati entro novanta giorni dalla data di entrata in vigore del presente decreto.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
-I soggetti ammessi o che hanno presentato istanza di adesione al regime di adempimento collaborativo antecedentemente alla data di entrata in vigore del presente decreto non sono tenuti alla certificazione del sistema di rilevazione, misurazione, gestione e controllo del rischio fiscale dell'articolo 4, comma 1-bis, del citato decreto legislativo n. 128 del 2015, introdotto dal comma 1, lettera a), numero 2). ((I soggetti di cui al primo periodo, sono comunque tenuti ad attestare, con le modalita' definite con decreto del Ministro dell'economia e delle finanze, l'efficacia operativa del sistema di rilevazione, misurazione, gestione e controllo del rischio fiscale.)) Per i soggetti gia' ammessi al predetto regime alla data di entrata in vigore del presente decreto le disposizioni di cui all'articolo 6, commi 6-bis e 6-ter, del citato decreto legislativo n. 128 del 2015, introdotte dal comma 1, lettera c), numero 6), si applicano a partire dal periodo di imposta in corso al 1° gennaio 2024.
+((COMMA ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141)).
 
 ## Art. 2. — Clausola di invarianza finanziaria
 

@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2016-10-29;221
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2025-12-18
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -84,19 +84,15 @@ All'articolo 6 del decreto-legge 30 dicembre 1997, n. 457, convertito, con modif
 All'articolo 155, comma 1, del decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, il secondo periodo e' sostituito dai seguenti: «L'opzione e' irrevocabile per dieci esercizi sociali.
 Al termine del decennio, l'opzione si intende tacitamente rinnovata per un altro decennio, a meno che non sia revocata secondo le modalita' e i termini previsti per la comunicazione dell'opzione. La disposizione di cui al terzo periodo si applica al termine di ciascun decennio.».
 
-((COMMA ABROGATO DALLA L. 2 DICEMBRE 2025, N. 182)).
+COMMA ABROGATO DALLA L. 2 DICEMBRE 2025, N. 182.
 
-Per l'esercizio delle opzioni che sono comunicate con la dichiarazione dei redditi da presentarsi nel corso del primo periodo di valenza del regime opzionale, resta fermo quanto stabilito dall'articolo 2, comma 1, del decreto-legge 2 marzo 2012, n. 16, convertito, con modificazioni, dalla legge 26 aprile 2012, n. 44.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 Le disposizioni di cui al presente articolo si applicano a decorrere dal periodo di imposta successivo all'entrata in vigore del presente decreto.
 
-## Art. 7.
+## Art. 7. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-Ambito di operativita' dell'opzione di cui all'articolo 155 del decreto del Presidente della Repubblica 22 dicembre 1986, n. 917
 
-L'opzione di cui all'articolo 155, comma 1, del decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, non e' efficace per le navi traghetto ro-ro e ro-ro pax, iscritte nel registro internazionale adibite a traffici commerciali tra porti appartenenti al territorio nazionale, continentale e insulare, anche per viaggi a seguito o in precedenza di un viaggio proveniente da o diretto verso un altro Stato, sulle navi, che non imbarcano esclusivamente personale italiano o comunitario.
-
-Resta fermo il calcolo del reddito imponibile dell'armatore in riferimento alle navi che non incorrono nel divieto di cui al comma 1.
 
 ## Art. 8. — Disposizioni in materia di tariffa dei diritti consolari 
  relativi alla navigazione

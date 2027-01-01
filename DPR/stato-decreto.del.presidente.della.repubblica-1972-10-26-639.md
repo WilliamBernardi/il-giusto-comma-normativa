@@ -8,9 +8,9 @@ codice_redazionale: 072U0639
 vigente: true
 source: normattiva-opendata
 collection: DPR
-vigenza_date: 1994-01-01
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO DEL PRESIDENTE DELLA REPUBBLICA
@@ -114,7 +114,7 @@ DECRETO DEL PRESIDENTE DELLA REPUBBLICA
 
 
 
-## Art. 24. — ((PROVVEDIMENTO ABROGATO DAL D. LGS 15 NOVEMBRE 1993, N.507))
+## Art. 24. — ((IL D.LGS. 14 NOVEMBRE 2024, N. 175, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200, HA CONFERMATO L'ABROGAZIONE DEL PRESENTE ARTICOLO))
 
 
 

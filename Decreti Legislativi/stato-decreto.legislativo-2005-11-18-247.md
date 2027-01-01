@@ -8,8 +8,9 @@ codice_redazionale: 005G0273
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -435,20 +436,20 @@ All'articolo 135, comma 1, del testo unico, le parole: «all'articoli» sono sos
 5.
                         
                             
-                                All'articolo 136 del testo unico sono apportate le seguenti modificazioni:
+                                All'articolo 136 del testo unico sono apportate le seguenti modificazioni: 
  
                             
                             
                                 a)
                                 
-                                    al comma 1 le parole: «di cui all'articolo precedente» sono sostituite dalle seguenti: «di cui agli articoli precedenti»;
+                                    al comma 1 le parole: «di cui all'articolo precedente» sono sostituite dalle seguenti: «di cui agli articoli precedenti»; 
 
                                 
                             
                             
                                 b)
                                 
-                                    al comma 4 la parola: «perche» e' sostituita dalla seguente: «se»;
+                                    al comma 4 la parola: «perche» e' sostituita dalla seguente: «se»; 
 
                                 
                             
@@ -459,7 +460,7 @@ All'articolo 135, comma 1, del testo unico, le parole: «all'articoli» sono sos
 
 Le disposizioni del testo unico modificate dal presente articolo hanno effetto per i periodi di imposta che iniziano a decorrere dal 1° gennaio 2004, salvo le disposizioni degli articoli 132, comma 2, e 136, comma 6, che hanno effetto per i periodi d'imposta che iniziano a decorrere dal 1° gennaio 2005.
 
-Fino all'adozione del decreto di cui all'articolo 142 del testo unico, valgono, in quanto compatibili, le disposizioni previste dal decreto del Ministro dell'economia e delle finanze 9 giugno 2004, pubblicato nella Gazzetta Ufficiale n. 138 del 15 giugno 2004.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 ## Art. 10. — Determinazione della base imponibile di alcune imprese marittime
 

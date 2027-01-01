@@ -8,9 +8,9 @@ codice_redazionale: 097G0226
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2019-03-30
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -54,11 +54,11 @@ Gli oneri da riscatto per periodi in relazione ai quali trova applicazione il si
 
 Per il calcolo dell'onere dei periodi di riscatto, da valutare con il sistema contributivo, si applicano le aliquote contributive di finanziamento vigenti nel regime ove il riscatto opera alla data di presentazione della domanda. La retribuzione di riferimento e' quella assoggettata a contribuzione nei dodici mesi meno remoti rispetto alla data della domanda ed e' rapportata al periodo oggetto di riscatto. Detta retribuzione e' attribuita temporalmente e proporzionalmente ai periodi riscattati. La rivalutazione del montante individuale dei contributi disciplinato dalla citata legge n. 335 del 1995, ha effetto dalla data della domanda di riscatto. (3)
 
-La facolta' di riscatto di cui al comma 5 e' ammessa anche per i soggetti non iscritti ad alcuna forma obbligatoria di previdenza che non abbiano iniziato l'attivita' lavorativa. In tale caso, il contributo e' versato all'INPS in apposita evidenza contabile separata e viene rivalutato secondo le regole del sistema contributivo, con riferimento alla data della domanda. Il montante maturato e' trasferito, a domanda dell'interessato, presso la gestione previdenziale nella quale sia o sia stato iscritto. L'onere dei periodi di riscatto e' costituito dal versamento di un contributo, per ogni anno da riscattare, pari al livello minimo imponibile annuo di cui all'articolo 1, comma 3, della legge 2 agosto 1990, n. 233, moltiplicato per l'aliquota di computo delle prestazioni pensionistiche dell'assicurazione generale obbligatoria per i lavoratori dipendenti. Il contributo e' fiscalmente deducibile dall'interessato; il contributo e' altresi' detraibile dall'imposta dovuta dai soggetti di cui l'interessato risulti fiscalmente a carico nella misura del 19 per cento dell'importo stesso.
+La facolta' di riscatto di cui al comma 5 e' ammessa anche per i soggetti non iscritti ad alcuna forma obbligatoria di previdenza che non abbiano iniziato l'attivita' lavorativa. In tale caso, il contributo e' versato all'INPS in apposita evidenza contabile separata e viene rivalutato secondo le regole del sistema contributivo, con riferimento alla data della domanda. Il montante maturato e' trasferito, a domanda dell'interessato, presso la gestione previdenziale nella quale sia o sia stato iscritto. L'onere dei periodi di riscatto e' costituito dal versamento di un contributo, per ogni anno da riscattare, pari al livello minimo imponibile annuo di cui all'articolo 1, comma 3, della legge 2 agosto 1990, n. 233, moltiplicato per l'aliquota di computo delle prestazioni pensionistiche dell'assicurazione generale obbligatoria per i lavoratori dipendenti. ((PERIODO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 In deroga a quanto previsto dall'articolo 1, comma 7, della legge 8 agosto 1995, n. 335, i periodi riscattati ai sensi dei commi da 5 a 5-bis sono utili ai fini del raggiungimento del diritto a pensione.
 
-((5-quater. E' consentita la facolta' di riscatto di cui al presente articolo dei periodi da valutare con il sistema contributivo. In tal caso, l'onere dei periodi di riscatto e' costituito dal versamento di un contributo, per ogni anno da riscattare, pari al livello minimo imponibile annuo di cui all'articolo 1, comma 3, della legge 2 agosto 1990, n. 233, moltiplicato per l'aliquota di computo delle prestazioni pensionistiche dell'assicurazione generale obbligatoria per i lavoratori dipendenti, vigenti alla data di presentazione della domanda.))
+E' consentita la facolta' di riscatto di cui al presente articolo dei periodi da valutare con il sistema contributivo. In tal caso, l'onere dei periodi di riscatto e' costituito dal versamento di un contributo, per ogni anno da riscattare, pari al livello minimo imponibile annuo di cui all'articolo 1, comma 3, della legge 2 agosto 1990, n. 233, moltiplicato per l'aliquota di computo delle prestazioni pensionistiche dell'assicurazione generale obbligatoria per i lavoratori dipendenti, vigenti alla data di presentazione della domanda.
 
 ---------------
                             AGGIORNAMENTO (3)

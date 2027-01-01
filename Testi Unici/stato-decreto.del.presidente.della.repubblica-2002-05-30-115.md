@@ -8,9 +8,9 @@ codice_redazionale: 002G0139
 vigente: true
 source: normattiva-opendata
 collection: Testi Unici
-vigenza_date: 2026-10-31
-zip_date: 2026-11-13
-fetched_at: 2026-11-13
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO DEL PRESIDENTE DELLA REPUBBLICA
@@ -1410,12 +1410,12 @@ L'ufficio annota questi dati in calce all'originale degli atti.
 
 La trasmissione dei documenti avviene secondo le regole tecniche telematiche stabilite con decreto dirigenziale del Ministero dell'economia e delle finanze, di concerto con il Ministero della giustizia, nel rispetto del decreto del Presidente della Repubblica 28 dicembre 2000, n. 445 e delle relative norme di attuazione.
 
-I provvedimenti della Corte di cassazione sono esenti dall'obbligo della registrazione. (L)
+((COMMA ABROGATO DAL D.LGS. 1 AGOSTO 2025, N. 123, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-((La registrazione delle sentenze e degli altri atti recanti condanna al risarcimento del danno prodotto da fatti costituenti reato deve essere richiesta entro trenta giorni dalla data in cui sono divenuti definitivi.))
+La registrazione delle sentenze e degli altri atti recanti condanna al risarcimento del danno prodotto da fatti costituenti reato deve essere richiesta entro trenta giorni dalla data in cui sono divenuti definitivi.
 
-((Le parti in causa possono segnalare all'ufficio giudiziario, anche per il tramite del proprio difensore, la sussistenza dei presupposti previsti per la registrazione, con prenotazione a debito, degli atti giudiziari di cui al comma 2-ter, nel termine di dieci giorni dalla data di pubblicazione o emanazione.
-In tal caso, l'eventuale mancata ammissione del provvedimento alla prenotazione a debito deve essere motivata dall'ufficio giudiziario con apposito atto, da trasmettere all'ufficio finanziario unitamente alla richiesta di registrazione)).
+Le parti in causa possono segnalare all'ufficio giudiziario, anche per il tramite del proprio difensore, la sussistenza dei presupposti previsti per la registrazione, con prenotazione a debito, degli atti giudiziari di cui al comma 2-ter, nel termine di dieci giorni dalla data di pubblicazione o emanazione.
+In tal caso, l'eventuale mancata ammissione del provvedimento alla prenotazione a debito deve essere motivata dall'ufficio giudiziario con apposito atto, da trasmettere all'ufficio finanziario unitamente alla richiesta di registrazione.
 
 ## - ((Titolo XIV-bis Registrazione degli atti giudiziari nel processo penale))
 

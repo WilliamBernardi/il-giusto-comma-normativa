@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-31",
+  "zip_date": "2027-01-01",
   "entries": {
     "REGIO DECRETO_18610317_206/1701-01-01_6100206R_VIGENZA_2026-01-07_V0.xml": {
       "sha256": "f298dee33a61eb7a965724818439abd794022aab55d3624f4524f70a7c7136db",
@@ -371736,8 +371736,8 @@
       "out": "Regi decreti/stato-regio.decreto-1931-09-10-1362.md",
       "urn": "urn:nir:stato:regio.decreto:1931-09-10;1362"
     },
-    "REGIO DECRETO_19310914_1175/1931-09-16_031U1175_VIGENZA_2026-02-28_V0.xml": {
-      "sha256": "eb044c59b473ee790b499196f96a07382ac46badd8262cf6e618ae7454e31817",
+    "REGIO DECRETO_19310914_1175/1931-09-16_031U1175_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "fc6f60c31f30709cab206a6ec469ae8af8dfc4c46469f2d3de3042953b27b675",
       "out": "Regi decreti/stato-regio.decreto-1931-09-14-1175.md",
       "urn": "urn:nir:stato:regio.decreto:1931-09-14;1175"
     },

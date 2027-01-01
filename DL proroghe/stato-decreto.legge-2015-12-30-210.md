@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legge:2015-12-30;210
 vigente: true
 source: normattiva-opendata
 collection: DL proroghe
-vigenza_date: 2020-05-19
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO-LEGGE
@@ -143,6 +143,8 @@ E' prorogato fino al ((30 giugno 2017)) il termine assegnato al responsabile per
 
 ## Art. 2-ter. — (( (Ridefinizione dell'assetto territoriale degli uffici dei giudici di pace). ))
 
+
+
 ## Art. 2-quater. — (( (Proroga di termini in materie di competenza del Ministero del lavoro e delle politiche sociali). ))
 
 ((
@@ -187,6 +189,8 @@ L'importo eventualmente anticipato dai gestori uscenti per la copertura degli on
 All'articolo 15, comma 2, del decreto legislativo 3 marzo 2011, n. 28, le parole: "31 dicembre 2013" sono sostituite dalle seguenti: "31 dicembre 2016".
 
 2-quinquies. All'articolo 1, comma 194, della legge 23 dicembre 2014, n. 190, sono apportate le seguenti modificazioni:
+
+a) dopo le parole: "nell'anno 2014" sono inserite le seguenti: "e le riduzioni effettuate nell'anno 2015";
 
 b) sono aggiunte, in fine, le seguenti parole: ", da erogare secondo i criteri e le procedure del Fondo per il pluralismo e l'innovazione dell'informazione, di cui all'articolo 1, comma 160, lettera b), della legge 28 dicembre 2015, n. 208"))
 
@@ -249,15 +253,29 @@ All'articolo 1, comma 379, della legge 23 dicembre 2014, n. 190, le parole: "al 
 
 ## Art. 4-bis. — (( (Ampliamento dei termini per la richiesta di contributo da parte degli enti in dissesto). ))
 
+((1. All'articolo 3-bis, comma 1, del decreto-legge 10 ottobre 2012, n. 174, convertito, con modificazioni, dalla legge 7 dicembre 2012, n. 213, sono apportate le seguenti modificazioni: 
+ a) le parole: "Per gli anni 2012, 2013 e 2014" sono sostituite dalle seguenti: "Dall'anno 2012 all'anno 2017"; 
+ b) le parole: "dopo il 4 ottobre 2007 e fino alla data di entrata in vigore del presente decreto" sono sostituite dalle seguenti: ", rispettivamente, dopo il 4 ottobre 2007 e fino alla data di entrata in vigore del presente decreto per i contributi relativi agli esercizi 2012, 2013 e 2014 e dal giorno successivo alla data di entrata in vigore del presente decreto e fino al 31 dicembre 2015 per i contributi relativi agli esercizi 2015, 2016 e 2017"))
+
 ## Art. 4-ter. — (( (Proroga di termini in materia di prevenzione di delitti con finalita' terroristica di matrice internazionale). ))
 
+
+
 ## Art. 4-quater. — (( (Proroga di termini in materia di conservazione dei dati di traffico telefonico e telematico). ))
+
+((1. All'articolo 4-bis del decreto-legge 18 febbraio 2015, n. 7, convertito, con modificazioni, dalla legge 17 aprile 2015, n. 43, sono apportate le seguenti modificazioni: 
+ a) il comma 1 e' sostituito dal seguente: 
+ "1. I dati relativi al traffico telefonico o telematico, esclusi comunque i contenuti di comunicazione, detenuti dagli operatori dei servizi di telecomunicazione alla data di entrata in vigore della legge di conversione del presente decreto, nonche' quelli relativi al traffico telefonico o telematico effettuato successivamente a tale data, sono conservati, in deroga a quanto stabilito dall'articolo 132, comma 1, del codice di cui al decreto legislativo 30 giugno 2003, n. 196, e successive modificazioni, fino al 30 giugno 2017, per le finalita' di accertamento e di repressione dei reati di cui agli articoli 51, comma 3-quater, e 407, comma 2, lettera a), del codice di procedura penale"; 
+b) al comma 2, le parole: "31 dicembre 2016" sono sostituite dalle seguenti: "30 giugno 2017"; 
+ c) al comma 3, le parole: "1° gennaio 2017" sono sostituite dalle seguenti: "1° luglio 2017"))
 
 ## Art. 5. — ((Proroghe in materia di beni e attivita' culturali e di turismo))
 
 All'articolo 3, comma 5, del decreto-legge 13 maggio 2011, n. 70, convertito, con modificazioni, dalla legge 12 luglio 2011, n. 106, le parole: "entro il 31 dicembre 2015" sono sostituite dalle seguenti: "entro il 30 giugno 2016".
 
 ((1-bis. All'articolo 2, comma 5-ter, del decreto-legge 31 maggio 2014, n. 83, convertito, con modificazioni, dalla legge 29 luglio 2014, n. 106, sono apportate le seguenti modificazioni:
+
+a) al primo periodo, dopo le parole: "e successive modificazioni," sono inserite le seguenti: "nonche' l'attivita' della struttura di supporto ivi prevista", le parole: "e' assicurato" sono sostituite dalle seguenti: "sono assicurati" e la cifra: "100.000" e' sostituita dalla seguente: "500.000";
 
 b) al secondo periodo, le parole: "Dal 1° gennaio 2016" sono sostituite dalle seguenti: "Dal 1° gennaio 2017"))
 
@@ -365,7 +383,7 @@ All'articolo 3-bis, comma 2, del decreto-legge 2 marzo 2012, n. 16, convertito, 
 
 All'articolo 14, comma 11, del decreto legislativo 4 luglio 2014, n. 102, le parole: "per i soli anni 2015 e 2016" sono sostituite dalle seguenti: "sino al 31 dicembre 2016" e le parole: "31 dicembre 2015" sono sostituite dalle seguenti: "31 dicembre 2016".
 
-L'articolo 19, comma 2, primo periodo, del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633, in relazione alle attivita' formative svolte dagli organismi di formazione professionale che percepiscono contributi pubblici, anche erogati ai sensi dell'articolo 12 della legge 7 agosto 1990, n. 241, si interpreta nel senso che l'imposta sul valore aggiunto assolta sull'acquisto di beni e servizi e' detraibile se i beni e servizi acquistati con tali contributi sono utilizzati per l'effettuazione di operazioni imponibili o che danno diritto alla detrazione.
+((COMMA ABROGATO DAL D.LGS. 19 GENNAIO 2026, N. 10)).
 
 Resta ferma la detrazione dell'imposta sul valore aggiunto assolta sugli acquisti di beni e servizi dagli organismi di formazione professionale utilizzati nella realizzazione di attivita' formative per l'acquisizione di una qualifica professionale, per le quali abbiano percepito contributi a fondo perduto, ai sensi dell'articolo 12 della legge 7 agosto 1990, n. 241, sempre che la detrazione sia stata operata anteriormente alla data di entrata in vigore della legge di conversione del presente decreto e che l'imposta non sia stata considerata dall'ente erogatore del contributo quale spesa ammessa al finanziamento.
 
@@ -433,7 +451,7 @@ All'articolo 2, comma 1, del decreto-legge 31 maggio 2010, n. 78, convertito, co
 
 L'applicazione delle disposizioni di cui all'articolo 1, comma 9, lettera b), della legge 15 dicembre 2014, n. 186, e' prorogata al 31 dicembre 2016 al fine di consentire l'integrale passaggio di tutto il personale nella sezione "Dogane" del ruolo dell'Agenzia delle dogane e dei monopoli con conseguente soppressione delle distinte sezioni all'interno del ruolo unico del personale non dirigenziale, nei limiti delle risorse disponibili di cui all'articolo 1, comma 346, lettera e), della legge 24 dicembre 2007, n. 244.
 
-Al fine di consentire il pagamento dei compensi per lavoro straordinario ai corpi di polizia, nelle more del perfezionamento del decreto del Ministro dell'interno, di cui all'articolo 43, tredicesimo comma, della legge 1° aprile 1981, n. 121, ((sono prorogati all'anno 2017)) i limiti massimi stabiliti dal decreto adottato ai sensi del medesimo articolo 43, tredicesimo comma, per l'anno 2015.
+Al fine di consentire il pagamento dei compensi per lavoro straordinario ai corpi di polizia, nelle more del perfezionamento del decreto del Ministro dell'interno, di cui all'articolo 43, tredicesimo comma, della legge 1° aprile 1981, n. 121, sono prorogati all'anno 2017 i limiti massimi stabiliti dal decreto adottato ai sensi del medesimo articolo 43, tredicesimo comma, per l'anno 2015.
 
 ## Art. 11. — Proroga di termini relativi a interventi emergenziali
 
@@ -470,6 +488,11 @@ Il termine di cui all'articolo 33, comma 10, del decreto-legge 12 settembre 2014
 Entro trenta giorni dall'approvazione del programma di risanamento ambientale e rigenerazione urbana di cui all'articolo 33 del decreto-legge 12 settembre 2014, n. 133, convertito, con modificazioni, dalla legge 11 novembre 2014, n. 164, o di stralci di detto programma relativi a interventi urgenti o propedeutici, le risorse residue dei fondi stanziati dal Ministero dell'ambiente e della tutela del territorio e del mare per il sito di interesse nazionale "Bagnoli-Coroglio" ed erogati al comune di Napoli, non ancora impegnate alla data di entrata in vigore della presente disposizione, sono destinate al finanziamento dei medesimi interventi, secondo gli indirizzi della cabina di regia di cui al comma 13 del medesimo articolo 33 del decreto-legge n. 133 del 2014.
 
 3. All'articolo 33 del decreto-legge 12 settembre 2014, n. 133, convertito, con modificazioni, dalla legge 11 novembre 2014, n. 164, sono apportate le seguenti modificazioni:
+
+a) al comma 12, le parole da: "Il Soggetto Attuatore costituisce allo scopo una societa' per azioni" fino alla fine del comma sono sostituite dalle seguenti: "La trascrizione del decreto di trasferimento al Soggetto Attuatore produce gli effetti di cui all'articolo 2644, secondo comma, del codice civile. Alla procedura fallimentare della societa' Bagnoli Futura Spa e' riconosciuto un importo corrispondente al valore di mercato delle aree e degli immobili trasferiti, rilevato dall'Agenzia del demanio alla data del trasferimento della proprieta'. Tale importo e' versato alla curatela fallimentare mediante strumenti finanziari, di durata non superiore a quindici anni decorrenti dalla data di entrata in vigore della presente disposizione, emessi su mercati regolamentati dal Soggetto Attuatore, anche al fine di soddisfare ulteriori fabbisogni per interventi necessari all'attuazione del programma di cui al comma 8.
+L'emissione degli strumenti finanziari di cui al presente comma non comporta l'esclusione dai limiti relativi al trattamento economico stabiliti dall'articolo 23-bis del decreto-legge 6 dicembre 2011, n. 201, convertito, con modificazioni, dalla legge 22 dicembre 2011, n. 214. Dalla trascrizione del decreto di trasferimento e alla consegna dei suddetti titoli, tutti i diritti relativi alle aree e agli immobili trasferiti, ivi compresi quelli inerenti alla procedura fallimentare della societa' Bagnoli Futura Spa, sono estinti e le relative trascrizioni cancellate. La trascrizione del predetto decreto, da effettuare entro sessanta giorni dalla data di entrata in vigore della presente disposizione, e gli altri atti previsti dal presente comma e conseguenti sono esenti da imposte di registro, di bollo e da ogni altro onere e imposta. Il Soggetto Attuatore ha diritto all'incasso delle somme rivenienti dagli atti di disposizione delle aree e degli immobili ad esso trasferiti, secondo le modalita' indicate con decreto del Presidente del Consiglio dei ministri, da emanare entro novanta giorni dalla comunicazione della determinazione del valore suddetto da parte dell'Agenzia del demanio. Restano fermi gli eventuali obblighi a carico dei creditori fallimentari o dei loro aventi causa a titolo di responsabilita' per i costi della bonifica";
+
+b) il comma 13.1 e' abrogato;
 
 c) al comma 13-quater, le parole: "ovvero della societa' da quest'ultimo costituita" sono soppresse))
 

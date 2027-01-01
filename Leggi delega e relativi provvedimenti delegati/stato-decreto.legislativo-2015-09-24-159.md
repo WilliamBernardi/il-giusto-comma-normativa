@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2015-09-24;159
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-vigenza_date: 2016-01-01
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -328,13 +328,9 @@ Ricevuta la richiesta di rateazione, l'agente della riscossione puo' iscrivere l
  1-septies. Le disposizioni del comma 1-sexies non si applicano alla definizione agevolata prevista dall'articolo 17, comma 2, del decreto legislativo 18 dicembre 1997, n. 472. 
  1-octies. L'annullamento o la revoca parziali non sono impugnabili autonomamente.".
 
-## Art. 12. — Sospensione dei termini per eventi eccezionali
+## Art. 12. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
 
-Le disposizioni in materia di sospensione dei termini di versamento dei tributi, dei contributi previdenziali e assistenziali e dei premi per l'assicurazione obbligatoria contro gli infortuni e le malattie professionali, a favore dei soggetti interessati da eventi eccezionali, comportano altresi', per un corrispondente periodo di tempo, relativamente alle stesse entrate, la sospensione dei termini previsti per gli adempimenti anche processuali, nonche' la sospensione dei termini di prescrizione e decadenza in materia di liquidazione, controllo, accertamento, contenzioso e riscossione a favore degli enti impositori, degli enti previdenziali e assistenziali e degli agenti della riscossione, in deroga alle disposizioni dell'articolo 3, comma 3, della legge 27 luglio 2000, n. 212. Salvo diverse disposizioni, i versamenti sospesi sono effettuati ((entro il mese successivo al)) termine del periodo di sospensione.
 
-I termini di prescrizione e decadenza relativi all'attivita' degli uffici degli enti impositori, degli enti previdenziali e assistenziali e degli agenti della riscossione aventi sede nei territori dei Comuni colpiti dagli eventi eccezionali, ovvero aventi sede nei territori di Comuni diversi ma riguardanti debitori aventi domicilio fiscale o sede operativa nei territori di Comuni colpiti da eventi eccezionali e per i quali e' stata disposta la sospensione degli adempimenti e dei versamenti tributari, che scadono entro il 31 dicembre dell'anno o degli anni durante i quali si verifica la sospensione, sono prorogati, in deroga alle disposizioni dell'articolo 3, comma 3, della legge 27 luglio 2000, n. 212, fino al 31 dicembre del secondo anno successivo alla fine del periodo di sospensione.
-
-L'Agente della riscossione non procede alla notifica delle cartelle di pagamento durante il periodo di sospensione di cui al comma 1.
 
 ## Art. 13. — Razionalizzazione degli interessi per il versamento, 
  la riscossione e i rimborsi di ogni tributo

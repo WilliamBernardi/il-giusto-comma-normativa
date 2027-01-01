@@ -8,9 +8,9 @@ codice_redazionale: 001G0265
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2008-07-27
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -113,27 +113,27 @@ Le istituzioni che svolgono direttamente attivita' di erogazione di servizi assi
 2.
                         
                             
-                                La trasformazione in azienda pubblica di servizi alla persona e' esclusa:
+                                La trasformazione in azienda pubblica di servizi alla persona e' esclusa: 
  
                             
                             
                                 a)
                                 
-                                    nel caso in cui le dimensioni dell'istituzione non giustifichino il mantenimento della personalita' giuridica di diritto pubblico;
+                                    nel caso in cui le dimensioni dell'istituzione non giustifichino il mantenimento della personalita' giuridica di diritto pubblico; 
 
                                 
                             
                             
                                 b)
                                 
-                                    nel caso in cui l'entita' del patrimonio e il volume del bilancio siano insufficienti per la realizzazione delle finalita' e dei servizi previsti dallo statuto;
+                                    nel caso in cui l'entita' del patrimonio e il volume del bilancio siano insufficienti per la realizzazione delle finalita' e dei servizi previsti dallo statuto; 
 
                                 
                             
                             
                                 c)
                                 
-                                    nel caso di verificata inattivita' nel campo sociale da almeno due anni;
+                                    nel caso di verificata inattivita' nel campo sociale da almeno due anni; 
 
                                 
                             
@@ -152,7 +152,7 @@ Con l'atto d'intesa di cui al comma 3 le Regioni provvedono altresi' a dettare c
 
 I procedimenti per la trasformazione delle istituzioni sono disciplinati dalle Regioni con modalita' e termini che ne consentano la conclusione entro il termine di trenta mesi dall'entrata in vigore del presente decreto legislativo.
 
-Alle istituzioni riordinate in aziende di servizi si applicano le disposizioni fiscali di cui all'articolo 88, comma 2, del decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, e delle disposizioni, anche amministrative, di attuazione.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 ## Art. 6. — Autonomia delle aziende pubbliche di servizi alla persona
 

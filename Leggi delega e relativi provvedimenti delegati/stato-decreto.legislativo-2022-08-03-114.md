@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2022-08-03;114
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-vigenza_date: 2025-02-25
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -419,44 +419,19 @@ Fermo restando quanto previsto dall'articolo 54, paragrafo 3, del regolamento (U
 
 Le operazioni di trasferimento di cui all'articolo 52 del regolamento (UE) 2019/1238 sono esenti da ogni onere fiscale.
 
-## Art. 13. — Condizioni relative alla fase di decumulo 
- prima dell'erogazione delle prestazioni pensionistiche PEPP
+## Art. 13. — Condizioni relative alla fase di decumulo prima dell'erogazione delle prestazioni pensionistiche PEPP
 
 Fermo restando quanto previsto dal regolamento (UE) 2019/1238, i requisiti e le modalita' di accesso alle prestazioni PEPP e alle prestazioni pensionistiche PEPP sono definiti nei contratti PEPP nel rispetto di quanto disposto dal presente articolo e dell'articolo 15.
 
-2.
-                    
-                        
-                            I risparmiatori in PEPP possono, in conformita' alle disposizioni previste dall'articolo 57, paragrafo 2, del regolamento (UE) 2019/1238, richiedere un'anticipazione della posizione individuale maturata nel sottoconto italiano: 
- 
-                        
-                        
-                            a)
-                            
-                                in qualsiasi momento, per un importo non superiore al 75 per cento, della posizione maturata nel sottoconto italiano, per spese sanitarie a seguito di gravissime situazioni relative a se', al coniuge e ai figli per terapie e interventi straordinari riconosciuti dalle competenti strutture pubbliche. Sull'importo erogato, al netto dei redditi gia' assoggettati ad imposta, e' applicata una ritenuta a titolo d'imposta con l'aliquota del 15 per cento ridotta di una quota pari a 0,30 punti percentuali per ogni anno eccedente il quindicesimo anno dall'apertura del sottoconto italiano, con un limite massimo di riduzione di 6 punti percentuali; 
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-                            
-                        
-                        
-                            b)
-                            
-                                decorsi otto anni di iscrizione al sottoconto italiano, per un importo non superiore al 75 per cento della posizione maturata nel sottoconto italiano, per l'acquisto della prima casa di abitazione per se' o per i figli, documentato con atto notarile, o per la realizzazione degli interventi di cui all'articolo 3, comma 1, lettere a), b),
-                            
-                        
-                        
-                            c)
-                            
-                                e d), del testo unico delle disposizioni legislative e regolamentari in materia edilizia di cui al decreto del Presidente della Repubblica 6 giugno 2001, n. 380, relativamente alla prima casa di abitazione, documentati come previsto dalla normativa stabilita ai sensi dell'articolo 1, comma 3, della legge 27 dicembre 1997, n. 449. Sull'importo erogato, al netto dei redditi gia' assoggettati ad imposta, si applica una ritenuta a titolo di imposta del 23 per cento; 
- c) decorsi otto anni di iscrizione al sottoconto italiano, per un importo non superiore al 30 per cento della posizione maturata nel sottoconto italiano, per ulteriori esigenze dei risparmiatori in PEPP. Sull'importo erogato, al netto dei redditi gia' assoggettati ad imposta, si applica una ritenuta a titolo di imposta del 23 per cento.
-
-Le somme percepite a titolo di anticipazione non possono mai eccedere, complessivamente, il 75 per cento del totale dei versamenti, maggiorati delle plusvalenze tempo per tempo realizzate nel sottoconto italiano. Le anticipazioni possono essere reintegrate, a scelta del risparmiatore in PEPP, in qualsiasi momento anche mediante contribuzioni annuali eccedenti il limite di 5.164,57 euro.
-Sulle somme eccedenti il predetto limite, corrispondenti alle anticipazioni reintegrate, e' riconosciuto al contribuente un credito d'imposta pari all'imposta pagata al momento della fruizione dell'anticipazione, proporzionalmente riferibile all'importo reintegrato.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 Ai lavoratori che cessino l'attivita' lavorativa e maturino l'eta' anagrafica per la pensione di vecchiaia nel regime obbligatorio di appartenenza entro i cinque anni successivi, e che abbiano maturato alla data di presentazione della domanda di accesso alla rendita integrativa di cui al presente comma un requisito contributivo complessivo di almeno venti anni nei regimi obbligatori di appartenenza, le prestazioni PEPP del sottoconto italiano possono essere erogate, in tutto o in parte, su richiesta del risparmiatore in PEPP, in forma di rendita temporanea, denominata «Rendita integrativa temporanea anticipata» (RITA), decorrente dal momento dell'accettazione della richiesta fino al conseguimento dell'eta' anagrafica prevista per la pensione di vecchiaia e consistente nell'erogazione frazionata di un capitale, per il periodo considerato, pari al montante accumulato nel sottoconto italiano richiesto. Ai fini della richiesta in rendita e in capitale del montante residuo non rileva la parte di prestazione richiesta a titolo di rendita integrativa temporanea anticipata.
 
 La rendita anticipata di cui al comma 4 e' riconosciuta altresi' ai lavoratori che risultino inoccupati per un periodo di tempo superiore a ventiquattro mesi e che maturino l'eta' anagrafica per la pensione di vecchiaia nel regime obbligatorio di appartenenza entro i dieci anni successivi.
 
-La parte imponibile della rendita anticipata e' assoggettata alla ritenuta a titolo d'imposta con l'aliquota del 15 per cento ridotta di una quota pari a 0,30 punti percentuali per ogni anno eccedente il quindicesimo anno di maturazione della posizione pensionistica individuale nel sottoconto italiano con un limite massimo di riduzione di 6 punti percentuali. Il percettore della rendita anticipata ha facolta' di non avvalersi della tassazione sostitutiva di cui al presente comma facendolo constare espressamente nella dichiarazione dei redditi in tal caso la rendita anticipata e' assoggettata a tassazione ordinaria.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 7.
                     
@@ -478,30 +453,20 @@ La parte imponibile della rendita anticipata e' assoggettata alla ritenuta a tit
 
 In caso di morte del risparmiatore in PEPP prima della maturazione del diritto alla prestazione pensionistica la posizione individuale maturata e' riscattata dagli eredi ovvero dai diversi soggetti dallo stesso designati, siano essi persone fisiche o giuridiche. In mancanza di tali soggetti, la posizione viene devoluta a finalita' sociali secondo le modalita' stabilite con decreto del Ministro del lavoro e delle politiche sociali.
 
-Sulle somme percepite a titolo di riscatto della posizione individuale relative alle fattispecie previste dal comma 7, lettere a) e b), e dal comma 8, e' operata una ritenuta a titolo di imposta con l'aliquota del 15 per cento ridotta di una quota pari a 0,30 punti percentuali per ogni anno eccedente il quindicesimo di maturazione della posizione pensionistica individuale nel sottoconto italiano con un limite massimo di riduzione di 6 punti percentuali.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 Ai fini della determinazione dell'anzianita' necessaria per la richiesta delle anticipazioni e delle altre prestazioni previste dal presente articolo, sono considerati utili tutti i periodi di adesione al sottoconto italiano del PEPP per i quali non sia stato esercitato il riscatto totale della posizione individuale. Qualora nella posizione individuale maturata sia stato trasferito quanto maturato in altri sottoconti italiani, ai fini dell'anzianita' si prendono a riferimento anche i diversi periodi di adesione maturati nel sottoconto italiano oggetto del trasferimento.
 
 Ferma restando l'intangibilita' delle posizioni individuali costituite presso un sottoconto italiano nella fase di accumulo, le anticipazioni di cui al comma 2, lettera a), sono sottoposte agli stessi limiti di cedibilita', sequestrabilita' e pignorabilita' in vigore per le pensioni a carico degli istituti di previdenza obbligatoria previsti dall'articolo 128 del regio decreto legge 4 ottobre 1935, n. 1827, convertito, con modificazioni, dalla legge 6 aprile 1935, n. 1155, e dall'articolo 2 del decreto del Presidente della Repubblica 5 gennaio 1950, n. 180, e successive modificazioni.
 I crediti relativi alle somme oggetto di riscatto totale e parziale e le somme oggetto di anticipazione di cui al comma 2, lettere b) e c), non sono assoggettate ad alcun vincolo di cedibilita', sequestrabilita' e pignorabilita'.
 
-Al fine dell'applicazione delle ritenute previste nel presente articolo si applicano le disposizioni di cui all'articolo 15, commi 6 e 7.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-## Art. 14. — Regime tributario dei rendimenti
+## Art. 14. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-I sottoconti italiani sono soggetti all'imposta sostitutiva delle imposte sui redditi di cui all'articolo 17, comma 1, del decreto legislativo 5 dicembre 2005, n. 252, che i fornitori di PEPP applicano sul risultato netto maturato in ciascun periodo d'imposta.
-Si applicano, in quanto compatibili, le disposizioni di cui all'articolo 17, commi 2, 3, 4 e 5, del decreto legislativo 5 dicembre 2005, n. 252.
 
-L'imposta sostitutiva di cui al comma 1 e' versata dai fornitori di PEPP entro il 16 febbraio di ciascun anno. Si applicano le disposizioni del Capo III del decreto legislativo 9 luglio 1997, n. 241.
 
-La dichiarazione relativa all'imposta sostitutiva e' presentata dai fornitori di PEPP con le modalita' e negli ordinari termini previsti per la dichiarazione dei redditi.
-
-I fornitori di PEPP che operano in regime di libera prestazione di servizi applicano l'imposta sostitutiva direttamente ovvero mediante un rappresentante fiscale scelto tra i soggetti indicati nell'articolo 23 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, che risponde in solido per gli obblighi di determinazione e versamento dell'imposta e provvede alla dichiarazione annuale delle somme.
-
-((COMMA ABROGATO DAL D.L. DICEMBRE 2024, N. 202, CONVERTITO CON MODIFICAZIONI DALLA L. 21 FEBBRAIO 2025, N. 15)).
-
-## Art. 15. — Condizioni relative alla fase di decumulo 
- al momento dell'erogazione delle prestazioni pensionistiche PEPP
+## Art. 15. — Condizioni relative alla fase di decumulo al momento dell'erogazione delle prestazioni pensionistiche PEPP
 
 Il diritto alla prestazione pensionistica PEPP maturata nel sottoconto italiano si acquisisce al momento della maturazione dei requisiti di accesso alle prestazioni stabiliti nel regime obbligatorio di appartenenza del risparmiatore in PEPP, trascorsi almeno cinque anni dall'apertura del sottoconto italiano. Per i soggetti non titolari di reddito di lavoro o d'impresa si considera eta' pensionabile quella vigente nel regime obbligatorio di base.
 
@@ -537,31 +502,15 @@ Il diritto alla prestazione pensionistica PEPP maturata nel sottoconto italiano 
                             
                                 una combinazione delle predette forme.
 
-Le prestazioni pensionistiche PEPP previste dal presente articolo, erogate in forma di capitale o di prelievo, fino ad un massimo del 50 per cento del montante finale accumulato, e in rendita sono soggette ad una ritenuta a titolo d'imposta con l'aliquota del 15 per cento ridotta di una quota pari a 0,30 punti percentuali per ogni anno eccedente il quindicesimo anno di maturazione della posizione individuale nel sottoconto italiano con un limite massimo di riduzione di 6 punti percentuali. Nel computo dell'importo complessivo erogabile in capitale o in forma di prelievi sono detratte le somme erogate a titolo di anticipazione per le quali non si sia provveduto al reintegro. Lo stesso regime si applica alle prestazioni pensionistiche PEPP erogate in forma di capitale o di prelievi qualora la rendita derivante dalla conversione di almeno il 70 per cento del montante finale sia inferiore al 50 per cento dell'assegno sociale di cui all'articolo 3, commi 6 e 7, della legge 8 agosto 1995, n. 335.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-Le prestazioni pensionistiche PEPP previste dal presente articolo, erogate in capitale e quelle erogate in forma di prelievi superiori al 50 per cento del montante finale accumulato sono soggette per il loro intero ammontare ad una ritenuta a titolo d'imposta con l'aliquota del 23 per cento.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-Ai fini dell'applicazione dei commi 3 e 4, le prestazioni pensionistiche PEPP erogate in forma di capitale o di prelievi sono imponibili per il loro ammontare complessivo al netto della parte corrispondente ai redditi gia' assoggettati ad imposta. Le prestazioni pensionistiche PEPP erogate in forma di rendita sono imponibili per il loro ammontare complessivo al netto della parte corrispondente ai redditi gia' assoggettati ad imposta e a quelli di cui all'articolo 44, comma 1, lettera g-quinquies), del TUIR, se determinabili.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-6.
-                    
-                        
-                            Le ritenute di cui al presente articolo sono applicate: 
- 
-                        
-                        
-                            a)
-                            
-                                dal fornitore del PEPP a cui risulta iscritto il risparmiatore in PEPP, nel caso di prestazioni erogate in forma di capitale o di prelievi; 
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-                            
-                        
-                        
-                            b)
-                            
-                                dai soggetti eroganti, nel caso di prestazioni erogate in forma di rendita.
-
-Il fornitore di PEPP comunica ai soggetti che erogano le rendite i dati in suo possesso necessari per il calcolo della parte delle prestazioni corrispondente ai redditi gia' assoggettati ad imposta se determinabili. Qualora il soggetto tenuto all'applicazione delle ritenute sulle prestazioni pensionistiche sia residente all'estero e non disponga di una stabile organizzazione nel territorio dello Stato, la ritenuta e' applicata direttamente dal soggetto operante nel territorio dello Stato in regime di libera prestazione di servizi ovvero da un suo rappresentante fiscale scelto tra i soggetti indicati nell'articolo 23 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, che risponde in solido per gli obblighi di determinazione e versamento dell'imposta e provvede alla dichiarazione annuale delle somme.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 I contratti PEPP possono prevedere in caso di morte del beneficiario di PEPP la restituzione ai soggetti dallo stesso indicati del montante residuo o, in alternativa, l'erogazione ai medesimi di una rendita calcolata in base al montante residuale.
 

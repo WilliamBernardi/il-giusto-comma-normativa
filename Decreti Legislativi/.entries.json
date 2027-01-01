@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-31",
+  "zip_date": "2027-01-01",
   "entries": {
     "DECRETO LEGISLATIVO_19470327_1884/1948-12-29_047U1884_VIGENZA_2025-06-18_V0.xml": {
       "sha256": "d27aabe4592de387501987e3f17ae35af01f131202f271ded78b971cbeab3bd2",
@@ -4196,8 +4196,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1990-02-17-24.md",
       "urn": "urn:nir:stato:decreto.legislativo:1990-02-17;24"
     },
-    "DECRETO LEGISLATIVO_19900330_76/1990-04-12_090G0112_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "888b9bdd2a56800021291505d4b5a73ed9d606da79b386adfd2235766fac6a9e",
+    "DECRETO LEGISLATIVO_19900330_76/1990-04-12_090G0112_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "db679a147f04f83d5e88f7418d2ec6eddf1b39e222f4d0016f435b519662ffa4",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1990-03-30-76.md",
       "urn": "urn:nir:stato:decreto.legislativo:1990-03-30;76"
     },
@@ -4236,13 +4236,13 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1990-10-17-293.md",
       "urn": "urn:nir:stato:decreto.legislativo:1990-10-17;293"
     },
-    "DECRETO LEGISLATIVO_19901031_346/1990-11-27_090G0384_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "8f3105473e87ccef7787750fd4a63f463ffb786a33c368117835ee07d9560d2f",
+    "DECRETO LEGISLATIVO_19901031_346/1990-11-27_090G0384_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "f3c9f69b7e799c9ccb246c12d80fb125445c73e8f492791acc6e246d87b1f7b4",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1990-10-31-346.md",
       "urn": "urn:nir:stato:decreto.legislativo:1990-10-31;346"
     },
-    "DECRETO LEGISLATIVO_19901031_347/1990-11-27_090G0385_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "592ca18ba7b3b1e16f0b045a2fbf2aa04ae3e07af4ccac8d4901a513d564ee7d",
+    "DECRETO LEGISLATIVO_19901031_347/1990-11-27_090G0385_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "8e56b0a3f69f1b550f048746748e0708429ce9629de18628e2fb137d7e8cdf7b",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1990-10-31-347.md",
       "urn": "urn:nir:stato:decreto.legislativo:1990-10-31;347"
     },
@@ -4341,8 +4341,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1991-07-12-212.md",
       "urn": "urn:nir:stato:decreto.legislativo:1991-07-12;212"
     },
-    "DECRETO LEGISLATIVO_19910723_240/1991-08-05_091G0272_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "78ebb5ee61a0d864810732e741f5bc8415ec6cda08fccdc06a93b18c838af4e6",
+    "DECRETO LEGISLATIVO_19910723_240/1991-08-05_091G0272_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "be98c318933bcaf85c6bb07faac797938228b1f221b8c44386da134dc1bd3584",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1991-07-23-240.md",
       "urn": "urn:nir:stato:decreto.legislativo:1991-07-23;240"
     },
@@ -4891,8 +4891,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1992-12-29-519.md",
       "urn": "urn:nir:stato:decreto.legislativo:1992-12-29;519"
     },
-    "DECRETO LEGISLATIVO_19921230_502/1992-12-30_092G0549_VIGENZA_2026-05-23_V0.xml": {
-      "sha256": "1ce88b0432f6a7d5d68e5e9bcff5ec092b6ce3839472d8a302c5f0e8f28d392c",
+    "DECRETO LEGISLATIVO_19921230_502/1992-12-30_092G0549_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "476e6def7fd3bfdcf9dff82c6f8ec2608232ddde76cfc2643ab5da74d9c5a846",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1992-12-30-502.md",
       "urn": "urn:nir:stato:decreto.legislativo:1992-12-30;502"
     },
@@ -4991,18 +4991,18 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1992-12-30-543.md",
       "urn": "urn:nir:stato:decreto.legislativo:1992-12-30;543"
     },
-    "DECRETO LEGISLATIVO_19921230_544/1993-01-13_093G0005_ORIGINALE_V0.xml": {
-      "sha256": "774f5fedd93b5d22df153c28a230f9d8d10ae4cf1bbc820683aa7079a960e0ba",
+    "DECRETO LEGISLATIVO_19921230_544/1993-01-13_093G0005_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "2f76b53c95201fadf761be47f9b6937adaf19f7d353579b833d088ec3891bd2d",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1992-12-30-544.md",
       "urn": "urn:nir:stato:decreto.legislativo:1992-12-30;544"
     },
-    "DECRETO LEGISLATIVO_19921231_545/1993-01-13_093G0006_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "30bb59e3824fad338b65f0924e8dfe423ecef29e0a32426420428ad772cf652c",
+    "DECRETO LEGISLATIVO_19921231_545/1993-01-13_093G0006_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "32f15bdb4831a4abdb8ddd68001a3a23bf96247717c2a07e16d6d4ca526b523d",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1992-12-31-545.md",
       "urn": "urn:nir:stato:decreto.legislativo:1992-12-31;545"
     },
-    "DECRETO LEGISLATIVO_19921231_546/1993-01-13_093G0007_VIGENZA_2026-05-12_V0.xml": {
-      "sha256": "8deb1ca3088c74c7dc211ee2e035e50d9e0bc5c19bc0ac06dd3b69c2f756c116",
+    "DECRETO LEGISLATIVO_19921231_546/1993-01-13_093G0007_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "389d0f1951883412582293f1a753c64b56ea3a3cdd6b22f8b9e1608cd3a51099",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1992-12-31-546.md",
       "urn": "urn:nir:stato:decreto.legislativo:1992-12-31;546"
     },
@@ -5586,8 +5586,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1996-03-28-207.md",
       "urn": "urn:nir:stato:decreto.legislativo:1996-03-28;207"
     },
-    "DECRETO LEGISLATIVO_19960401_239/1996-05-03_096G0254_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "1f4d1352c63755b5fd57f2c924839ae8ab757ec2d5b9717ad2cd2b128ba5faac",
+    "DECRETO LEGISLATIVO_19960401_239/1996-05-03_096G0254_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "a70c2f9472d89238a20e9d5123bae47f0016434aff0efcd19e75cb9918f2b964",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1996-04-01-239.md",
       "urn": "urn:nir:stato:decreto.legislativo:1996-04-01;239"
     },
@@ -5891,8 +5891,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-04-30-182.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-04-30;182"
     },
-    "DECRETO LEGISLATIVO_19970430_184/1997-06-27_097G0226_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "8020ce551117ceb6a76a941660ce96b20b5d3bdab788df0e7953eaddaabb5c41",
+    "DECRETO LEGISLATIVO_19970430_184/1997-06-27_097G0226_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "b933cae717c15e45e23564dd4f6eedbfd896b31810fe9deeb0d035d052f299b9",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-04-30-184.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-04-30;184"
     },
@@ -5931,8 +5931,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-05-26-156.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-05-26;156"
     },
-    "DECRETO LEGISLATIVO_19970526_173/1997-06-21_097G0204_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "faf9e635acd2befb9728f8ede1de561d79eb51f636bda9ce631cdead9a5cd2ab",
+    "DECRETO LEGISLATIVO_19970526_173/1997-06-21_097G0204_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "2d3ebaa2d821dadcb07a47a0fd3072faaae4a483aabb304ced98c5eb687f858d",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-05-26-173.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-05-26;173"
     },
@@ -5946,8 +5946,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-06-11-205.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-06-11;205"
     },
-    "DECRETO LEGISLATIVO_19970619_218/1997-07-17_097G0257_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "5398ed66c0fa83d2611efacbc95efd99a294945b967bd1282ad1f14e6599b18b",
+    "DECRETO LEGISLATIVO_19970619_218/1997-07-17_097G0257_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "0314ba6ad40021b902f82332a76542a9ad57bb57198ebac106c01b24b98e5e22",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-06-19-218.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-06-19;218"
     },
@@ -5961,13 +5961,13 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-07-09-235.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-07-09;235"
     },
-    "DECRETO LEGISLATIVO_19970709_237/1997-07-26_097G0273_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "e0c46702307eb19fb0931a34991f43ebcd4890607ceb1dcc7b839487e5179f42",
+    "DECRETO LEGISLATIVO_19970709_237/1997-07-26_097G0273_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "1e096ceb13d8098115f5c7bb69cf050e729d12563b9e101cb86ea3f25f92ad50",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-07-09-237.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-07-09;237"
     },
-    "DECRETO LEGISLATIVO_19970709_241/1997-07-28_097G0277_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "b84d7555610f78a82efcfae372ed06537371aa19677048137232e6ac97c0f95d",
+    "DECRETO LEGISLATIVO_19970709_241/1997-07-28_097G0277_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "f3182d777a99f386714f6da3884ad1b54c13a7c8e6261ffe0a8229bc41d0174f",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-07-09-241.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-07-09;241"
     },
@@ -6091,8 +6091,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-11-21-435.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-11-21;435"
     },
-    "DECRETO LEGISLATIVO_19971121_461/1998-01-03_097G0497_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "d463433570903c5ce7515fe87f3974fe2d646a5802319f5c078653555b858db6",
+    "DECRETO LEGISLATIVO_19971121_461/1998-01-03_097G0497_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "6a253a470977c2621712d41e73ebb3c9b79a24f3cb89253227dc6ebaa66b06a8",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-11-21-461.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-11-21;461"
     },
@@ -6121,18 +6121,18 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-12-05-430.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-12-05;430"
     },
-    "DECRETO LEGISLATIVO_19971215_446/1997-12-23_097G0478_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "f5706a80435052dd877748f503376ba32745a0f0f4710de9fc6d6af062465139",
+    "DECRETO LEGISLATIVO_19971215_446/1997-12-23_097G0478_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "6131e4516368200b62cda4f8de6832617b79ac83cd04258fa736f2372e06cb0f",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-12-15-446.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-12-15;446"
     },
-    "DECRETO LEGISLATIVO_19971218_462/1998-01-03_097G0495_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "cae6a6f64aba0e9414bc4031e5a5cd8ab8c654ccce46b5ec3a184d52f241005d",
+    "DECRETO LEGISLATIVO_19971218_462/1998-01-03_097G0495_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "5cd81eadb2dbdd92c5df0c8369638b1cb63c68175f88941753d3fa0fa3d6cb07",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-12-18-462.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-12-18;462"
     },
-    "DECRETO LEGISLATIVO_19971218_463/1998-01-03_097G0496_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "31c28593a459bd141d46ad2ae5991948d4d923306e3d851e14954213b3c6d7be",
+    "DECRETO LEGISLATIVO_19971218_463/1998-01-03_097G0496_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "4a1c9408bd6d799dc1178dec1e7570ecb22f13af4fdb039aeb31c29a4273b13f",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-12-18-463.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-12-18;463"
     },
@@ -6146,18 +6146,18 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-12-18-467.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-12-18;467"
     },
-    "DECRETO LEGISLATIVO_19971218_471/1998-01-08_097G0498_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "e0d6df5b33f05c388bde2fa021d07b6542c71b4668b84c3d43251e818f6ec9d2",
+    "DECRETO LEGISLATIVO_19971218_471/1998-01-08_097G0498_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "c6a6e26d5adaffc0f767f166fd337a00b2e36182c2b87b46b9490d3775ad39f9",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-12-18-471.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-12-18;471"
     },
-    "DECRETO LEGISLATIVO_19971218_472/1998-01-08_097G0499_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "17ee99b11b3c9d4e3dcb2c9352e4f3d1af0a36d9a225311b9fc6f789d3c41b32",
+    "DECRETO LEGISLATIVO_19971218_472/1998-01-08_097G0499_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "1ebc28993b8a6c5f780ffbade3e77ca16e65089244412b1825cd39a1558ebd7c",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-12-18-472.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-12-18;472"
     },
-    "DECRETO LEGISLATIVO_19971218_473/1998-01-08_097G0500_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "8e73e89867acea021e672a0b0b5d65412bc27e5ede4a598c1ce8258d352c9a91",
+    "DECRETO LEGISLATIVO_19971218_473/1998-01-08_097G0500_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "5e96939cd23dd27b3a6f4fc7d193f796b8b8ef3b17309b4860a1f686b4347cc2",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1997-12-18-473.md",
       "urn": "urn:nir:stato:decreto.legislativo:1997-12-18;473"
     },
@@ -6616,8 +6616,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1999-02-15-65.md",
       "urn": "urn:nir:stato:decreto.legislativo:1999-02-15;65"
     },
-    "DECRETO LEGISLATIVO_19990222_37/1999-02-25_099G0089_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "3e29b4a6dc198af1268eb8be466b899c9dabe8fb3ff9b814fdfe3f26eb8ce3bc",
+    "DECRETO LEGISLATIVO_19990222_37/1999-02-25_099G0089_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "774f6a45d0f78d19abd3c6d3091bbe4e66deb7ee74d7e495ed43e630e0cc4c09",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1999-02-22-37.md",
       "urn": "urn:nir:stato:decreto.legislativo:1999-02-22;37"
     },
@@ -6626,8 +6626,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1999-02-25-66.md",
       "urn": "urn:nir:stato:decreto.legislativo:1999-02-25;66"
     },
-    "DECRETO LEGISLATIVO_19990226_46/1999-03-05_099G0098_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "ed15850626b4b513b0ae2265c60a3f8e56b0e80c6fa2e3aa0a10eeca337f86a7",
+    "DECRETO LEGISLATIVO_19990226_46/1999-03-05_099G0098_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "4e161a735f89201294de370fc5b8f2e242876d0016a12abf790a7439a7a4a8ea",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1999-02-26-46.md",
       "urn": "urn:nir:stato:decreto.legislativo:1999-02-26;46"
     },
@@ -6661,8 +6661,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-1999-03-30-96.md",
       "urn": "urn:nir:stato:decreto.legislativo:1999-03-30;96"
     },
-    "DECRETO LEGISLATIVO_19990413_112/1999-04-27_099G0186_VIGENZA_2026-02-13_V0.xml": {
-      "sha256": "ef31f2f4d7390b54583f5bd8e45160a767416355ee7ad8417a2b298b111898fe",
+    "DECRETO LEGISLATIVO_19990413_112/1999-04-27_099G0186_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "d4c3bde44e3ebfddf63e8b7a5683cae54254313b158b33396fc31f14b7f39f39",
       "out": "Decreti Legislativi/stato-decreto.legislativo-1999-04-13-112.md",
       "urn": "urn:nir:stato:decreto.legislativo:1999-04-13;112"
     },
@@ -7191,8 +7191,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2000-02-18-41.md",
       "urn": "urn:nir:stato:decreto.legislativo:2000-02-18;41"
     },
-    "DECRETO LEGISLATIVO_20000218_47/2000-03-09_000G0085_VIGENZA_2026-02-13_V0.xml": {
-      "sha256": "156464e16c65523fd963adad06dd341fac14d75a2dcecab33ec4f235a3ae04e5",
+    "DECRETO LEGISLATIVO_20000218_47/2000-03-09_000G0085_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "b827e613e1fe95a9e9cbc96bbf1138931e5d4b5ddb3af0c00773fb21b42d22b6",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2000-02-18-47.md",
       "urn": "urn:nir:stato:decreto.legislativo:2000-02-18;47"
     },
@@ -7281,8 +7281,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2000-03-02-49.md",
       "urn": "urn:nir:stato:decreto.legislativo:2000-03-02;49"
     },
-    "DECRETO LEGISLATIVO_20000310_74/2000-03-31_000G0112_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "8ad3d56d63c843a3cf96b5a8abe454c943c22b5f04e36c5c8b5c885a2209c450",
+    "DECRETO LEGISLATIVO_20000310_74/2000-03-31_000G0112_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "2a290d1697e1523c18bb23e134996d5c2984eb0daec8045c0d7b7a6d69b37eff",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2000-03-10-74.md",
       "urn": "urn:nir:stato:decreto.legislativo:2000-03-10;74"
     },
@@ -7746,8 +7746,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2001-05-03-201.md",
       "urn": "urn:nir:stato:decreto.legislativo:2001-05-03;201"
     },
-    "DECRETO LEGISLATIVO_20010504_207/2001-06-01_001G0265_VIGENZA_2025-09-30_V0.xml": {
-      "sha256": "f0c75d8eea84095eadf05413dc32ed279379bba25f196f312d1e8242c5a5ebe3",
+    "DECRETO LEGISLATIVO_20010504_207/2001-06-01_001G0265_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "6128b92c0d87e76007c1b575d77b7ee00bd7ef00e208fcca11e5bda056137a98",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2001-05-04-207.md",
       "urn": "urn:nir:stato:decreto.legislativo:2001-05-04;207"
     },
@@ -8326,8 +8326,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2003-07-08-277.md",
       "urn": "urn:nir:stato:decreto.legislativo:2003-07-08;277"
     },
-    "DECRETO LEGISLATIVO_20030709_215/2003-08-12_003G0239_VIGENZA_2026-06-12_V0.xml": {
-      "sha256": "3816e3c887b1ad20951c60fcd41548a4c933afa7e31b8c8f22722a377913b0f5",
+    "DECRETO LEGISLATIVO_20030709_215/2003-08-12_003G0239_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "3184401c8eb93e862b54f77a13590a2d0b606eab448b60cd5d58c6ecf95a3f41",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2003-07-09-215.md",
       "urn": "urn:nir:stato:decreto.legislativo:2003-07-09;215"
     },
@@ -8391,8 +8391,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2003-09-03-257.md",
       "urn": "urn:nir:stato:decreto.legislativo:2003-09-03;257"
     },
-    "DECRETO LEGISLATIVO_20030910_276/2003-10-09_003G0297_VIGENZA_2026-02-13_V0.xml": {
-      "sha256": "99493a853c9ad055e52088027f325f31d9e4311c798b50081b1f665feea9a5af",
+    "DECRETO LEGISLATIVO_20030910_276/2003-10-09_003G0297_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "25f939755667ae1a0ac83fb90a8260a655e4f1dbfc90de47ddef2f914b812827",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2003-09-10-276.md",
       "urn": "urn:nir:stato:decreto.legislativo:2003-09-10;276"
     },
@@ -8446,8 +8446,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2003-12-05-343.md",
       "urn": "urn:nir:stato:decreto.legislativo:2003-12-05;343"
     },
-    "DECRETO LEGISLATIVO_20031212_344/2003-12-16_003G0372_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "37421a394f5589a7681769a333c58a556c2f8b3523390197dcc95b6e16ade6b8",
+    "DECRETO LEGISLATIVO_20031212_344/2003-12-16_003G0372_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "03e2069e8f18d8ec83f7cada8c2a6f6e2c89378311ab44a396c1847467cf8fa5",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2003-12-12-344.md",
       "urn": "urn:nir:stato:decreto.legislativo:2003-12-12;344"
     },
@@ -8621,8 +8621,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2004-03-29-102.md",
       "urn": "urn:nir:stato:decreto.legislativo:2004-03-29;102"
     },
-    "DECRETO LEGISLATIVO_20040329_99/2004-04-22_004G0131_VIGENZA_2026-12-24_V0.xml": {
-      "sha256": "2a3472e6afbc9196f021f6f82bbd5795a08f5e9a6680528264a5ae4f8eb3d8fa",
+    "DECRETO LEGISLATIVO_20040329_99/2004-04-22_004G0131_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "dded82e1bcfe01acd4ed6469b8954b8393e18861989bd8b31fd1a5396e158917",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2004-03-29-99.md",
       "urn": "urn:nir:stato:decreto.legislativo:2004-03-29;99"
     },
@@ -8836,8 +8836,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2005-02-21-36.md",
       "urn": "urn:nir:stato:decreto.legislativo:2005-02-21;36"
     },
-    "DECRETO LEGISLATIVO_20050228_38/2005-03-21_005G0061_VIGENZA_2026-07-21_V0.xml": {
-      "sha256": "1da0d01f60a71f451c8e919ecc3bdc9ca57b1944aa225541be20621633524bc5",
+    "DECRETO LEGISLATIVO_20050228_38/2005-03-21_005G0061_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "7444dd54bb4e43fa2f92fecd25e4616ba656fcb15b4907bfb1e6c17c6f8cdf98",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2005-02-28-38.md",
       "urn": "urn:nir:stato:decreto.legislativo:2005-02-28;38"
     },
@@ -9156,8 +9156,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2005-11-09-242.md",
       "urn": "urn:nir:stato:decreto.legislativo:2005-11-09;242"
     },
-    "DECRETO LEGISLATIVO_20051118_247/2005-12-01_005G0273_ORIGINALE_V0.xml": {
-      "sha256": "c3f7a9e739c149c5c8e7945c6a0f201186910782e74d70156ed85faac4227f13",
+    "DECRETO LEGISLATIVO_20051118_247/2005-12-01_005G0273_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "76ad13f6b57b4a105a21c4cf97ecc9a4a5e8c96a7da48cde7a7ec0b35e958f62",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2005-11-18-247.md",
       "urn": "urn:nir:stato:decreto.legislativo:2005-11-18;247"
     },
@@ -9181,8 +9181,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2005-11-28-253.md",
       "urn": "urn:nir:stato:decreto.legislativo:2005-11-28;253"
     },
-    "DECRETO LEGISLATIVO_20051205_252/2005-12-13_005G0278_VIGENZA_2026-10-30_V0.xml": {
-      "sha256": "2975316c39e206a3c2d75db698491685b99bd1f9699a1d2b52f1cb78efc17e44",
+    "DECRETO LEGISLATIVO_20051205_252/2005-12-13_005G0278_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "41b894a43872d0bc6b477a825189a8b822f6b4a01b88d50f341e38e6a0be3a2d",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2005-12-05-252.md",
       "urn": "urn:nir:stato:decreto.legislativo:2005-12-05;252"
     },
@@ -9411,8 +9411,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2006-04-10-195.md",
       "urn": "urn:nir:stato:decreto.legislativo:2006-04-10;195"
     },
-    "DECRETO LEGISLATIVO_20060411_198/2006-05-31_006G0216_VIGENZA_2026-06-11_V0.xml": {
-      "sha256": "d290f0d4a623492916f2e05778ae4053f728a6279f709f0dbedad6253d845686",
+    "DECRETO LEGISLATIVO_20060411_198/2006-05-31_006G0216_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "b6e47fe8e1b19a8fc1f2c2f27663c20a90aadc376a0be23eb6a021503458570d",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2006-04-11-198.md",
       "urn": "urn:nir:stato:decreto.legislativo:2006-04-11;198"
     },
@@ -9621,8 +9621,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2007-02-06-48.md",
       "urn": "urn:nir:stato:decreto.legislativo:2007-02-06;48"
     },
-    "DECRETO LEGISLATIVO_20070206_49/2007-04-13_007G0063_ORIGINALE_V0.xml": {
-      "sha256": "1b0ed992a0b6a9eca9c99714e2bef674ec653ce4c763ddba87d28cdc0337b4cc",
+    "DECRETO LEGISLATIVO_20070206_49/2007-04-13_007G0063_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "28e6d6e6f7a013727face88a15bc2a2c0e4f89d523d13765fffad9b3d04bfcb8",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2007-02-06-49.md",
       "urn": "urn:nir:stato:decreto.legislativo:2007-02-06;49"
     },
@@ -10366,8 +10366,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2010-02-23-49.md",
       "urn": "urn:nir:stato:decreto.legislativo:2010-02-23;49"
     },
-    "DECRETO LEGISLATIVO_20100304_28/2010-03-05_010G0050_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "ca02b99fc66e83a9b7b1d749b5dc7670bef422026ef63e840a09b50ceb2439f2",
+    "DECRETO LEGISLATIVO_20100304_28/2010-03-05_010G0050_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "0417832add6268d85d5a6e7409e9bb117bfbdc976be867fed07de3228b634804",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2010-03-04-28.md",
       "urn": "urn:nir:stato:decreto.legislativo:2010-03-04;28"
     },
@@ -10381,8 +10381,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2010-03-15-47.md",
       "urn": "urn:nir:stato:decreto.legislativo:2010-03-15;47"
     },
-    "DECRETO LEGISLATIVO_20100315_66/2010-05-08_010G0089_VIGENZA_2026-10-30_V0.xml": {
-      "sha256": "e2a82b87310e104b86b32aea883edf4b42077d0c0ef992bf9c874741ee0143c4",
+    "DECRETO LEGISLATIVO_20100315_66/2010-05-08_010G0089_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "71b30eea0ffb2960a7a10cbbf8766113a73c071d3d8995a38f89cd06a06285da",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2010-03-15-66.md",
       "urn": "urn:nir:stato:decreto.legislativo:2010-03-15;66"
     },
@@ -10721,8 +10721,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2011-03-03-28.md",
       "urn": "urn:nir:stato:decreto.legislativo:2011-03-03;28"
     },
-    "DECRETO LEGISLATIVO_20110314_23/2011-03-23_011G0066_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "b4b86ec8cab0864e5c00a15c2b6950c5b5a8fbf465b4cf9185edc49918e40bae",
+    "DECRETO LEGISLATIVO_20110314_23/2011-03-23_011G0066_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "05dd8083b1ad0f8f8f1aea4372a466379d5c5acdf11a04b9fd6c2bb39fa1953f",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2011-03-14-23.md",
       "urn": "urn:nir:stato:decreto.legislativo:2011-03-14;23"
     },
@@ -10806,8 +10806,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2011-04-21-67.md",
       "urn": "urn:nir:stato:decreto.legislativo:2011-04-21;67"
     },
-    "DECRETO LEGISLATIVO_20110506_68/2011-05-12_011G0112_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "703d797aa612a4459d567d5079d0fc79d6dc9a5e2ab7511ae193c3ce12160713",
+    "DECRETO LEGISLATIVO_20110506_68/2011-05-12_011G0112_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "830c2330a7947ea033d9d2ab4e63fa5a62ccf5abd52cdf62a2807103fc6382c1",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2011-05-06-68.md",
       "urn": "urn:nir:stato:decreto.legislativo:2011-05-06;68"
     },
@@ -11041,8 +11041,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2012-03-29-49.md",
       "urn": "urn:nir:stato:decreto.legislativo:2012-03-29;49"
     },
-    "DECRETO LEGISLATIVO_20120329_68/2012-05-31_012G0088_VIGENZA_2026-11-21_V0.xml": {
-      "sha256": "9e13ca0a302505bc599dbf7ecadef62aca97957920e0964500b5e2c1c5b66088",
+    "DECRETO LEGISLATIVO_20120329_68/2012-05-31_012G0088_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "855075f43f7ea3ba6b8e3d90a8856965dfc583c60b914a232f7dea6e9c210d7f",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2012-03-29-68.md",
       "urn": "urn:nir:stato:decreto.legislativo:2012-03-29;68"
     },
@@ -11181,8 +11181,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2012-08-14-148.md",
       "urn": "urn:nir:stato:decreto.legislativo:2012-08-14;148"
     },
-    "DECRETO LEGISLATIVO_20120814_149/2012-08-30_012G0170_ORIGINALE_V0.xml": {
-      "sha256": "03b806a0d0fd9f6c5e8f6ff5de0e0f842c106a5667d92fc0172310c7188d913f",
+    "DECRETO LEGISLATIVO_20120814_149/2012-08-30_012G0170_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "c32c87c5e8b3373fa97340e09dd1b0a08fccf9d2fd68d1eb254b9dc18ad2dbaa",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2012-08-14-149.md",
       "urn": "urn:nir:stato:decreto.legislativo:2012-08-14;149"
     },
@@ -11426,8 +11426,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2014-03-04-27.md",
       "urn": "urn:nir:stato:decreto.legislativo:2014-03-04;27"
     },
-    "DECRETO LEGISLATIVO_20140304_29/2014-03-17_14G00038_VIGENZA_2026-02-13_V0.xml": {
-      "sha256": "179f4c2a0d971b1dc69023b1404b923398e32159a87e7f027f6eb5ee5ab3445b",
+    "DECRETO LEGISLATIVO_20140304_29/2014-03-17_14G00038_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "1b308694e58dc6bbb67de844bca84adbb3b822649576af191d8d10b8945a924d",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2014-03-04-29.md",
       "urn": "urn:nir:stato:decreto.legislativo:2014-03-04;29"
     },
@@ -11466,8 +11466,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2014-03-04-43.md",
       "urn": "urn:nir:stato:decreto.legislativo:2014-03-04;43"
     },
-    "DECRETO LEGISLATIVO_20140304_44/2014-03-25_14G00056_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "52ec6608f25338e8a875923c27e34284f52595ae347a1aeabff68d05efb725c6",
+    "DECRETO LEGISLATIVO_20140304_44/2014-03-25_14G00056_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "fd4bba5f8f58724b068c0d7a153e606661499be1f4af9990293af3026c738c05",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2014-03-04-44.md",
       "urn": "urn:nir:stato:decreto.legislativo:2014-03-04;44"
     },
@@ -11556,8 +11556,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2014-11-10-163.md",
       "urn": "urn:nir:stato:decreto.legislativo:2014-11-10;163"
     },
-    "DECRETO LEGISLATIVO_20141121_175/2014-11-28_14G00190_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "1a11b622a37a00ecaeee835ccd8e427a64dc2afb17b2faea151e033bcc25d636",
+    "DECRETO LEGISLATIVO_20141121_175/2014-11-28_14G00190_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "13fb0776798357d3131e4d8e9c34e808b4d06d51fd521dde268a874c7b972ef2",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2014-11-21-175.md",
       "urn": "urn:nir:stato:decreto.legislativo:2014-11-21;175"
     },
@@ -11701,13 +11701,13 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2015-07-29-129.md",
       "urn": "urn:nir:stato:decreto.legislativo:2015-07-29;129"
     },
-    "DECRETO LEGISLATIVO_20150805_127/2015-08-18_15G00143_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "bc293b2df04fb4db642568fe4c2f25d4e22822cbfcfacf517108bb18b773e750",
+    "DECRETO LEGISLATIVO_20150805_127/2015-08-18_15G00143_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "040cca23a7a6339a6cba8ed42904fdcd7dda59bd6c6f4fcf4d5975da9cc91f21",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2015-08-05-127.md",
       "urn": "urn:nir:stato:decreto.legislativo:2015-08-05;127"
     },
-    "DECRETO LEGISLATIVO_20150805_128/2015-08-18_15G00146_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "49c7921d14c3c19d59bdbb66e941288113af1d9f387efa83369852ccb83b2932",
+    "DECRETO LEGISLATIVO_20150805_128/2015-08-18_15G00146_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "283f36544743702c150a71086a245ae56413a752d32a2565ee9157e69b7da64a",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2015-08-05-128.md",
       "urn": "urn:nir:stato:decreto.legislativo:2015-08-05;128"
     },
@@ -11751,13 +11751,13 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2015-08-18-145.md",
       "urn": "urn:nir:stato:decreto.legislativo:2015-08-18;145"
     },
-    "DECRETO LEGISLATIVO_20150914_147/2015-09-22_15G00163_VIGENZA_2026-07-18_V0.xml": {
-      "sha256": "baa4cfe3b02f2cfc9d343b047c11d63cd3dc06f1aa95d9bcd7cc3681c3f0bf0f",
+    "DECRETO LEGISLATIVO_20150914_147/2015-09-22_15G00163_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "1d312a413d234dd44e5fe9fd2aaebf1fbd7b33338289f48bdd87822d088e98fd",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2015-09-14-147.md",
       "urn": "urn:nir:stato:decreto.legislativo:2015-09-14;147"
     },
-    "DECRETO LEGISLATIVO_20150914_148/2015-09-23_15G00160_VIGENZA_2026-02-13_V0.xml": {
-      "sha256": "d1224af2b3d56d9327ea17fc62c9355e759601061dbc80f81ce681396a93685c",
+    "DECRETO LEGISLATIVO_20150914_148/2015-09-23_15G00160_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "84b31777ee6fbc786c96fed4edb61a834a17b51aad30b2f61371a6ec3c1b46f3",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2015-09-14-148.md",
       "urn": "urn:nir:stato:decreto.legislativo:2015-09-14;148"
     },
@@ -11791,8 +11791,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2015-09-24-158.md",
       "urn": "urn:nir:stato:decreto.legislativo:2015-09-24;158"
     },
-    "DECRETO LEGISLATIVO_20150924_159/2015-10-07_15G00170_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "50f87e25e0daba3e5fabbda90681ba819a0e8b62330f370529b0dfc95b0241de",
+    "DECRETO LEGISLATIVO_20150924_159/2015-10-07_15G00170_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "37b56f9903ebf7e8035c91ea00bc432855c7c3b663dd7fbd629297c7613a7aa7",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2015-09-24-159.md",
       "urn": "urn:nir:stato:decreto.legislativo:2015-09-24;159"
     },
@@ -12226,8 +12226,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2016-10-29-203.md",
       "urn": "urn:nir:stato:decreto.legislativo:2016-10-29;203"
     },
-    "DECRETO LEGISLATIVO_20161029_221/2016-11-26_16G00231_VIGENZA_2026-02-13_V0.xml": {
-      "sha256": "f18fcbf4d3ee793be604ae558f600cfa2c4992d3e6997015ac6682a446413f93",
+    "DECRETO LEGISLATIVO_20161029_221/2016-11-26_16G00231_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "7801a23e483c36afc0fbb82963ecb925f76fd7e9df6d209f9e4d90e2bfba754e",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2016-10-29-221.md",
       "urn": "urn:nir:stato:decreto.legislativo:2016-10-29;221"
     },
@@ -12491,8 +12491,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2017-05-29-94.md",
       "urn": "urn:nir:stato:decreto.legislativo:2017-05-29;94"
     },
-    "DECRETO LEGISLATIVO_20170529_95/2017-06-22_17G00087_VIGENZA_2026-10-30_V0.xml": {
-      "sha256": "2a1c8bc6844f503fc1ecef1dea036dd92c9e0150a36779a2d343c8648d3f2a5a",
+    "DECRETO LEGISLATIVO_20170529_95/2017-06-22_17G00087_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "3bd4acdc2f5d71ff24833a096b63442d3df0f9c1835b51dbd02bb1c8cc839f3e",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2017-05-29-95.md",
       "urn": "urn:nir:stato:decreto.legislativo:2017-05-29;95"
     },
@@ -12981,8 +12981,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2018-11-29-141.md",
       "urn": "urn:nir:stato:decreto.legislativo:2018-11-29;141"
     },
-    "DECRETO LEGISLATIVO_20181129_142/2018-12-28_18G00168_ORIGINALE_V0.xml": {
-      "sha256": "b1748264599bc906268602fc6cfb64cd10409245f6c80857a44f9799e0a2508c",
+    "DECRETO LEGISLATIVO_20181129_142/2018-12-28_18G00168_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "51b07e54bf0d00998a72841a615f565b03b52e4a63a7b023a038ef22f8033409",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2018-11-29-142.md",
       "urn": "urn:nir:stato:decreto.legislativo:2018-11-29;142"
     },
@@ -12991,8 +12991,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2018-12-13-147.md",
       "urn": "urn:nir:stato:decreto.legislativo:2018-12-13;147"
     },
-    "DECRETO LEGISLATIVO_20181227_148/2019-01-17_19G00004_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "1cde679cf924fb21190c1372675fb9b3bafada68dc70ea1d31c4e2b264343c7b",
+    "DECRETO LEGISLATIVO_20181227_148/2019-01-17_19G00004_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "b54ec1f9590c4f0e7a7328774b151e20e5dcb178bf0524e6193b0815ab8c53be",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2018-12-27-148.md",
       "urn": "urn:nir:stato:decreto.legislativo:2018-12-27;148"
     },
@@ -13181,8 +13181,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2020-06-10-48.md",
       "urn": "urn:nir:stato:decreto.legislativo:2020-06-10;48"
     },
-    "DECRETO LEGISLATIVO_20200610_49/2020-06-10_20G00067_VIGENZA_2025-09-30_V0.xml": {
-      "sha256": "a7b8bafe02a3650a728eee91bd5fd10f494166067bd49a1bbd28114d3e519b75",
+    "DECRETO LEGISLATIVO_20200610_49/2020-06-10_20G00067_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "2464e621a7a2bd73727950325d99786948568eb28af50000c1e6d38d5011411e",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2020-06-10-49.md",
       "urn": "urn:nir:stato:decreto.legislativo:2020-06-10;49"
     },
@@ -13206,8 +13206,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2020-07-14-84.md",
       "urn": "urn:nir:stato:decreto.legislativo:2020-07-14;84"
     },
-    "DECRETO LEGISLATIVO_20200730_100/2020-08-11_20G00119_VIGENZA_2026-02-13_V0.xml": {
-      "sha256": "29bc9b148c97567aaaeab2a1241e885e67fab81dc35ecdc7832d049b690f5f02",
+    "DECRETO LEGISLATIVO_20200730_100/2020-08-11_20G00119_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "168e476707c0701e060bc2ea55ba99ed729424e9b4af36f6c7bd70c971bf9501",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2020-07-30-100.md",
       "urn": "urn:nir:stato:decreto.legislativo:2020-07-30;100"
     },
@@ -13366,8 +13366,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2021-02-02-9.md",
       "urn": "urn:nir:stato:decreto.legislativo:2021-02-02;9"
     },
-    "DECRETO LEGISLATIVO_20210228_36/2021-03-18_21G00043_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "a5254b1a91afe9e30a105d40727bb966585fa8ae78d5d1b68367edead2dea87a",
+    "DECRETO LEGISLATIVO_20210228_36/2021-03-18_21G00043_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "a04e3e658b005d3d37298296b00664b90a266c2f3b351070775b49e056e7193a",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2021-02-28-36.md",
       "urn": "urn:nir:stato:decreto.legislativo:2021-02-28;36"
     },
@@ -13381,8 +13381,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2021-02-28-38.md",
       "urn": "urn:nir:stato:decreto.legislativo:2021-02-28;38"
     },
-    "DECRETO LEGISLATIVO_20210228_39/2021-03-19_21G00046_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "031e6acc7b7db74ac62cd01d80831e155b6a467c04a1ce64f57bfabf81458abf",
+    "DECRETO LEGISLATIVO_20210228_39/2021-03-19_21G00046_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "007c98642d6e097309930eeef91033aaa62c1360d8c285c729e96996e3401b02",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2021-02-28-39.md",
       "urn": "urn:nir:stato:decreto.legislativo:2021-02-28;39"
     },
@@ -13621,8 +13621,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2022-08-02-113.md",
       "urn": "urn:nir:stato:decreto.legislativo:2022-08-02;113"
     },
-    "DECRETO LEGISLATIVO_20220803_114/2022-08-08_22G00123_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "957688f56c8f0f5b1ce159975a2821c192e3b6f0e5254a410d2ae39f3d5b10eb",
+    "DECRETO LEGISLATIVO_20220803_114/2022-08-08_22G00123_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "5c0f01acf23381e86d189c625f5cb5609d35a4648c59f4824e386994430a2650",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2022-08-03-114.md",
       "urn": "urn:nir:stato:decreto.legislativo:2022-08-03;114"
     },
@@ -13751,8 +13751,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2023-02-23-27.md",
       "urn": "urn:nir:stato:decreto.legislativo:2023-02-23;27"
     },
-    "DECRETO LEGISLATIVO_20230301_32/2023-03-25_23G00040_VIGENZA_2026-02-13_V0.xml": {
-      "sha256": "85bac772b7db711127497f103c4a2038ff8a6d14d61b36bb28eff9cf3aca9008",
+    "DECRETO LEGISLATIVO_20230301_32/2023-03-25_23G00040_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "33ed6848b4eeaf870a904dbb3a5f7337b22eff8af7ffa6a81de8e4209bf9898b",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2023-03-01-32.md",
       "urn": "urn:nir:stato:decreto.legislativo:2023-03-01;32"
     },
@@ -13871,8 +13871,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2023-10-18-152.md",
       "urn": "urn:nir:stato:decreto.legislativo:2023-10-18;152"
     },
-    "DECRETO LEGISLATIVO_20231018_153/2023-11-03_23G00160_ORIGINALE_V0.xml": {
-      "sha256": "91b4b0764fadd658c291a47aa009a7afa2b71197641e51505f942f7e29d6af44",
+    "DECRETO LEGISLATIVO_20231018_153/2023-11-03_23G00160_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "feb03490f83f398fc19518bdb7dc07640ba12bd5ff2e0530bb8a5723402fc0ca",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2023-10-18-153.md",
       "urn": "urn:nir:stato:decreto.legislativo:2023-10-18;153"
     },
@@ -13951,13 +13951,13 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2023-12-21-226.md",
       "urn": "urn:nir:stato:decreto.legislativo:2023-12-21;226"
     },
-    "DECRETO LEGISLATIVO_20231227_209/2023-12-28_23G00222_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "674925cf31863c7ecbade1ff6bf66d114c463f939e686d96cb669937a80bb907",
+    "DECRETO LEGISLATIVO_20231227_209/2023-12-28_23G00222_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "6b5e1d3d35afb3ef10f6845ff54a133415303e0e855318ce5f9bd3a94f59cbfa",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2023-12-27-209.md",
       "urn": "urn:nir:stato:decreto.legislativo:2023-12-27;209"
     },
-    "DECRETO LEGISLATIVO_20231230_216/2023-12-30_23G00228_VIGENZA_2025-09-30_V0.xml": {
-      "sha256": "933481eb5f930140890f19890406f05a27cf08ba915e922e0c82b5873370bced",
+    "DECRETO LEGISLATIVO_20231230_216/2023-12-30_23G00228_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "4726ac5204cf58ccb5269c20e1186cc3d7fd74f09350c5329fa4dcf863898753",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2023-12-30-216.md",
       "urn": "urn:nir:stato:decreto.legislativo:2023-12-30;216"
     },
@@ -13971,13 +13971,13 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2023-12-30-220.md",
       "urn": "urn:nir:stato:decreto.legislativo:2023-12-30;220"
     },
-    "DECRETO LEGISLATIVO_20231230_221/2024-01-03_24G00002_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "b0f398490886157f440f76facd21566b7699c79af29ca53111cb56bf51832b7e",
+    "DECRETO LEGISLATIVO_20231230_221/2024-01-03_24G00002_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "ee9ddf796942964f9effc2060e6ba53c77f044b23633ad0f8a472a3317c41ab3",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2023-12-30-221.md",
       "urn": "urn:nir:stato:decreto.legislativo:2023-12-30;221"
     },
-    "DECRETO LEGISLATIVO_20240108_1/2024-01-12_24G00007_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "5ea0dd9043a46d1a5ea9883dfe919214f2268d1aba2e39fabe23d137f5e7b4dc",
+    "DECRETO LEGISLATIVO_20240108_1/2024-01-12_24G00007_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "595a97223badb478878065731acdb223813164fc51f0ee8fccbd82f121258468",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2024-01-08-1.md",
       "urn": "urn:nir:stato:decreto.legislativo:2024-01-08;1"
     },
@@ -13991,8 +13991,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2024-02-05-20.md",
       "urn": "urn:nir:stato:decreto.legislativo:2024-02-05;20"
     },
-    "DECRETO LEGISLATIVO_20240212_13/2024-02-21_24G00026_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "c47ebc129e65a46bf360f300d29afe673bea165a6cebad9b3bfd16de16c163e9",
+    "DECRETO LEGISLATIVO_20240212_13/2024-02-21_24G00026_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "97a92e3749d1592ff3699b491a01b06d662f56aabed1604c5d49657df899881e",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2024-02-12-13.md",
       "urn": "urn:nir:stato:decreto.legislativo:2024-02-12;13"
     },
@@ -14051,8 +14051,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2024-05-03-62.md",
       "urn": "urn:nir:stato:decreto.legislativo:2024-05-03;62"
     },
-    "DECRETO LEGISLATIVO_20240614_87/2024-06-28_24G00103_VIGENZA_2025-06-18_V0.xml": {
-      "sha256": "fce902b92734a08a3778f7be75a82609f0d9630ca691309d8f1de759c818e8f9",
+    "DECRETO LEGISLATIVO_20240614_87/2024-06-28_24G00103_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "95c82e673d8c54b23de6ee4d291c21dda2169ccc47f3850ea33c5dc311387ff4",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2024-06-14-87.md",
       "urn": "urn:nir:stato:decreto.legislativo:2024-06-14;87"
     },
@@ -14066,8 +14066,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2024-07-12-103.md",
       "urn": "urn:nir:stato:decreto.legislativo:2024-07-12;103"
     },
-    "DECRETO LEGISLATIVO_20240729_110/2024-08-07_24G00128_VIGENZA_2026-04-03_V0.xml": {
-      "sha256": "67538a6850ae718b10abb312d9b0c74fc4c346871c8a0b5a64fd62895fa255dc",
+    "DECRETO LEGISLATIVO_20240729_110/2024-08-07_24G00128_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "b465bffc24b38fa8ccdab08fdc3719345a58ca35e263f255ae9d8fa5f46ea066",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2024-07-29-110.md",
       "urn": "urn:nir:stato:decreto.legislativo:2024-07-29;110"
     },
@@ -14076,8 +14076,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2024-07-30-116.md",
       "urn": "urn:nir:stato:decreto.legislativo:2024-07-30;116"
     },
-    "DECRETO LEGISLATIVO_20240805_108/2024-08-05_24G00127_ORIGINALE_V0.xml": {
-      "sha256": "eaa629ec8bdb657d32953eb1339bf1dbd1596f73e30a0fbb79f454b944592faf",
+    "DECRETO LEGISLATIVO_20240805_108/2024-08-05_24G00127_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "ad2f6e9bbc69927a2a0ff47cf4784f69c56187a5cce30e9c43d17a8f62a365ac",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2024-08-05-108.md",
       "urn": "urn:nir:stato:decreto.legislativo:2024-08-05;108"
     },
@@ -14126,8 +14126,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2024-09-13-136.md",
       "urn": "urn:nir:stato:decreto.legislativo:2024-09-13;136"
     },
-    "DECRETO LEGISLATIVO_20240918_139/2024-10-02_24G00157_VIGENZA_2026-06-12_V0.xml": {
-      "sha256": "b875ab57c9d05938c8f05392f0cafbb4efe3ad7be6fe590bfb82b9ed5c3235c0",
+    "DECRETO LEGISLATIVO_20240918_139/2024-10-02_24G00157_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "38ab920f7bb6bc05f617ab77f85dc8c64edd62874301c3cc6c4cd115ecd02fdc",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2024-09-18-139.md",
       "urn": "urn:nir:stato:decreto.legislativo:2024-09-18;139"
     },
@@ -14201,8 +14201,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2024-12-10-211.md",
       "urn": "urn:nir:stato:decreto.legislativo:2024-12-10;211"
     },
-    "DECRETO LEGISLATIVO_20241213_192/2024-12-16_24G00214_VIGENZA_2026-07-18_V0.xml": {
-      "sha256": "a044729a75fbf22b0d0eaaf00a72a9788cae966408c1d8504a33c69bee0d01d6",
+    "DECRETO LEGISLATIVO_20241213_192/2024-12-16_24G00214_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "f36304e60262bbcaa4cbda2e6af2cf53106d96cf8385268e7e40bd48fbbf4e10",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2024-12-13-192.md",
       "urn": "urn:nir:stato:decreto.legislativo:2024-12-13;192"
     },
@@ -14276,8 +14276,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2025-05-21-77.md",
       "urn": "urn:nir:stato:decreto.legislativo:2025-05-21;77"
     },
-    "DECRETO LEGISLATIVO_20250612_81/2025-06-12_25G00090_ORIGINALE_V0.xml": {
-      "sha256": "294bfa0a3b25f8c03498b5c7b8457bd5a9c89acefcdb14f6c960391069854969",
+    "DECRETO LEGISLATIVO_20250612_81/2025-06-12_25G00090_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "732d50d1d9fe237ee24e80870a50d41d8d41594ff675c1dacba7c0aad6659f53",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2025-06-12-81.md",
       "urn": "urn:nir:stato:decreto.legislativo:2025-06-12;81"
     },
@@ -14356,8 +14356,8 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2025-12-04-185.md",
       "urn": "urn:nir:stato:decreto.legislativo:2025-12-04;185"
     },
-    "DECRETO LEGISLATIVO_20251204_186/2025-12-12_25G00194_VIGENZA_2026-03-13_V0.xml": {
-      "sha256": "d1a1a2e14daa194115ef1c77ff52fa7e081e1ae6f6ee372ce0bf5bcba751a0ab",
+    "DECRETO LEGISLATIVO_20251204_186/2025-12-12_25G00194_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "d6c5a87fcd8a51bbbe4b2129001d7c672f03571420e08ab83e94b4e3105ce743",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2025-12-04-186.md",
       "urn": "urn:nir:stato:decreto.legislativo:2025-12-04;186"
     },
@@ -14366,13 +14366,13 @@
       "out": "Decreti Legislativi/stato-decreto.legislativo-2025-12-10-187.md",
       "urn": "urn:nir:stato:decreto.legislativo:2025-12-10;187"
     },
-    "DECRETO LEGISLATIVO_20251210_194/2025-12-22_25G00201_ORIGINALE_V0.xml": {
-      "sha256": "2d83f7334995898512475545632ed991ee3e7d293fc93cf4db3ed623c97990ad",
+    "DECRETO LEGISLATIVO_20251210_194/2025-12-22_25G00201_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "f35244b45c61a6a6140c7eb2dffbdb05d3d7d5340f633508438eb321f466d0db",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2025-12-10-194.md",
       "urn": "urn:nir:stato:decreto.legislativo:2025-12-10;194"
     },
-    "DECRETO LEGISLATIVO_20251218_192/2025-12-19_25G00202_VIGENZA_2026-09-24_V0.xml": {
-      "sha256": "64ace45c87b53f0c60ff850dfabc8c75272a126f2aed121ee92db27a5ca237b0",
+    "DECRETO LEGISLATIVO_20251218_192/2025-12-19_25G00202_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "9fe91c13af55532e01ba30bb3558fa8206519783ada0c2112da579acb6aab3ae",
       "out": "Decreti Legislativi/stato-decreto.legislativo-2025-12-18-192.md",
       "urn": "urn:nir:stato:decreto.legislativo:2025-12-18;192"
     },

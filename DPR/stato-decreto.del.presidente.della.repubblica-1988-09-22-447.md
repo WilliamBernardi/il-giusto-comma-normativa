@@ -8,9 +8,9 @@ codice_redazionale: 088G0492
 vigente: true
 source: normattiva-opendata
 collection: DPR
-vigenza_date: 2026-11-28
-zip_date: 2026-12-03
-fetched_at: 2026-12-03
+vigenza_date: 2026-12-02
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO DEL PRESIDENTE DELLA REPUBBLICA
@@ -8545,8 +8545,8 @@ Salvo quanto previsto dall'articolo 393 comma 4, la durata delle indagini prelim
                                 
                                     i delitti appresso indicati: 
  1) delitti di cui agli articoli 285, 286, 416-bis e 422 del codice penale, 291-ter, limitatamente alle ipotesi aggravate previste dalle lettere a), d) ed e) del comma 2, e 291-quater, comma 4, del testo unico approvato con decreto del Presidente della Repubblica 23 gennaio 1973, n. 43; 
- 2) delitti consumati o tentati di cui agli articoli 575, 628, terzo comma, ((628-bis,)) 629, secondo comma, e 630 dello stesso codice penale; 
- 3) delitti commessi avvalendosi delle condizioni previste dall'articolo 416-bis del codice penale ovvero al fine di agevolare l'attivita' delle associazioni previste dallo stesso articolo; 
+ 2) delitti consumati o tentati di cui agli articoli 575, 628, terzo comma, 628-bis, 629, secondo comma, e 630 dello stesso codice penale; 
+ 3) ((delitto di cui all'articolo 452-quaterdecies del codice penale e)) delitti commessi avvalendosi delle condizioni previste dall'articolo 416-bis del codice penale ovvero al fine di agevolare l'attivita' delle associazioni previste dallo stesso articolo; 
  4) delitti commessi per finalita' di terrorismo o di eversione dell'ordinamento costituzionale per i quali la legge stabilisce la pena della reclusione non inferiore nel minimo a cinque anni o nel massimo a dieci anni, nonche' delitti di cui agli articoli 270, terzo comma, e 306, secondo comma, del codice penale; 
  5) delitti di illegale fabbricazione, introduzione nello Stato, messa in vendita, cessione, detenzione e porto in luogo pubblico o aperto al pubblico di armi da guerra o tipo guerra o parti di esse, di esplosivi, di armi clandestine nonche' di piu' armi comuni da sparo escluse quelle previste dall'articolo 2, comma terzo, della legge 18 aprile 1975, n. 110; 
  6) delitti di cui agli articoli 73, limitatamente alle ipotesi aggravate ai sensi dell'articolo 80, comma 2, e 74 del testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza, approvato con decreto del Presidente della Rupubblica 9 ottobre 1990, n. 309, e successive modificazioni; 

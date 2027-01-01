@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2025-12-18;192
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-08-12
-zip_date: 2026-11-12
-fetched_at: 2026-11-12
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -123,25 +123,9 @@ All'articolo 8 del decreto-legge 21 giugno 2022, n. 73, convertito, con modifica
                                         all'articolo 7, dopo il comma 4 e' aggiunto il seguente: 
  «4-bis. Ai fini del presente articolo si applica l'articolo 5, comma 5-bis.».
 
-## Art. 5. — Norma di interpretazione autentica dell'articolo 177, comma 2-ter, del testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917
+## Art. 5. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-1.
-                        
-                            
-                                In deroga all'articolo 1, comma 2, della legge 27 luglio 2000, n. 212, l'articolo 177, comma 2-ter del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, si interpreta nel senso che le disposizioni di cui al comma 2-bis dello stesso articolo 177 si applicano a condizione che: 
- 
-                            
-                            
-                                a)
-                                
-                                    le percentuali di cui al comma 2-bis ivi indicate sussistano per le partecipazioni dalla stessa detenute dalla societa' conferita direttamente in soggetti diversi da quelli di cui all'articolo 162-bis, comma 1, lettere b) o c), numero 1), del citato testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica n. 917 del 1986, oppure indirettamente tramite altre societa' rientranti tra i soggetti di cui all'articolo 162-bis, comma 1, lettere b) o c), numero 1, del medesimo testo unico da essa controllate, ai sensi dell'articolo 2359, comma 1, numeri 1) e 2), del codice civile; 
 
-                                
-                            
-                            
-                                b)
-                                
-                                    il valore contabile complessivo dei patrimoni netti delle societa' partecipate, rilevanti ai fini della lettera a), sia costituito prevalentemente dal valore contabile dei patrimoni netti delle societa' di cui sono detenute le partecipazioni che rappresentano una percentuale di diritti di voto oppure una partecipazione al capitale o al patrimonio superiori alle soglie indicate al comma 2-bis, calcolate tenendo conto della eventuale demoltiplicazione prodotta dalla catena partecipativa; a tal fine, il valore contabile dei patrimoni netti delle societa' partecipate e' determinato sulla base dei dati risultanti dal bilancio relativo all'ultimo esercizio antecedente al conferimento, tenendo conto della eventuale demoltiplicazione prodotta dalla catena partecipativa e senza considerare i valori contabili dei patrimoni netti delle societa' rientranti tra i soggetti indicati all'articolo 162-bis, comma 1, lettere b) o c), numero 1) del testo unico di cui al decreto del Presidente della Repubblica n. 917 del 1986.».
 
 ## Art. 6. — Modifiche alla disciplina della scissione mediante scorporo
 
@@ -391,13 +375,9 @@ a) delle imposte anticipate collegate a un accordo concluso o modificato dopo il
 
 Le disposizioni di cui al comma 1 si applicano dagli esercizi che decorrono a partire dal 31 dicembre 2023.
 
-## Art. 10. — Sospensione di una convenzione contro le doppie imposizioni stipulata dall'Italia
+## Art. 10. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-Se una giurisdizione estera sospende unilateralmente l'applicazione di una o piu' disposizioni di una convenzione contro le doppie imposizioni sul reddito e, ove applicabile, sul patrimonio, vigente con l'Italia, l'applicazione delle medesime disposizioni nell'ordinamento italiano e' sospesa, a titolo di contromisura, con pari decorrenza. La sospensione e' comunicata alla controparte per le vie diplomatiche ed e' pubblicato avviso nella Gazzetta Ufficiale della Repubblica Italiana.
 
-Nel periodo di sospensione di cui al comma 1, e comunque non oltre il periodo di imposta 2028, la doppia imposizione e' eliminata alle condizioni e nei limiti previsti dall'articolo 165 del testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917. Si applicano le ritenute alla fonte previste dall'ordinamento tributario italiano sui redditi corrisposti a soggetti residenti nella giurisdizione con la quale la convenzione contro le doppie imposizioni e' sospesa sino al termine della sospensione della convenzione ad opera della controparte. Non si fa luogo all'applicazione di sanzioni e interessi.
-
-Il presente articolo non si applica nei casi di estinzione dei trattati contro le doppie imposizioni.
 
 ## - Capo IV Disposizioni in materia di basi imponibili dell'imposta sulle successioni e donazioni e dell'imposta di registro
 
@@ -498,13 +478,9 @@ All'articolo 11, comma 2, della legge 27 luglio 2000, n. 212, dopo le parole: «
                                     all'articolo 11, il comma 3, e' sostituito dal seguente: 
  «3. La presentazione delle istanze di interpello, in relazione a fattispecie particolarmente complesse, e' in ogni caso subordinata al versamento di un contributo, destinato a finanziare iniziative per implementare la formazione del personale delle Agenzie fiscali, la cui misura e le cui modalita' di corresponsione sono individuate con regolamento del Ministro dell'economia e delle finanze, ai sensi dell'articolo 17, comma 3, della legge 23 agosto 1988, n. 400, in funzione della tipologia di contribuente, del suo volume di affari o di ricavi e della tipologia d'interpello presentata.».
 
-## Art. 14. — Disposizioni in materia di adempimento collaborativo
+## Art. 14. — ((ARTICOLO ABROGATO DAL D.LGS. 5 AGOSTO 2026, N. 141))
 
-In deroga alle disposizioni di cui all'articolo 7, comma 2, del decreto legislativo 5 agosto 2015, n. 128, per le domande di adesione al regime di adempimento collaborativo presentate nei periodi di imposta 2024 e 2025, l'Agenzia delle entrate, al sussistere degli altri requisiti soggettivi e oggettivi previsti dalla normativa vigente, procede all'ammissione dei contribuenti al regime anche in assenza della certificazione del sistema integrato di rilevazione, misurazione, gestione e controllo del rischio fiscale di cui all'articolo 4, comma 1-bis, del medesimo decreto.
 
-Nei casi di cui al comma 1 la certificazione del sistema integrato di rilevazione, misurazione, gestione e controllo del rischio fiscale deve essere prodotta entro il termine del ((31 dicembre 2026))
-
-Per i soggetti di cui al comma 1, la mancata presentazione della certificazione del sistema integrato di rilevazione, misurazione, gestione e controllo del rischio fiscale entro il termine fissato al comma 2 costituisce causa di esclusione dal regime ai sensi dell'articolo 7, comma 3, del decreto legislativo n. 128 del 2015 per inosservanza degli impegni assunti.
 
 ## - Capo VI Disposizioni in materia di riscossione
 

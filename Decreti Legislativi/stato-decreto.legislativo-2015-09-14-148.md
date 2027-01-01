@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2015-09-14;148
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-01-01
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -710,7 +710,7 @@ In deroga all'articolo 23, comma 4, terzo periodo, del citato decreto legislativ
 
 L'accordo di cui al comma 1 puo' altresi' prevedere che i centri per l'impiego o i soggetti privati accreditati ai sensi dell'articolo 12 del citato decreto legislativo n. 150 del 2015 possano partecipare alle attivita' di mantenimento e sviluppo delle competenze, da realizzare con l'eventuale concorso dei fondi interprofessionali per la formazione continua, di cui all'articolo 118 della legge 23 dicembre 2000, n. 388.
 
-Il lavoratore che, nel periodo in cui usufruisce del servizio di cui al comma 2, accetta l'offerta di un contratto di lavoro con altro datore, la cui impresa non presenta assetti proprietari sostanzialmente coincidenti con quelli dell'impresa del datore in essere, beneficia dell'esenzione dal reddito imponibile ai fini IRPEF delle somme percepite in dipendenza della cessazione del rapporto di lavoro, entro il limite massimo di nove mensilita' della retribuzione di riferimento per il calcolo del trattamento di fine rapporto. Le eventuali ulteriori somme pattuite nella stessa sede sono soggette al regime fiscale applicabile ai sensi della disciplina vigente.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 Nei casi di cui al comma 4, il lavoratore ha diritto altresi' alla corresponsione di un contributo mensile pari al 50 per cento del trattamento straordinario di integrazione salariale che gli sarebbe stato altrimenti corrisposto.
 
@@ -732,7 +732,7 @@ L'esonero e' riconosciuto per una durata non superiore a:
                                 b)
                                 
                                     dodici mesi, in caso di assunzione con contratto a tempo determinato. Nel caso in cui, nel corso del suo svolgimento, il predetto contratto venga trasformato in contratto a tempo indeterminato, il beneficio contributivo spetta per ulteriori sei mesi. 
- (21) ((22))
+ (21) (22)
 
 ---------------
                             AGGIORNAMENTO (21)

@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2025-12-04;186
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-03-01
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -144,11 +144,9 @@ All'articolo 1, comma 683, secondo periodo, della legge 30 dicembre 2021, n. 234
 
 ## - Titolo II DISPOSIZIONI IN MATERIA DI CRISI D'IMPRESA   Capo I Disposizioni in materia di imposte sui redditi
 
-## Art. 8. — Modifica all'articolo 88 del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917
+## Art. 8. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-L'articolo 88, comma 4-ter, del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, si interpreta nel senso che non si considerano sopravvenienze attive, ai sensi del primo periodo di tale disposizione, le riduzioni dei debiti dell'impresa anche in sede di concordato nella liquidazione giudiziale, di concordato minore liquidatorio e di concordato semplificato per la liquidazione del patrimonio e non costituiscono sopravvenienze attive, ai sensi del secondo periodo del medesimo comma 4-ter, le riduzioni dei debiti dell'impresa anche nei casi di concordato minore in continuita' aziendale, di accordo di ristrutturazione dei debiti omologato ai sensi degli articoli 57, 60 e 61 del decreto legislativo 12 gennaio 2019, n. 14, di un piano attestato ai sensi dell'articolo 56 del citato decreto legislativo n. 14 del 2019, pubblicato nel registro delle imprese, ovvero di un piano di ristrutturazione soggetto a omologazione.
 
-Non si da' luogo al rimborso delle maggiori imposte versate per effetto di interpretazioni difformi da quella di cui al comma 1.
 
 ## - Titolo III DISPOSIZIONI IN MATERIA DI IMPOSTA SUL VALORE AGGIUNTO   Capo I Revisione della disciplina della detrazione
 

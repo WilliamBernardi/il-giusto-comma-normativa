@@ -8,9 +8,9 @@ codice_redazionale: 003G0297
 vigente: true
 source: normattiva-opendata
 collection: Leggi delega e relativi provvedimenti delegati
-vigenza_date: 2025-12-31
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -618,24 +618,27 @@ I soggetti autorizzati alla somministrazione di lavoro sono tenuti a versare ai 
                         
                             
                                 I soggetti autorizzati alla somministrazione di lavoro sono altresi' tenuti e versare ai fondi di cui al comma 4 un contributo pari al 4 per cento della retribuzione corrisposta ai lavoratori assunti con contratto a tempo indeterminato. Le risorse sono destinate a: 
-
+ 
                             
                             
                                 a)
                                 
                                     iniziative comuni finalizzate a garantire l'integrazione del reddito dei lavoratori assunti con contratto a tempo indeterminato in caso di fine lavori; 
+
                                 
                             
                             
                                 b)
                                 
                                     iniziative comuni finalizzate a verificare l'utilizzo della somministrazione di lavoro e la sua efficacia anche in termini di promozione della emersione del lavoro non regolare e di contrasto agli appalti illeciti; 
+
                                 
                             
                             
                                 c)
                                 
                                     iniziative per l'inserimento o il reinserimento nel mercato del lavoro di lavoratori svantaggiati anche in regime di accreditamento con le regioni; 
+
                                 
                             
                             
@@ -645,18 +648,19 @@ I soggetti autorizzati alla somministrazione di lavoro sono tenuti a versare ai 
 
 Gli interventi di cui ai commi 1 e 2 sono attuati nel quadro delle politiche e delle misure stabilite dal contratto collettivo nazionale di lavoro delle imprese di somministrazione di lavoro, sottoscritto dalle organizzazioni dei datori di lavoro e dei lavoratori comparativamente piu' rappresentative a livello nazionale ovvero, in mancanza, dai fondi di cui al comma 4. (40)
 
-((3-bis. In considerazione dei rapidi cambiamenti del mercato del lavoro che richiedono il tempestivo adeguamento delle competenze dei candidati a una missione e dei lavoratori assunti a tempo determinato o indeterminato e della necessita' di reperire e formare le professionalita' necessarie per soddisfare i fabbisogni delle imprese e per favorire l'attuazione del Piano nazionale di ripresa e resilienza, e' consentito l'utilizzo congiunto, sostitutivo o integrativo delle risorse di cui ai commi 1 e 2 in deroga alle disposizioni del comma 3))
+In considerazione dei rapidi cambiamenti del mercato del lavoro che richiedono il tempestivo adeguamento delle competenze dei candidati a una missione e dei lavoratori assunti a tempo determinato o indeterminato e della necessita' di reperire e formare le professionalita' necessarie per soddisfare i fabbisogni delle imprese e per favorire l'attuazione del Piano nazionale di ripresa e resilienza, e' consentito l'utilizzo congiunto, sostitutivo o integrativo delle risorse di cui ai commi 1 e 2 in deroga alle disposizioni del comma 3.
 
 4.
                         
                             
                                 I contributi di cui ai commi 1 e 2 sono rimessi a un fondo bilaterale appositamente costituito, anche nell'ente bilaterale, dalle parti stipulanti il contratto collettivo nazionale delle imprese di somministrazione di lavoro: 
-
+ 
                             
                             
                                 a)
                                 
                                     come soggetto giuridico di natura associativa ai sensi dell'articolo 36 del codice civile; 
+
                                 
                             
                             
@@ -669,7 +673,7 @@ Il Ministero del lavoro e delle politiche sociali esercita la vigilanza sulla ge
 
 Restano in ogni caso salve le clausole dei contratti collettivi nazionali di lavoro stipulate ai sensi dell'articolo 1, comma 3, della legge 24 giugno 1997, n. 196.
 
-I contributi versati ai sensi dei commi 1 e 2 si intendono soggetti alla disciplina di cui all'articolo 26-bis della legge 24 giugno 1997, n. 196.
+((COMMA ABROGATO DAL D.LGS. 19 GENNAIO 2026, N. 10)).
 
 In caso di omissione, anche parziale, dei contributi di cui ai commi 1 e 2, il datore di lavoro e' tenuto a corrispondere al fondo di cui al comma 4, oltre al contributo omesso, gli interessi nella misura prevista dal tasso indicato all'articolo 1 del decreto del Ministero dell'economia e delle finanze 26 settembre 2005, pubblicato nella Gazzetta Ufficiale n. 236 del 10 ottobre 2005, piu' il 5 per cento, nonche' una sanzione amministrativa di importo pari al contributo omesso.
 

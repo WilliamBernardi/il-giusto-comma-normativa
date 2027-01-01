@@ -7,8 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2018-11-29;142
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -254,287 +255,29 @@ All'articolo 1, comma 143, della legge 28 dicembre 2015, n. 208, le parole «il 
 
 ## - Capo IV Disposizioni in materia di disallineamenti da ibridi
 
-## Art. 6. — Definizioni
+## Art. 6. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-1.
-                        
-                            
-                                Ai fini degli articoli del presente Capo si intende per: 
- 
-                            
-                            
-                                a)
-                                
-                                    «disallineamento», un effetto di doppia deduzione o di deduzione senza inclusione; 
 
-                                
-                            
-                            
-                                b)
-                                
-                                    «doppia deduzione», una deduzione dello stesso componente negativo di reddito nella giurisdizione in cui e' sostenuto ovvero che si ritiene sia sostenuto, ossia la giurisdizione del pagatore e in un'altra giurisdizione, ossia la giurisdizione dell'investitore.
-Nel caso di un componente negativo di reddito sostenuto da un'entita' ibrida o da una stabile organizzazione, la giurisdizione del pagatore e' la giurisdizione in cui l'entita' ibrida o la stabile organizzazione e' stabilita o localizzata; 
 
-                                
-                            
-                            
-                                c)
-                                
-                                    «deduzione senza inclusione», la deduzione di un componente negativo di reddito in qualsiasi giurisdizione in cui lo stesso sia sostenuto ovvero si ritiene sia sostenuto, ossia la giurisdizione del pagatore, senza la corrispondente inclusione, a fini fiscali, del correlato componente positivo di reddito nella diversa giurisdizione del beneficiario. La giurisdizione del beneficiario e' qualsiasi giurisdizione in cui il componente positivo di reddito e' conseguito ovvero si ritiene conseguito a norma delle leggi di qualsiasi altra giurisdizione; 
+## Art. 7. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-                                
-                            
-                            
-                                d)
-                                
-                                    «deduzione», l'importo considerato deducibile ai fini delle imposte sui redditi a norma delle leggi della giurisdizione del pagatore o dell'investitore. Il termine «deducibile» va interpretato di conseguenza; 
 
-                                
-                            
-                            
-                                e)
-                                
-                                    «inclusione», l'importo che rileva ai fini del calcolo del reddito imponibile a norma delle leggi della giurisdizione del beneficiario. Un componente positivo di reddito conseguito in base alle previsioni contrattuali che regolano uno strumento finanziario non e' considerato incluso nella misura in cui esso beneficia di sgravi fiscali che sono esclusiva conseguenza della sua qualificazione in base alle leggi della giurisdizione del beneficiario. Il termine «incluso» va interpretato di conseguenza; 
 
-                                
-                            
-                            
-                                f)
-                                
-                                    «sgravio fiscale», l'esenzione totale o parziale dall'imposizione, l'esclusione dal concorso alla formazione della base imponibile, la riduzione dell'aliquota d'imposta applicabile ovvero un qualsiasi credito o rimborso di imposta, diverso da un credito per ritenute alla fonte; 
+## Art. 8. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-                                
-                            
-                            
-                                g)
-                                
-                                    «reddito a doppia inclusione», qualsiasi elemento di reddito incluso a norma delle leggi di entrambe le giurisdizioni in cui si e' verificato il disallineamento; 
 
-                                
-                            
-                            
-                                h)
-                                
-                                    «soggetto» un individuo o un'entita'; 
 
-                                
-                            
-                            
-                                i)
-                                
-                                    «entita' ibrida», qualsiasi entita' o accordo che in base alla legislazione di uno Stato e' considerato un soggetto passivo ai fini delle imposte sui redditi e i cui componenti positivi e negativi di reddito sono considerati componenti positivi e negativi di reddito di un altro o di altri soggetti passivi a norma delle leggi di un'altra giurisdizione; 
+## Art. 9. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-                                
-                            
-                            
-                                l)
-                                
-                                    «strumento finanziario», qualsiasi strumento che da' origine a componenti positivi di reddito propri di un rapporto giuridico di finanziamento ovvero di un investimento di capitale e assoggettati ad imposizione secondo le corrispondenti regole riguardanti i rapporti di debito, di capitale o dei derivati, in base alle leggi della giurisdizione del beneficiario o del pagatore; 
 
-                                
-                            
-                            
-                                m)
-                                
-                                    «operatore finanziario», un soggetto che esercita regolarmente l'attivita' di acquisto o di vendita di strumenti finanziari per proprio conto a scopo di lucro; 
 
-                                
-                            
-                            
-                                n)
-                                
-                                    «trasferimento ibrido», qualsiasi accordo di trasferimento di uno strumento finanziario in cui il rendimento sottostante e' considerato, ai fini fiscali, come conseguito simultaneamente da piu' di una delle parti dell'accordo ovvero il cui rendimento sottostante e' rilevante per la determinazione della sua remunerazione; 
+## Art. 10. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-                                
-                            
-                            
-                                o)
-                                
-                                    «trasferimento ibrido sul mercato», qualsiasi trasferimento ibrido posto in essere da un operatore finanziario nell'ambito della propria attivita' ordinaria e non nel quadro di un accordo strutturato; 
 
-                                
-                            
-                            
-                                p)
-                                
-                                    «stabile organizzazione disconosciuta», l'esercizio di attivita' che, in base alla giurisdizione di residenza del contribuente, costituisce stabile organizzazione e che, a norma delle leggi dell'altra giurisdizione, non costituisce una stabile organizzazione; 
 
-                                
-                            
-                            
-                                q)
-                                
-                                    «accordo strutturato», un accordo che determina un disallineamento da ibridi in cui l'impatto economico del disallineamento e' stato valutato nella negoziazione dei termini dell'accordo ovvero un accordo finalizzato a produrre un disallineamento da ibridi, salvo che il contribuente o un'impresa associata possa ragionevolmente non essere consapevole di tale disallineamento e non abbia condiviso il valore del beneficio fiscale risultante dal disallineamento da ibridi; 
+## Art. 11. — ((ARTICOLO ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117))
 
-                                
-                            
-                            
-                                r)
-                                
-                                    «disallineamento da ibridi», una situazione che coinvolge un soggetto passivo in cui: 
- 1) un componente negativo di reddito, in base alle previsioni contrattuali che regolano uno strumento finanziario ovvero un trasferimento ibrido, genera una deduzione senza inclusione e congiuntamente: 
- 1.1. il corrispondente componente positivo di reddito non e' incluso dalla giurisdizione del beneficiario in un periodo d'imposta che inizia entro 12 mesi dalla fine del periodo d'imposta del pagatore con riferimento al quale il componente negativo di reddito e' stato dedotto; 
- 1.2. il disallineamento e' imputabile a differenze nella qualificazione dello strumento finanziario o del componente reddituale in base alla giurisdizione del pagatore ed a quella diversa del beneficiario; 
- 2) in ogni caso, un componente negativo di reddito sostenuto ovvero che si ritiene sia sostenuto in base alle previsioni contrattuali che regolano uno strumento finanziario ovvero un trasferimento ibrido non genera un disallineamento da ibridi se lo sgravio fiscale concesso nella giurisdizione del beneficiario e' dovuto esclusivamente allo status fiscale di quest'ultimo o al fatto che lo strumento e' soggetto ai termini di un regime fiscale speciale; 
- 3) un componente negativo di reddito sostenuto ovvero che si ritiene sia sostenuto a favore di un'entita' ibrida genera un effetto di deduzione senza inclusione e il disallineamento e' il risultato di differenze nell'allocazione del corrispondente componente positivo di reddito a favore dell'entita' ibrida in base alle leggi della giurisdizione in cui e' stabilita o registrata l'entita' ibrida ed alle leggi della giurisdizione di qualsiasi soggetto con una partecipazione in tale entita' ibrida. In ogni caso, un componente negativo di reddito sostenuto ovvero che si ritiene sia sostenuto non determina un disallineamento da ibridi laddove la deduzione senza inclusione si sarebbe verificata in ogni caso a causa dello status di esenzione dall'imposta del beneficiario a norma delle leggi della sua giurisdizione di residenza ovvero di localizzazione; 
- 4) un componente negativo di reddito sostenuto ovvero che si ritiene sia sostenuto a favore di un'entita' avente una o piu' stabili organizzazioni genera un effetto di deduzione senza inclusione e tale disallineamento e' il risultato di differenze nell'allocazione del corrispondente componente positivo di reddito in base alle leggi della giurisdizione di residenza della casa madre ed alle leggi della giurisdizione di localizzazione della sua stabile organizzazione ovvero alle leggi delle giurisdizioni di localizzazione di due o piu' stabili organizzazioni della stessa entita'. In ogni caso, un componente negativo di reddito sostenuto ovvero che si ritiene sia sostenuto non determina un disallineamento da ibridi laddove la deduzione senza inclusione si sarebbe verificata in ogni caso a causa dello status di esenzione dall'imposta del beneficiario a norma delle leggi della sua giurisdizione di residenza ovvero di localizzazione; 
- 5) un componente negativo di reddito sostenuto ovvero che si ritiene sia sostenuto genera un effetto di deduzione senza inclusione a seguito dell'attribuzione del corrispondente componente positivo di reddito a favore di una stabile organizzazione disconosciuta. In ogni caso, un componente negativo di reddito sostenuto ovvero che si ritiene sia sostenuto non determina un disallineamento da ibridi laddove la deduzione senza inclusione si sarebbe verificata in ogni caso a causa dello status di esenzione dall'imposta del beneficiario a norma delle leggi della sua giurisdizione di residenza ovvero di localizzazione; 
- 6) un componente negativo di reddito sostenuto ovvero che si ritiene sia sostenuto da parte di un'entita' ibrida genera una deduzione senza inclusione e tale disallineamento origina dal fatto che il corrispondente componente positivo di reddito non e' riconosciuto come tale in base alle leggi della giurisdizione del beneficiario. Un componente negativo di reddito sostenuto ovvero che si ritiene sia sostenuto non determina un disallineamento da ibridi qualora la deduzione senza inclusione si sarebbe verificata in ogni caso a causa dello status di esenzione dall'imposta del beneficiario a norma delle leggi della sua giurisdizione di residenza ovvero di localizzazione; 
- 7) un componente negativo di reddito relativo ad una operazione che si ritiene sia intervenuta tra la sede centrale e la stabile organizzazione ovvero tra due o piu' stabili organizzazioni genera una deduzione senza inclusione e tale disallineamento origina dal fatto che il corrispondente componente positivo di reddito non e' riconosciuto come tale in base alle leggi della giurisdizione del beneficiario. Il componente negativo di reddito relativo all'onere figurativo non determina un disallineamento da ibridi qualora la deduzione senza inclusione si sarebbe verificata in ogni caso a causa dello status di esenzione dall'imposta del beneficiario a norma delle leggi della sua giurisdizione di residenza ovvero di localizzazione; 
- 8) si verifica un fenomeno di doppia deduzione di componenti negativi di reddito; 
 
-                                
-                            
-                            
-                                s)
-                                
-                                    «TUIR», testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, e successive modificazioni; 
-
-                                
-                            
-                            
-                                t)
-                                
-                                    «soggetto passivo», le societa' ed enti di cui all'articolo 73, comma 1, lettere a) e b), del TUIR nonche' i soggetti di cui alla lettera c) del medesimo comma 1 che sono titolari di reddito di impresa, le stabili organizzazioni nel territorio dello Stato di societa' ed enti di cui all'articolo 73, comma 1, lettera d), del TUIR, le societa' di cui all'articolo 5 del TUIR, con esclusione delle societa' semplici e dei soggetti ad esse assimilati, nonche' le persone fisiche che esercitano un'attivita' di impresa; 
-
-                                
-                            
-                            
-                                u)
-                                
-                                    «impresa associata»: 
- 1) un'entita' nella quale il soggetto passivo detiene direttamente o indirettamente una partecipazione in termini di diritto di voto o proprieta' del capitale pari o superiore al 50 per cento ovvero ha il diritto di ricevere una percentuale degli utili di tale entita' pari o superiore al 50 per cento; 
- 2) un individuo o un'entita' che detiene direttamente o indirettamente nel patrimonio di un soggetto passivo una partecipazione in termini di diritto di voto o proprieta' del capitale pari o superiore al 50 per cento ovvero ha il diritto di ricevere una percentuale degli utili del contribuente pari o superiore al 50 per cento; 
- 3) un'entita' che faccia parte del medesimo gruppo consolidato a fini di contabilita' finanziaria del soggetto passivo; 
- 4) un'impresa nella quale il soggetto passivo eserciti un'influenza dominante sulla gestione ai sensi dell'articolo 2359 del codice civile; 
- 5) un'impresa che eserciti un'influenza dominante sulla gestione del soggetto passivo ai sensi dell'articolo 2359 del codice civile; 
-
-                                
-                            
-                            
-                                v)
-                                
-                                    «gruppo consolidato a fini di contabilita' finanziaria», un gruppo composto da tutte le entita' pienamente incluse nel bilancio consolidato redatto in conformita' dei principi internazionali d'informativa finanziaria (IFRS) o del sistema nazionale di informativa finanziaria di uno Stato membro; 
-
-                                
-                            
-                            
-                                z)
-                                
-                                    «componente negativo di reddito», un onere al quale e' associato un flusso finanziario che trova manifestazione nello stesso periodo di imposta in cui detto onere risulta sostenuto oppure in un periodo di imposta anteriore o posteriore ovvero un onere che si considera sostenuto sulla base delle regole di attribuzione degli utili e delle perdite della stabile organizzazione nei rapporti con la casa madre e con le altre stabili organizzazioni secondo le norme del suo Stato di localizzazione nonche' di quello della casa madre e delle altre stabili organizzazioni;
-
-2.
-                        
-                            
-                                Ai fini della lettera r) del comma 1: 
- 
-                            
-                            
-                                a)
-                                
-                                    un componente negativo di reddito che rappresenta il rendimento del sottostante strumento finanziario trasferito non determina un disallineamento da ibridi di cui al numero 1) della stessa lettera r), qualora: 
- 1) nell'ipotesi in cui il componente negativo di reddito sia sostenuto da un soggetto passivo nell'ambito di un trasferimento ibrido sul mercato, gli importi ricevuti in relazione allo strumento finanziario trasferito siano integralmente imponibili; 
- 2) nell'ipotesi in cui il componente negativo di reddito sia sostenuto da un operatore finanziario non residente a favore del beneficiario residente nell'ambito di un trasferimento ibrido sul mercato, la giurisdizione dell'operatore finanziario non residente imponga a tale soggetto di includere integralmente nel suo reddito imponibile gli importi ricevuti in relazione allo strumento finanziario trasferito; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    il disallineamento da ibridi si verifica ai sensi dei numeri 6), 7) e 8) della stessa lettera r) solo nel periodo di imposta e nella misura in cui la giurisdizione del pagatore consente la deduzione a fronte di un importo che non rappresenta reddito a doppia inclusione; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    un disallineamento e' ritenuto un disallineamento da ibridi se si verifica tra imprese associate, tra un soggetto passivo e un'impresa associata, tra la sede centrale e una stabile organizzazione, tra due o piu' stabili organizzazioni della stessa entita' ovvero nell'ambito di un accordo strutturato; 
-
-                                
-                            
-                            
-                                d)
-                                
-                                    le differenze di reddito imponibile ascrivibili alla valorizzazione del medesimo componente di reddito effettuata secondo le regole delle singole giurisdizioni coinvolte, anche per effetto dell'applicazione dei prezzi di trasferimento, non rientrano nella definizione di disallineamento da ibridi; 
-
-                                
-                            
-                            
-                                e)
-                                
-                                    i benefici di cui all'articolo 1 del decreto-legge 6 dicembre 2011, n. 201, convertito, con modificazioni, dalla legge 22 dicembre 2011, n. 214, non determinano l'emersione di un disallineamento da ibridi.
-
-Ai fini di cui al comma 1, lettera u), se un individuo o un'entita' detiene direttamente o indirettamente nel patrimonio di un soggetto passivo e in una o piu' entita' una partecipazione pari o superiore al 50 per cento, tutte le entita' interessate ed il soggetto passivo, sono considerate imprese associate.
-
-Qualora il disallineamento si verifichi ai sensi del comma 1, lettera r), numero 1), nella definizione di «impresa associata» il requisito del 50 per cento e' sostituito da un requisito del 25 per cento.
-
-Un soggetto che agisce di concerto con un altro soggetto in relazione ai diritti di voto o alla proprieta' del capitale di un'entita' e' considerato detentore di una partecipazione in tutti i diritti di voto o nell'intera proprieta' del capitale dell'entita' detenuti dall'altro soggetto.
-
-Ai fini del comma 1, lettera r), numero 8), qualora un soggetto passivo sostiene un costo la cui deduzione e' negata ai sensi dell'articolo 8, comma 1, e in uno o piu' periodi d'imposta successivi consegue un reddito imponibile per il tramite di una stabile organizzazione all'estero ovvero di una societa' controllata non residente per la quale e' stata esercitata l'opzione di cui all'articolo 130 e seguenti del TUIR, tale reddito e' escluso da imposizione fino a concorrenza dell'ammontare dei costi la cui deduzione e' stata negata per effetto dell'applicazione delle disposizioni di cui al comma 1 dell'articolo 8. In tal caso, l'imposta estera relativa al componente di reddito escluso da imposizione non rileva ai fini dell'articolo 165 del TUIR.
-
-## Art. 7. — Giurisdizione
-
-Lo Stato italiano e' lo Stato del pagatore qualora il componente negativo di reddito sia deducibile ai fini della determinazione del reddito imponibile di un soggetto passivo.
-
-Lo Stato italiano e' lo Stato dell'investitore qualora il componente negativo di reddito sostenuto, ovvero che si ritiene sia sostenuto, da una stabile organizzazione di un soggetto passivo o da un soggetto non residente sia imputato ad un soggetto passivo e sia deducibile ai fini della determinazione del suo reddito imponibile.
-
-Lo Stato italiano e' lo Stato del beneficiario laddove il componente positivo di reddito sia attribuito ad un soggetto passivo in base alla giurisdizione del pagatore.
-
-## Art. 8. — Disallineamenti da ibridi
-
-Nella misura in cui un disallineamento da ibridi determina una doppia deduzione, la deduzione del componente negativo di reddito e' negata in capo al soggetto passivo qualora lo Stato italiano sia lo Stato dell'investitore ovvero qualora sia lo Stato del pagatore e la deduzione del componente negativo di reddito non e' negata nello Stato dell'investitore. L'indeducibilita' nello Stato dell'investitore deve risultare da una dichiarazione rilasciata dal contribuente ivi residente o localizzato ovvero da altri elementi certi e precisi.
-
-2.
-                        
-                            
-                                Nella misura in cui un disallineamento da ibridi determina una deduzione senza inclusione: 
- 
-                            
-                            
-                                a)
-                                
-                                    qualora lo Stato italiano sia lo Stato del pagatore, la deduzione del componente negativo di reddito e' negata in capo al soggetto passivo, salvo che il disallineamento non sia neutralizzato in un altro Stato. L'inclusione nello Stato della casa madre ovvero nello Stato di localizzazione della stabile organizzazione deve risultare da una dichiarazione rilasciata dal contribuente ivi residente o localizzato ovvero da altri elementi certi e precisi; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    qualora lo Stato italiano sia lo Stato del beneficiario e la deduzione del componente negativo di reddito non e' negata nello Stato del pagatore, l'importo del corrispondente componente positivo di reddito che altrimenti genererebbe un disallineamento e' imponibile in capo al soggetto passivo, salvo che il disallineamento non sia neutralizzato in un altro Stato. L'indeducibilita' nello Stato del pagatore ovvero l'inclusione nello Stato di localizzazione della stabile organizzazione del soggetto passivo deve risultare da una dichiarazione rilasciata dal contribuente ivi residente o localizzato ovvero da altri elementi certi e precisi; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    qualora la deduzione di un componente negativo di reddito sia stata negata in capo ad un soggetto passivo in applicazione della lettera a), la successiva inclusione, nello Stato estero di residenza ovvero di localizzazione del beneficiario, del corrispondente componente positivo nel suo reddito imponibile, in un periodo d'imposta che inizia oltre 12 mesi dalla fine del periodo d'imposta del soggetto passivo con riferimento al quale la deduzione e' stata negata, fa sorgere in capo a quest'ultimo il diritto alla corrispondente deduzione del componente negativo di reddito in precedenza non dedotto.
-
-Non e' consentita la deduzione di un componente negativo di reddito da parte di un soggetto passivo nella misura in cui esso finanzi, direttamente o indirettamente, oneri deducibili che generano un disallineamento da ibridi mediante una transazione o serie di transazioni tra imprese associate o che sono parti di un accordo strutturato. In deroga a quanto riportato nel periodo precedente, il componente negativo di reddito sostenuto o che si ritiene sia sostenuto da un soggetto passivo e' deducibile se e nella misura in cui uno degli Stati di residenza o di localizzazione dei soggetti coinvolti nella transazione o nella serie di transazioni abbia effettuato un adeguamento equivalente con l'effetto di neutralizzare il disallineamento da ibridi in questione.
-
-Nella misura in cui un disallineamento da ibridi coinvolge un reddito di una stabile organizzazione disconosciuta di un soggetto passivo residente, tale reddito e' imponibile in capo a quest'ultimo.
-Il periodo precedente non trova applicazione laddove le disposizioni di una convenzione per evitare le doppie imposizioni in essere tra lo Stato italiano ed un Paese terzo prevedano l'obbligo di esentare il reddito.
-
-Nel caso dei rapporti di cui alle lettere g-bis) e g-ter) del comma 1 dell'articolo 44 del TUIR, nonche' delle operazioni che producono analoghi effetti economici, aventi ad oggetto obbligazioni e titoli similari o titoli atipici, il credito per le imposte estere spetta in misura corrispondente alla differenza positiva tra il provento cui detto credito si ricollega e l'onere finanziario relativo alle suddette operazioni.
-
-## Art. 9. — Disallineamenti da ibridi inversi
-
-Se una o piu' imprese associate non residenti, che detengono complessivamente un interesse diretto o indiretto pari o superiore al 50 per cento dei diritti di voto, della partecipazione al capitale o dei diritti di partecipazione agli utili in un'entita' ibrida costituita o stabilita nello Stato, sono situate in una giurisdizione o in giurisdizioni che considerano l'entita' ibrida soggetto imponibile, il reddito prodotto dall'entita' ibrida e' soggetto a imposizione nella misura in cui quest'ultimo non e' altrimenti soggetto a imposta a norma delle leggi di un altro Stato.
-
-Il comma 1 non si applica agli organismi di investimento collettivo del risparmio istituiti in Italia di cui al comma 5-quinquies dell'articolo 73 del TUIR.
-
-## Art. 10. — Disallineamenti da residenza fiscale
-
-Un componente negativo di reddito, sostenuto da un soggetto passivo che e' anche residente ai fini fiscali in un altro Stato membro dell'Unione europea in base alla legge interna di tale Stato ed e' ivi considerato residente ai fini della convenzione per evitare le doppie imposizioni in essere tra lo Stato italiano e tale Stato, non e' deducibile qualora tale componente negativo di reddito sia considerato deducibile nello Stato estero e la deduzione non e' ivi compensata da un reddito a doppia inclusione. La disposizione di cui al periodo precedente si applica a condizione che il disallineamento non sia neutralizzato dall'altro Stato.
-
-Un componente negativo di reddito, sostenuto da un soggetto passivo che e' anche residente ai fini fiscali in un Paese non appartenente all'Unione europea, non e' deducibile qualora tale componente negativo di reddito sia considerato deducibile nel Paese terzo e la deduzione non e' ivi compensata da un reddito a doppia inclusione. La disposizione di cui al periodo precedente si applica a condizione che il disallineamento non sia neutralizzato dal Paese terzo.
-
-Qualora la deduzione di un componente negativo di reddito sia stata negata in capo ad un soggetto passivo in applicazione dei commi 1 e 2 e lo stesso consegue un componente positivo di reddito a doppia inclusione in un periodo d'imposta successivo, quest'ultimo e' escluso da imposizione sino a concorrenza dell'ammontare del componente negativo di reddito la cui deduzione e' stata negata in applicazione dei commi 1 e 2.
-
-## Art. 11. — Disposizioni in materia di controlli
-
-Senza pregiudizio dell'ulteriore azione accertatrice, l'accertamento di eventuali violazioni delle disposizioni del presente Capo deve essere effettuato con apposito atto, preceduto, a pena di nullita', dalla notifica al contribuente di una richiesta di chiarimenti da fornire entro il termine di sessanta giorni, in cui sono indicati i motivi per i quali si ritiene configurabile una violazione.
-
-La richiesta motivata di chiarimenti e' notificata dall'amministrazione finanziaria ai sensi dell'articolo 60 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, e, entro il termine di decadenza previsto per la notificazione dell'atto impositivo. Tra la data di ricevimento dei chiarimenti ovvero di inutile decorso del termine assegnato al contribuente per rispondere alla richiesta e quella di decadenza dell'amministrazione dal potere di notificazione dell'atto impositivo intercorrono non meno di sessanta giorni. In difetto, il termine di decadenza per la notificazione dell'atto impositivo e' automaticamente prorogato, in deroga a quello ordinario, fino a concorrenza dei sessanta giorni.
 
 ## - Capo V Definizioni e disposizioni di coordinamento
 
@@ -605,45 +348,13 @@ All'ultimo periodo del comma 5 dell'articolo 43-ter del decreto del Presidente d
 
 Le disposizioni di cui ai Capi I, II e III, Sezione I si applicano a decorrere dal periodo d'imposta successivo a quello in corso al 31 dicembre 2018.
 
-Il comma 5 dell'articolo 96 del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, come modificato dall'articolo 1 del presente decreto, si applica anche agli interessi passivi e oneri finanziari assimilati che al termine del periodo d'imposta in corso al 31 dicembre 2018 non sono stati dedotti per effetto della disciplina contenuta nell'articolo 96 del testo unico delle imposte sui redditi nella formulazione vigente anteriormente alle modifiche apportate con il medesimo articolo 1.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-3.
-                        
-                            
-                                Per la determinazione del risultato operativo lordo della gestione caratteristica di cui al comma 4 dell'articolo 96 del testo unico delle imposte sui redditi, come modificato dall'articolo 1 del presente decreto: 
- 
-                            
-                            
-                                a)
-                                
-                                    non si tiene conto dei proventi e degli oneri rilevati all'interno del valore e dei costi della produzione nel conto economico dell'esercizio in corso al 31 dicembre 2018 o degli esercizi precedenti e per i quali sussistono tutte le seguenti condizioni: ai fini dell'articolo 96, nel testo vigente anteriormente alle modifiche apportate dall'articolo 1, hanno concorso alla formazione del risultato operativo lordo dell'esercizio in cui sono stati rilevati contabilmente; al termine dell'esercizio in corso al 31 dicembre 2018 non hanno ancora assunto, in tutto o in parte, rilevanza fiscale e assumono rilevanza fiscale negli esercizi successivi; 
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-                                
-                            
-                            
-                                b)
-                                
-                                    le voci del valore e dei costi della produzione rilevate nei conti economici degli esercizi successivi a quello in corso al 31 dicembre 2018 che rappresentano una rettifica con segno opposto di voci del valore e dei costi della produzione rilevate nel conto economico dell'esercizio in corso al 31 dicembre 2018 o degli esercizi precedenti sono assunte per il loro valore contabile, indipendentemente dal valore, eventualmente diverso, risultante dall'applicazione delle disposizioni volte alla determinazione del reddito di impresa.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
-4.
-                        
-                            
-                                A decorrere dal periodo d'imposta successivo a quello in corso al 31 dicembre 2018 gli interessi passivi e gli oneri finanziari assimilati, sostenuti in relazione a prestiti stipulati prima del 17 giugno 2016 la cui durata o il cui importo non sono stati modificati successivamente a tale data a seguito di variazioni contrattuali sono deducibili per un importo corrispondente alla somma tra: 
- 
-                            
-                            
-                                a)
-                                
-                                    il 30 per cento del risultato operativo lordo prodotto a partire dal terzo periodo d'imposta successivo a quello in corso al 31 dicembre 2007 e che, al termine del periodo d'imposta in corso al 31 dicembre 2018, non era stato utilizzato per la deduzione degli interessi passivi e degli oneri finanziari ai sensi della disciplina contenuta nell'articolo 96 del testo unico delle imposte sui redditi nella formulazione vigente anteriormente alle modifiche apportate con l'articolo 1 del presente decreto; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    l'importo che risulta deducibile in applicazione delle disposizioni dell'articolo 96 del testo unico delle imposte sui redditi come modificato dall'articolo 1 del presente decreto.
-
-Nelle dichiarazioni dei redditi relative ai periodi d'imposta successivi a quello in corso al 31 dicembre 2018 il contribuente puo' scegliere, ai fini della deduzione degli interessi passivi indicati nel comma 4, se utilizzare prioritariamente l'ammontare di cui alla lettera a) o l'importo di cui alla lettera b) del comma 4.
+((COMMA ABROGATO DAL D.LGS. 19 GIUGNO 2026, N. 117)).
 
 Le disposizioni del Capo III, Sezione II, si applicano a decorrere dal periodo di imposta successivo a quello in corso al 31 dicembre 2018, nonche' agli utili percepiti e alle plusvalenze realizzate a decorrere dal medesimo periodo di imposta.
 

@@ -7,9 +7,9 @@ urn: urn:nir:stato:decreto.legislativo:2014-03-04;44
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2022-08-23
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -1060,41 +1060,17 @@ Il costo di acquisto deve essere documentato dal partecipante e, in mancanza del
 
 All'articolo 8, comma 1, del decreto-legge 30 settembre 1983, n. 512, convertito, con modificazioni, dalla legge 25 novembre 1983, n. 649, le parole: «, nonche' per i titoli o certificati rappresentativi delle quote di partecipazione in organismi d'investimento collettivo immobiliari,» sono soppresse.
 
-Sui proventi di cui all'articolo 44, comma 1, lettera g), del testo unico delle imposte sui redditi, di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917, derivanti dalla partecipazione ad organismi di investimento collettivo del risparmio immobiliari di diritto estero, i soggetti residenti incaricati del pagamento dei proventi medesimi, del riacquisto o della negoziazione delle quote o azioni, operano una ritenuta del 20 per cento. La ritenuta si applica sui proventi distribuiti in costanza di partecipazione all'organismo di investimento e su quelli compresi nella differenza tra il valore di riscatto o di liquidazione delle quote o azioni ed il costo medio ponderato di sottoscrizione o di acquisto delle quote o azioni medesime. Il costo di sottoscrizione o di acquisto e' documentato dal partecipante. In mancanza della documentazione il costo e' documentato con una dichiarazione sostitutiva.
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-3.
-                    
-                        
-                            La ritenuta e' applicata a titolo di acconto nei confronti di: 
- 
-                        
-                        
-                            a)
-                            
-                                imprenditori individuali, se le partecipazioni sono relative all'impresa ai sensi dell'articolo 65 del citato testo unico delle imposte sui redditi; 
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-                            
-                        
-                        
-                            b)
-                            
-                                societa' in nome collettivo, in accomandita semplice ed equiparate di cui all'articolo 5 del predetto testo unico; 
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-                            
-                        
-                        
-                            c)
-                            
-                                societa' ed enti di cui alle lettere a) e b) del comma 1 dell'articolo 73 del medesimo testo unico e stabili organizzazioni nel territorio dello Stato delle societa' e degli enti di cui alla lettera d) del comma 1 del predetto articolo. 
- Nei confronti di tutti gli altri soggetti, compresi quelli esenti o esclusi dall'imposta sul reddito delle societa', la ritenuta e' applicata a titolo d'imposta. La ritenuta non e' operata sui proventi percepiti dalle forme di previdenza complementare di cui al decreto legislativo 5 dicembre 2005, n. 252, ((dai prodotti pensionistici individuali paneuropei (PEPP) di cui al regolamento (UE) 2019/1238)) e dagli organismi di investimento collettivo del risparmio istituiti in Italia e disciplinati dal testo unico di cui al decreto legislativo 24 febbraio 1998, n. 58.
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-Nel caso in cui le quote o azioni siano collocate all'estero, o comunque i relativi proventi siano conseguiti all'estero, la ritenuta e' applicata dai soggetti di cui all'articolo 23 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, che intervengono nella loro riscossione. PERIODO ABROGATO DAL D.L. 24 APRILE 2014, N. 66, CONVERTITO CON MODIFICAZIONI DALLA L. 23 GIUGNO 2014, N. 89. PERIODO ABROGATO DAL D.L. 24 APRILE 2014, N. 66, CONVERTITO CON MODIFICAZIONI DALLA L. 23 GIUGNO 2014, N. 89.
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
-I redditi conseguiti dall'organismo collettivo del risparmio immobiliare di diritto estero e rilevati nei rendiconti di gestione sono imputati per trasparenza ai partecipanti residenti in Italia, diversi da quelli indicati nel comma 3, dell'articolo 32 del decreto-legge 31 maggio 2010, n. 78, convertito, con modificazioni, dalla legge 30 luglio 2010, n. 122, e successive modificazioni, che possiedono quote di partecipazione in misura superiore al 5 per cento del patrimonio dell'organismo. La percentuale di partecipazione all'organismo e' rilevata al termine del periodo d'imposta o, se inferiore, al termine del periodo di gestione dell'organismo, in proporzione alle quote di partecipazione da essi detenute. Ai fini della verifica della percentuale di partecipazione nell'organismo si tiene conto delle partecipazioni detenute direttamente o indirettamente per il tramite di societa' controllate, di societa' fiduciarie o per interposta persona. Il controllo societario e' individuato ai sensi dell'articolo 2359, commi primo e secondo, del codice civile anche per le partecipazioni possedute da soggetti diversi dalle societa'. Si tiene altresi' conto delle partecipazioni imputate ai familiari indicati nell'articolo 5, comma 5, del testo unico delle imposte sui redditi di cui al decreto del Presidente della Repubblica 22 dicembre 1986, n. 917. Il partecipante e' tenuto ad attestare al sostituto d'imposta la percentuale di possesso di quote di partecipazioni detenute ai sensi del presente comma.
-
-I redditi degli organismi imputati ai sensi del comma 5 concorrono alla formazione del reddito complessivo del partecipante indipendentemente dalla percezione e proporzionalmente alla sua quota di partecipazione. In assenza di informazioni sui redditi conseguiti dall'organismo, il risultato annuale della gestione dell'organismo riferibile a ciascuna quota concorre alla formazione del reddito complessivo del partecipante. Ai redditi imputati non si applica la ritenuta del 20 per cento sui proventi percepiti.
-
-Per i partecipanti, diversi da quelli indicati nel comma 3 dell'articolo 32 del decreto-legge 31 maggio 2010, n. 78, convertito, con modificazioni, dalla legge 30 luglio 2010, n. 122, e successive modificazioni, che possiedono quote di partecipazione in misura superiore al 5 per cento del patrimonio dell'organismo, ai fini della determinazione dei redditi diversi di natura finanziaria si applicano le disposizioni dell'articolo 68, comma 3, del citato testo unico. In caso di cessione, il costo e' aumentato o diminuito, rispettivamente, dei redditi e delle perdite imputati ai partecipanti ed e' altresi' diminuito, fino a concorrenza dei risultati di gestione imputati, dei proventi distribuiti ai partecipanti. Le plusvalenze realizzate dai medesimi soggetti mediante la cessione di quote o azioni emesse da organismi di investimento collettivo del risparmio immobiliari non conformi alla direttiva 2011/61/UE del Parlamento europeo e del Consiglio, dell'8 giugno 2011 e il cui gestore non sia soggetto a forme di vigilanza, concorrono a formare il reddito per il loro intero ammontare.
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 ## Art. 14. — Norme di coordinamento
 

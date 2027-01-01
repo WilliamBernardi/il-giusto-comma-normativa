@@ -8,9 +8,9 @@ codice_redazionale: 010G0050
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2025-01-25
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -908,9 +908,9 @@ Il decreto di cui all'articolo 16, comma 2, stabilisce altresi' i requisiti di q
 
 ## Art. 17. — (Risorse, regime tributario e indennita')
 
-Tutti gli atti, documenti e provvedimenti relativi al procedimento di mediazione sono esenti dall'imposta di bollo e da ogni spesa, tassa o diritto di qualsiasi specie e natura.
 
-((Il verbale e l'accordo di conciliazione sono esenti)) dall'imposta di registro entro il limite di valore di centomila euro, altrimenti l'imposta e' dovuta per la parte eccedente.
+
+((COMMA ABROGATO DAL D.LGS. 1 AGOSTO 2025, N. 123, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 Ciascuna parte, al momento della presentazione della domanda di mediazione o al momento dell'adesione, corrisponde all'organismo, oltre alle spese documentate, un importo a titolo di indennita' comprendente le spese di avvio e le spese di mediazione per lo svolgimento del primo incontro. Quando la mediazione si conclude senza l'accordo al primo incontro, le parti non sono tenute a corrispondere importi ulteriori.
 

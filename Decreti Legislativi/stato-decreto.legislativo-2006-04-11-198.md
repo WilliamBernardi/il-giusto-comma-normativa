@@ -8,9 +8,9 @@ codice_redazionale: 006G0216
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-vigenza_date: 2026-06-07
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -88,7 +88,7 @@ Agli organismi di parita' previsti dal presente decreto, nonche' da altre dispos
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che la presente abrogazione decorre dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## Art. 9. — ((ARTICOLO ABROGATO DAL D.LGS. 7 MAGGIO 2026, N. 91))
 
@@ -97,7 +97,7 @@ Agli organismi di parita' previsti dal presente decreto, nonche' da altre dispos
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che la presente abrogazione decorre dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## Art. 10. — ((ARTICOLO ABROGATO DAL D.LGS. 7 MAGGIO 2026, N. 91))
 
@@ -106,7 +106,7 @@ Agli organismi di parita' previsti dal presente decreto, nonche' da altre dispos
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che la presente abrogazione decorre dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## Art. 11. — ((ARTICOLO ABROGATO DAL D.LGS. 14 SETTEMBRE 2015, N. 151))
 
@@ -123,13 +123,15 @@ A livello ((...)), regionale e della citta' metropolitana e dell'ente di area va
 ((COMMA ABROGATO DAL D.LGS. 7 MAGGIO 2026, N. 91)). ((18))
 
 Le consigliere e i consiglieri di parita' regionali, delle citta' metropolitane e degli enti di area vasta di cui alla legge 7 aprile 2014, n. 56, effettivi e supplenti, sono nominati ((dalle regioni, dalle citta' metropolitane e dagli enti di area vasta,)), sulla base dei requisiti di cui all'articolo 13, comma 1, e previo espletamento di una procedura di valutazione comparativa. ((18))
-                                ((COMMA ABROGATO DAL D.LGS. 7 MAGGIO 2026, N. 91)). ((18)) 
- 5. I decreti di nomina del presente articolo, cui va allegato il curriculum professionale della persona nominata, sono pubblicati ((sul sito internet dell'ente che procede alla nomina)). ((18))
+
+((COMMA ABROGATO DAL D.LGS. 7 MAGGIO 2026, N. 91)). ((18))
+
+I decreti di nomina del presente articolo, cui va allegato il curriculum professionale della persona nominata, sono pubblicati ((sul sito internet dell'ente che procede alla nomina)). ((18))
 
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che le modifiche dei commi 1, 3 e 5 e l'abrogazione dei commi 2 e 4 decorrono dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## Art. 13. — Requisiti e attribuzioni 
  
@@ -142,7 +144,7 @@ Le consigliere ed i consiglieri di parita', effettivi e supplenti, svolgono funz
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che la modifica del comma 1 decorre dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## Art. 14. — (Mandato)
 
@@ -151,7 +153,7 @@ Il mandato delle consigliere e dei consiglieri di cui all'articolo 12, effettivi
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che la modifica del comma 1 decorre dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## Art. 15. — (Compiti e funzioni)
 
@@ -224,32 +226,32 @@ Su richiesta delle consigliere e dei consiglieri di parita', le Direzioni interr
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che le modifiche dei commi 1 alinea, 3 e 6 e l'abrogazione dei commi 2 e 7 decorrono dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## Art. 16. — (Sede e attrezzature)
 
-L'ufficio delle consigliere e dei consiglieri di parita' regionali, delle citta' metropolitane e degli enti di area vasta di cui alla legge 7 aprile 2014, n. 56 e' ubicato rispettivamente presso le regioni, le citta' metropolitane e gli enti di area vasta. ((...)). L'ufficio e' funzionalmente autonomo, dotato del personale, delle apparecchiature e delle strutture necessarie e idonee allo svolgimento dei suoi compiti. Il personale, la strumentazione e le attrezzature necessari devono essere prontamente assegnati dagli enti presso cui l'ufficio e' ubicato, nell'ambito delle risorse esistenti e a invarianza della spesa. ((18))
+L'ufficio delle consigliere e dei consiglieri di parita' regionali, delle citta' metropolitane e degli enti di area vasta di cui alla legge 7 aprile 2014, n. 56 e' ubicato rispettivamente presso le regioni, le citta' metropolitane e gli enti di area vasta. ((PERIODO SOPPRESSO DAL D.LGS. 7 MAGGIO 2026, N. 91)). L'ufficio e' funzionalmente autonomo, dotato del personale, delle apparecchiature e delle strutture necessarie e idonee allo svolgimento dei suoi compiti. Il personale, la strumentazione e le attrezzature necessari devono essere prontamente assegnati dagli enti presso cui l'ufficio e' ubicato, nell'ambito delle risorse esistenti e a invarianza della spesa. ((18))
 
 ((COMMA ABROGATO DAL D.LGS. 7 MAGGIO 2026, N. 91)). ((18))
 
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che la modifica del comma 1 e l'abrogazione del comma 2 decorrono dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## Art. 17. — (Permessi)
 
-Le consigliere e i consiglieri di parita', ((...)) regionali, hanno diritto per l'esercizio delle loro funzioni, ove si tratti di lavoratori dipendenti, ad assentarsi dal posto di lavoro per un massimo di cinquanta ore lavorative mensili medie. Nella medesima ipotesi le consigliere e i consiglieri di parita' delle citta' metropolitane e degli enti territoriali di area vasta di cui alla legge 7 aprile 2014, n. 56 hanno diritto ad assentarsi dal posto di lavoro per un massimo di trenta ore lavorative mensili medie.
+Le consigliere e i consiglieri di parita' ((...)) regionali, hanno diritto per l'esercizio delle loro funzioni, ove si tratti di lavoratori dipendenti, ad assentarsi dal posto di lavoro per un massimo di cinquanta ore lavorative mensili medie. Nella medesima ipotesi le consigliere e i consiglieri di parita' delle citta' metropolitane e degli enti territoriali di area vasta di cui alla legge 7 aprile 2014, n. 56 hanno diritto ad assentarsi dal posto di lavoro per un massimo di trenta ore lavorative mensili medie.
 L'eventuale retribuzione dei suddetti permessi e' rimessa alla disponibilita' finanziaria dell'ente di pertinenza che, su richiesta, e' tenuto a rimborsare al datore di lavoro quanto in tal caso corrisposto per le ore di effettiva assenza. Ai fini dell'esercizio del diritto di assentarsi dal luogo di lavoro di cui al presente comma, le consigliere e i consiglieri di parita' devono darne comunicazione scritta al datore di lavoro almeno tre giorni prima dell'inizio dell'assenza. Le consigliere e i consiglieri di parita' supplenti hanno diritto ai permessi solo nei casi in cui non ne usufruiscano le consigliere e i consiglieri di parita' effettivi. ((18))
 
 L'ente territoriale che ha proceduto alla ((nomina)) puo' attribuire, a proprio carico, alle consigliere e ai consiglieri di parita' regionali, delle citta' metropolitane e degli enti di area vasta di cui alla legge 7 aprile 2014, n. 56, che siano lavoratori dipendenti, lavoratori autonomi o liberi professionisti, una indennita' mensile, differenziata tra il ruolo di effettivo e quello di supplente, sulla base di criteri determinati dalla Conferenza unificata di cui all'articolo 8 del decreto legislativo 28 agosto 1997, n. 281. Il riconoscimento della predetta indennita' alle consigliere e ai consiglieri di parita' supplenti e' limitato ai soli periodi di effettivo esercizio della supplenza. ((18))
 
-Alla consigliera e al consigliere nazionale di parita' e' attribuita un'indennita' annua. La consigliera e il consigliere nazionale di parita', ove lavoratore dipendente, usufruiscono, inoltre, di un numero massimo di permessi non retribuiti. In alternativa a quanto previsto dal primo e dal secondo periodo, la consigliera e il consigliere nazionale di parita' possono richiedere il collocamento in aspettativa non retribuita per la durata del mandato, percependo in tal caso un'indennita' complessiva annua. Con decreto del Ministro del lavoro e delle politiche sociali, di concerto con il Ministero dell'economia e delle finanze, sono stabiliti, nei limiti delle disponibilita' del Fondo di cui all'articolo 18, i criteri e le modalita' per determinare la misura dell'indennita' di cui al primo periodo, differenziata tra il ruolo di effettivo e quello di supplente, il numero massimo dei permessi non retribuiti di cui al secondo periodo, i criteri e le modalita' per determinare la misura dell'indennita' complessiva di cui al terzo periodo, le risorse destinate alle missioni legate all'espletamento delle funzioni e le spese per le attivita' della consigliera o del consigliere nazionale di parita'.))
+((COMMA ABROGATO DAL D.LGS. 7 MAGGIO 2026, N. 91)).
 
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che le modifiche dei commi 1 e 2 e l'abrogazione del comma 3 decorrono dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## Art. 18. — ((ARTICOLO ABROGATO DAL D.LGS. 7 MAGGIO 2026, N. 91))
 
@@ -258,7 +260,7 @@ Alla consigliera e al consigliere nazionale di parita' e' attribuita un'indennit
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che la presente abrogazione decorre dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## Art. 19. — (( (Rete delle consigliere e dei consiglieri di parita').))
 
@@ -272,7 +274,7 @@ Alla consigliera e al consigliere nazionale di parita' e' attribuita un'indennit
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che la modifica del presente articolo decorre dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## Art. 19-bis. — (( (Disposizione transitoria). ))
 
@@ -291,7 +293,7 @@ Fino alla effettiva costituzione dei nuovi enti territoriali, in applicazione de
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che la presente abrogazione decorre dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## - - Capo V Comitato per l'imprenditoria femminile
 
@@ -536,28 +538,32 @@ Le disposizioni precedenti si applicano sia alle lavoratrici dipendenti da impre
                             
                                 b)
                                 
-                                    ai servizi offerti e ai relativi aspetti procedurali; 
-
+                                    
+                                        ((ai servizi offerti e ai relativi aspetti procedurali;))
+                                    
                                 
                             
                             
                                 c)
                                 
-                                    ai mezzi di ricorso disponibili, sia in via giudiziale che stragiudiziale; 
-
+                                    
+                                        ((ai mezzi di ricorso disponibili, sia in via giudiziale che stragiudiziale;))
+                                    
                                 
                             
                             
                                 d)
                                 
-                                    alle disposizioni applicabili in materia di riservatezza e protezione dei dati personali; 
-
+                                    
+                                        ((alle disposizioni applicabili in materia di riservatezza e protezione dei dati personali;))
+                                    
                                 
                             
                             
                                 e)
                                 
-                                    alla possibilita' di ottenere un sostegno psicologico o di altro tipo, anche per il tramite di altri organismi od organizzazioni, quali i centri antiviolenza.))
+                                    
+                                        ((alla possibilita' di ottenere un sostegno psicologico o di altro tipo, anche per il tramite di altri organismi od organizzazioni, quali i centri antiviolenza.))
 
 ((Effettuata una prima istruttoria, l'Organismo per la parita' stabilisce con parere motivato se dar seguito alla denuncia o archiviarla e ne informa i denuncianti.))
 
@@ -569,7 +575,7 @@ Le disposizioni precedenti si applicano sia alle lavoratrici dipendenti da impre
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che la presente modifica decorre dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## - - Capo III Tutela giudiziaria
 
@@ -592,14 +598,14 @@ Con riguardo alle discriminazioni di carattere collettivo di cui al comma 1, le 
 Il giudice, nella sentenza che accerta le discriminazioni sulla base del ricorso presentato ai sensi del comma 2, oltre a provvedere, se richiesto, al risarcimento del danno anche non patrimoniale, ordina all'autore della discriminazione di definire un piano di rimozione delle discriminazioni accertate, sentite, nel caso si tratti di datore di lavoro, le rappresentanze sindacali aziendali ovvero, in loro mancanza, gli organismi locali aderenti alle organizzazioni sindacali di categoria maggiormente rappresentative sul piano nazionale, nonche' la consigliera o il consigliere di parita' regionale competente per territorio ((...)). Nella sentenza il giudice fissa i criteri, anche temporali, da osservarsi ai fini della definizione ed attuazione del piano. ((18))
 
 Ferma restando l'azione di cui al comma 2, la consigliera o il consigliere regionale ((...)) di parita' possono proporre ricorso in via d'urgenza davanti al tribunale in funzione di giudice del lavoro o al tribunale amministrativo regionale territorialmente competenti.
-Il Tribunale in funzione di giudice del lavoro adito, nei due giorni successivi, convocate le parti e assunte sommarie informazioni, ove ritenga sussistente la violazione di cui al ricorso, con decreto motivato e immediatamente esecutivo oltre a provvedere, se richiesto, al risarcimento del danno anche non patrimoniale, nei limiti della prova fornita, ordina all'autore della discriminazione la cessazione del comportamento pregiudizievole e adotta ogni altro provvedimento idoneo a rimuovere gli effetti delle discriminazioni accertate, ivi compreso l'ordine di definizione ed attuazione da parte del responsabile di un piano di rimozione delle medesime. Si applicano in tal caso le disposizioni del comma 3. Contro il decreto e' ammessa, entro quindici giorni dalla comunicazione alle parti, opposizione avanti alla medesima autorita' giudiziaria territorialmente competente, che decide con sentenza immediatamente esecutiva. La tutela davanti al giudice amministrativo e' disciplinata dall'articolo 119 del codice del processo amministrativo.
+Il Tribunale in funzione di giudice del lavoro adito, nei due giorni successivi, convocate le parti e assunte sommarie informazioni, ove ritenga sussistente la violazione di cui al ricorso, con decreto motivato e immediatamente esecutivo oltre a provvedere, se richiesto, al risarcimento del danno anche non patrimoniale, nei limiti della prova fornita, ordina all'autore della discriminazione la cessazione del comportamento pregiudizievole e adotta ogni altro provvedimento idoneo a rimuovere gli effetti delle discriminazioni accertate, ivi compreso l'ordine di definizione ed attuazione da parte del responsabile di un piano di rimozione delle medesime. Si applicano in tal caso le disposizioni del comma 3. Contro il decreto e' ammessa, entro quindici giorni dalla comunicazione alle parti, opposizione avanti alla medesima autorita' giudiziaria territorialmente competente, che decide con sentenza immediatamente esecutiva. La tutela davanti al giudice amministrativo e' disciplinata dall'articolo 119 del codice del processo amministrativo. ((18))
 
 L'inottemperanza alla sentenza di cui al comma 3 e al comma 4, al decreto di cui al comma 4 o alla sentenza pronunciata nel relativo giudizio di opposizione e' punita con l'ammenda fino a 50.000 euro o l'arresto fino a sei mesi e comporta altresi' il pagamento di una somma di 51 euro per ogni giorno di ritardo nell'esecuzione del provvedimento da versarsi al Fondo di cui all'articolo 18 e la revoca dei benefici di cui all'articolo 41, comma 1.
 
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che le modifiche dei commi 1, 3 e 4 decorrono dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## Art. 38. — Provvedimento avverso le discriminazioni 
  
@@ -634,7 +640,7 @@ Il mancato espletamento del tentativo di conciliazione previsto dall'articolo 41
 ---------------
                             AGGIORNAMENTO (18)
                             
- Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che "A decorrere dalla data di insediamento di cui all'articolo 3, comma 7, al codice delle pari opportunita' tra uomo e donna, di cui al decreto legislativo 11 aprile 2006, n. 198, sono apportate le seguenti modificazioni".
+ Il D.Lgs. 7 maggio 2026, n. 91 ha disposto (con l'art. 7, comma 5, alinea) che la presente modifica decorre dalla data di insediamento di cui all'articolo 3, comma 7 del D.Lgs. medesimo.
 
 ## Art. 40. — Onere della prova
 
@@ -1092,74 +1098,9 @@ Al fine di promuovere il principio della parita' di trattamento nell'accesso a b
 
 ))
 
-## Art. 55-novies. — (( Ufficio per la promozione della parita' di trattamento nell'accesso a beni e servizi e loro fornitura))
+## Art. 55-novies. — ((ARTICOLO ABROGATO DAL D.LGS. 7 MAGGIO 2026, N. 91))
 
-((
 
-I compiti di promozione, analisi, controllo e sostegno della parita' di trattamento nell'accesso a beni e servizi e loro fornitura, senza discriminazioni fondate sul sesso, sono svolti dall'Ufficio di livello dirigenziale generale della Presidenza del Consiglio dei Ministri - Dipartimento per i diritti e le pari opportunita', individuato ai sensi del comma 4. Tale ufficio svolge, in modo autonomo e imparziale, nel predetto ambito, attivita' di promozione della parita' e di rimozione di qualsiasi forma di discriminazione fondata sul sesso.
-
-2.
-                        
-                            
-                                In particolare, i compiti attribuiti all'Ufficio di cui al comma 1 sono i seguenti: 
- 
-                            
-                            
-                                a)
-                                
-                                    fornire un'assistenza indipendente alle persone lese dalla violazione del divieto di cui all'articolo 55-ter; 
-
-                                
-                            
-                            
-                                b)
-                                
-                                    svolgere, nel rispetto delle prerogative e delle funzioni dell'autorita' giudiziaria, inchieste indipendenti in materia al fine di verificare l'esistenza di fenomeni discriminatori; 
-
-                                
-                            
-                            
-                                c)
-                                
-                                    promuovere l'adozione, da parte di soggetti pubblici e privati, in particolare da parte delle associazioni e degli enti di cui all'articolo 55-septies, di misure specifiche, ivi compresi progetti di azioni positive, dirette a evitare il prodursi di discriminazioni per ragioni di sesso nell'accesso a beni e servizi e loro fornitura; 
-
-                                
-                            
-                            
-                                d)
-                                
-                                    diffondere la massima conoscenza possibile degli strumenti di tutela vigenti anche mediante azioni di sensibilizzazione dell'opinione pubblica sul principio della parita' di trattamento nell'accesso a beni e servizi e loro fornitura e la realizzazione di campagne di informazione e comunicazione; 
-
-                                
-                            
-                            
-                                e)
-                                
-                                    formulare raccomandazioni e pareri su questioni connesse alle discriminazioni per ragioni di sesso nell'accesso a beni e servizi e  loro fornitura, nonche' proposte di modifica della normativa vigente; 
-                                
-                            
-                            
-                                f)
-                                
-                                    redigere una relazione annuale per il Parlamento 
-sull'effettiva applicazione del principio di parita' di trattamento nell'accesso a beni e servizi e loro fornitura e sull'efficacia dei meccanismi di tutela e una relazione annuale al Presidente del Consiglio dei Ministri sull'attivita' svolta; 
-
-                                
-                            
-                            
-                                g)
-                                
-                                    promuovere studi, ricerche, corsi di formazione e scambi di esperienze, in collaborazione anche con le associazioni e gli enti di cui all'articolo 55-septies, con le altre organizzazioni non governative operanti nel settore e con gli istituti specializzati di rilevazione statistica, anche al fine di elaborare linee guida in materia di lotta alle discriminazioni.
-
-L'Ufficio ha facolta' di richiedere ad enti, persone ed imprese che ne siano in possesso, di fornire le informazioni e di esibire i documenti utili ai fini dell'espletamento dei compiti di cui al comma 2.
-
-Con decreto del Presidente del Consiglio dei Ministri, o per sua delega del Ministro per i diritti e le pari opportunita', da adottarsi entro un mese dalla data di entrata in vigore del presente decreto legislativo, e' individuato, nell'ambito di quelli esistenti, senza nuovi o maggiori oneri per il bilancio dello Stato, l'Ufficio di cui al comma 1.
-
-L'Ufficio puo' avvalersi di magistrati ordinari, amministrativi, contabili e avvocati dello Stato, in servizio presso il Dipartimento, nonche' di esperti e consulenti esterni, nominati ai sensi della vigente normativa.
-
-Gli esperti di cui al comma 5 sono scelti tra soggetti, dotati di elevata professionalita' nelle materie giuridiche, nonche' nei settori della lotta alle discriminazioni di genere, della comunicazione sociale e dell'analisi delle politiche pubbliche.
-
-))
 
 ## Art. 55-decies. — (( Relazione alla Commissione europea))
 

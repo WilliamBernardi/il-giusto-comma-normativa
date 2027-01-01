@@ -1,5 +1,5 @@
 {
-  "zip_date": "2026-12-31",
+  "zip_date": "2027-01-01",
   "entries": {
     "LEGGE_19230624_1473/1923-07-19_023U1473_VIGENZA_2025-10-14_V0.xml": {
       "sha256": "73cf60896e40529de27cee4419ba7ab848b5b70c6f069fa900f88534a0050a99",
@@ -5776,8 +5776,8 @@
       "out": "Leggi di ratifica/stato-legge-1993-03-22-98.md",
       "urn": "urn:nir:stato:legge:1993-03-22;98"
     },
-    "LEGGE_19930322_99/1993-04-07_093G0152_VIGENZA_2025-10-14_V0.xml": {
-      "sha256": "6943c9a06291894f1c0ecf2d31b4d1dfe313dea51e3b57b233500e05d23a187d",
+    "LEGGE_19930322_99/1993-04-07_093G0152_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "20fdcfd477aed90c6196b82b11cfc18715ca767b647f529507036276cb0a2c6f",
       "out": "Leggi di ratifica/stato-legge-1993-03-22-99.md",
       "urn": "urn:nir:stato:legge:1993-03-22;99"
     },
@@ -10246,8 +10246,8 @@
       "out": "Leggi di ratifica/stato-legge-2015-06-18-101.md",
       "urn": "urn:nir:stato:legge:2015-06-18;101"
     },
-    "LEGGE_20150618_95/2015-07-07_15G00106_VIGENZA_2026-02-18_V0.xml": {
-      "sha256": "703933e84ba273bf58d40869bf34c39921eda07abfc1db5390bf6ddab2a528ad",
+    "LEGGE_20150618_95/2015-07-07_15G00106_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "79c8a8e0964fea1825e302082ab376ed23ca1f96d79aedff86a090f3ff7e8385",
       "out": "Leggi di ratifica/stato-legge-2015-06-18-95.md",
       "urn": "urn:nir:stato:legge:2015-06-18;95"
     },
@@ -11371,8 +11371,8 @@
       "out": "Leggi di ratifica/stato-legge-2023-06-08-84.md",
       "urn": "urn:nir:stato:legge:2023-06-08;84"
     },
-    "LEGGE_20230613_83/2023-06-30_23G00087_VIGENZA_2026-11-21_V0.xml": {
-      "sha256": "5f6bba48ab1378a63da87048d06401937a7242f6634106d52ca931156f626592",
+    "LEGGE_20230613_83/2023-06-30_23G00087_VIGENZA_2027-01-01_V0.xml": {
+      "sha256": "3ed9202b4d5e2780cdef334c422b19d4b5ddc42cf280f7818179fe8cf0bc7836",
       "out": "Leggi di ratifica/stato-legge-2023-06-13-83.md",
       "urn": "urn:nir:stato:legge:2023-06-13;83"
     },

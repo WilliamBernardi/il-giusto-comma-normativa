@@ -8,8 +8,9 @@ codice_redazionale: 007G0063
 vigente: true
 source: normattiva-opendata
 collection: Decreti Legislativi
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO LEGISLATIVO
@@ -78,7 +79,7 @@ Sulla proposta del Ministro per le politiche europee e del Ministro dell'economi
 
 Le disposizioni contenute nell'articolo 1 si applicano agli utili distribuiti a decorrere dal 1° gennaio 2005.
 
-La percentuale indicata nei commi 1 e 1-bis dell'articolo 27-bis del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, e' ridotta al 15 per cento per gli utili distribuiti a decorrere dal 1° gennaio 2007 e al 10 per cento per quelli distribuiti a decorrere dal 1° gennaio 2009.
+((COMMA ABROGATO DAL D.LGS. 24 MARZO 2025, N. 33, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200)).
 
 ## Art. 3. — Disposizioni finanziarie
 

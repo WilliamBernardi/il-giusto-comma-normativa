@@ -8,9 +8,9 @@ codice_redazionale: 072U0638
 vigente: true
 source: normattiva-opendata
 collection: DPR
-vigenza_date: 1998-04-30
-zip_date: 2026-08-06
-fetched_at: 2026-08-06
+vigenza_date: 2027-01-01
+zip_date: 2027-01-01
+fetched_at: 2027-01-01
 ---
 
 DECRETO DEL PRESIDENTE DELLA REPUBBLICA
@@ -234,36 +234,12 @@ Gli enti di cui al precedente art. 15 devono comunicare, rispettivamente entro i
 Gli enti indicati all'art. 1 continueranno a percepire le entrate afferenti ai periodi antecedenti alla soppressione dei singoli tributi, contributi e compartecipazioni a tributi erariali. 
  I comuni, ai fini dell'applicazione dei tributi di propria pertinenza soppressi per effetto dell'art. 1, n. I, della legge 9 ottobre 1971, n. 825, possono accertare i redditi dei contribuenti non iscritti a ruolo, afferenti agli anni antecedenti al 1974, nel termine di cui all'articolo 290 del testo unico della finanza locale 14 settembre 1931, n. 1175, e successive modificazioni. 
  Gli accertamenti di cui al precedente comma debbono essere effettuati nel termine del 30 giugno 1974, per le annualita' 1972 e 1973 e del 30 giugno 1975, per l'annualita' 1973, con l'osservanza delle disposizioni contenute negli articoli 276 e seguenti del testo unico della finanza locale 14 settembre 1931, n. 1175, e successive modificazioni. 
- COMMA ABROGATO DAL D.LGS. 13 DICEMBRE 1992, N.546 (16) ((17)) 
- COMMA ABROGATO DAL D.LGS. 13 DICEMBRE 1992, N.546 (16) ((17))
+ ((IL D.LGS. 14 NOVEMBRE 2024, N. 175, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200, HA CONFERMATO L'ABROGAZIONE DEL PRESENTE COMMA)). 
+ ((IL D.LGS. 14 NOVEMBRE 2024, N. 175, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200, HA CONFERMATO L'ABROGAZIONE DEL PRESENTE COMMA)).
 
--------------
-                            AGGIORNAMENTO (16)
-                            
-Il D.Lgs. 13 dicembre 1992, n.546, ha disposto (con l'art.80, comma 2) che "Le disposizioni del presente decreto hanno effetto dalla data di insediamento delle commissioni tributarie provinciali e regionali salvo quanto stabilito dagli articoli 74 e 75 che, per le controversie pendenti alla data di entrata in vigore del presente decreto, si applicano a partire dalla predetta data di entrata in 
-vigore." 
-------------- 
-AGGIORNAMNETO (17) 
-Il D.Lgs. 13 dicembre 1992, n.546, come modificato dal D.L. 30 agosto 1993, n.331, convertito con modificazioni dalla L. 29 ottobre 1993, n. 427, ha disposto (con l'art.80, comma 2) che " Le disposizioni del presente decreto hanno effetto dalla data di insediamento delle commissioni tributarie provinciali e regionali".
+## Art. 20. — ((IL D.LGS. 14 NOVEMBRE 2024, N. 175, COME MODIFICATO DAL D.L. 31 DICEMBRE 2025, N. 200, HA CONFERMATO L'ABROGAZIONE DEL PRESENTE ARTICOLO))
 
-## Art. 20.
 
-ARTICOLO ABROGATO DAL D.LGS. 13 DICEMBRE 1993, N.546 (16)(17)((20))
-
---------------
-                            AGGIORNAMENTO (16)
-                            
-Il D.Lgs. 13 dicembre 1993, n. 546, ha disposto (con l'art.80, comma 2) che " Le disposizioni del presente decreto hanno effetto dalla data di insediamento delle commissioni tributarie provinciali e regionali salvo quanto stabilito dagli articoli 74 e 75 che, per le controversie pendenti alla data di entrata in vigore del presente decreto, si applicano a partire dalla predetta data di entrata in 
-vigore." 
-                            -------------
-                            AGGIORNAMENTO (17)
-                            
-Il D.Lgs. 13 dicembre 1993, n. 546, come modificato dal D.L. 30 agosto 1993, n.331, convertito con modificazioni dalla L. 29 ottobre 1993, n. 427, ha disposto (con l'art.80, comma 2) che " Le disposizioni del presente decreto hanno effetto dalla data di insediamento delle commissioni tributarie provinciali e regionali". 
-Il D.L. 30 agosto 1993, n.331, convertito con modificazioni dalla L. 29 ottobre 1993, n.427, ha disposto (con l'art.69, comma 7) che " Nell'articolo 20, primo comma, del decreto del Presidente della Repubblica 26 ottobre 1972, n. 638, e nell'articolo 24, primo comma, del decreto del Presidente della Repubblica 26 ottobre 1972, n. 639, dopo le parole: "in seconda istanza," sono aggiunte le seguenti: "quando l'ammontare del tributo in contestazione e' superiore a lire 300 mila,". 
------------- 
-AGGIORNAMNETO (20) 
-La Corte Costituzionale con sentenza 20-23 aprile 19998, n.132 (in G.U. 1a s.s. 29/4/1998, n. 17) ha dichiarato "l'illegittimita' costituzionale dell'art. 20 del d.P.R. 26 ottobre 1972, n. 638 (Disposizione per l'attribuzione di somme agli enti indicati nell'art. 14 della legge 9 ottobre 1971, n. 825, in sostituzione di tributi, contributi e compartecipazioni e norme per la delegabilita' delle entrate), nella parte in cui non prevede l'esperibilita' dell'azione giudiziaria anche in mancanza del preventivo ricorso 
-amministrativo."
 
 ## Art. 21. — Applicazione dell'I.LO.R.
 
